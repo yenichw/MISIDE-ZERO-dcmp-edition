@@ -1,12 +1,8 @@
-# MiSide Zero — AssetRipper Reconstruction
+# MiSide Zero dcmp
 
-Reconstructed Unity project of **MiSide Zero**, decompiled via [AssetRipper](https://github.com/AssetRipper/AssetRipper) from the latest available alpha build and manually repaired.
+Reconstructed Unity project of **MiSide Zero**, decompiled via custom [AssetRipper](https://github.com/AssetRipper/AssetRipper) from the latest available alpha build and manually repaired.
 
 - **Unity:** 2021.3.45f2
-- **Render pipeline:** Built-in Render Pipeline
-- **Platform:** Windows / PC
-
-![Current menu state](docs/images/menu_current.jpg)
 
 ---
 
