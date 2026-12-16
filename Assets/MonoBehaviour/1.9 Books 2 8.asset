@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Plus, reading is good for your mind!
+  localizedText:
+  - languageCode: ru
+    text: А так же, чтение полезно для ума!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: E, ler é bom para a mente!
+    voiceClip: {fileID: 8300000, guid: d3c2276b2bceccb40be7bd4bd3f9dee8, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Además, leer es bueno para tu mente!
+    voiceClip: {fileID: 8300000, guid: 8dbc8c31dcc357f48b6937bdc17443c3, type: 3}
+  - languageCode: es-MX
+    text: ¡Además, leer es bueno para la memoria!
+    voiceClip: {fileID: 8300000, guid: 7ceca81f91a8a7547b27b73063a618fe, type: 3}
+  - languageCode: zh-CN
+    text: 而且，阅读有益于思考嘛！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et puis, lire, c’est excellent pour le cerveau !
+    voiceClip: {fileID: 8300000, guid: 296efff1cb5c3744d86dcb4188d5d19a, type: 3}
+  - languageCode: pl
+    text: A na dodatek, czytanie ćwiczy umysł.
+    voiceClip: {fileID: 8300000, guid: b2acd01f714368445a576b1c3f405635, type: 3}
+  - languageCode: vi
+    text: Với lại, đọc sách tốt cho đầu óc!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Și, în plus, cititul e bun pentru minte!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Lagipula, membaca itu bagus buat pikiran!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Plus, nakabubuti din sa pagiisip ang pagbabasa!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ve kitap okumak zihin için iyi bir şey
+    voiceClip: {fileID: 8300000, guid: fba6fe05f3de83d48b5eed52c29eacaf, type: 3}
+  - languageCode: it
+    text: E poi, leggere fa bene alla mente!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Navyše, čítanie je dobré pre vašu myseľ!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Außerdem ist Lesen gut fürs Gehirn!
+    voiceClip: {fileID: 8300000, guid: 96a0b896018e8654cb8e1e52976dabab, type: 3}
+  - languageCode: pt-BR
+    text: Além disso, ler faz bem para a mente!
+    voiceClip: {fileID: 8300000, guid: f52abd3ff85594b4e808404a9a73de7d, type: 3}
+  - languageCode: nl
+    text: En lezen is ook goed voor de hersenen!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それに、読書は頭にもいいですし。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: До того ж, читання корисне для розуму!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අනික, කියවන එක මොළේටත් හොඳයි!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: fd7b7148a3d83bd40a87736332fc2a51, type: 2}
+  voiceClip: {fileID: 8300000, guid: a56e1e5e66f6368438270836ab2d9ece, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: BigSmile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

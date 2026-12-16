@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 20
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: If I have the skills and the passion, why not try and help it?
+  localizedText:
+  - languageCode: ru
+    text: Если у меня есть навыки и энтузиазм, почему бы не попробовать помочь?
+    voiceClip: {fileID: 8300000, guid: 8fdf352cdc3139d429242cf6fd8fcbfa, type: 3}
+  - languageCode: pt-PT
+    text: Se tens a habilidade e a paixão, porque não tentar ajudar?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Si tengo los conocimientos y la pasión, ¿por qué no intentar ayudar?
+    voiceClip: {fileID: 8300000, guid: fcbeeed350dd3cb46a640e34c19afeb4, type: 3}
+  - languageCode: es-MX
+    text: Si tengo los conocimientos y la pasión, ¿por qué no intentar ayudar?
+    voiceClip: {fileID: 8300000, guid: d707debb04d2a1c489f42dadadd3a8ba, type: 3}
+  - languageCode: zh-CN
+    text: 既然我有能力，也有热情，为什么不试着做点什么呢？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Donc si j’en ai les compétences et l’envie d'améliorer ce monde, pourquoi ne pas essayer d’aider ?
+    voiceClip: {fileID: 8300000, guid: 7419f1876b8804541b6836bc18cd2e25, type: 3}
+  - languageCode: pl
+    text: Jeśli mam do tego pasję i umiejętności, to czemu nie spróbować pomóc?
+    voiceClip: {fileID: 8300000, guid: 48207a54583e9464194228ef71a3b311, type: 3}
+  - languageCode: vi
+    text: Nếu mình có đủ kỹ năng và đam mê thì tại sao không thử góp sức?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dacă am abilitățile și pasiunea, de ce să nu încerc să o ajut?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kalau aku punya kemampuan dan semangat, kenapa nggak coba bantu?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kung may kakayahan ka at passion, bakit mo nga naman hindi tutulungan?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Eğer bunun için gereken yetenek ve tutku bende varsa, neden yardımcı olmaya çalışmayayım ki?
+    voiceClip: {fileID: 8300000, guid: f0e87daaf75f8d4429b65b74be17ae28, type: 3}
+  - languageCode: it
+    text: Se ho le capacità e la passione, perché non provare a dare una mano?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Keď na to mám schopnosti aj chuť, prečo to aspoň neskúsiť?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wenn ich die Fähigkeiten und die Leidenschaft dafür habe, warum sollte ich nicht versuchen, ihr zu helfen?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Se tenho as habilidades e a paixão, por que não tentar ajudar?
+    voiceClip: {fileID: 8300000, guid: 6e0cc591539890940a44ce112f31db13, type: 3}
+  - languageCode: nl
+    text: Als ik er goed in ben en het graag doe, waarom zou ik dan niet proberen te helpen?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 自分にできる力とやる気があるなら、助けてみようって思うんだ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Якщо в мене є навички й запал, чому б не спробувати допомогти?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මට ඒකට හැකියාවයි ආසාවයි දෙකම තියෙනවා නම්, උදව් කරන්න උත්සාහ නොකරන්නේ ඇයි?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 23af6a7fba30755499d332e0851aac23, type: 2}
+  voiceClip: {fileID: 8300000, guid: 0a5929062445635459309fb4a0823b88, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

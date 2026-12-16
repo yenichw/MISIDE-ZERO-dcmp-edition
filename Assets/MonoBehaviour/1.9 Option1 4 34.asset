@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 34
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Fine by me. Maybe I'll put you onto better things to poison yourself with.
+  localizedText:
+  - languageCode: ru
+    text: Меня это вполне устраивает. Может, я подскажу тебе что-нибудь получше, чем можно отравиться.
+    voiceClip: {fileID: 8300000, guid: db54b0f20a2fee04e95760940596418d, type: 3}
+  - languageCode: pt-PT
+    text: Por mim, tudo bem. Talvez eu te apresente coisas melhores para te envenenar.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Trato hecho. A lo mejor te enseño cosas mejores con las que envenenarte.
+    voiceClip: {fileID: 8300000, guid: 045d37d87b57c834d8a28366ba08a8e1, type: 3}
+  - languageCode: es-MX
+    text: Me parece bien. Quizás podrías envenenarte con mejores cosas.
+    voiceClip: {fileID: 8300000, guid: 057cda6c0dee6cc4a85915d066a4ab8f, type: 3}
+  - languageCode: zh-CN
+    text: 成交。说不定我还能给你推荐些别的东西，让你换着方式伤害自己。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ça me va. Je te ferai peut-être découvrir de meilleures façons de t’empoisonner.
+    voiceClip: {fileID: 8300000, guid: 967bd85dfa21d804aa05b6e98af9d292, type: 3}
+  - languageCode: pl
+    text: Nie mam nic przeciwko. Może pokażę ci lepsze rzeczy, którymi będziesz mogła się truć.
+    voiceClip: {fileID: 8300000, guid: ec4612dceb15f3547a32995b624ff213, type: 3}
+  - languageCode: vi
+    text: Thôi được rồi. Có lẽ tôi sẽ giao cho bạn những thứ tốt hơn để đầu độc chính bạn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Bine. Poate te învăț la ceva mai bun cu care să te „otrăvești”.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Boleh aja. Mungkin nanti aku kenalin ke hal-hal lain yang lebih seru buat "ngeracunin" diri.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ayos lang sa akin. Siguro ilalagay pa kita mas magandang bagay para lasunin sarili mo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bana uyar, belki seni zehirleyecek daha iyi alternatiflerle tanıştırırım.
+    voiceClip: {fileID: 8300000, guid: ffc120561ac4bb44e8713a685fa5fc08, type: 3}
+  - languageCode: it
+    text: Meglio per me. Magari potrei farti scoprire cose migliori per avvelenarti.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Platí. Možno ti nabudúce ukážem aj niečo lepšie, čím sa môžeš otráviť.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Einverstanden. Vielleicht bringe ich dir ja noch bessere Dinge bei, mit denen du dich vergiften kannst.
+    voiceClip: {fileID: 8300000, guid: 00090fae2d17647458612b3f3eda10ee, type: 3}
+  - languageCode: pt-BR
+    text: Por mim, tudo bem. Talvez eu te apresente coisas melhores para se envenenar.
+    voiceClip: {fileID: 8300000, guid: ca525c13e9eb3b846b9c7b8210fb437d, type: 3}
+  - languageCode: nl
+    text: Afgesproken. Misschien laat ik je de volgende keer betere manieren zien om jezelf te vergiftigen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いいよ次はもっと危ないやつを教えてあげる
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Мене це цілком влаштовує. Може, я підкажу тобі щось краще, чим можна труїтися.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි. සමහරවිට ඊළඟ පාර ඔයාටම වස දෙන්න මීට වඩා හොඳ දේවල් හඳුන්වලා දෙන්නම්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e092ac7fdb3916f409bc6dd4e40f1b42, type: 2}
+  voiceClip: {fileID: 8300000, guid: ce7c1018945ded34382e50a52a677e68, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

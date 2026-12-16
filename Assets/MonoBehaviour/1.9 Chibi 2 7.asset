@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Chibi 2 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: That's pretty cool!
+  localizedText:
+  - languageCode: ru
+    text: Это очень круто!
+    voiceClip: {fileID: 8300000, guid: 611588552397e7448a316c067d748819, type: 3}
+  - languageCode: pt-PT
+    text: Isso é fixe!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Que guay!
+    voiceClip: {fileID: 8300000, guid: 5f525cb9ed087f34d8a0623c6f891a5a, type: 3}
+  - languageCode: es-MX
+    text: ¡Eso es asombroso!
+    voiceClip: {fileID: 8300000, guid: e0a2d03c784884747bdb0c5e24c8b9a3, type: 3}
+  - languageCode: zh-CN
+    text: 这也太酷了！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Wow, c’est super cool !
+    voiceClip: {fileID: 8300000, guid: 774a3ff6539e3e441a918b13cdcf575a, type: 3}
+  - languageCode: pl
+    text: To całkiem fajne!
+    voiceClip: {fileID: 8300000, guid: fb445e1f40c1b3842ba2796b828d27d9, type: 3}
+  - languageCode: vi
+    text: Cũng thú vị đấy!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: E chiar tare!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Keren banget!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Angas!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu çok havalı!
+    voiceClip: {fileID: 8300000, guid: a7f4886943d2c6940b84015207f454c8, type: 3}
+  - languageCode: it
+    text: Sono davvero belli!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To je celkom fajn!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das ist ziemlich cool!
+    voiceClip: {fileID: 8300000, guid: 641560883a2117a4b92e61d7c9196957, type: 3}
+  - languageCode: pt-BR
+    text: Que legal!
+    voiceClip: {fileID: 8300000, guid: 0e2436b0c0dbfb1479265d482f3581d8, type: 3}
+  - languageCode: nl
+    text: Dat is echt heel cool!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それ、すごくいいじゃん！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Це дуже круто!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක නම් මරු!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 533d1c0784bc4e54f8d10369765a4c35, type: 2}
+  voiceClip: {fileID: 8300000, guid: 4cbeedbc6c89bfb4b8717f71b6060fbb, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

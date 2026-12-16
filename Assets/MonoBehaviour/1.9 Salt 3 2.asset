@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Salt 3 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Now the question is, why does Mita have salt in her room?
+  localizedText:
+  - languageCode: ru
+    text: Только вот вопрос, зачем Мита держит соль в своей комнате?
+    voiceClip: {fileID: 8300000, guid: 645622cf10289324fb25efd314347cf5, type: 3}
+  - languageCode: pt-PT
+    text: A pergunta é, porque é que a Mita tem sal no quarto?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ahora la cuestión es... ¿por qué tiene Mita el salero en su habitación?
+    voiceClip: {fileID: 8300000, guid: cc6f2e98f534f654890ee7862fc199e4, type: 3}
+  - languageCode: es-MX
+    text: La pregunta es... ¿por qué Mita tenía sal en su habitación?
+    voiceClip: {fileID: 8300000, guid: 2fbc34e4fe2a4824a8a02b067f5102c0, type: 3}
+  - languageCode: zh-CN
+    text: 现在的问题是，米塔为什么会把盐放在自己房间里？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Reste à savoir pourquoi Mita garde du sel dans sa chambre.
+    voiceClip: {fileID: 8300000, guid: 5f1acb9b4b167344189b69693b30a3e7, type: 3}
+  - languageCode: pl
+    text: Pytanie brzmi, dlaczego Mita trzyma sól w swoim pokoju?
+    voiceClip: {fileID: 8300000, guid: bc90fe5a8f04b4241b726db4755943c7, type: 3}
+  - languageCode: vi
+    text: Bây giờ câu hỏi là tại sao Mita lại có muối trong phòng?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: 'Acum întrebarea e: de ce are Mita sare în camera ei?'
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Sekarang pertanyaannya, kenapa Mita simpan garam di kamarnya?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ngayon ang tanong ay, bakit may asin sa kuwarto ni Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Şimdi asıl soru, Mita'nın odasında neden tuz var?
+    voiceClip: {fileID: 8300000, guid: 26083e9e48b57134bbbb5f20e73d1427, type: 3}
+  - languageCode: it
+    text: Ora mi chiedo, perché Mita tiene qui il sale?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Otázka je, prečo má Mita soľ vo svojej izbe.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Jetzt stellt sich nur die Frage, warum Mita Salz in ihrem Zimmer aufbewahrt...
+    voiceClip: {fileID: 8300000, guid: df2267fe5a3d7a445852d69555d4a56e, type: 3}
+  - languageCode: pt-BR
+    text: 'Agora a questão é: por que a Mita tem sal no quarto dela?'
+    voiceClip: {fileID: 8300000, guid: 53e4a40fe92ff5f44b27dd27a748c057, type: 3}
+  - languageCode: nl
+    text: Maar waarom heeft Mita eigenlijk zout op haar kamer?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: で、問題はなんでミタの部屋に塩があるかだな。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: 'Тепер питання: нащо Міта тримає сіль у своїй кімнаті?'
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: දැන් ප්‍රශ්නේ, මීටාගේ කාමරේ ලුණු තියෙන්නේ ඇයි?
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: b8db7c4ea2af39c4d8b4f5d582dd4697, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

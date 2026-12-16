@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I can't help but point out that you've referred to me as a "player".
+  localizedText:
+  - languageCode: ru
+    text: Не могу не отметить, что ты назвала меня "игроком".
+    voiceClip: {fileID: 8300000, guid: 8193b881329358e49a8ca12b93bfdee9, type: 3}
+  - languageCode: pt-PT
+    text: Não consigo deixar de reparar que te referiste a mim como 'jogador'.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No puedo evitar mencionar que me has llamado "jugador".
+    voiceClip: {fileID: 8300000, guid: bed869bfa6e4e0b439de15f21c0863ab, type: 3}
+  - languageCode: es-MX
+    text: No puedo dejar de pensar que te referiste a mí como "jugador".
+    voiceClip: {fileID: 8300000, guid: df2bffbd130da0e459930dedc96c24c6, type: 3}
+  - languageCode: zh-CN
+    text: 我注意到，你一直称呼我为“玩家”。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: J'ai pas pu m'empêcher de remarquer que tu m'as appelé "joueur"...
+    voiceClip: {fileID: 8300000, guid: 0ec9ecc7133f7be4b89b248f5d2b2e38, type: 3}
+  - languageCode: pl
+    text: Muszę zauważyć, że nazwałeś mnie „graczem”
+    voiceClip: {fileID: 8300000, guid: c4b1a6b2993ba1d4e976c765833c677b, type: 3}
+  - languageCode: vi
+    text: Tôi không thể không chỉ ra rằng bạn đã gọi tôi là một "người chơi".
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu pot să nu observ că te-ai referit la mine ca la un „jucător”.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku perhatiin kamu panggil aku "pemain".
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi mawala sa isip ko pero nirerefer mo'ko bilang "player".
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Söylemeden edemeyeceğim ama bana  hep oyuncu diyorsun.
+    voiceClip: {fileID: 8300000, guid: d2cecb1c2efdd4e4c9cf65dbdb0ef9bc, type: 3}
+  - languageCode: it
+    text: Non posso fare a meno di sottolineare che ti sei riferita a me come a un "giocatore".
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Musím povedať, že si ma už nazvala „hráčom“.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich muss einfach darauf hinweisen, dass du mich gerade als „Spieler“ bezeichnet hast.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Não posso deixar de notar que você me chamou de "jogador".
+    voiceClip: {fileID: 8300000, guid: 559d0f315531e3a438ed29a1d39421bf, type: 3}
+  - languageCode: nl
+    text: Het valt me op dat je me een ‘speler’ noemt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そういえば、俺のこと“プレイヤー”って呼んでたよね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Не можу не зауважити, що ти назвала мене «гравцем».
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා මට “ක්‍රීඩකයා” කියලා කිව්වා නේද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b17dfc1af20fb3b4ab583476b1b14834, type: 2}
+  voiceClip: {fileID: 8300000, guid: 4165812b822ee354f9c67f79cc985e9e, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

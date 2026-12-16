@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 35
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Zero, if you want to talk about-
+  localizedText:
+  - languageCode: ru
+    text: Зеро, если ты хочешь поговорить об...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Zero, se quiseres falar sobre-
+    voiceClip: {fileID: 8300000, guid: 6221a8265caa692419e169f3958f5187, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Zero, si quieres hablar de-
+    voiceClip: {fileID: 8300000, guid: 37fa128c7c1b91d4c9a7bed17cbdae7c, type: 3}
+  - languageCode: es-MX
+    text: Zero, podemos hablar de-
+    voiceClip: {fileID: 8300000, guid: 9e32643db098d5c4ca5f9be242981c1a, type: 3}
+  - languageCode: zh-CN
+    text: Zero，如果你想聊聊这件事——
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu sais, si tu as besoin de parler de-
+    voiceClip: {fileID: 8300000, guid: d6f7d3af1fd5159428aa32a188f2378c, type: 3}
+  - languageCode: pl
+    text: Zero, jeśli chcesz o tym po-
+    voiceClip: {fileID: 8300000, guid: 6be016dfc60ec36439f08dcd6d2493b4, type: 3}
+  - languageCode: vi
+    text: Zero, nếu cậu muốn nói về-
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Zero, dacă vrei să vorbim despre-
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Zero, kalau kamu mau cerita soal-
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Zero, kung gusto mong pag-usapan—
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Zero, eğer bunun hakkında konuşmak istersen—
+    voiceClip: {fileID: 8300000, guid: ae2151592c742544d8d57635521fb440, type: 3}
+  - languageCode: it
+    text: Zero, se vuoi parlarne…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Zero, ak sa chceš o tom porozprávať…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Zero, wenn du darüber reden möchtest-
+    voiceClip: {fileID: 8300000, guid: 032fa7a529e302748b993d882527251a, type: 3}
+  - languageCode: pt-BR
+    text: Zero, se você quiser conversar sobre...
+    voiceClip: {fileID: 8300000, guid: b64e0e9c8dfe9414f8c710fe755ced7c, type: 3}
+  - languageCode: nl
+    text: Zero, als je erover wilt praten—
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: Zeroさん、もし話したいことがあるなら…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Зеро, якщо хочеш поговорити про...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: සීරෝ, ඔයාට ඒ ගැන කතා කරන්න ඕනෙ නම්—
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 375bd0065016edf45b041a8b64532810, type: 2}
+  voiceClip: {fileID: 8300000, guid: bdd9af46d79b22e498eba6898cc2df4e, type: 3}
+  speakerName: Kind
+  delay: 0.5
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

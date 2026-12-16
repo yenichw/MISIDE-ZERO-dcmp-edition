@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stereo21 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'm not gonna lie, I wanted to touch this thing when I first got here.
+  localizedText:
+  - languageCode: ru
+    text: Не буду врать, я хотел потрогать эту штуку, когда только пришёл сюда.
+    voiceClip: {fileID: 8300000, guid: 7a2f3d35a0923fc4aa821984effdb3a2, type: 3}
+  - languageCode: pt-PT
+    text: Não vou mentir, queria tocar nisto quando aqui cheguei.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No voy a mentir, me han dado unas ganas de tocar esto nada más llegar...
+    voiceClip: {fileID: 8300000, guid: 026cdb2e5bfb5b04a892a77b7ba00b13, type: 3}
+  - languageCode: es-MX
+    text: No te voy a mentir, queria tocar este cacharro nada más verlo.
+    voiceClip: {fileID: 8300000, guid: a8234deb65a96f74ab3471ee8a3acbe0, type: 3}
+  - languageCode: zh-CN
+    text: 说实话，我刚来到这里的时候就想摸摸这玩意儿了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je ne vais pas te mentir, j'avais envie de toucher à ce truc dès mon arrivée.
+    voiceClip: {fileID: 8300000, guid: 9ac6d9bcc0229ab4c907937c3592f175, type: 3}
+  - languageCode: pl
+    text: Nie skłamię jeśli powiem, że strasznie chciałem tego dotknąć, kiedy pierwszy raz tu trafiłem
+    voiceClip: {fileID: 8300000, guid: 78cfe291383b67f4099389db5ce2402c, type: 3}
+  - languageCode: vi
+    text: Tôi sẽ không nói dối, tôi đã muốn chạm vào thứ này khi lần đầu tiên đến đây.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu o să mint, am vrut să ating chestia asta când am ajuns aici.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Jujur ya, aku pengen banget nyentuh benda ini pas pertama sampai sini.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sa totoo lang, gusto ko sanang galawin yung bagay na'to noong unang dating ko dito.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Dürüst olayım, buraya ilk girdiğimde buna dokunmak istemiştim.
+    voiceClip: {fileID: 8300000, guid: 976d563b30ad51c49918805f759b4d51, type: 3}
+  - languageCode: it
+    text: Non te li nascondo, volevo smanettarci un po' quando sono arrivato qui.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nebudem klamať, chcel som sa tejto veci dotknúť, keď som sem prvýkrát prišiel.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich will ehrlich sein, ich wollte dieses Ding anfassen, als ich hier angekommen bin.
+    voiceClip: {fileID: 8300000, guid: e70468d01091aa64190c7aadc2921ae4, type: 3}
+  - languageCode: pt-BR
+    text: 'Não vou mentir: eu queria mexer nisso quando cheguei aqui.'
+    voiceClip: {fileID: 8300000, guid: 6ee223c66b917c241962a580229e7ed0, type: 3}
+  - languageCode: nl
+    text: Ik ga niet liegen, ik wilde deze al aanraken toen ik hier binnenkwam.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 正直言うとさ、ここ来たときからこれ触ってみたかったんだよね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Не буду брехати, мені хотілося помацати цю штуку, щойно я сюди потрапив.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඇත්තටම මම මෙහෙට ආපු ගමන්ම ඕක අල්ලන්න හිතුණා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c2fc5b20f4a09344d98c8e5f849e93c9, type: 2}
+  voiceClip: {fileID: 8300000, guid: d0e9a08c5f3cac24e890bc51eb9625df, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

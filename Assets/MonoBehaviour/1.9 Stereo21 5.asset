@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stereo21 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: The only issue is that I don't know what volume I set the thing to...
+  localizedText:
+  - languageCode: ru
+    text: Единственная проблема в том, что я не знаю, на какую громкость я настроила эту штуку...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: O único problema é que não sei a que volume o deixei...
+    voiceClip: {fileID: 8300000, guid: e692a012b05614b4bb1fbfc5525a6f14, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: El único problema es que no sé a qué volumen lo había dejado...
+    voiceClip: {fileID: 8300000, guid: 0f2c1eb1d72a1e94da3dd415d6cabe90, type: 3}
+  - languageCode: es-MX
+    text: El único problema es que no sé a qué volumen lo he dejado...
+    voiceClip: {fileID: 8300000, guid: 82f1552dc8e98e44ba57440465a244fe, type: 3}
+  - languageCode: zh-CN
+    text: 只是我不记得自己把它的音量调到多少了……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Le seul souci, c’est que je ne sais plus à quel volume je l'ai laissé...
+    voiceClip: {fileID: 8300000, guid: ecb656d8a1248094d86b169616a88a12, type: 3}
+  - languageCode: pl
+    text: Jedynym problemem jest to, że nie wiem, na jakiej głośności je zostawiłam.
+    voiceClip: {fileID: 8300000, guid: fb94fc3d9990f7e49b7bcf97000da021, type: 3}
+  - languageCode: vi
+    text: Vấn đề duy nhất là tôi không biết mình đặt âm lượng ở mức nào ...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Singura problemă e că nu mai știu la ce volum l-am lăsat...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Masalahnya cuma aku nggak tahu volume benda ini diatur seberapa keras...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ang issue lang niyan ay hindi ko alam kung anong volume sinet ko dito...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tek sorun onun ses seviyesini neye ayarladığımı bilmiyorum.
+    voiceClip: {fileID: 8300000, guid: 327e2eba575e44143b3bbe7948a752ff, type: 3}
+  - languageCode: it
+    text: L'unico problema è che non ricordo a quanto avevo impostato il volume...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Jediný problém je, že neviem, na akú hlasitosť som to nastavil...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das einzige Problem ist nur, dass ich nicht mehr weiß, auf welche Lautstärke ich es gestellt habe...
+    voiceClip: {fileID: 8300000, guid: 17b617297d363f946bb89482abd4957f, type: 3}
+  - languageCode: pt-BR
+    text: O único problema é que não sei em que volume deixei...
+    voiceClip: {fileID: 8300000, guid: 9b31065268e06e1419fcf1672278b6ee, type: 3}
+  - languageCode: nl
+    text: Het enige probleem is dat ik niet weet op welk vollume ik hem achtergelaten heb...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ただ一つ問題があって…音量をどのくらいにしてたか覚えてないんです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Єдина проблема в тому, що я не пам'ятаю, яку гучність на ній виставила...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එකම අවුල තමයි මම ඕකේ සද්දේ කොච්චර වැඩි කළාද කියලා මතක නෑ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 31e0b89a968afe645800a2b718123153, type: 2}
+  voiceClip: {fileID: 8300000, guid: 65248f81441bbf3448a6607afa5a1f4f, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

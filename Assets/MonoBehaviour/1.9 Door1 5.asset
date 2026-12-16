@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Door1 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...If it ends up being a pull door, I swear...
+  localizedText:
+  - languageCode: ru
+    text: Если в итоге окажется, что это дверь, которую нужно тянуть, клянусь...
+    voiceClip: {fileID: 8300000, guid: 498074134ebb1924880a56007501c8f5, type: 3}
+  - languageCode: pt-PT
+    text: Se for uma porta de puxar ou empurrar, eu juro que...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Como esta sea una puerta de tirar, lo juro por Dios...
+    voiceClip: {fileID: 8300000, guid: cdcf11c0919730449abead202a76553c, type: 3}
+  - languageCode: es-MX
+    text: Como sea una puerta de empujar... te juro que...
+    voiceClip: {fileID: 8300000, guid: d54a67703f9c42c4b84b1d5c0d9b388e, type: 3}
+  - languageCode: zh-CN
+    text: 要是这门最后得往外拉，我可真是……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: '*soupire* Si jamais c''est une porte qu''il faut tirer, je te jure que...'
+    voiceClip: {fileID: 8300000, guid: fae26a04877b92e46ab5ed3a8c6b14c8, type: 3}
+  - languageCode: pl
+    text: Jak się okażę, że mam ciągnąć zamiast pchać, to przysięgam...
+    voiceClip: {fileID: 8300000, guid: c9324629148cb1b418ae166b5bb60e20, type: 3}
+  - languageCode: vi
+    text: Tôi thề, nếu đây là một chiếc cửa kéo thì...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dacă se dovedește a fi o ușă care se trage, jur...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kalau ternyata ini pintu tarik, awas aja...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kung sa huli naging pull door ito naku po...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Eğer çekmem gerekiyorsa var ya!
+    voiceClip: {fileID: 8300000, guid: 6abe4d43989ee1a46a4d65e3049e251a, type: 3}
+  - languageCode: it
+    text: Se in realtà dovevo tirare, giuro che...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ak to budú dvere, ktoré musím ťahať a nie tlačiť, prisahám...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wenn das am Ende eine Zieh-Tür ist, schwöre ich...            *
+    voiceClip: {fileID: 8300000, guid: d2900d05c02cc5641b1289779c11ac48, type: 3}
+  - languageCode: pt-BR
+    text: Se isso for uma porta de puxar, eu juro...
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: als dit dadelijk een trekdeur is he, ik zweer het je...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: もしこれが引くドアだったら、絶対怒るからな…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Якщо ці двері ще й треба тягнути на себе, я присягаюся…
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …මේක ඇත්තටම ඇදලා අරින දොරක් නම්, අනේ මන්දා…
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 63b985211f0310849adc6f39bd9351f9, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

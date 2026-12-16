@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life21 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'm glad you like it here, then.
+  localizedText:
+  - languageCode: ru
+    text: Рада, что тебе здесь нравится.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Ainda bem que gostas.
+    voiceClip: {fileID: 8300000, guid: d4512439620659b49a39dd817cc6473b, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Entonces, me alegra que te guste.
+    voiceClip: {fileID: 8300000, guid: 666560be9657b3c48b4bd38f4b3aec8b, type: 3}
+  - languageCode: es-MX
+    text: Me alegra que te guste.
+    voiceClip: {fileID: 8300000, guid: 6545a505d21893e4f852f96ecfcda994, type: 3}
+  - languageCode: zh-CN
+    text: 那就好，很高兴你喜欢这里。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je suis ravie que ça te plaise, alors.
+    voiceClip: {fileID: 8300000, guid: f1bf43c947888e6498d5a4cd9fc6901d, type: 3}
+  - languageCode: pl
+    text: W takim razie cieszę się, że ci się tu podoba.
+    voiceClip: {fileID: 8300000, guid: a53867dba9551e2498b297e5b05d82ed, type: 3}
+  - languageCode: vi
+    text: Vậy thì tôi mừng là bạn thích ở đây.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mă bucur că îți place aici.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku senang kalau kamu suka di sini.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Natutuwa ako na nagusto mo dito.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hoşuna gitmesine sevindim.
+    voiceClip: {fileID: 8300000, guid: 92b5503485c8cbc48a59d38ddd4e466b, type: 3}
+  - languageCode: it
+    text: Ne sono felice, allora.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tak to som rád, že sa ti tu páči.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Dann freut es mich, dass es dir hier gefällt.
+    voiceClip: {fileID: 8300000, guid: 755e49859e9e55b499fafe782f2179bd, type: 3}
+  - languageCode: pt-BR
+    text: Fico feliz que você gosta, então.
+    voiceClip: {fileID: 8300000, guid: 72c9fc1cab70d29448ab32b315eb0155, type: 3}
+  - languageCode: nl
+    text: Ik ben blij dat het je bevalt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それなら、気に入ってもらえて嬉しいです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тоді я рада, що тобі тут подобається.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා මෙහෙට කැමති එක ගැන සතුටුයි.
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: cb51b4f72c0dbda4c9045807932297ad, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

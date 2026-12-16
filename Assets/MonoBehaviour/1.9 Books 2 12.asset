@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It was boring crap I had to memorize.
+  localizedText:
+  - languageCode: ru
+    text: Это была скучная чушь, которую я должен был запомнить.
+    voiceClip: {fileID: 8300000, guid: 2db14a28c330e2f47b8b2a99d97d9845, type: 3}
+  - languageCode: pt-PT
+    text: Foi só cenas aborrecidas que tinha que memorizar.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Era basura aburrida que luego tenía que memorizar al pie de la letra.
+    voiceClip: {fileID: 8300000, guid: c2865f5359819ee4ea4363171c71d43b, type: 3}
+  - languageCode: es-MX
+    text: Era basura aburrida que tenia que memorizar de la A a la Z.
+    voiceClip: {fileID: 8300000, guid: e58caf3d053a2df41a97e5ebedff4783, type: 3}
+  - languageCode: zh-CN
+    text: 全是些无聊透顶、还得死记硬背的东西。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C’est que c'était des énormes bouquins qu'il fallait apprendre par cœur.
+    voiceClip: {fileID: 8300000, guid: c4d32d98db79eff4d85b7577386b7faa, type: 3}
+  - languageCode: pl
+    text: Że to był nudny syf, który musiałem zapamiętać.
+    voiceClip: {fileID: 8300000, guid: c87b9dffd371b7b4487dbd9842b77da2, type: 3}
+  - languageCode: vi
+    text: Nó là thứ rác rưởi nhạt nhẽo mà tôi phải ghi nhớ.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Erau lucruri plictisitoare pe care trebuia să le memorez.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Isinya hal membosankan yang harus aku hafal.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ang boring sa punto na kinailangan ko pang kabisaduhin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ezberlemem gereken sıkıcı bir saçmalıktı.
+    voiceClip: {fileID: 8300000, guid: aa2a8362b9cc55044b30c728c8c122bd, type: 3}
+  - languageCode: it
+    text: Dovevo solo imparare a memoria un sacco di spazzatura noiosa
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Bolo to nudné svinstvo, ktoré som sa musel naučiť naspamäť.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Langweiliger Kram, den ich auswendig lernen musste.
+    voiceClip: {fileID: 8300000, guid: 674bdc1923ef22a48b226b9ffe8c0207, type: 3}
+  - languageCode: pt-BR
+    text: Eram um monte de coisa chatas que eu tinha que decorar.
+    voiceClip: {fileID: 8300000, guid: 3982d27a92a2057429c2deae074c1971, type: 3}
+  - languageCode: nl
+    text: Het was taaie stof die ik moest onthouden.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 退屈な内容をひたすら暗記させられるやつ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Це була нудна маячня, яку треба було завчати.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒවා හෙන කම්මැලි දේවල්. ඒ මදිවට කටපාඩම් කරන්නත් ඕනේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b3a474530a8de944aa8aea2b729a3752, type: 2}
+  voiceClip: {fileID: 8300000, guid: 2b35d8a6d8387f748a3411f7b63abb68, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 4
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

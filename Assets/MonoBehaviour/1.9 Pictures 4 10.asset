@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Pictures 4 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You should show me some of your drawings!
+  localizedText:
+  - languageCode: ru
+    text: Ты должна показать мне свои рисунки!
+    voiceClip: {fileID: 8300000, guid: c46ff401c73120d42acf6e719ca52d7a, type: 3}
+  - languageCode: pt-PT
+    text: Devias mostrar-me alguns dos teus desenhos.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Deberías enseñarme alguno de tus dibujos!
+    voiceClip: {fileID: 8300000, guid: fa3764aae720981469574b4c31acd5c3, type: 3}
+  - languageCode: es-MX
+    text: ¡Deberías mostrarme alguno de tus dibujos!
+    voiceClip: {fileID: 8300000, guid: d7faa14eef3d4674493b1f227f36e5f4, type: 3}
+  - languageCode: zh-CN
+    text: 你应该给我看看你的作品！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Alors, faudra que tu me montres tes petites œuvres d'art un jour !
+    voiceClip: {fileID: 8300000, guid: 4d61402eda3432d47b37d3edc2a4989b, type: 3}
+  - languageCode: pl
+    text: To pokaż mi kiedyś swoje rysunki!
+    voiceClip: {fileID: 8300000, guid: 9c00f29d925b77d489e907be939f8699, type: 3}
+  - languageCode: vi
+    text: Vậy cho mình xem vài bức cậu vẽ đi!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ar trebui să-mi arăți și tu niște desene de-ale tale!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu harus tunjukin beberapa gambarmu ke aku!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ipakita mo nga sa'kin yung mga drawing mo!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Vay, bana çizimlerini kesinlikle göstermelisin!
+    voiceClip: {fileID: 8300000, guid: d6ba49a167f230149bb35e436469942d, type: 3}
+  - languageCode: it
+    text: Allora fammi vedere qualche tuo disegno!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tak mi ukáž nejaké svoje kresby!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du solltest mir mal ein paar deiner Zeichnungen zeigen!
+    voiceClip: {fileID: 8300000, guid: 1f45307f5d01791488779ab55677398e, type: 3}
+  - languageCode: pt-BR
+    text: Eu gostaria de ver os seus desenhos!
+    voiceClip: {fileID: 8300000, guid: 5efdee576f9143b4da27bd22a9c4b5e4, type: 3}
+  - languageCode: nl
+    text: Laat me dan eens een paar van je tekeningen zien!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: じゃあ今度見せてよ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тоді якось покажеш мені свої малюнки!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එහෙනම් ඔයා ඇඳපු චිත්‍ර ටිකක් මටත් පෙන්නන්නකෝ!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: dc59e612fb31e584a9940e7745842959, type: 2}
+  voiceClip: {fileID: 8300000, guid: 4edcf1ab0df36d14b92d8f0e6f010ce3, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

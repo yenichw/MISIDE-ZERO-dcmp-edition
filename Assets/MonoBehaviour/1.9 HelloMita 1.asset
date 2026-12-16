@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloMita 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'Mita? '
+  localizedText:
+  - languageCode: ru
+    text: Мита?
+    voiceClip: {fileID: 8300000, guid: e4f6cbd28ccb6cf4c9dec503588a220e, type: 3}
+  - languageCode: pt-PT
+    text: Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Mita?
+    voiceClip: {fileID: 8300000, guid: 6ced38b87a882134da2e59e3752cb8d0, type: 3}
+  - languageCode: es-MX
+    text: ¿Mita?
+    voiceClip: {fileID: 8300000, guid: 33878d17d28169d408a74c7cd9de8089, type: 3}
+  - languageCode: zh-CN
+    text: 米塔？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Euh Mita ?
+    voiceClip: {fileID: 8300000, guid: 1f68c0cd9c38b6f45966b01e3f5c5a4b, type: 3}
+  - languageCode: pl
+    text: Mita?
+    voiceClip: {fileID: 8300000, guid: 2302c001641e226479048e64d682324d, type: 3}
+  - languageCode: vi
+    text: Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Mita?
+    voiceClip: {fileID: 8300000, guid: 3a85ef552eda1e44a918e083e2e5c5a7, type: 3}
+  - languageCode: it
+    text: Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Mita?
+    voiceClip: {fileID: 8300000, guid: aade3ff230c4e2e4ca6a6c3907b3d14b, type: 3}
+  - languageCode: pt-BR
+    text: Mita?
+    voiceClip: {fileID: 8300000, guid: 505f1640477d9684cb78da9289a5e118, type: 3}
+  - languageCode: nl
+    text: Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ミタ…？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Міта?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මීටා?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2c6894c7e154c684884ca13bf5b24975, type: 2}
+  voiceClip: {fileID: 8300000, guid: 156baa05b3225f1499fefb6d27497eea, type: 3}
+  speakerName: Kiri
+  delay: 1.5
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

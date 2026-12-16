@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stereo21 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...but I also didn't wanna be inconsiderate and poke around your stuff.
+  localizedText:
+  - languageCode: ru
+    text: ...но я также не хотел быть невежливым и трогать все твои вещи подряд.
+    voiceClip: {fileID: 8300000, guid: bc20f90b0fa055042b9bb808571ccfa2, type: 3}
+  - languageCode: pt-PT
+    text: ... Mas não queria ser desrespeitoso e mexer em tudo.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...pero tampoco quería ser un pesado y estar toqueteando tus cosas.
+    voiceClip: {fileID: 8300000, guid: 487ace6cdc5e2b043aed2a08230dde66, type: 3}
+  - languageCode: es-MX
+    text: ...pero no quería ser desconsiderado y estar tocando todas tus cosas.
+    voiceClip: {fileID: 8300000, guid: b7062b42b0befd749911f12f814c1052, type: 3}
+  - languageCode: zh-CN
+    text: ……但又觉得随便乱碰你的东西不太礼貌。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...mais je ne voulais pas être impoli et fouiller dans tes affaires.
+    voiceClip: {fileID: 8300000, guid: d3ce789787e971c478c09f34b142daa1, type: 3}
+  - languageCode: pl
+    text: ...ale też nie chciałem być niemiły i grzebać w twoich rzeczach.
+    voiceClip: {fileID: 8300000, guid: 9d6d58313b5ed1842b8e4f09c7b6ad46, type: 3}
+  - languageCode: vi
+    text: ...nhưng tôi cũng không muốn bất cẩn và lục lọi đồ đạc của bạn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...dar nici nu voiam să fiu nepoliticos și să-ți umblu prin lucruri.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...tapi aku nggak mau nggak sopan dan asal pegang barang-barangmu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...pero ayaw ko rin mangialam at guluhin mga gamit mo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ...ama düşüncesiz birisi olup eşyalarınla oynamak istemedim.
+    voiceClip: {fileID: 8300000, guid: c6d50c0ae029e2d468d0c42586d7e817, type: 3}
+  - languageCode: it
+    text: ...Ma non volevo essere maleducato curiosando con le tue cose.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: ...ale tiež som nechcel byť bezohľadný a hrabať sa vo vašich veciach.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...aber ich wollte auch nicht unhöflich sein und in deinen Sachen herumstöbern.
+    voiceClip: {fileID: 8300000, guid: 553c1eb88fb372f4d9c89e615327ed51, type: 3}
+  - languageCode: pt-BR
+    text: ...mas também não queria ser mal educado e mexer nas suas coisas.
+    voiceClip: {fileID: 8300000, guid: d90c6c8a8f372834891b1df8dc23649a, type: 3}
+  - languageCode: nl
+    text: ...maar, ik wilde ook niet zomaar door je spullen rondneuzen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でも、勝手に君の物いじるのも失礼かなと思って。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...але я також не хотів бути безтактним і совати носа в усі твої речі.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …ඒත් ඔයාගේ බඩු නිකං අවුස්සන එක හරි නෑ කියලා හිතුණා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2d58fbd449b4a804fb73a95d1d24aa85, type: 2}
+  voiceClip: {fileID: 8300000, guid: 96e99a6ebd5098b4b8169fd2277415b1, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

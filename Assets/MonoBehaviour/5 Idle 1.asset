@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 5 Idle 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: What's going on?
+  localizedText:
+  - languageCode: ru
+    text: Что происходит?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: O que é que se passa?
+    voiceClip: {fileID: 8300000, guid: 4c3d167964ef13f469753449d770ec8b, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Qué está pasando?
+    voiceClip: {fileID: 0}
+  - languageCode: es-MX
+    text: ¿Qué sucede?
+    voiceClip: {fileID: 8300000, guid: 6512dc4c6bc15174cac1d0e6d04d7b87, type: 3}
+  - languageCode: zh-CN
+    text: 这是怎么回事？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Qu'est-ce qui se passe ?
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Co się dzieje?
+    voiceClip: {fileID: 8300000, guid: 3958144b3660f3b4d9c183de047b7b2b, type: 3}
+  - languageCode: vi
+    text: Có chuyện gì vậy?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ce se întâmplă?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Lagi apa sih?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Anong nangyayari?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Neler oluyor?
+    voiceClip: {fileID: 8300000, guid: cc63eb3fe83fc814488fc7b2aed3a47d, type: 3}
+  - languageCode: it
+    text: Che succede?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Čo sa deje?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Was ist los?
+    voiceClip: {fileID: 8300000, guid: 9a3d630d7cc3f6148a0e80b989054bdb, type: 3}
+  - languageCode: pt-BR
+    text: O que está acontecendo?
+    voiceClip: {fileID: 8300000, guid: cc7c6b67260035943ba620a60e0c0ef7, type: 3}
+  - languageCode: nl
+    text: Wat is er aan de hand?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: どうなってるの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Що відбувається?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මොකක්ද මේ වෙන්නේ?
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 39aecdd42a01eb6419e895e93cf39eb3, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Nervous
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

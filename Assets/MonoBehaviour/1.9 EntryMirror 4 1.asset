@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 EntryMirror 4 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Hang on...
+  localizedText:
+  - languageCode: ru
+    text: Подожди...
+    voiceClip: {fileID: 8300000, guid: 0daa313db0452b440aeaa235cc38f7e1, type: 3}
+  - languageCode: pt-PT
+    text: Espera…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Espera un momento...
+    voiceClip: {fileID: 8300000, guid: 65c38f356497c4e4a900d836413d2745, type: 3}
+  - languageCode: es-MX
+    text: Espera... ¿qué?
+    voiceClip: {fileID: 8300000, guid: 83cfad768b4a55a4d8b986307b7246e6, type: 3}
+  - languageCode: zh-CN
+    text: 等一下……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Attends une seconde...
+    voiceClip: {fileID: 8300000, guid: 4ad5067d6dd6351429a69c951c4b011e, type: 3}
+  - languageCode: pl
+    text: Zaraz…
+    voiceClip: {fileID: 8300000, guid: 6a9a506c294197442ac761118de161f0, type: 3}
+  - languageCode: vi
+    text: Khoan đã…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Stai puțin...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tunggu sebentar...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Teka...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bir dakika...
+    voiceClip: {fileID: 8300000, guid: 12d5bae2a5d4b474da6592c39c4c8db2, type: 3}
+  - languageCode: it
+    text: Un attimo…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Moment…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Moment mal...
+    voiceClip: {fileID: 8300000, guid: e2ceb58268e19a14986f43a7791e76ae, type: 3}
+  - languageCode: pt-BR
+    text: Espera aí...
+    voiceClip: {fileID: 8300000, guid: 3b8413fca646d394e930a1b07396226d, type: 3}
+  - languageCode: nl
+    text: Wacht even…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ちょっと待って…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Стривай...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: පොඩ්ඩක් ඉන්න…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c85dffecf1ddc694e988822fc403fb90, type: 2}
+  voiceClip: {fileID: 8300000, guid: 90daeaa455ecd8d4f8a1b478b00e9945, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

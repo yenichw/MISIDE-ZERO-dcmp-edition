@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 MitaSalt 3 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Salt's in my room. I think it's by my bathroom door?
+  localizedText:
+  - languageCode: ru
+    text: Соль в моей комнате. Я думаю она была возле двери в ванную?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: O sal está no meu quarto. Acho que ao lado da porta da casa de banho?
+    voiceClip: {fileID: 8300000, guid: 3caf64911a1fef343aa4b80fbd1869ce, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: La sal está en mi habitación. Creo que está al lado de la puerta del baño.
+    voiceClip: {fileID: 8300000, guid: fc91b860bd282164bbf977aa9b24b31d, type: 3}
+  - languageCode: es-MX
+    text: La sal está en mi habitación. ¿Crees que está en mi baño?
+    voiceClip: {fileID: 8300000, guid: 93292dc75a0a15c4cbb0e4fc9fae11f4, type: 3}
+  - languageCode: zh-CN
+    text: 盐在我房间里。我记得应该在浴室门的旁边？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: La salière est dans ma chambre. Près de la porte de la salle de bain, je crois.
+    voiceClip: {fileID: 8300000, guid: 396c143c5072a4f4f844a8b0489b434e, type: 3}
+  - languageCode: pl
+    text: Sól jest w moim pokoju. Obok drzwi do łazienki, jeśli się nie mylę.
+    voiceClip: {fileID: 8300000, guid: f566aa11aa5c9d8448fd80324bff192d, type: 3}
+  - languageCode: vi
+    text: Muối ở trong phòng tôi. Tôi nghĩ nó ở cạnh cửa phòng tắm của tôi?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sarea e în camera mea. Cred că e lângă ușa de la baie?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Garamnya ada di kamarku. Kayaknya di dekat pintu kamar mandi?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nasa kuwarto yung asin. Siguro malapit sa pintuan ng CR?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tuz yatak odasında, banyo kapısının yanında.
+    voiceClip: {fileID: 8300000, guid: bf456df924b89c64199eb21159eae54c, type: 3}
+  - languageCode: it
+    text: Il sale è nella mia stanza. Se non sbaglio è vicino la porta del bagno?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Soľ je u mňa v izbe. Asi pri dverách do kúpeľne.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Der Salzstreuer ist in meinem Zimmer. Ich glaube, er liegt neben der Badezimmertür.
+    voiceClip: {fileID: 8300000, guid: f4f8bf303a55e6b4c97605e7c924f2ad, type: 3}
+  - languageCode: pt-BR
+    text: O sal está no meu quarto. Acho que perto da porta do banheiro?
+    voiceClip: {fileID: 8300000, guid: a7a282ffbc92caa469b4c9a34d2bbd89, type: 3}
+  - languageCode: nl
+    text: Het zout staat op mijn kamer. Volgens mij bij de badkamerdeur.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 塩は私の部屋にありますよ、たしか…バスルームのドアの近くだったはず…？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Сіль у моїй кімнаті. Здається, біля дверей до ванної?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ලුණු තියෙන්නේ මගේ කාමරේ. නාන කාමරේ දොර ළඟ වගේ මතකයි.
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 008cd9cdd60001142a50c3ebacc38dbc, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

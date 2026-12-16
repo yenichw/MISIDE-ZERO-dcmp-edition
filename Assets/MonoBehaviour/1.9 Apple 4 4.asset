@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Apple 4 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Apples are my favorite fruit.
+  localizedText:
+  - languageCode: ru
+    text: Яблоки - мой любимый фрукт.
+    voiceClip: {fileID: 8300000, guid: ec4b2613970df7549beb93ca7c09b2bd, type: 3}
+  - languageCode: pt-PT
+    text: As maçãs são a minha fruta favorita.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Las manzanas son mi fruta favorita.
+    voiceClip: {fileID: 8300000, guid: 3440a85880e3e324b9913078d83ac451, type: 3}
+  - languageCode: es-MX
+    text: Las manzanas son mi fruta favorita.
+    voiceClip: {fileID: 8300000, guid: ec80726de6bff4e4faec472ac503df97, type: 3}
+  - languageCode: zh-CN
+    text: 苹果是我最喜欢的水果。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C'est juste que j'aime beaucoup les pommes, c'est entre autres mon fruit préféré.
+    voiceClip: {fileID: 8300000, guid: 4eca0798600ea83468f6fe91cda3e347, type: 3}
+  - languageCode: pl
+    text: Jabłka to moje ulubione owoce.
+    voiceClip: {fileID: 8300000, guid: 444913eee7c356448afdd97dad54795b, type: 3}
+  - languageCode: vi
+    text: Táo là loại trái cây mình thích nhất.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Merele sunt fructul meu preferat.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apel itu buah favoritku.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Paborito kong prutas ang mansanas.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Elma benim en sevdiğim meyve.
+    voiceClip: {fileID: 8300000, guid: 4141330ebbb76844ca25bed11e2cae66, type: 3}
+  - languageCode: it
+    text: Le mele sono il mio frutto preferito.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Jablká sú moje obľúbené ovocie.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Äpfel sind mein Lieblingsobst.
+    voiceClip: {fileID: 8300000, guid: eab1236bf9d3f004dbeba712f5a21ce9, type: 3}
+  - languageCode: pt-BR
+    text: Maçã é minha fruta favorita.
+    voiceClip: {fileID: 8300000, guid: 8719d9a6d46cac5408fa264588147910, type: 3}
+  - languageCode: nl
+    text: Appels zijn mijn lievelingsfruit.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: りんごって俺の一番好きな果物なんだ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Яблука - мій улюблений фрукт.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මගේ ආසම පලතුර ඇපල්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 872e7ccc0fc6d6940a44c9352c271326, type: 2}
+  voiceClip: {fileID: 8300000, guid: 826065ecc8dd10044b28cd89241d56e1, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

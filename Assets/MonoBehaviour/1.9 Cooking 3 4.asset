@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Cooking 3 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Alright, that's done.
+  localizedText:
+  - languageCode: ru
+    text: Хорошо, с этим закончено.
+    voiceClip: {fileID: 8300000, guid: 0f04f970b5f5db7458bdba6572cd3be6, type: 3}
+  - languageCode: pt-PT
+    text: Okay, está feito.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Vale, hecho.
+    voiceClip: {fileID: 8300000, guid: 73e832017a548c84886b07ac696af7ff, type: 3}
+  - languageCode: es-MX
+    text: Bien, terminé.
+    voiceClip: {fileID: 8300000, guid: e525661ccad514e4083d5a3d20aae0b1, type: 3}
+  - languageCode: zh-CN
+    text: 好了，搞定。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Voilà, c'est fait.
+    voiceClip: {fileID: 8300000, guid: 5e4e86e5e2c20bd4f9077f8821a2c698, type: 3}
+  - languageCode: pl
+    text: Dobra, wystarczy.
+    voiceClip: {fileID: 8300000, guid: 471ef6bfef9afc249afa74164df00c74, type: 3}
+  - languageCode: vi
+    text: Được rồi, thế là xong.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Gata, asta e.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Sip, sudah selesai.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Okay ayos.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tamam, bu bitti.
+    voiceClip: {fileID: 8300000, guid: 3a6edfba00da7cb448cd7305fe7fd96b, type: 3}
+  - languageCode: it
+    text: Bene, qui è fatto.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tak, hotovo.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: So, das hätten wir.
+    voiceClip: {fileID: 8300000, guid: 7318b992cea2d704eb1e0f866acc4743, type: 3}
+  - languageCode: pt-BR
+    text: Pronto, tá feito.
+    voiceClip: {fileID: 8300000, guid: 018a692fa5185e3498403bd6c52ccccc, type: 3}
+  - languageCode: nl
+    text: Zo, klaar.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: よし、できた。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Добре, з цим покінчено.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි, ඒක ඉවරයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c026388a290bb794f9bbdfb7b1597045, type: 2}
+  voiceClip: {fileID: 8300000, guid: 16746c7855359ef4da08d0f3de18e05c, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Neutral
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

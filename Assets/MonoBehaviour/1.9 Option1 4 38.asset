@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 38
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Next time, Mita. Next time.
+  localizedText:
+  - languageCode: ru
+    text: В следующий раз, Мита. В следующий раз.
+    voiceClip: {fileID: 8300000, guid: ee5b2b20e6071884484a82653922fbe9, type: 3}
+  - languageCode: pt-PT
+    text: Fica para a próxima, Mita. Para a próxima.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: La próxima vez, Mita. La próxima vez.
+    voiceClip: {fileID: 8300000, guid: 163c792b51325cc4b9412e55795673cf, type: 3}
+  - languageCode: es-MX
+    text: Otro día, Mita. Otro día.
+    voiceClip: {fileID: 8300000, guid: ec2936ba1d52370488c369e9f51c0c8a, type: 3}
+  - languageCode: zh-CN
+    text: 下次再告诉你，米塔。下次。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: La prochaine fois, Mita. La prochaine fois.
+    voiceClip: {fileID: 8300000, guid: 82b9afcfd253d3842bf320a181e59f13, type: 3}
+  - languageCode: pl
+    text: Dowiesz się w swoim czasie, Mita. Dowiesz się w swoim czasie...
+    voiceClip: {fileID: 8300000, guid: 05d4381289e188143abbd9f759681683, type: 3}
+  - languageCode: vi
+    text: Lần sau nhé, Mita. Lần sau.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Data viitoare, Mita. Data viitoare.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Lain kali ya, Mita. Lain kali.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sa susunod, Mita. Sa susunod.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu da başka bir videonun konusu, Mita.
+    voiceClip: {fileID: 8300000, guid: 4a7e3ffdd41d6574fb3e284521fce902, type: 3}
+  - languageCode: it
+    text: La prossima volta, Mita. La prossima volta.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nabudúce, Mita. Nabudúce.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nächstes Mal, Mita. Nächstes Mal.
+    voiceClip: {fileID: 8300000, guid: 6c85adcde57549a4b8bd2bd6cffbe743, type: 3}
+  - languageCode: pt-BR
+    text: Essa eu deixo para a próxima
+    voiceClip: {fileID: 8300000, guid: a8b6e85f3c64eb247829e718b8931a22, type: 3}
+  - languageCode: nl
+    text: Volgende keer, Mita. Volgende keer.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 今じゃないよミタ、今度ね。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Наступного разу, Міто. Наступного разу.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඊළඟ පාර, මීටා. ඊළඟ පාර.
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: c9f45f0ffc426e0408d522950143b52d, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Neutral
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

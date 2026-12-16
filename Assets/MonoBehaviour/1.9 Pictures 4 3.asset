@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Pictures 4 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: No, but I appreciate your faith in my artistic ability.
+  localizedText:
+  - languageCode: ru
+    text: Нет, но спасибо, что веришь в мои художественные способности.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Não, mas aprecio a tua confiança nas minhas habilidades artísticas.
+    voiceClip: {fileID: 8300000, guid: f2c8056e1331541479c7bbc7ac440e51, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No, pero agradezco tu fe en mi talento artístico.
+    voiceClip: {fileID: 8300000, guid: c2bf39d4240c4c54f92ed789a087ea7a, type: 3}
+  - languageCode: es-MX
+    text: Sí, claro que sí, todos esos los dibujé yo misma, ¿a poco no se nota mi gran talento artístico?
+    voiceClip: {fileID: 8300000, guid: 1990df25add726c4da642df85f4c4b1a, type: 3}
+  - languageCode: zh-CN
+    text: 不是，不过谢谢你这么相信我的绘画能力。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Non, mais c’est gentil de croire en mes talents d’artiste, haha.
+    voiceClip: {fileID: 8300000, guid: f83de92eb60a34141a5348c34da70f8a, type: 3}
+  - languageCode: pl
+    text: Nie, ale miło, że tak wierzysz w moje zdolności artystyczne.
+    voiceClip: {fileID: 8300000, guid: 83c8dd9eae54f9a4a882734b13c2436c, type: 3}
+  - languageCode: vi
+    text: Không, nhưng cảm ơn cậu đã tin mình vẽ được vậy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu, dar apreciez că ai atâta încredere în talentul meu artistic.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nggak, tapi aku hargai kepercayaanmu sama kemampuan seniku.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi, pero salamat sa tiwala mo sa kakayahan ko sa pagguhit.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hayır, ama sanatsal yeteneğime olan inancın için teşekkür ederim.
+    voiceClip: {fileID: 8300000, guid: f16b4e85b228b074db2d898874c14aa0, type: 3}
+  - languageCode: it
+    text: No, però apprezzo la fiducia nelle mie doti artistiche.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nie, ale teší ma, že mojim kresliarskym schopnostiam tak veríš.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nein, aber ich weiß deine Zuversicht in meine künstlerischen Fähigkeiten zu schätzen.
+    voiceClip: {fileID: 8300000, guid: 40ce58e3bb881934087d19df4f4920bd, type: 3}
+  - languageCode: pt-BR
+    text: Não, mas aprecio que você acredite na minha habilidade artística.
+    voiceClip: {fileID: 8300000, guid: d498df23d0bb4464a9bc43ca17b57f9e, type: 3}
+  - languageCode: nl
+    text: Nee, maar lief dat je denkt dat ik zo goed kan tekenen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いえ、でもそう言っていただけて嬉しいです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ні, але мені приємно, що ти так високо оцінюєш мої художні здібності.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: නෑ, ඒත් මට ඔච්චර ලස්සනට අඳින්න පුළුවන් කියලා හිතුවට ස්තූතියි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7ee13840d1da04f44b955628c58852cc, type: 2}
+  voiceClip: {fileID: 8300000, guid: 91f69acfb2e6e3f4484380324794fed6, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

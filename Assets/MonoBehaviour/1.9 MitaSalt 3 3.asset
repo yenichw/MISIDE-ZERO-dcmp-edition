@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 MitaSalt 3 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'll finish up here. Grab the salt!
+  localizedText:
+  - languageCode: ru
+    text: Я сама тут справлюсь. Захвати солонку!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Eu vou acabando aqui. Vai buscar o sal!
+    voiceClip: {fileID: 8300000, guid: 9578f9cfe766cd64c89882a038f78785, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Yo termino aquí. ¡Coge la sal!
+    voiceClip: {fileID: 8300000, guid: 6c0b70357e42f1a4cb15b65f80f1cba4, type: 3}
+  - languageCode: es-MX
+    text: Estoy terminando. ¡Trae la sal!
+    voiceClip: {fileID: 8300000, guid: 1c980f0fca1bf6047b0cbc8f88aa760f, type: 3}
+  - languageCode: zh-CN
+    text: 我来收尾，你去拿盐！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je m'occupe de finir ça. Va me chercher le sel !
+    voiceClip: {fileID: 8300000, guid: 7b795abbac67ee04d98becd29455279c, type: 3}
+  - languageCode: pl
+    text: Dam już sobie radę. Przynieś solniczkę.
+    voiceClip: {fileID: 8300000, guid: 492a6788e3b0485459dc7f7383c19b76, type: 3}
+  - languageCode: vi
+    text: Tôi sẽ kết thúc ở đây. Lấy muối!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Eu termin aici. Ia sarea!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku selesaikan di sini. Ambil garamnya ya!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Tapusin ko lang ito. Hawakin mo yung salt!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Gerisini ben hallederim, sen tuzluğu al.
+    voiceClip: {fileID: 8300000, guid: b91e26b35b89916439d6577078477d54, type: 3}
+  - languageCode: it
+    text: Qui me ne occupo. Prendi il sale!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ja to tu dokončím. Ty prines soľ!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich kümmere mich hier um den Rest. Hol du den Salzstreuer!
+    voiceClip: {fileID: 8300000, guid: ae847b63ea80b304a91b609937df3409, type: 3}
+  - languageCode: pt-BR
+    text: Eu termino aqui. Pega o sal!
+    voiceClip: {fileID: 8300000, guid: 562e7dbd4dfad9d40842dd8e9207cccb, type: 3}
+  - languageCode: nl
+    text: Ik maak dit af. Haal jij het zout even!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ここは私がやっておきますから、塩を取ってきてください
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я сама тут впораюся. Прихопи сіль!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම මෙතන වැඩේ ඉවර කරන්නම්. ඔයා ලුණු ටික ගේන්න!
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 448bb8e636d025c4d982ff315fdd5f5a, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

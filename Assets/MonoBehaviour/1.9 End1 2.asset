@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 End1 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Just a little, yeah.
+  localizedText:
+  - languageCode: ru
+    text: Ага, совсем немного.
+    voiceClip: {fileID: 8300000, guid: 29bfc05733f65e542b2655f68d771c06, type: 3}
+  - languageCode: pt-PT
+    text: Um pouco, sim.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Un poco, sí.
+    voiceClip: {fileID: 8300000, guid: 92d1a04f329ab394cbe0a3a39d131b7b, type: 3}
+  - languageCode: es-MX
+    text: Un poco, la verdad...
+    voiceClip: {fileID: 8300000, guid: d1d8fe7b1b86f444a9d8576a68ffe446, type: 3}
+  - languageCode: zh-CN
+    text: 有一点，是啊。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Un petit peu, ouais.
+    voiceClip: {fileID: 8300000, guid: 5a45bdbcb8a1715428b7ae92363441b6, type: 3}
+  - languageCode: pl
+    text: Trochę, no.
+    voiceClip: {fileID: 8300000, guid: e54620d91b4dc4a4b8422cee9b800da4, type: 3}
+  - languageCode: vi
+    text: Ừ, một chút thôi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Puțin, da.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Dikit sih, iya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Konti lang, oo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sanırım biraz..
+    voiceClip: {fileID: 8300000, guid: 852e9cd98057e98499918afb9d70dc5e, type: 3}
+  - languageCode: it
+    text: Un pochino, sì.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Hej, trošku.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nur ein bisschen, ja.
+    voiceClip: {fileID: 8300000, guid: fa8c4737378bdf3438ffa37d0ba30326, type: 3}
+  - languageCode: pt-BR
+    text: Talvez um pouco, é.
+    voiceClip: {fileID: 8300000, guid: 7386f981b62095f4ab97aea10e8e003a, type: 3}
+  - languageCode: nl
+    text: Ja, een beetje.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ちょっとな。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Трохи, ага.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්, ටිකක්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7abe7a8033d5a534ca0e2913308633e9, type: 2}
+  voiceClip: {fileID: 8300000, guid: 26a8a2e3a72c4f94183a2094942cad4f, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Make-Up 2 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Nah... just curious about your cosmetics.
+  localizedText:
+  - languageCode: ru
+    text: Не... просто интересно, какую косметику ты используешь.
+    voiceClip: {fileID: 8300000, guid: 7a55ad6772d73144a828e063630d74c4, type: 3}
+  - languageCode: pt-PT
+    text: Nah... Só curioso com os teus cosmésticos.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No... solo me daba curiosidad tu maquillaje.
+    voiceClip: {fileID: 8300000, guid: 67208acd22c168645af898f30d53079e, type: 3}
+  - languageCode: es-MX
+    text: No... solo me intriga tu maquillaje.
+    voiceClip: {fileID: 8300000, guid: 0a070833bae08c348b8abd5d8bb90a52, type: 3}
+  - languageCode: zh-CN
+    text: 没什么……只是有点好奇你的化妆品。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Nan... je suis juste curieux de voir tes produits de maquillage.
+    voiceClip: {fileID: 8300000, guid: e0ec7b843fbeb7f45a236d45f0f53415, type: 3}
+  - languageCode: pl
+    text: Coś ty... po prostu ciekawią mnie twoje kosmetyki.
+    voiceClip: {fileID: 8300000, guid: 840725f37516bdd4a9003f30285e2c21, type: 3}
+  - languageCode: vi
+    text: À không... chỉ là tò mò về mỹ phẩm của cô thôi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nah... doar eram curios de cosmeticele tale.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Enggak... cuma penasaran aja sama kosmetikmu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nah... curious ako sa cosmetics mo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ha, yok sadece makyaj eşyaların biraz ilgimi çekti.
+    voiceClip: {fileID: 8300000, guid: 5e304893c8bd6094e8a5823fbf1a94cc, type: 3}
+  - languageCode: it
+    text: Nah... ero solo curioso per i tuoi cosmetici.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nie... som zvedavá na tvoju kozmetiku.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nein... ich war nur neugierig wegen deiner Kosmetik.
+    voiceClip: {fileID: 8300000, guid: 2526f158396830a428d4cb3c4c8e0e2f, type: 3}
+  - languageCode: pt-BR
+    text: Não... só estou curioso sobre os seus cosméticos.
+    voiceClip: {fileID: 8300000, guid: 073e6e3300788f6419bdd70b51638b5a, type: 3}
+  - languageCode: nl
+    text: Nee hoor... Ik ben gewoon nieuwsgierig naar je spullen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いや…君の化粧品がちょっと気になって。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ні... просто цікаво, якою косметикою ти користуєшся.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: නෑ… ඔයාගේ මේක්අප් බඩු ගැන දැනගන්න හිතුණා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 32447314ed791c44b8301039fd2db9d8, type: 2}
+  voiceClip: {fileID: 8300000, guid: accf9819400cef1419de5a285f7ad80c, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: To ease your worries, I'm fine, Mita.
+  localizedText:
+  - languageCode: ru
+    text: Чтобы ты не волновалась, Мита, со мной всё в порядке.
+    voiceClip: {fileID: 8300000, guid: 83aa34c49b469e84286229076ef5c8d0, type: 3}
+  - languageCode: pt-PT
+    text: Para te acalmar, eu estou bem, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Para que te quedes tranquila, estoy bien, Mita.
+    voiceClip: {fileID: 8300000, guid: 5f64b73b644955e46b69671f6491b69e, type: 3}
+  - languageCode: es-MX
+    text: Tranquila, estoy bien, Mita.
+    voiceClip: {fileID: 8300000, guid: 6b4a4c3d4da5bc2409fc1f68c3c98586, type: 3}
+  - languageCode: zh-CN
+    text: 别担心，我很好，米塔。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Enfin, pour te rassurer Mita, je vais très bien.
+    voiceClip: {fileID: 8300000, guid: 131038d7369fa824690f638e3e7cae2d, type: 3}
+  - languageCode: pl
+    text: Nie martw się, wszystko w porządku, Mita.
+    voiceClip: {fileID: 8300000, guid: bc524f47c931e9e4a8e44332c8bbcb0d, type: 3}
+  - languageCode: vi
+    text: Để giảm bớt lo lắng của bạn, tôi ổn, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: 'Ca să te liniștesc: sunt bine, Mita.'
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Biar kamu nggak khawatir lagi, aku baik-baik saja, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Para mapanatag ka, okay lang ako, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: İçini rahatlatmak için söylüyorum, iyiyim Mita.
+    voiceClip: {fileID: 8300000, guid: 482c6bfa0b5d229439428ec75ad9cd47, type: 3}
+  - languageCode: it
+    text: Per tranquillizzarti, sto bene, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nemusíš sa báť, Mita. Som v pohode.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: 'Um dich zu beruhigen: Mir geht es gut, Mita.'
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: 'Escuta mita: Eu tô bem.'
+    voiceClip: {fileID: 8300000, guid: 81f380fe11ff0274299396c04ca5e2a2, type: 3}
+  - languageCode: nl
+    text: Maak je geen zorgen, Mita. Met mij gaat het prima.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 心配しなくて大丈夫だよ、ミタ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Щоб ти не хвилювалася, Міто, зі мною все гаразд.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: බය වෙන්න එපා, මීටා. මම හොඳින්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: acdb44160507997449f675246fd23d72, type: 2}
+  voiceClip: {fileID: 8300000, guid: 867d983a0cddc4142b39d12126200d62, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

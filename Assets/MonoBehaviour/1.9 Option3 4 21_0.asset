@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 21
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: That all being said, can you like... change it or...?
+  localizedText:
+  - languageCode: ru
+    text: Учитывая все вышесказанное, можешь ли ты... изменить её или...?
+    voiceClip: {fileID: 8300000, guid: 803c7ec39df8653488247a5f67a7eaac, type: 3}
+  - languageCode: pt-PT
+    text: Dito isto, podes tipo... Mudá-la ou...?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Con esto dicho... ¿puedes cambiarla o...?
+    voiceClip: {fileID: 8300000, guid: d7a38e55826ce4d4b8141ca28b10d5ee, type: 3}
+  - languageCode: es-MX
+    text: Un vez aclarado... ¿puedes cambiarla o...?
+    voiceClip: {fileID: 8300000, guid: 8f0dfcdfd2c91a84db3beaa2460c7f1f, type: 3}
+  - languageCode: zh-CN
+    text: 话说回来，你能不能……改变它之类的？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ceci dit... est-ce que tu peux, je sais pas... changer de piste, ou un truc dans le genre ?
+    voiceClip: {fileID: 8300000, guid: f477fb2b83b421f4e8ef96f877758876, type: 3}
+  - languageCode: pl
+    text: Ale czy da się ją... zmienić... czy coś...?
+    voiceClip: {fileID: 8300000, guid: 8eef015da40eed3438d8b56f9d5cbf3a, type: 3}
+  - languageCode: vi
+    text: Như đã nói, bạn có muốn... thay đổi nó hay...?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dar, zis fiind asta, poți, gen... să o schimbi sau...?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ngomong-ngomong, apa kamu bisa... ganti musiknya atau gimana?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Napapalitan mo ba yan... or...?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ehh peki istediğin gibi değiştirbiliyor musun?
+    voiceClip: {fileID: 8300000, guid: 963a89a5f8370a14ca06c7d0e56918e4, type: 3}
+  - languageCode: it
+    text: Detto questo, puoi tipo... cambiarla...?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: A môžeš ju teda nejako… zmeniť?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Aber trotzdem... kannst du es irgendwie... ändern oder so?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Dito isso, você consegue, tipo... mudar ela?
+    voiceClip: {fileID: 8300000, guid: c3d1a7f31881dae49b3e1817df992df2, type: 3}
+  - languageCode: nl
+    text: Maar kun je het dan ook… veranderen of zo?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それでさ…これ、変えたりってできたりするの…？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тож, можеш її якось... змінити чи...?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එතකොට ඔයාට ඒක… වෙනස් කරන්න වගේ පුළුවන්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e35ddb0e33e50004895c0ac0165322ed, type: 2}
+  voiceClip: {fileID: 8300000, guid: 328fd766ea208d54a95b1bf472893921, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 BathMirror 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I take it that's not too big an issue?
+  localizedText:
+  - languageCode: ru
+    text: Я так понимаю, это не слишком уж большая проблема?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Assumo que não seja um problema?
+    voiceClip: {fileID: 8300000, guid: faf89eb5a09a26249b0155f143812639, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Supongo que no es mucho problema?
+    voiceClip: {fileID: 8300000, guid: c48190beebf45154bb5fddac739e2718, type: 3}
+  - languageCode: es-MX
+    text: Pero no parece que te moleste.
+    voiceClip: {fileID: 8300000, guid: eaac7052fcb559e40b7192e8fcfc66ba, type: 3}
+  - languageCode: zh-CN
+    text: 这对你来说不算什么大问题吧？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: J’imagine que ça ne doit pas te poser trop de problèmes ?
+    voiceClip: {fileID: 8300000, guid: a5070001e4de89140932cab9eb7af434, type: 3}
+  - languageCode: pl
+    text: Chyba nie jest to dla ciebie zbyt dużym problemem?
+    voiceClip: {fileID: 8300000, guid: 10b9aa721389021408280882210470d7, type: 3}
+  - languageCode: vi
+    text: Em nghĩ nó không phải là vấn đề lớn cho lắm?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Presupun că asta nu e o problemă prea mare pentru tine?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku rasa itu bukan masalah besar, kan?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi naman siguro malaking issue iyon para sa'yo?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu çokta kötü birşey değil bence.
+    voiceClip: {fileID: 8300000, guid: ac3faf4c382fff54399986f306048d2d, type: 3}
+  - languageCode: it
+    text: Ma non credo sia un grande problema per te.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Myslím, že to nie je príliš veľký problém?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich nehme an, das ist kein großes Problem für dich?
+    voiceClip: {fileID: 8300000, guid: 5501520f4eb50714d90f62f83c936e64, type: 3}
+  - languageCode: pt-BR
+    text: Imagino que isso não seja um problema, né?
+    voiceClip: {fileID: 8300000, guid: aa84c14696d3af348abe26037cbc18c4, type: 3}
+  - languageCode: nl
+    text: Dat zal toch geen probleem zijn, wel?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でしたら、特に気にすることはなさそうですね？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Гадаю, це не така вже й велика проблема?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක ඔයාට ලොකු ප්‍රශ්නයක් නෙවෙයි නේද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4ad9d8f16ede5884ca6df02907dedc67, type: 2}
+  voiceClip: {fileID: 8300000, guid: 34f6e04393d52aa4b8ddc2b2c5bb218c, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smug
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

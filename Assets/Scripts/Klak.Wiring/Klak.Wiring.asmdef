@@ -1,0 +1,7 @@
+{
+  "name": "Klak.Wiring",
+  "references": [
+    "Klak.Math"
+  ],
+  "allowUnsafeCode": true
+}

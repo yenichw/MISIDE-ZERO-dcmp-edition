@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloAlt 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: That'd be awesome. Thanks, Mita.
+  localizedText:
+  - languageCode: ru
+    text: Было бы здорово. Спасибо, Мита.
+    voiceClip: {fileID: 8300000, guid: 36ea3bf5615f0a94288737ccac68a45e, type: 3}
+  - languageCode: pt-PT
+    text: Isso seria incrível. Obrigado, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sería increíble. Gracias, Mita.
+    voiceClip: {fileID: 8300000, guid: 4ffa123452d6f9347a68a26b0b59fe4c, type: 3}
+  - languageCode: es-MX
+    text: Me encantaría. Gracias, Mita.
+    voiceClip: {fileID: 8300000, guid: 07122d7ada96a1845b0f187839c01cb4, type: 3}
+  - languageCode: zh-CN
+    text: 那太棒了。谢谢你，米塔。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ce serait génial. Merci, Mita.
+    voiceClip: {fileID: 8300000, guid: 5b6a3b068bbd4a344aa993f43bc4cdb4, type: 3}
+  - languageCode: pl
+    text: Byłoby super. Dziękuję, Mita.
+    voiceClip: {fileID: 8300000, guid: 2adeec43245809c4c8ec5514dd36948e, type: 3}
+  - languageCode: vi
+    text: Điều đó sẽ thật tuyệt. Cảm ơn, Mita
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ar fi grozav. Mulțumesc, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Wah, asyik tuh. Makasih ya, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Solid yan. Salamat, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Olur! Teşekkür ederim Mita.
+    voiceClip: {fileID: 8300000, guid: e9545301c9b015c4280b9606cf4c3f3b, type: 3}
+  - languageCode: it
+    text: Fantastico. Grazie, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To by bolo úžasné. Ďakujem, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das wäre super. Danke, Mita.
+    voiceClip: {fileID: 8300000, guid: dc69fc3a82c76bf428b7330015eb1af6, type: 3}
+  - languageCode: pt-BR
+    text: Seria ótimo. Obrigado, Mita.
+    voiceClip: {fileID: 8300000, guid: 14ec36a9cf3976f4e81309aab7e2ef3e, type: 3}
+  - languageCode: nl
+    text: Dat zou geweldig zijn!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ほんとに？助かるよ、ミタ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Було б чудово. Дякую, Міто.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මරුනේ! ස්තූතියි, මීටා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c8665bf0576a8ea45af489080d6e085b, type: 2}
+  voiceClip: {fileID: 8300000, guid: 10b912380cc46764cab4abac2185b5c7, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id: Sideye
+    emotion: Annoyed
+    duration: 3
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 1}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.9
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

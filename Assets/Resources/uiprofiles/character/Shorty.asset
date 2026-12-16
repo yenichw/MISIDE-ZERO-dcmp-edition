@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e10192b5f2cb592ffc62303c55409cc, type: 3}
+  m_Name: Shorty
+  m_EditorClassIdentifier:
+  characterName: Shorty
+  mainColor: {r: 0.47258806, g: 0.835236, b: 0.8490566, a: 1}
+  mainColorAlpha: {r: 0.4745098, g: 0.8352941, b: 0.8509804, a: 0.60784316}
+  secondaryColor: {r: 0.9843137, g: 0.25882354, b: 0.9185127, a: 1}
+  secondaryColorAlpha: {r: 0.4048233, g: 0, b: 1, a: 0.60784316}
+  tertiaryColor: {r: 0.17868365, g: 0.019607836, b: 0.28235295, a: 0.60784316}
+  textColor: {r: 0.54964036, g: 0.90188676, b: 0.79118073, a: 1}
+  highlight: {r: 0, g: 0, b: 0, a: 0}
+  highlight2: {r: 1, g: 0.8862745, b: 0.23137255, a: 0}
+  primaryGradientColor: {r: 0.25882354, g: 0.9843137, b: 0.92785656, a: 1}
+  secondaryGradientColor: {r: 0.6056556, g: 0.23137254, b: 1, a: 1}
+  tertiaryGradientColor: {r: 0.25882354, g: 0.9843137, b: 0.92941177, a: 1}
+  quaterniaryGradientColor: {r: 0.5201323, g: 0.23137254, b: 1, a: 1}
+  backingColor: {r: 0.93207544, g: 0.9127305, b: 0.9127305, a: 1}
+  backingColor2: {r: 0.9245283, g: 0.91929513, b: 0.91929513, a: 0.29411766}
+  tmpGradient: {fileID: 0}
+  material: {fileID: 0}

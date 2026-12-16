@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 17
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It's very...
+  localizedText:
+  - languageCode: ru
+    text: Это довольно...
+    voiceClip: {fileID: 8300000, guid: 576b40ab2aa3bbd408e1039478e69e04, type: 3}
+  - languageCode: pt-PT
+    text: É muito...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Tiene un toque...
+    voiceClip: {fileID: 8300000, guid: 563f5a4de7615184fbbc33081c446d5e, type: 3}
+  - languageCode: es-MX
+    text: Es muy...
+    voiceClip: {fileID: 8300000, guid: 8994ee01b8b91b54f9dff379bb8085fb, type: 3}
+  - languageCode: zh-CN
+    text: 而且它很……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ça te...
+    voiceClip: {fileID: 8300000, guid: c0f09eb89b9a146459894607be0b96dd, type: 3}
+  - languageCode: pl
+    text: Jest bardzo...
+    voiceClip: {fileID: 8300000, guid: b40a63a328b530a4f8d7616c942273a0, type: 3}
+  - languageCode: vi
+    text: Nó rất...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: E foarte...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Musik itu terasa...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Yung pakiramdam ng musika...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Senin
+    voiceClip: {fileID: 8300000, guid: 135442b7f95436941861ad9d49fbd528, type: 3}
+  - languageCode: it
+    text: Sembra davvero...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Je taká…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Er passt irgendwie...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: É muito...
+    voiceClip: {fileID: 8300000, guid: 002ca761608fbe6418f8401a9c1b1a88, type: 3}
+  - languageCode: nl
+    text: Het is zo…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: すごく…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Це дуже...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක හරියට…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 3708541af7c430f41b7985dd62ffeb23, type: 2}
+  voiceClip: {fileID: 8300000, guid: 178c373374b915149ae5e1d738529a02, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

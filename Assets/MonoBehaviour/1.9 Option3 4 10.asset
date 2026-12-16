@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'll do my best to answer.
+  localizedText:
+  - languageCode: ru
+    text: Постараюсь ответить.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Farei o meu melhor para responder.
+    voiceClip: {fileID: 8300000, guid: 925bfab1d0852424fb3400c3378791bd, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Haré lo posible por responderte.
+    voiceClip: {fileID: 8300000, guid: acec9888012815642a68d6fc55b7fa15, type: 3}
+  - languageCode: es-MX
+    text: Haré lo que pueda para responder.
+    voiceClip: {fileID: 8300000, guid: 7e4f468d667d1ed4cb40d85ff2cdad83, type: 3}
+  - languageCode: zh-CN
+    text: 我会尽力回答你的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: D'accord, je ferai de mon mieux pour te répondre.
+    voiceClip: {fileID: 8300000, guid: c09c40da4b193504395ed9796520e3db, type: 3}
+  - languageCode: pl
+    text: Postaram się odpowiedzieć.
+    voiceClip: {fileID: 8300000, guid: edfc000bf7f0c8541a2c01ee7bd5f39d, type: 3}
+  - languageCode: vi
+    text: Mình sẽ cố trả lời.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: O să fac tot posibilul să răspund.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku bakal coba jawab sebisa mungkin.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sige, sasagutin ko kung kaya ko.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Elimden geldiğince cevaplamaya çalışırım.
+    voiceClip: {fileID: 8300000, guid: 8ca02742a3ca49645b77290e13fc6b9a, type: 3}
+  - languageCode: it
+    text: Vedrò di risponderti.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Pokúsim sa ti odpovedať.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich werde mein Bestes tun, um dir zu antworten.
+    voiceClip: {fileID: 8300000, guid: a62574611be5d694e9caf00c75508079, type: 3}
+  - languageCode: pt-BR
+    text: Farei o possível para responder.
+    voiceClip: {fileID: 8300000, guid: 494c07b09628dc449a16483b1cdedcb4, type: 3}
+  - languageCode: nl
+    text: Ik zal mijn best doen om antwoord te geven.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 答えられる範囲で答えるわ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Постараюся відповісти.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම පුළුවන් විදිහට උත්තර දෙන්නම්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b8c59804fb2602c4bbf0375e4ba30dea, type: 2}
+  voiceClip: {fileID: 8300000, guid: 20d61b8a8d00e384f898f4f853197896, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

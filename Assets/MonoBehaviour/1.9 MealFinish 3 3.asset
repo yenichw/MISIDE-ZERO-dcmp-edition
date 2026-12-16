@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 MealFinish 3 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'll have to remember that.
+  localizedText:
+  - languageCode: ru
+    text: Надо будет запомнить.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: Tenho de me lembrar disso.
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Me lo apunto.
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: Lo voy a tener en cuenta.
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je tâcherai de m’en souvenir.
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Zapamiętam to.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: O să țin minte.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Harus kuingat, nih.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Tatandaan ko ’yan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bunu aklımda tutayım.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das muss ich mir merken.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: Vou me lembrar disso.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 覚えておくね。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Треба буде запам’ятати.
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 那我可得记下来。
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Phải nhớ chuyện này mới được.
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Me lo devo ricordare.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To si musím zapamätať.
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Dat moet ik onthouden.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක මතක තියාගන්න ඕනේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f9c9cd128b8eba24b8331d8351d00200, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

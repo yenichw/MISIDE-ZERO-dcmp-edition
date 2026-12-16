@@ -1,0 +1,1733 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ed57233082791c28c52d501f4778d32, type: 3}
+  m_Name: BoneClothData_Skirt
+  m_EditorClassIdentifier:
+  dataHash: 1581237440
+  dataVersion: 5
+  triangleBendAlgorithm: 1
+  restoreRotationAlgorithm: 1
+  clampRotationAlgorithm: 1
+  useVertexList: 000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e0000000f000000100000001100000012000000130000001400000015000000160000001700000018000000190000001a0000001b0000001c0000001d0000001e0000001f000000200000002100000022000000230000002400000025000000260000002700000028000000290000002a0000002b0000002c0000002d0000002e0000002f000000
+  selectionData: 020000000100000001000000010000000200000001000000010000000100000002000000010000000100000001000000020000000100000001000000010000000200000001000000010000000100000002000000010000000100000001000000020000000100000001000000010000000200000001000000010000000100000002000000010000000100000001000000020000000100000001000000010000000200000001000000010000000100000002000000010000000100000001000000
+  maxLevel: 4
+  vertexFlagLevelList: 010000000200000003000000040001000100000002000000030000000400010001000000020000000300000004000100010000000200000003000000040001000100000002000000030000000400010001000000020000000300000004000100010000000200000003000000040001000100000002000000030000000400010001000000020000000300000004000100010000000200000003000000040001000100000002000000030000000400010001000000020000000300000004000100
+  vertexDepthList:
+  - 0
+  - 0.33333334
+  - 0.6666667
+  - 1
+  - 0
+  - 0.33333334
+  - 0.6666667
+  - 1
+  - 0
+  - 0.33333334
+  - 0.6666667
+  - 1
+  - 0
+  - 0.33333334
+  - 0.6666667
+  - 1
+  - 0
+  - 0.33333334
+  - 0.6666667
+  - 1
+  - 0
+  - 0.33333334
+  - 0.6666667
+  - 1
+  - 0
+  - 0.33333334
+  - 0.6666667
+  - 1
+  - 0
+  - 0.33333334
+  - 0.6666667
+  - 1
+  - 0
+  - 0.33333334
+  - 0.6666667
+  - 1
+  - 0
+  - 0.33333334
+  - 0.6666667
+  - 1
+  - 0
+  - 0.33333334
+  - 0.6666667
+  - 1
+  - 0
+  - 0.33333334
+  - 0.6666667
+  - 1
+  rootList: ffffffff000000000000000000000000ffffffff040000000400000004000000ffffffff080000000800000008000000ffffffff0c0000000c0000000c000000ffffffff100000001000000010000000ffffffff140000001400000014000000ffffffff180000001800000018000000ffffffff1c0000001c0000001c000000ffffffff200000002000000020000000ffffffff240000002400000024000000ffffffff280000002800000028000000ffffffff2c0000002c0000002c000000
+  parentList: ffffffff000000000100000002000000ffffffff040000000500000006000000ffffffff08000000090000000a000000ffffffff0c0000000d0000000e000000ffffffff100000001100000012000000ffffffff140000001500000016000000ffffffff18000000190000001a000000ffffffff1c0000001d0000001e000000ffffffff200000002100000022000000ffffffff240000002500000026000000ffffffff28000000290000002a000000ffffffff2c0000002d0000002e000000
+  structDistanceDataList:
+  - vertexIndex: 0
+    targetVertexIndex: 1
+    length: 0.12760068
+  - vertexIndex: 1
+    targetVertexIndex: 0
+    length: 0.12760068
+  - vertexIndex: 1
+    targetVertexIndex: 2
+    length: 0.13026097
+  - vertexIndex: 2
+    targetVertexIndex: 1
+    length: 0.13026097
+  - vertexIndex: 2
+    targetVertexIndex: 3
+    length: 0.12666449
+  - vertexIndex: 3
+    targetVertexIndex: 2
+    length: 0.12666449
+  - vertexIndex: 4
+    targetVertexIndex: 5
+    length: 0.1296292
+  - vertexIndex: 5
+    targetVertexIndex: 4
+    length: 0.1296292
+  - vertexIndex: 5
+    targetVertexIndex: 6
+    length: 0.12746656
+  - vertexIndex: 6
+    targetVertexIndex: 5
+    length: 0.12746656
+  - vertexIndex: 6
+    targetVertexIndex: 7
+    length: 0.12552615
+  - vertexIndex: 7
+    targetVertexIndex: 6
+    length: 0.12552615
+  - vertexIndex: 8
+    targetVertexIndex: 9
+    length: 0.13284028
+  - vertexIndex: 9
+    targetVertexIndex: 8
+    length: 0.13284028
+  - vertexIndex: 9
+    targetVertexIndex: 10
+    length: 0.13411562
+  - vertexIndex: 10
+    targetVertexIndex: 9
+    length: 0.13411562
+  - vertexIndex: 10
+    targetVertexIndex: 11
+    length: 0.13217093
+  - vertexIndex: 11
+    targetVertexIndex: 10
+    length: 0.13217093
+  - vertexIndex: 12
+    targetVertexIndex: 13
+    length: 0.13284029
+  - vertexIndex: 13
+    targetVertexIndex: 12
+    length: 0.13284029
+  - vertexIndex: 13
+    targetVertexIndex: 14
+    length: 0.13411552
+  - vertexIndex: 14
+    targetVertexIndex: 13
+    length: 0.13411552
+  - vertexIndex: 14
+    targetVertexIndex: 15
+    length: 0.13217089
+  - vertexIndex: 15
+    targetVertexIndex: 14
+    length: 0.13217089
+  - vertexIndex: 16
+    targetVertexIndex: 17
+    length: 0.12822892
+  - vertexIndex: 17
+    targetVertexIndex: 16
+    length: 0.12822892
+  - vertexIndex: 17
+    targetVertexIndex: 18
+    length: 0.13702658
+  - vertexIndex: 18
+    targetVertexIndex: 17
+    length: 0.13702658
+  - vertexIndex: 18
+    targetVertexIndex: 19
+    length: 0.12832904
+  - vertexIndex: 19
+    targetVertexIndex: 18
+    length: 0.12832904
+  - vertexIndex: 20
+    targetVertexIndex: 21
+    length: 0.1282286
+  - vertexIndex: 21
+    targetVertexIndex: 20
+    length: 0.1282286
+  - vertexIndex: 21
+    targetVertexIndex: 22
+    length: 0.13702682
+  - vertexIndex: 22
+    targetVertexIndex: 21
+    length: 0.13702682
+  - vertexIndex: 22
+    targetVertexIndex: 23
+    length: 0.12832908
+  - vertexIndex: 23
+    targetVertexIndex: 22
+    length: 0.12832908
+  - vertexIndex: 24
+    targetVertexIndex: 25
+    length: 0.12619554
+  - vertexIndex: 25
+    targetVertexIndex: 24
+    length: 0.12619554
+  - vertexIndex: 25
+    targetVertexIndex: 26
+    length: 0.13527401
+  - vertexIndex: 26
+    targetVertexIndex: 25
+    length: 0.13527401
+  - vertexIndex: 26
+    targetVertexIndex: 27
+    length: 0.12619469
+  - vertexIndex: 27
+    targetVertexIndex: 26
+    length: 0.12619469
+  - vertexIndex: 28
+    targetVertexIndex: 29
+    length: 0.1261952
+  - vertexIndex: 29
+    targetVertexIndex: 28
+    length: 0.1261952
+  - vertexIndex: 29
+    targetVertexIndex: 30
+    length: 0.13527437
+  - vertexIndex: 30
+    targetVertexIndex: 29
+    length: 0.13527437
+  - vertexIndex: 30
+    targetVertexIndex: 31
+    length: 0.12619458
+  - vertexIndex: 31
+    targetVertexIndex: 30
+    length: 0.12619458
+  - vertexIndex: 32
+    targetVertexIndex: 33
+    length: 0.13272573
+  - vertexIndex: 33
+    targetVertexIndex: 32
+    length: 0.13272573
+  - vertexIndex: 33
+    targetVertexIndex: 34
+    length: 0.13272552
+  - vertexIndex: 34
+    targetVertexIndex: 33
+    length: 0.13272552
+  - vertexIndex: 34
+    targetVertexIndex: 35
+    length: 0.13272549
+  - vertexIndex: 35
+    targetVertexIndex: 34
+    length: 0.13272549
+  - vertexIndex: 36
+    targetVertexIndex: 37
+    length: 0.13272586
+  - vertexIndex: 37
+    targetVertexIndex: 36
+    length: 0.13272586
+  - vertexIndex: 37
+    targetVertexIndex: 38
+    length: 0.13272528
+  - vertexIndex: 38
+    targetVertexIndex: 37
+    length: 0.13272528
+  - vertexIndex: 38
+    targetVertexIndex: 39
+    length: 0.13272573
+  - vertexIndex: 39
+    targetVertexIndex: 38
+    length: 0.13272573
+  - vertexIndex: 40
+    targetVertexIndex: 41
+    length: 0.12941831
+  - vertexIndex: 41
+    targetVertexIndex: 40
+    length: 0.12941831
+  - vertexIndex: 41
+    targetVertexIndex: 42
+    length: 0.1294188
+  - vertexIndex: 42
+    targetVertexIndex: 41
+    length: 0.1294188
+  - vertexIndex: 42
+    targetVertexIndex: 43
+    length: 0.12941855
+  - vertexIndex: 43
+    targetVertexIndex: 42
+    length: 0.12941855
+  - vertexIndex: 44
+    targetVertexIndex: 45
+    length: 0.12941839
+  - vertexIndex: 45
+    targetVertexIndex: 44
+    length: 0.12941839
+  - vertexIndex: 45
+    targetVertexIndex: 46
+    length: 0.1294188
+  - vertexIndex: 46
+    targetVertexIndex: 45
+    length: 0.1294188
+  - vertexIndex: 46
+    targetVertexIndex: 47
+    length: 0.12941857
+  - vertexIndex: 47
+    targetVertexIndex: 46
+    length: 0.12941857
+  structDistanceReferenceList:
+  - startIndex: 0
+    count: 1
+  - startIndex: 1
+    count: 2
+  - startIndex: 3
+    count: 2
+  - startIndex: 5
+    count: 1
+  - startIndex: 6
+    count: 1
+  - startIndex: 7
+    count: 2
+  - startIndex: 9
+    count: 2
+  - startIndex: 11
+    count: 1
+  - startIndex: 12
+    count: 1
+  - startIndex: 13
+    count: 2
+  - startIndex: 15
+    count: 2
+  - startIndex: 17
+    count: 1
+  - startIndex: 18
+    count: 1
+  - startIndex: 19
+    count: 2
+  - startIndex: 21
+    count: 2
+  - startIndex: 23
+    count: 1
+  - startIndex: 24
+    count: 1
+  - startIndex: 25
+    count: 2
+  - startIndex: 27
+    count: 2
+  - startIndex: 29
+    count: 1
+  - startIndex: 30
+    count: 1
+  - startIndex: 31
+    count: 2
+  - startIndex: 33
+    count: 2
+  - startIndex: 35
+    count: 1
+  - startIndex: 36
+    count: 1
+  - startIndex: 37
+    count: 2
+  - startIndex: 39
+    count: 2
+  - startIndex: 41
+    count: 1
+  - startIndex: 42
+    count: 1
+  - startIndex: 43
+    count: 2
+  - startIndex: 45
+    count: 2
+  - startIndex: 47
+    count: 1
+  - startIndex: 48
+    count: 1
+  - startIndex: 49
+    count: 2
+  - startIndex: 51
+    count: 2
+  - startIndex: 53
+    count: 1
+  - startIndex: 54
+    count: 1
+  - startIndex: 55
+    count: 2
+  - startIndex: 57
+    count: 2
+  - startIndex: 59
+    count: 1
+  - startIndex: 60
+    count: 1
+  - startIndex: 61
+    count: 2
+  - startIndex: 63
+    count: 2
+  - startIndex: 65
+    count: 1
+  - startIndex: 66
+    count: 1
+  - startIndex: 67
+    count: 2
+  - startIndex: 69
+    count: 2
+  - startIndex: 71
+    count: 1
+  bendDistanceDataList: []
+  bendDistanceReferenceList: []
+  nearDistanceDataList: []
+  nearDistanceReferenceList: []
+  rootDistanceDataList:
+  - vertexIndex: 1
+    targetVertexIndex: 0
+    length: 0.12760068
+  - vertexIndex: 2
+    targetVertexIndex: 0
+    length: 0.2566948
+  - vertexIndex: 3
+    targetVertexIndex: 0
+    length: 0.38239998
+  - vertexIndex: 5
+    targetVertexIndex: 4
+    length: 0.1296292
+  - vertexIndex: 6
+    targetVertexIndex: 4
+    length: 0.25704148
+  - vertexIndex: 7
+    targetVertexIndex: 4
+    length: 0.38239944
+  - vertexIndex: 9
+    targetVertexIndex: 8
+    length: 0.13284028
+  - vertexIndex: 10
+    targetVertexIndex: 8
+    length: 0.26633283
+  - vertexIndex: 11
+    targetVertexIndex: 8
+    length: 0.3981945
+  - vertexIndex: 13
+    targetVertexIndex: 12
+    length: 0.13284029
+  - vertexIndex: 14
+    targetVertexIndex: 12
+    length: 0.26633278
+  - vertexIndex: 15
+    targetVertexIndex: 12
+    length: 0.3981944
+  - vertexIndex: 17
+    targetVertexIndex: 16
+    length: 0.12822892
+  - vertexIndex: 18
+    targetVertexIndex: 16
+    length: 0.2644312
+  - vertexIndex: 19
+    targetVertexIndex: 16
+    length: 0.39167437
+  - vertexIndex: 21
+    targetVertexIndex: 20
+    length: 0.1282286
+  - vertexIndex: 22
+    targetVertexIndex: 20
+    length: 0.26443112
+  - vertexIndex: 23
+    targetVertexIndex: 20
+    length: 0.39167437
+  - vertexIndex: 25
+    targetVertexIndex: 24
+    length: 0.12619554
+  - vertexIndex: 26
+    targetVertexIndex: 24
+    length: 0.2605537
+  - vertexIndex: 27
+    targetVertexIndex: 24
+    length: 0.38524932
+  - vertexIndex: 29
+    targetVertexIndex: 28
+    length: 0.1261952
+  - vertexIndex: 30
+    targetVertexIndex: 28
+    length: 0.26055366
+  - vertexIndex: 31
+    targetVertexIndex: 28
+    length: 0.3852492
+  - vertexIndex: 33
+    targetVertexIndex: 32
+    length: 0.13272573
+  - vertexIndex: 34
+    targetVertexIndex: 32
+    length: 0.26545125
+  - vertexIndex: 35
+    targetVertexIndex: 32
+    length: 0.39817673
+  - vertexIndex: 37
+    targetVertexIndex: 36
+    length: 0.13272586
+  - vertexIndex: 38
+    targetVertexIndex: 36
+    length: 0.26545113
+  - vertexIndex: 39
+    targetVertexIndex: 36
+    length: 0.39817688
+  - vertexIndex: 41
+    targetVertexIndex: 40
+    length: 0.12941831
+  - vertexIndex: 42
+    targetVertexIndex: 40
+    length: 0.2588371
+  - vertexIndex: 43
+    targetVertexIndex: 40
+    length: 0.38825566
+  - vertexIndex: 45
+    targetVertexIndex: 44
+    length: 0.12941839
+  - vertexIndex: 46
+    targetVertexIndex: 44
+    length: 0.2588372
+  - vertexIndex: 47
+    targetVertexIndex: 44
+    length: 0.38825575
+  rootDistanceReferenceList:
+  - startIndex: 0
+    count: 0
+  - startIndex: 0
+    count: 1
+  - startIndex: 1
+    count: 1
+  - startIndex: 2
+    count: 1
+  - startIndex: 3
+    count: 0
+  - startIndex: 3
+    count: 1
+  - startIndex: 4
+    count: 1
+  - startIndex: 5
+    count: 1
+  - startIndex: 6
+    count: 0
+  - startIndex: 6
+    count: 1
+  - startIndex: 7
+    count: 1
+  - startIndex: 8
+    count: 1
+  - startIndex: 9
+    count: 0
+  - startIndex: 9
+    count: 1
+  - startIndex: 10
+    count: 1
+  - startIndex: 11
+    count: 1
+  - startIndex: 12
+    count: 0
+  - startIndex: 12
+    count: 1
+  - startIndex: 13
+    count: 1
+  - startIndex: 14
+    count: 1
+  - startIndex: 15
+    count: 0
+  - startIndex: 15
+    count: 1
+  - startIndex: 16
+    count: 1
+  - startIndex: 17
+    count: 1
+  - startIndex: 18
+    count: 0
+  - startIndex: 18
+    count: 1
+  - startIndex: 19
+    count: 1
+  - startIndex: 20
+    count: 1
+  - startIndex: 21
+    count: 0
+  - startIndex: 21
+    count: 1
+  - startIndex: 22
+    count: 1
+  - startIndex: 23
+    count: 1
+  - startIndex: 24
+    count: 0
+  - startIndex: 24
+    count: 1
+  - startIndex: 25
+    count: 1
+  - startIndex: 26
+    count: 1
+  - startIndex: 27
+    count: 0
+  - startIndex: 27
+    count: 1
+  - startIndex: 28
+    count: 1
+  - startIndex: 29
+    count: 1
+  - startIndex: 30
+    count: 0
+  - startIndex: 30
+    count: 1
+  - startIndex: 31
+    count: 1
+  - startIndex: 32
+    count: 1
+  - startIndex: 33
+    count: 0
+  - startIndex: 33
+    count: 1
+  - startIndex: 34
+    count: 1
+  - startIndex: 35
+    count: 1
+  clampDistance2DataList: []
+  clampDistance2RootInfoList: []
+  restoreRotationDataList: []
+  restoreRotationReferenceList: []
+  clampRotationDataList: []
+  clampRotationRootInfoList: []
+  compositeRotationDataList:
+  - vertexIndex: 1
+    parentVertexIndex: 0
+    localPos:
+      x: -1.0725255E-06
+      y: 1.0000004
+      z: -4.047893E-07
+    localRot:
+      value:
+        x: 0.0023290094
+        y: 3.6607338E-07
+        z: 0.095003285
+        w: 0.9954744
+  - vertexIndex: 2
+    parentVertexIndex: 1
+    localPos:
+      x: 1.8965003E-06
+      y: 1.0000002
+      z: 1.4462684E-07
+    localRot:
+      value:
+        x: 0.00068931555
+        y: -3.5841063E-07
+        z: 0.028118463
+        w: 0.9996044
+  - vertexIndex: 3
+    parentVertexIndex: 2
+    localPos:
+      x: -1.3706513E-06
+      y: 1.0000001
+      z: -2.0047177E-07
+    localRot:
+      value:
+        x: -0.039020002
+        y: 0.71460104
+        z: 0.039988287
+        w: 0.69729745
+  - vertexIndex: 5
+    parentVertexIndex: 4
+    localPos:
+      x: 7.7835784E-07
+      y: 1.0000001
+      z: 2.7097386E-07
+    localRot:
+      value:
+        x: -0.0012878426
+        y: 3.8415163E-07
+        z: 0.020503646
+        w: 0.999789
+  - vertexIndex: 6
+    parentVertexIndex: 5
+    localPos:
+      x: 1.5220099E-06
+      y: 1.0000001
+      z: 6.724051E-07
+    localRot:
+      value:
+        x: -0.0013299827
+        y: -3.0836355E-07
+        z: 0.02117479
+        w: 0.999775
+  - vertexIndex: 7
+    parentVertexIndex: 6
+    localPos:
+      x: -3.623464E-06
+      y: 1.0000001
+      z: -1.4297623E-06
+    localRot:
+      value:
+        x: 0.049285643
+        y: 0.7140895
+        z: -0.04786486
+        w: 0.6966751
+  - vertexIndex: 9
+    parentVertexIndex: 8
+    localPos:
+      x: -5.747471E-07
+      y: 1.0000001
+      z: -6.2860954E-07
+    localRot:
+      value:
+        x: -0.06818131
+        y: -0.001404318
+        z: -0.0037128706
+        w: 0.99766517
+  - vertexIndex: 10
+    parentVertexIndex: 9
+    localPos:
+      x: 1.4939033E-07
+      y: 1.0000001
+      z: 6.354065E-07
+    localRot:
+      value:
+        x: -0.007842276
+        y: -0.00028384037
+        z: -0.00014839954
+        w: 0.9999693
+  - vertexIndex: 11
+    parentVertexIndex: 10
+    localPos:
+      x: -2.3731456E-08
+      y: 1.0000002
+      z: 5.8289334E-07
+    localRot:
+      value:
+        x: -0.07532351
+        y: 0.69359285
+        z: -0.11953253
+        w: 0.70637625
+  - vertexIndex: 13
+    parentVertexIndex: 12
+    localPos:
+      x: -5.189837E-07
+      y: 1.0000001
+      z: -1.951381E-06
+    localRot:
+      value:
+        x: -0.068181165
+        y: 0.0014043389
+        z: 0.0037128862
+        w: 0.9976651
+  - vertexIndex: 14
+    parentVertexIndex: 13
+    localPos:
+      x: 3.7592307E-07
+      y: 1.0000001
+      z: 7.2906914E-07
+    localRot:
+      value:
+        x: -0.007842299
+        y: 0.0002838779
+        z: 0.00014840272
+        w: 0.99996924
+  - vertexIndex: 15
+    parentVertexIndex: 14
+    localPos:
+      x: 2.5339439E-06
+      y: 1.0000001
+      z: 9.0857185E-07
+    localRot:
+      value:
+        x: 0.075323634
+        y: 0.69359285
+        z: -0.11953253
+        w: -0.70637625
+  - vertexIndex: 17
+    parentVertexIndex: 16
+    localPos:
+      x: -1.1361448E-06
+      y: 1.0000002
+      z: 2.2901835E-07
+    localRot:
+      value:
+        x: -0.050394602
+        y: 0.0023292033
+        z: 0.060604606
+        w: 0.9968863
+  - vertexIndex: 18
+    parentVertexIndex: 17
+    localPos:
+      x: 1.4788927E-06
+      y: 1.0000002
+      z: 9.640856E-07
+    localRot:
+      value:
+        x: -0.0076306583
+        y: -0.0019104027
+        z: 0.04321886
+        w: 0.9990347
+  - vertexIndex: 19
+    parentVertexIndex: 18
+    localPos:
+      x: -2.0854022E-06
+      y: 1.0000001
+      z: -9.1544086E-07
+    localRot:
+      value:
+        x: -0.10170051
+        y: 0.69764644
+        z: -0.057849664
+        w: 0.7068238
+  - vertexIndex: 21
+    parentVertexIndex: 20
+    localPos:
+      x: 2.7407912E-06
+      y: 1
+      z: 1.3545667E-06
+    localRot:
+      value:
+        x: -0.050394535
+        y: -0.002329225
+        z: -0.060604684
+        w: 0.9968862
+  - vertexIndex: 22
+    parentVertexIndex: 21
+    localPos:
+      x: -1.4098441E-06
+      y: 1.0000001
+      z: -2.6477207E-07
+    localRot:
+      value:
+        x: -0.007630706
+        y: 0.0019103838
+        z: -0.04321907
+        w: 0.9990347
+  - vertexIndex: 23
+    parentVertexIndex: 22
+    localPos:
+      x: 3.4202642E-07
+      y: 1
+      z: -2.0150563E-07
+    localRot:
+      value:
+        x: 0.101700485
+        y: 0.6976464
+        z: -0.057849616
+        w: -0.7068239
+  - vertexIndex: 25
+    parentVertexIndex: 24
+    localPos:
+      x: 4.1555677E-06
+      y: 1.0000002
+      z: 1.0320762E-06
+    localRot:
+      value:
+        x: -0.028232971
+        y: 0.009216586
+        z: -0.078773275
+        w: 0.9964501
+  - vertexIndex: 26
+    parentVertexIndex: 25
+    localPos:
+      x: -5.837568E-06
+      y: 1.0000002
+      z: -1.2442141E-06
+    localRot:
+      value:
+        x: -0.0040707225
+        y: 0.007017449
+        z: -0.054069616
+        w: 0.9985043
+  - vertexIndex: 27
+    parentVertexIndex: 26
+    localPos:
+      x: 3.315103E-06
+      y: 1.0000002
+      z: 1.4407534E-06
+    localRot:
+      value:
+        x: 0.073360294
+        y: 0.6973831
+        z: -0.00909075
+        w: -0.71287626
+  - vertexIndex: 29
+    parentVertexIndex: 28
+    localPos:
+      x: -6.9912835E-07
+      y: 1
+      z: 3.4667704E-07
+    localRot:
+      value:
+        x: -0.028232822
+        y: -0.009216445
+        z: 0.07877331
+        w: 0.99645007
+  - vertexIndex: 30
+    parentVertexIndex: 29
+    localPos:
+      x: 3.3453805E-06
+      y: 1
+      z: 1.2377674E-06
+    localRot:
+      value:
+        x: -0.004070671
+        y: -0.007017457
+        z: 0.054069586
+        w: 0.9985043
+  - vertexIndex: 31
+    parentVertexIndex: 30
+    localPos:
+      x: -1.9024654E-06
+      y: 1.0000002
+      z: -1.3683449E-07
+    localRot:
+      value:
+        x: -0.07336018
+        y: 0.697383
+        z: -0.009090651
+        w: 0.7128764
+  - vertexIndex: 33
+    parentVertexIndex: 32
+    localPos:
+      x: 1.7328867E-06
+      y: 1.0000001
+      z: 5.3379284E-07
+    localRot:
+      value:
+        x: -1.3477712E-07
+        y: 1.8566018E-07
+        z: -2.2312092E-07
+        w: 1
+  - vertexIndex: 34
+    parentVertexIndex: 33
+    localPos:
+      x: 1.1268668E-06
+      y: 1.0000001
+      z: 1.7086869E-06
+    localRot:
+      value:
+        x: 1.18313615E-07
+        y: 7.63238E-08
+        z: 1.9303538E-07
+        w: 1
+  - vertexIndex: 35
+    parentVertexIndex: 34
+    localPos:
+      x: 1.8184478E-06
+      y: 0.99999994
+      z: 6.838941E-07
+    localRot:
+      value:
+        x: -0.075284034
+        y: 0.7045071
+        z: -0.12425042
+        w: 0.6946682
+  - vertexIndex: 37
+    parentVertexIndex: 36
+    localPos:
+      x: -1.8237015E-06
+      y: 1.0000001
+      z: -1.0535879E-06
+    localRot:
+      value:
+        x: -5.7157644E-07
+        y: -1.975626E-07
+        z: 2.5685983E-07
+        w: 1
+  - vertexIndex: 38
+    parentVertexIndex: 37
+    localPos:
+      x: -1.1251133E-06
+      y: 1
+      z: 9.677065E-07
+    localRot:
+      value:
+        x: 4.985956E-07
+        y: 2.4695888E-08
+        z: -2.9670977E-07
+        w: 1
+  - vertexIndex: 39
+    parentVertexIndex: 38
+    localPos:
+      x: 4.8051297E-06
+      y: 1
+      z: 2.0542805E-06
+    localRot:
+      value:
+        x: 0.07528426
+        y: 0.7045073
+        z: -0.12425066
+        w: -0.69466794
+  - vertexIndex: 41
+    parentVertexIndex: 40
+    localPos:
+      x: 2.1288204E-06
+      y: 1.0000001
+      z: 6.5673714E-07
+    localRot:
+      value:
+        x: -4.618745E-08
+        y: 1.1478033E-06
+        z: -2.439508E-07
+        w: 1
+  - vertexIndex: 42
+    parentVertexIndex: 41
+    localPos:
+      x: 1.5599375E-06
+      y: 1
+      z: 8.436436E-07
+    localRot:
+      value:
+        x: -4.1537803E-08
+        y: -1.2835161E-06
+        z: 1.41612E-07
+        w: 1
+  - vertexIndex: 43
+    parentVertexIndex: 42
+    localPos:
+      x: -5.139217E-06
+      y: 1
+      z: -1.352481E-06
+    localRot:
+      value:
+        x: 0.024144066
+        y: 0.71145564
+        z: -0.091026284
+        w: 0.6963923
+  - vertexIndex: 45
+    parentVertexIndex: 44
+    localPos:
+      x: -4.401987E-06
+      y: 1.0000001
+      z: -1.9959803E-06
+    localRot:
+      value:
+        x: -1.02384256E-07
+        y: -1.0676697E-06
+        z: 1.909415E-07
+        w: 1
+  - vertexIndex: 46
+    parentVertexIndex: 45
+    localPos:
+      x: 2.6292264E-06
+      y: 0.99999994
+      z: 9.856107E-07
+    localRot:
+      value:
+        x: -3.2912805E-08
+        y: 1.2354963E-06
+        z: -1.15003076E-07
+        w: 1.0000001
+  - vertexIndex: 47
+    parentVertexIndex: 46
+    localPos:
+      x: 2.4433527E-06
+      y: 1.0000001
+      z: 1.2294744E-06
+    localRot:
+      value:
+        x: -0.024144076
+        y: 0.71145564
+        z: -0.09102629
+        w: -0.6963924
+  compositeRotationRootInfoList:
+  - startIndex: 0
+    dataLength: 3
+  - startIndex: 3
+    dataLength: 3
+  - startIndex: 6
+    dataLength: 3
+  - startIndex: 9
+    dataLength: 3
+  - startIndex: 12
+    dataLength: 3
+  - startIndex: 15
+    dataLength: 3
+  - startIndex: 18
+    dataLength: 3
+  - startIndex: 21
+    dataLength: 3
+  - startIndex: 24
+    dataLength: 3
+  - startIndex: 27
+    dataLength: 3
+  - startIndex: 30
+    dataLength: 3
+  - startIndex: 33
+    dataLength: 3
+  twistDataList: []
+  twistReferenceList: []
+  adjustRotationDataList: []
+  triangleBendDataList: []
+  triangleBendReferenceList: []
+  triangleBendWriteBufferCount: 0
+  volumeDataList: []
+  volumeReferenceList: []
+  volumeWriteBufferCount: 0
+  lineRotationDataList:
+  - vertexIndex: 0
+    childCount: 1
+    childStartDataIndex: 1
+    localPos:
+      x: 0
+      y: 0
+      z: 0
+    localRot:
+      value:
+        x: 0
+        y: 0
+        z: 0
+        w: 1
+  - vertexIndex: 1
+    childCount: 1
+    childStartDataIndex: 2
+    localPos:
+      x: -1.365975E-07
+      y: 0.12760073
+      z: -5.200045E-08
+    localRot:
+      value:
+        x: 0.0023290094
+        y: 3.6607338E-07
+        z: 0.095003285
+        w: 0.9954744
+  - vertexIndex: 2
+    childCount: 1
+    childStartDataIndex: 3
+    localPos:
+      x: 2.4935494E-07
+      y: 0.130261
+      z: 1.9356088E-08
+    localRot:
+      value:
+        x: 0.00068931555
+        y: -3.5841063E-07
+        z: 0.028118463
+        w: 0.9996044
+  - vertexIndex: 3
+    childCount: 0
+    childStartDataIndex: 0
+    localPos:
+      x: -1.7366712E-07
+      y: 0.1266645
+      z: -2.5021023E-08
+    localRot:
+      value:
+        x: -0.039020002
+        y: 0.71460104
+        z: 0.039988287
+        w: 0.69729745
+  - vertexIndex: 4
+    childCount: 1
+    childStartDataIndex: 5
+    localPos:
+      x: 0
+      y: 0
+      z: 0
+    localRot:
+      value:
+        x: 0
+        y: 0
+        z: 0
+        w: 1
+  - vertexIndex: 5
+    childCount: 1
+    childStartDataIndex: 6
+    localPos:
+      x: 1.00921866E-07
+      y: 0.12962921
+      z: 3.5142644E-08
+    localRot:
+      value:
+        x: -0.0012878426
+        y: 3.8415163E-07
+        z: 0.020503646
+        w: 0.999789
+  - vertexIndex: 6
+    childCount: 1
+    childStartDataIndex: 7
+    localPos:
+      x: 1.939228E-07
+      y: 0.12746657
+      z: 8.573407E-08
+    localRot:
+      value:
+        x: -0.0013299827
+        y: -3.0836355E-07
+        z: 0.02117479
+        w: 0.999775
+  - vertexIndex: 7
+    childCount: 0
+    childStartDataIndex: 0
+    localPos:
+      x: -4.54962E-07
+      y: 0.12552616
+      z: -1.7948025E-07
+    localRot:
+      value:
+        x: 0.049285643
+        y: 0.7140895
+        z: -0.04786486
+        w: 0.6966751
+  - vertexIndex: 8
+    childCount: 1
+    childStartDataIndex: 9
+    localPos:
+      x: 0
+      y: 0
+      z: 0
+    localRot:
+      value:
+        x: 0
+        y: 0
+        z: 0
+        w: 1
+  - vertexIndex: 9
+    childCount: 1
+    childStartDataIndex: 10
+    localPos:
+      x: -7.631763E-08
+      y: 0.13284029
+      z: -8.2354944E-08
+    localRot:
+      value:
+        x: -0.06818131
+        y: -0.001404318
+        z: -0.0037128706
+        w: 0.99766517
+  - vertexIndex: 10
+    childCount: 1
+    childStartDataIndex: 11
+    localPos:
+      x: 1.9533648E-08
+      y: 0.13411564
+      z: 8.6766285E-08
+    localRot:
+      value:
+        x: -0.007842276
+        y: -0.00028384037
+        z: -0.00014839954
+        w: 0.9999693
+  - vertexIndex: 11
+    childCount: 0
+    childStartDataIndex: 0
+    localPos:
+      x: -3.3151908E-09
+      y: 0.13217096
+      z: 7.7371055E-08
+    localRot:
+      value:
+        x: -0.07532351
+        y: 0.69359285
+        z: -0.11953253
+        w: 0.70637625
+  - vertexIndex: 12
+    childCount: 1
+    childStartDataIndex: 13
+    localPos:
+      x: 0
+      y: 0
+      z: 0
+    localRot:
+      value:
+        x: 0
+        y: 0
+        z: 0
+        w: 1
+  - vertexIndex: 13
+    childCount: 1
+    childStartDataIndex: 14
+    localPos:
+      x: -6.9498455E-08
+      y: 0.1328403
+      z: -2.566708E-07
+    localRot:
+      value:
+        x: -0.068181165
+        y: 0.0014043389
+        z: 0.0037128862
+        w: 0.9976651
+  - vertexIndex: 14
+    childCount: 1
+    childStartDataIndex: 15
+    localPos:
+      x: 4.9821313E-08
+      y: 0.13411553
+      z: 9.9648325E-08
+    localRot:
+      value:
+        x: -0.007842299
+        y: 0.0002838779
+        z: 0.00014840272
+        w: 0.99996924
+  - vertexIndex: 15
+    childCount: 0
+    childStartDataIndex: 0
+    localPos:
+      x: 3.350345E-07
+      y: 0.13217092
+      z: 1.1930308E-07
+    localRot:
+      value:
+        x: 0.075323634
+        y: 0.69359285
+        z: -0.11953253
+        w: -0.70637625
+  - vertexIndex: 16
+    childCount: 1
+    childStartDataIndex: 17
+    localPos:
+      x: 0
+      y: 0
+      z: 0
+    localRot:
+      value:
+        x: 0
+        y: 0
+        z: 0
+        w: 1
+  - vertexIndex: 17
+    childCount: 1
+    childStartDataIndex: 18
+    localPos:
+      x: -1.439451E-07
+      y: 0.12822895
+      z: 3.051963E-08
+    localRot:
+      value:
+        x: -0.050394602
+        y: 0.0023292033
+        z: 0.060604606
+        w: 0.9968863
+  - vertexIndex: 18
+    childCount: 1
+    childStartDataIndex: 19
+    localPos:
+      x: 2.0145458E-07
+      y: 0.13702661
+      z: 1.3088886E-07
+    localRot:
+      value:
+        x: -0.0076306583
+        y: -0.0019104027
+        z: 0.04321886
+        w: 0.9990347
+  - vertexIndex: 19
+    childCount: 0
+    childStartDataIndex: 0
+    localPos:
+      x: -2.6753736E-07
+      y: 0.12832905
+      z: -1.17861674E-07
+    localRot:
+      value:
+        x: -0.10170051
+        y: 0.69764644
+        z: -0.057849664
+        w: 0.7068238
+  - vertexIndex: 20
+    childCount: 1
+    childStartDataIndex: 21
+    localPos:
+      x: 0
+      y: 0
+      z: 0
+    localRot:
+      value:
+        x: 0
+        y: 0
+        z: 0
+        w: 1
+  - vertexIndex: 21
+    childCount: 1
+    childStartDataIndex: 22
+    localPos:
+      x: 3.503843E-07
+      y: 0.1282286
+      z: 1.7309627E-07
+    localRot:
+      value:
+        x: -0.050394535
+        y: -0.002329225
+        z: -0.060604684
+        w: 0.9968862
+  - vertexIndex: 22
+    childCount: 1
+    childStartDataIndex: 23
+    localPos:
+      x: -1.9311258E-07
+      y: 0.13702685
+      z: -3.6832112E-08
+    localRot:
+      value:
+        x: -0.007630706
+        y: 0.0019103838
+        z: -0.04321907
+        w: 0.9990347
+  - vertexIndex: 23
+    childCount: 0
+    childStartDataIndex: 0
+    localPos:
+      x: 4.3466898E-08
+      y: 0.12832908
+      z: -2.476299E-08
+    localRot:
+      value:
+        x: 0.101700485
+        y: 0.6976464
+        z: -0.057849616
+        w: -0.7068239
+  - vertexIndex: 24
+    childCount: 1
+    childStartDataIndex: 25
+    localPos:
+      x: 0
+      y: 0
+      z: 0
+    localRot:
+      value:
+        x: 0
+        y: 0
+        z: 0
+        w: 1
+  - vertexIndex: 25
+    childCount: 1
+    childStartDataIndex: 26
+    localPos:
+      x: 5.2388015E-07
+      y: 0.12619556
+      z: 1.2982632E-07
+    localRot:
+      value:
+        x: -0.028232971
+        y: 0.009216586
+        z: -0.078773275
+        w: 0.9964501
+  - vertexIndex: 26
+    childCount: 1
+    childStartDataIndex: 27
+    localPos:
+      x: -7.9058697E-07
+      y: 0.13527404
+      z: -1.6874733E-07
+    localRot:
+      value:
+        x: -0.0040707225
+        y: 0.007017449
+        z: -0.054069616
+        w: 0.9985043
+  - vertexIndex: 27
+    childCount: 0
+    childStartDataIndex: 0
+    localPos:
+      x: 4.173485E-07
+      y: 0.1261947
+      z: 1.8226093E-07
+    localRot:
+      value:
+        x: 0.073360294
+        y: 0.6973831
+        z: -0.00909075
+        w: -0.71287626
+  - vertexIndex: 28
+    childCount: 1
+    childStartDataIndex: 29
+    localPos:
+      x: 0
+      y: 0
+      z: 0
+    localRot:
+      value:
+        x: 0
+        y: 0
+        z: 0
+        w: 1
+  - vertexIndex: 29
+    childCount: 1
+    childStartDataIndex: 30
+    localPos:
+      x: -9.0144184E-08
+      y: 0.1261952
+      z: 4.2879265E-08
+    localRot:
+      value:
+        x: -0.028232822
+        y: -0.009216445
+        z: 0.07877331
+        w: 0.99645007
+  - vertexIndex: 30
+    childCount: 1
+    childStartDataIndex: 31
+    localPos:
+      x: 4.528544E-07
+      y: 0.13527437
+      z: 1.6755094E-07
+    localRot:
+      value:
+        x: -0.004070671
+        y: -0.007017457
+        z: 0.054069586
+        w: 0.9985043
+  - vertexIndex: 31
+    childCount: 0
+    childStartDataIndex: 0
+    localPos:
+      x: -2.4026198E-07
+      y: 0.12619463
+      z: -1.7569334E-08
+    localRot:
+      value:
+        x: -0.07336018
+        y: 0.697383
+        z: -0.009090651
+        w: 0.7128764
+  - vertexIndex: 32
+    childCount: 1
+    childStartDataIndex: 33
+    localPos:
+      x: 0
+      y: 0
+      z: 0
+    localRot:
+      value:
+        x: 0
+        y: 0
+        z: 0
+        w: 1
+  - vertexIndex: 33
+    childCount: 1
+    childStartDataIndex: 34
+    localPos:
+      x: 2.2929684E-07
+      y: 0.13272575
+      z: 7.164179E-08
+    localRot:
+      value:
+        x: -1.3477712E-07
+        y: 1.8566018E-07
+        z: -2.2312092E-07
+        w: 1
+  - vertexIndex: 34
+    childCount: 1
+    childStartDataIndex: 35
+    localPos:
+      x: 1.4927888E-07
+      y: 0.13272554
+      z: 2.2667369E-07
+    localRot:
+      value:
+        x: 1.18313615E-07
+        y: 7.63238E-08
+        z: 1.9303538E-07
+        w: 1
+  - vertexIndex: 35
+    childCount: 0
+    childStartDataIndex: 0
+    localPos:
+      x: 2.410512E-07
+      y: 0.13272549
+      z: 9.080494E-08
+    localRot:
+      value:
+        x: -0.075284034
+        y: 0.7045071
+        z: -0.12425042
+        w: 0.6946682
+  - vertexIndex: 36
+    childCount: 1
+    childStartDataIndex: 37
+    localPos:
+      x: 0
+      y: 0
+      z: 0
+    localRot:
+      value:
+        x: 0
+        y: 0
+        z: 0
+        w: 1
+  - vertexIndex: 37
+    childCount: 1
+    childStartDataIndex: 38
+    localPos:
+      x: -2.425588E-07
+      y: 0.13272588
+      z: -1.3718946E-07
+    localRot:
+      value:
+        x: -5.7157644E-07
+        y: -1.975626E-07
+        z: 2.5685983E-07
+        w: 1
+  - vertexIndex: 38
+    childCount: 1
+    childStartDataIndex: 39
+    localPos:
+      x: -1.5038255E-07
+      y: 0.13272528
+      z: 1.3030554E-07
+    localRot:
+      value:
+        x: 4.985956E-07
+        y: 2.4695888E-08
+        z: -2.9670977E-07
+        w: 1
+  - vertexIndex: 39
+    childCount: 0
+    childStartDataIndex: 0
+    localPos:
+      x: 6.386224E-07
+      y: 0.13272573
+      z: 2.7242436E-07
+    localRot:
+      value:
+        x: 0.07528426
+        y: 0.7045073
+        z: -0.12425066
+        w: -0.69466794
+  - vertexIndex: 40
+    childCount: 1
+    childStartDataIndex: 41
+    localPos:
+      x: 0
+      y: 0
+      z: 0
+    localRot:
+      value:
+        x: 0
+        y: 0
+        z: 0
+        w: 1
+  - vertexIndex: 41
+    childCount: 1
+    childStartDataIndex: 42
+    localPos:
+      x: 2.757404E-07
+      y: 0.12941833
+      z: 8.4432244E-08
+    localRot:
+      value:
+        x: -4.618745E-08
+        y: 1.1478033E-06
+        z: -2.439508E-07
+        w: 1
+  - vertexIndex: 42
+    childCount: 1
+    childStartDataIndex: 43
+    localPos:
+      x: 2.0199658E-07
+      y: 0.1294188
+      z: 1.0898944E-07
+    localRot:
+      value:
+        x: -4.1537803E-08
+        y: -1.2835161E-06
+        z: 1.41612E-07
+        w: 1
+  - vertexIndex: 43
+    childCount: 0
+    childStartDataIndex: 0
+    localPos:
+      x: -6.6497074E-07
+      y: 0.12941857
+      z: -1.7565249E-07
+    localRot:
+      value:
+        x: 0.024144066
+        y: 0.71145564
+        z: -0.091026284
+        w: 0.6963923
+  - vertexIndex: 44
+    childCount: 1
+    childStartDataIndex: 45
+    localPos:
+      x: 0
+      y: 0
+      z: 0
+    localRot:
+      value:
+        x: 0
+        y: 0
+        z: 0
+        w: 1
+  - vertexIndex: 45
+    childCount: 1
+    childStartDataIndex: 46
+    localPos:
+      x: -5.696018E-07
+      y: 0.1294184
+      z: -2.5825256E-07
+    localRot:
+      value:
+        x: -1.02384256E-07
+        y: -1.0676697E-06
+        z: 1.909415E-07
+        w: 1
+  - vertexIndex: 46
+    childCount: 1
+    childStartDataIndex: 47
+    localPos:
+      x: 3.4035648E-07
+      y: 0.1294188
+      z: 1.2733516E-07
+    localRot:
+      value:
+        x: -3.2912805E-08
+        y: 1.2354963E-06
+        z: -1.15003076E-07
+        w: 1.0000001
+  - vertexIndex: 47
+    childCount: 0
+    childStartDataIndex: 0
+    localPos:
+      x: 3.1626064E-07
+      y: 0.12941858
+      z: 1.5887916E-07
+    localRot:
+      value:
+        x: -0.024144076
+        y: 0.71145564
+        z: -0.09102629
+        w: -0.6963924
+  lineRotationRootInfoList:
+  - startIndex: 0
+    dataLength: 4
+  - startIndex: 4
+    dataLength: 4
+  - startIndex: 8
+    dataLength: 4
+  - startIndex: 12
+    dataLength: 4
+  - startIndex: 16
+    dataLength: 4
+  - startIndex: 20
+    dataLength: 4
+  - startIndex: 24
+    dataLength: 4
+  - startIndex: 28
+    dataLength: 4
+  - startIndex: 32
+    dataLength: 4
+  - startIndex: 36
+    dataLength: 4
+  - startIndex: 40
+    dataLength: 4
+  - startIndex: 44
+    dataLength: 4
+  triangleRotationDataList: []
+  triangleRotationIndexList:
+  edgeCollisionDataList: []
+  edgeCollisionReferenceList: []
+  edgeCollisionWriteBufferCount: 0
+  penetrationDataList: []
+  penetrationReferenceList: []
+  penetrationDirectionDataList: []
+  penetrationMode: 0
+  baseSkinningDataList: []
+  baseSkinningBindPoseList: []
+  initScale: {x: 164.99994, y: 164.99997, z: 164.99992}

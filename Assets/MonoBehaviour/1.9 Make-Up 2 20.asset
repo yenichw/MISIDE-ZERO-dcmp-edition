@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Make-Up 2 20
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Want me to do your lashes later?
+  localizedText:
+  - languageCode: ru
+    text: Хочешь, я потом сделаю тебе ресницы?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Queres que trate das tuas pestanas depois?
+    voiceClip: {fileID: 8300000, guid: d31ecee868f067f42b75ef064915fa7f, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Quieres que haga tus pestañas luego?
+    voiceClip: {fileID: 8300000, guid: e342b695b0e996147bccfdef2ee0ce46, type: 3}
+  - languageCode: es-MX
+    text: ¿Quieres que te haga las pestañas mas tarde?
+    voiceClip: {fileID: 8300000, guid: a53fdda22cfab8446aa19ab1f8310df4, type: 3}
+  - languageCode: zh-CN
+    text: 要不要之后我帮你弄一下睫毛？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu voudras que je m'occupe de tes cils plus tard ?
+    voiceClip: {fileID: 8300000, guid: d1c8ff0dc41fece41a44429f6e4d2341, type: 3}
+  - languageCode: pl
+    text: Pomalować ci później rzęsy?
+    voiceClip: {fileID: 8300000, guid: e30068f129254264bad32a2a0109c44d, type: 3}
+  - languageCode: vi
+    text: Bạn có muốn tôi làm lông mi cho bạn sau này không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Vrei să-ți aranjez genele mai târziu?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Mau aku dandanin bulu matamu nanti?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Gusto mo gawin ko lashes mo mamaya?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Kirpiklerini yapmamı ister misin?
+    voiceClip: {fileID: 8300000, guid: c9d9018abb419194fbc2a4775be1bbe0, type: 3}
+  - languageCode: it
+    text: Vuoi che ti rifaccia le ciglia più tardi?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Chceš, aby som ti urobil mihalnice neskôr?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Soll ich später deine Wimpern machen?
+    voiceClip: {fileID: 8300000, guid: 033dc8f1f38507241b44ea851d268ae7, type: 3}
+  - languageCode: pt-BR
+    text: Quer que eu arrume seus cílios depois?
+    voiceClip: {fileID: 8300000, guid: 7073a14fee20c5b4dac5431cb53f2132, type: 3}
+  - languageCode: nl
+    text: Zal ik zo je wimpers doen?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 後でまつ毛やってあげましょうか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хочеш, я потім нафарбую тобі вії?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: පස්සේ මම ඔයාගේ ඇහිපිහාටු ටික හදලා දෙන්නද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 6efddd551bc137749a013fb0484c0fdc, type: 2}
+  voiceClip: {fileID: 8300000, guid: 849ea8185473ed7409db9661724d69e0, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

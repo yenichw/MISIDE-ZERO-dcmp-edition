@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stereo1 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Can't wait to explain that to her...
+  localizedText:
+  - languageCode: ru
+    text: Не могу дождаться моих объяснений ей...
+    voiceClip: {fileID: 8300000, guid: e672ba220ec38d44fb6aaa228a407cc2, type: 3}
+  - languageCode: pt-PT
+    text: Como é que lhe vou explicar...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No puedo esperar a tener que explicarle este lío...
+    voiceClip: {fileID: 8300000, guid: 6973d61b45caa1142b6e4e463f19a282, type: 3}
+  - languageCode: es-MX
+    text: No puedo esperar para explicarle...
+    voiceClip: {fileID: 8300000, guid: 15b143ca31ec2bb4883509b335b830c9, type: 3}
+  - languageCode: zh-CN
+    text: 真期待待会儿该怎么跟她解释……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: J'ai trop hâte de devoir lui expliquer tout ça...
+    voiceClip: {fileID: 8300000, guid: f98a176fbce1cab45a27c2e0bf3fe1b3, type: 3}
+  - languageCode: pl
+    text: Już nie mogę się doczekać jak będę się tłumaczył...
+    voiceClip: {fileID: 8300000, guid: 38667d3ca5cd3574ba0d0e958ea2d61d, type: 3}
+  - languageCode: vi
+    text: Phải nhanh giải thích cho cô ấy thôi...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Abia aștept să-i explic asta...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nggak sabar deh gimana nanti jelasinnya ke dia...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Di ako makapaghintay na ipaliwanag sa kanya...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ona bunu nasıl açıklayacağım şimdi?
+    voiceClip: {fileID: 8300000, guid: 546c19c4d42f6634aaafebe28bb07dc9, type: 3}
+  - languageCode: it
+    text: Adesso come glielo spiego...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Už sa neviem dočkať, kedy jej to vysvetlím...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Kann es kaum erwarten, ihr das zu erklären...
+    voiceClip: {fileID: 8300000, guid: c43fb7f5e6fa4bb459e22f12f38c5450, type: 3}
+  - languageCode: pt-BR
+    text: Mal posso esperar para explicar isso para ela...
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Kan niet wachten om dat aan haar uit te leggen...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 説明するの気まずすぎる…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Уже не можу дочекатися, щоб пояснити їй, що сталося...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: දැන් එයාට ඕක පැහැදිලි කරන්නත් එපැයි…
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: b230787338aa5fe4b909e91c2306024a, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Neutral
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

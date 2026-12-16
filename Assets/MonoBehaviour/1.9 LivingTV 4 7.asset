@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 LivingTV 4 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...though judging by your confusion, I take it I'm wrong?
+  localizedText:
+  - languageCode: ru
+    text: ...хотя, судя по твоему замешательству, я не прав?
+    voiceClip: {fileID: 8300000, guid: fe213bd46420dba4c946adafc7cd4547, type: 3}
+  - languageCode: pt-PT
+    text: … Mas pela tua reação, assumo que esteja errado?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...aunque por la cara que pones, supongo que me equivoco, ¿no?
+    voiceClip: {fileID: 8300000, guid: c3c0287b6baa94140a982880abf8ef72, type: 3}
+  - languageCode: es-MX
+    text: ...aunque, por como me ves, parece que estoy equivocado, ¿no?
+    voiceClip: {fileID: 8300000, guid: f7eca270645b53d46809c7a19009842b, type: 3}
+  - languageCode: zh-CN
+    text: ……看你的反应，看来是我想错了？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais à voir ta tête, j'imagine que je me trompe, non ?
+    voiceClip: {fileID: 8300000, guid: 0dee905eae5c19d44984d65f1b361866, type: 3}
+  - languageCode: pl
+    text: …ale po twojej minie widzę, że chyba się mylę?
+    voiceClip: {fileID: 8300000, guid: 4e9fad1b4ba9e0f4b9cf9fa0f927b800, type: 3}
+  - languageCode: vi
+    text: …mà thấy cậu ngơ ngác vậy, chắc mình đoán sai rồi?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...dar după cât de confuză pari, bănuiesc că greșesc?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...tapi ngelihat kamu bingung gitu, kayaknya aku salah ya?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...pero base sa gulat mo, mali ako no?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ...ama kafanın karışıklığına bakılırsa yanılıyorum, di mi?
+    voiceClip: {fileID: 8300000, guid: c8c3385463ba1fa41ac3febec3635eb7, type: 3}
+  - languageCode: it
+    text: …ma dalla tua faccia direi che mi sbaglio, eh?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …ale podľa toho, ako sa tváriš, sa asi mýlim?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...aber so wie du mich ansiehst, liege ich wohl falsch?
+    voiceClip: {fileID: 8300000, guid: 031e43cc2570bf64fba4b45d13a3c92d, type: 3}
+  - languageCode: pt-BR
+    text: ...mas, pelo jeito que você ficou, eu acho que eu estou enganado?
+    voiceClip: {fileID: 8300000, guid: a42ae15b9aa6266408e39159c729f7b6, type: 3}
+  - languageCode: nl
+    text: …maar aan je gezicht te zien zit ik ernaast, hè?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …ああ、その顔。俺の勘違いか。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...хоча, судячи з твого здивування, я, мабуть, помиляюся?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …හැබැයි ඔයාගේ මූණ දැක්කාම පේන්නේ මම වැරදියි වගේ නේද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: ee7a415c9f2c1e54bb6941cbd6fc5e9b, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3e85e7a3a228e5e4b92c9d05b67ad4aa, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

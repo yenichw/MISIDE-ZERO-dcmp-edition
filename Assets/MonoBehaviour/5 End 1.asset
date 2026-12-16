@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 5 End 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: What could possibly be in here...?
+  localizedText:
+  - languageCode: ru
+    text: Что тут вообще может быть...?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: O que é que poderá haver por aqui…?
+    voiceClip: {fileID: 8300000, guid: 5a510d46a896e3b468e58b83933ce601, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Qué podría haber aquí...?
+    voiceClip: {fileID: 0}
+  - languageCode: es-MX
+    text: ¿Qué podría haber aquí adentro...?
+    voiceClip: {fileID: 8300000, guid: a6c98f2e24015394f86556ef435a5d06, type: 3}
+  - languageCode: zh-CN
+    text: 这里面究竟会有什么……？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Qu'est-ce qu'il peut bien y avoir là-dedans... ?
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Co tam może być…?
+    voiceClip: {fileID: 8300000, guid: 062e9e93e9e30a64bbddd6117148d14c, type: 3}
+  - languageCode: vi
+    text: Không biết trong này có gì…?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ce-ar putea fi oare aici...?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Emangnya ada apa di sini...?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ano kaya meron dito...?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Burada ne olabilir ki...?
+    voiceClip: {fileID: 8300000, guid: 992917549d9b638469bc42587fe21d45, type: 3}
+  - languageCode: it
+    text: Cosa ci sarà mai qui dentro…?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Čo tam len môže byť…?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Was könnte hier nur drin sein...?
+    voiceClip: {fileID: 8300000, guid: 16e3cbb5791d2574a965e2e1c5e85054, type: 3}
+  - languageCode: pt-BR
+    text: O que será que tem aqui...?
+    voiceClip: {fileID: 8300000, guid: 3bfaa64770f953947a8c360c1ea2f275, type: 3}
+  - languageCode: nl
+    text: Wat zou hierin kunnen zitten…?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: こんな所に何が入ってるんだろう……？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Що тут узагалі може бути?..
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේක ඇතුළේ මොනවා ඇතිද…?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: cb177e74cf7030943b9fbaea8311e546, type: 2}
+  voiceClip: {fileID: 8300000, guid: 6de5b61ba8acc294db35b55cbde4400d, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Nervous
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

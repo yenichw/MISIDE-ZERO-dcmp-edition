@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 MealFinish 3 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Honestly... not much. I feel a bit tired after that meal...
+  localizedText:
+  - languageCode: ru
+    text: Честно говоря, нет. Я немного устала после еды…
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: Sinceramente, não. Fiquei um bocado cansada depois de comer…
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: La verdad es que no. Estoy un poco cansada después de comer…
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: La verdad, no mucho. Me dio un poco de sueño después de comer…
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Franchement, pas trop. Le repas m’a un peu fatiguée…
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Szczerze? Niespecjalnie. Trochę się zmęczyłam po tym jedzeniu…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sincer... nu prea. Mă simt cam obosită după masă...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Jujur aja, nggak ada. Habis makan aku agak capek…
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sa totoo lang, wala masyado. Medyo napagod ako pagkatapos kumain…
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Açıkçası pek yok. Yemekten sonra biraz yorgun hissediyorum…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ehrlich gesagt, nicht wirklich. Ich bin nach dem Essen ein bisschen müde …
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: Pra falar a verdade, não. Fiquei meio cansada depois de comer…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 正直、あんまり。ごはん食べたらちょっと疲れちゃって…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Чесно кажучи, не дуже. Я трохи втомилася після їжі…
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 说实话，也没什么。吃完饭有点累了……
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Nói thật thì không. Ăn xong mình thấy hơi mệt…
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: A dire il vero, no. Dopo mangiato mi sento un po’ stanca…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Úprimne, ani veľmi nie. Po jedle som trochu unavená…
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Eerlijk gezegd niet echt. Ik ben een beetje moe na het eten…
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඇත්තටම නෑ. කෑමෙන් පස්සේ මට ටිකක් මහන්සියි…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f35abe231afe2ad4d87c9aa970548407, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

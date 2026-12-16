@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'That''s a relief. '
+  localizedText:
+  - languageCode: ru
+    text: Какое облегчение.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Que alívio.
+    voiceClip: {fileID: 8300000, guid: fede3b572623dd245a4e2cae6a5836d0, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Que alivio.
+    voiceClip: {fileID: 8300000, guid: 230ef35395f630d4086a07407a11489f, type: 3}
+  - languageCode: es-MX
+    text: Menos mal.
+    voiceClip: {fileID: 8300000, guid: 582a14c446249de4991ccdea5e8114a4, type: 3}
+  - languageCode: zh-CN
+    text: 那就好。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oh, juste histoire d’être rassuré.
+    voiceClip: {fileID: 8300000, guid: 30252a920c270124b90345508e7b2333, type: 3}
+  - languageCode: pl
+    text: Co za ulga.
+    voiceClip: {fileID: 8300000, guid: 3206d93c3fdb0124283f51e8c1741c52, type: 3}
+  - languageCode: vi
+    text: Đó là một sự nhẹ nhõm.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mă bucur.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Syukurlah kalau gitu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Mabuti naman.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bunu duyduğuma sevindim.
+    voiceClip: {fileID: 8300000, guid: b7e4de0c4635ef04ebaed59299fd670c, type: 3}
+  - languageCode: it
+    text: Menomale.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To je úľava.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das beruhigt mich.
+    voiceClip: {fileID: 8300000, guid: 7edd90cf47f7e3949a17b5cd1b913fab, type: 3}
+  - languageCode: pt-BR
+    text: Que alívio.
+    voiceClip: {fileID: 8300000, guid: adcdb58aacef3eb4384cd09b9e1a9988, type: 3}
+  - languageCode: nl
+    text: Dat is een opluchting.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: よかった
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Яке полегшення.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක ඇහුවම හිතට සහනයක්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d160855c4b3b8b544b0425ea6abde8f9, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3358eca43ed6c384586387898996db09, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Quite the collection you got here...
+  localizedText:
+  - languageCode: ru
+    text: Недурная коллекция у тебя тут...
+    voiceClip: {fileID: 8300000, guid: 043f72ce0fa3ceb48a82a215490d921b, type: 3}
+  - languageCode: pt-PT
+    text: Grande coleção que tens aqui...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Menuda collección tienes aquí...
+    voiceClip: {fileID: 8300000, guid: 58fc0ce96499ee446abaaf8c93ecfc4b, type: 3}
+  - languageCode: es-MX
+    text: Qué gran colección tienes...
+    voiceClip: {fileID: 8300000, guid: 1737e00ab2ef7394985ce6da47d65f7c, type: 3}
+  - languageCode: zh-CN
+    text: 你这儿收藏的东西还真不少……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Sacrée collection que tu as là...
+    voiceClip: {fileID: 8300000, guid: c957231189dc00148ac54b7b296570c2, type: 3}
+  - languageCode: pl
+    text: Masz tu niezłą kolekcję...
+    voiceClip: {fileID: 8300000, guid: 62ce701425e88f84d9fd2808252814a8, type: 3}
+  - languageCode: vi
+    text: Cô có một bộ sưu tập trông được đấy
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ai o colecție impresionantă aici...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Koleksimu lumayan banyak juga ya...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ang dami mong koleksyon dito...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Güzel bir koleksiyonun var burada...
+    voiceClip: {fileID: 8300000, guid: 52a33fd079051284689ef64116dc4232, type: 3}
+  - languageCode: it
+    text: Che bella collezione che hai qui...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Máte tu skvelú zbierku...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ganz schöne Sammlung, die du hier hast...
+    voiceClip: {fileID: 8300000, guid: 8ea7d2308584d4441b3f8dbd7295724d, type: 3}
+  - languageCode: pt-BR
+    text: Bela coleção você tem aqui...
+    voiceClip: {fileID: 8300000, guid: 72ec25d72909033428a268e920d9068b, type: 3}
+  - languageCode: nl
+    text: Het is hier net een bibliotheek!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ずいぶん本が揃ってるんだな…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Непогана в тебе колекція...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: පොත් සෑහෙන ගොඩක් තියෙනවනේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 407a5f1e3c0d90349b624f7e3e7082e4, type: 2}
+  voiceClip: {fileID: 8300000, guid: b50d798005ec2c042bda021d41939796, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

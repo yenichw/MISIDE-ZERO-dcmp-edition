@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 18
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Wh-What?! How so?!
+  localizedText:
+  - languageCode: ru
+    text: Ч-Что?! Каким образом?!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: O-O quê?! Como?!
+    voiceClip: {fileID: 8300000, guid: d659158363286844582c18fd631e957f, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡¿Qué?! ¿Cómo que mala?
+    voiceClip: {fileID: 8300000, guid: c87911e0d13f2fb449a790736d17c067, type: 3}
+  - languageCode: es-MX
+    text: ¿C–cómo? ¿Por qué?
+    voiceClip: {fileID: 8300000, guid: a5ff435a5b77f86479207ca1400751da, type: 3}
+  - languageCode: zh-CN
+    text: 什、什么？！为什么？！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Qu-Quoi ?! Comment ça ?!
+    voiceClip: {fileID: 8300000, guid: 8c36c013390cdde4c944527823c24b85, type: 3}
+  - languageCode: pl
+    text: C-co?! Jak to?!
+    voiceClip: {fileID: 8300000, guid: 5f7e04d3426d04b49953494caac02a03, type: 3}
+  - languageCode: vi
+    text: Cái-cái gì?! Làm sao vậy?!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: C-Ce?! Cum așa?!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: A-Apa?! Kok bisa?!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: A-ano?! Paano?!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: N-Ne!? Nasıl ya..!?
+    voiceClip: {fileID: 8300000, guid: b4c53fd0d4f016946a61b6e44af9b254, type: 3}
+  - languageCode: it
+    text: Co-cosa?! E come?!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Č-Čo?! Ako to?!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: W-Was?! Wieso denn?!
+    voiceClip: {fileID: 8300000, guid: 5604486514056704e8e8a513eba82429, type: 3}
+  - languageCode: pt-BR
+    text: O-O quê?! Como assim?!
+    voiceClip: {fileID: 8300000, guid: 14a9a6d6d1ef29f4a8a756c44adff3ea, type: 3}
+  - languageCode: nl
+    text: W-Wat?! Hoezo dan?!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: え？ど、どうしてですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Щ-що?! Як це?!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මො-මොකක්?! ඒ කොහොමද?!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 21b7761f9556d0b46bcf6d52d499d913, type: 2}
+  voiceClip: {fileID: 8300000, guid: 17943f325b131a44496c64832e9218fb, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

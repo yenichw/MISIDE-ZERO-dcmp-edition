@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option6 4 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Did you wanna ask me anything?
+  localizedText:
+  - languageCode: ru
+    text: Ты хочешь что-нибудь спросить у меня?
+    voiceClip: {fileID: 8300000, guid: d7c88beaa8f53234bbc9e2fa1e8b3ee6, type: 3}
+  - languageCode: pt-PT
+    text: Tens algo que queiras perguntar-me?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿No quieres preguntarme nada?
+    voiceClip: {fileID: 8300000, guid: c48132c113eb5ca4aacd4360424bc509, type: 3}
+  - languageCode: es-MX
+    text: ¿No quieres tú preguntarme algo?
+    voiceClip: {fileID: 8300000, guid: 2bd54a9ef65caf24f9161b739eaa5a20, type: 3}
+  - languageCode: zh-CN
+    text: 你有什么想问我的吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais toi alors, t'en aurais pas quelques-unes pour moi ?
+    voiceClip: {fileID: 8300000, guid: e434ace443172d241a46d59d4c08e9fd, type: 3}
+  - languageCode: pl
+    text: A może ty chcesz spytać o coś mnie?
+    voiceClip: {fileID: 8300000, guid: 9d9d54534cc9ec14ea09339f851fefc7, type: 3}
+  - languageCode: vi
+    text: Bạn có muốn hỏi tôi điều gì không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Vrei să mă întrebi și tu ceva?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apakah kamu ingin tanya sesuatu padaku?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: May gusto ka bang itanong tungkol sa'kin?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Senin de bana sormak istediğin bir şey var mı?
+    voiceClip: {fileID: 8300000, guid: 54b45ca8e925c334a9094e8381c069d3, type: 3}
+  - languageCode: it
+    text: Vuoi chiedermi qualcosa?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Chcela by si sa niečo spýtať aj ty?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Möchtest du mich auch etwas fragen?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Mas e ocê? Quer perguntar alguma coisa?
+    voiceClip: {fileID: 8300000, guid: 2734b01b13576964684184c81a1931e8, type: 3}
+  - languageCode: nl
+    text: Zou jij mij nog iets willen vragen?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 君も、何か聞きたいことある？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Може, ти хочеш про щось спитати мене?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාටත් මගෙන් මොනවහරි අහන්න තියෙනවද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f44adc6cddd0ee344825d40025f5f1d0, type: 2}
+  voiceClip: {fileID: 8300000, guid: d3df45116bf6fea4382cd7207de06b84, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

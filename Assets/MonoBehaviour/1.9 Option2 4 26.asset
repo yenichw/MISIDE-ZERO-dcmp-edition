@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 26
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: and to top it all off, I am aware of players like yourself.
+  localizedText:
+  - languageCode: ru
+    text: и вдобавок ко всему, я знаю об игроках, как ты.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: mas, sei que existem outros jogadores tal como tu.
+    voiceClip: {fileID: 8300000, guid: 91cbc7cd1c15c2a4a91f4dd63a811308, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: y para rematar, soy consciente de jugadores como tú.
+    voiceClip: {fileID: 8300000, guid: 38e86861cd14eb740aeb44a9f7a01d04, type: 3}
+  - languageCode: es-MX
+    text: y para el colmo, soy consciente de jugadores como tú.
+    voiceClip: {fileID: 8300000, guid: 85a7b1bcfb32ae544a4cbdc12d327819, type: 3}
+  - languageCode: zh-CN
+    text: 最重要的是，我知道有你这样的玩家存在。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: et pour couronner le tout, Je connais bel et bien l'existence des joueurs comme toi.
+    voiceClip: {fileID: 8300000, guid: 758e08896cfecdc4a83f49e7da10b778, type: 3}
+  - languageCode: pl
+    text: i jakby tego było mało, wiem, że istnieją gracze tacy jak ty.
+    voiceClip: {fileID: 8300000, guid: c8dccdad31a288b408fc2edd4f770bc8, type: 3}
+  - languageCode: vi
+    text: và trên hết, tôi biết những người chơi như bạn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: și, pe deasupra, știu de jucători ca tine.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: dan yang paling penting, aku sadar ada pemain seperti kamu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: at bukod sa lahat, aware ako sa mga player katulad mo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ve tabii bir de sen ve senin gibi oyuncuların varlığını da biliyorum.
+    voiceClip: {fileID: 8300000, guid: 5d2ac4771bf970642995ebf71ccf85f2, type: 3}
+  - languageCode: it
+    text: E, ciliegina sulla torta, so già dell'esistenza dei giocatori come te.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: a k tomu ešte viem aj o hráčoch, ako si ty.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: und obendrein bin ich mir Spielern wie dir bewusst.
+    voiceClip: {fileID: 8300000, guid: 729ca81fb760c4346a0546cbc4c76318, type: 3}
+  - languageCode: pt-BR
+    text: e além de tudo, eu sei de jogadores como você.
+    voiceClip: {fileID: 8300000, guid: 62bb5e06508369f4784087944ca5d38e, type: 3}
+  - languageCode: nl
+    text: en ik weet ook dat er spelers zoals jij zijn.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それに加えて、あなたのようなプレイヤーの存在も…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: і на додачу я знаю про таких гравців, як ти.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අනික ඔයා වගේ ක්‍රීඩකයන් ඉන්නවා කියලත් මම දන්නවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 73783933230d35049b2a3894e42707f6, type: 2}
+  voiceClip: {fileID: 8300000, guid: e901ed614868d85428925434d326981f, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

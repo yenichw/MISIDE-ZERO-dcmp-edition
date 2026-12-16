@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Chibi 2 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Yeah... it's really the only reason I'm not showing you right now.
+  localizedText:
+  - languageCode: ru
+    text: Да... это действительно единственная причина, по которой я не показываю тебе это сейчас.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Sim... É a única razão pela qual eu não estou a mostrar-ta neste momento.
+    voiceClip: {fileID: 8300000, guid: 71ece46d4d65e8242b6d15be483824c7, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ya... es la única razón por la que no te lo enseño.
+    voiceClip: {fileID: 8300000, guid: 0d9852a330a40ac46986de928b25c24f, type: 3}
+  - languageCode: es-MX
+    text: Sí... es la única razón por la que no te lo muestro.
+    voiceClip: {fileID: 8300000, guid: 5d9ad793e5876834ab05d64842d68090, type: 3}
+  - languageCode: zh-CN
+    text: 嗯……这就是我现在没法展示给你看的唯一原因。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: En effet... c’est d’ailleurs la seule raison pour laquelle je ne peux pas t’en montrer une tout de suite.
+    voiceClip: {fileID: 8300000, guid: 33d0564bb3c66924dac608d051c4e3f8, type: 3}
+  - languageCode: pl
+    text: Tak... tylko to mnie powstrzymuje przed zaprezentowaniem ci tego.
+    voiceClip: {fileID: 8300000, guid: 4d9e0e7875a26e04bbb4a6cfc8e41dca, type: 3}
+  - languageCode: vi
+    text: Đúng vậy... đó là lí do duy nhất mà em không cho anh xem nó ngay lúc này...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Da... de asta nici nu-ți arăt chiar acum.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Iya... itu satu-satunya alasan aku nggak nunjukin ke kamu sekarang.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo... iyon naman talaga ang dahilan kung bakit hindi ko pinakita yun sa'yo ngayon.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evet... öyle olmasa şuan gösterirdim.
+    voiceClip: {fileID: 8300000, guid: d0d775ee920c03c41a4d849dc49e510d, type: 3}
+  - languageCode: it
+    text: Si... È l'unico vero motivo per cui non voglio mostrartelo adesso.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Áno... to je naozaj jediný dôvod, prečo vám to teraz neukazujem.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ja... das ist eigentlich der einzige Grund, warum ich es dir gerade nicht zeige.
+    voiceClip: {fileID: 8300000, guid: 8d97e0d8ee1b54a4aa13ce56990c3201, type: 3}
+  - languageCode: pt-BR
+    text: É... eu só não te mostro agora exatamente por isso.
+    voiceClip: {fileID: 8300000, guid: 071e0f6db6349344f9c82942b455a127, type: 3}
+  - languageCode: nl
+    text: Ja... dat is de enige reden dat ik het je nu niet laat zien.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ええ…今お見せできないのは、それが理由なんです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Так... це єдина причина, чому я не показую тобі його зараз.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්… නැත්නම් මම දැන්ම එකක් හදලා පෙන්නනවනේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 0d9b25754b83771419185a97cbcdd5f6, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3c20062d02ed261428f00cb5bfbe2aae, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

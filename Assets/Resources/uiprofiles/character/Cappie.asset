@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e10192b5f2cb592ffc62303c55409cc, type: 3}
+  m_Name: Cappie
+  m_EditorClassIdentifier:
+  characterName: Cappie
+  mainColor: {r: 1, g: 0.799939, b: 0.019607842, a: 1}
+  mainColorAlpha: {r: 1, g: 0.8, b: 0.019607844, a: 0.60784316}
+  secondaryColor: {r: 1, g: 0.41797063, b: 0.118867874, a: 1}
+  secondaryColorAlpha: {r: 1, g: 0.41960785, b: 0.11764706, a: 0.60784316}
+  tertiaryColor: {r: 0.4943396, g: 0.013990658, b: 0.09865306, a: 0.60784316}
+  textColor: {r: 1, g: 0.7352337, b: 0.5415094, a: 1}
+  highlight: {r: 0, g: 0, b: 0, a: 0}
+  highlight2: {r: 0, g: 0, b: 0, a: 0}
+  primaryGradientColor: {r: 1, g: 0.9372549, b: 0.3764706, a: 1}
+  secondaryGradientColor: {r: 0.9607843, g: 0.27450982, b: 0.27450982, a: 1}
+  tertiaryGradientColor: {r: 1, g: 0.7490196, b: 0.003921569, a: 1}
+  quaterniaryGradientColor: {r: 0.98490566, g: 0.28602684, b: 0, a: 1}
+  backingColor: {r: 1, g: 1, b: 1, a: 1}
+  backingColor2: {r: 1, g: 1, b: 1, a: 0.29411766}
+  tmpGradient: {fileID: 0}
+  material: {fileID: 0}

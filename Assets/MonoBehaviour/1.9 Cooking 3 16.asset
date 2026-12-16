@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Cooking 3 16
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Thank you!
+  localizedText:
+  - languageCode: ru
+    text: Спасибо!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Obrigada!
+    voiceClip: {fileID: 8300000, guid: 6395a9329d5b1c146a7e0ef72386b088, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Gracias!
+    voiceClip: {fileID: 8300000, guid: b91b70a4041634e44b2793764b13cd1e, type: 3}
+  - languageCode: es-MX
+    text: ¡Gracias!
+    voiceClip: {fileID: 8300000, guid: ade83d29c536b6c42975ece4e22a264f, type: 3}
+  - languageCode: zh-CN
+    text: 谢谢你！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Merci !
+    voiceClip: {fileID: 8300000, guid: 54dfda1d519464043958f3311bc956a2, type: 3}
+  - languageCode: pl
+    text: Dziękuję!
+    voiceClip: {fileID: 8300000, guid: 71a6fabbf20708748a55ff6babb30a70, type: 3}
+  - languageCode: vi
+    text: Cảm ơn!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mulțumesc!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Terima kasih!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Salamat!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Teşekkür ederim!
+    voiceClip: {fileID: 8300000, guid: a926c5eeb4a7f5d49a03a7469ebf4faa, type: 3}
+  - languageCode: it
+    text: Grazie!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: dakujem!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Danke!
+    voiceClip: {fileID: 8300000, guid: 4fd5dbcf342cbd143a8f0ac815b9128d, type: 3}
+  - languageCode: pt-BR
+    text: Obrigada!
+    voiceClip: {fileID: 8300000, guid: a7268fd37a4b8954e8bda34d0aa6d5e4, type: 3}
+  - languageCode: nl
+    text: Dank je wel!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ありがとうございます！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Дякую!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ස්තූතියි!
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 5c9de15daf46f1a44912178260918d47, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

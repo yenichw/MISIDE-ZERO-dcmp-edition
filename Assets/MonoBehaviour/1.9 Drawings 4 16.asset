@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Drawings 4 16
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: No way. This deserves more praise than just my words.
+  localizedText:
+  - languageCode: ru
+    text: Да ладно. Тут одних моих слов мало.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: Qual quê. Isto merece mais do que palavras minhas.
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Qué va. Esto se merece mucho más que unas palabras mías.
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: Para nada. Esto merece más que unas palabras.
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais non. Ça mérite mieux que quelques mots.
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Skąd. To zasługuje na więcej niż parę miłych słów.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nici vorbă. Desenele astea merită mai mult decât câteva cuvinte.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ah, nggak kok. Gambar sebagus ini pantas dapat lebih dari sekadar pujian.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi naman. Kulang pa nga ang salita ko para purihin ’to.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yok canım. Bunlar birkaç güzel sözden fazlasını hak ediyor.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ach was. Dafür reichen ein paar nette Worte gar nicht.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: Que nada. Esses desenhos merecem bem mais que uns elogios.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いやいや。僕がほめるくらいじゃ足りないよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Та ні. Тут самих моїх слів замало.
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 哪有。光是我嘴上这么一夸，还不够呢。
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Không đâu. Chỉ vài lời khen thì chưa xứng với những bức này.
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Ma figurati. Questi meritano più di qualche complimento.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Kdeže. Toto si zaslúži viac než pár pekných slov.
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Welnee. Dit verdient meer dan wat aardige woorden.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අයියෝ නෑ. මේවා වචන දෙක තුනකින් වර්ණනා කරලා මදි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d477065e55739ec4fa02827ad02bdc5b, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

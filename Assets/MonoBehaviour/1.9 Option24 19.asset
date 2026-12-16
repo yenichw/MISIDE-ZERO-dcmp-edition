@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option24 19
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Take your time here, I'm happy to have you.
+  localizedText:
+  - languageCode: ru
+    text: Оставайся сколько захочешь, я только рада твоему присутствию.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Demora o que quiseres, estou feliz em ter-te aqui.
+    voiceClip: {fileID: 8300000, guid: d6aa5fafa38451a4f81970977beb7be5, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Tómate el tiempo que quieras, me encanta tenerte aquí.
+    voiceClip: {fileID: 8300000, guid: 758e6a8e0194fd84986aefadbc4a68d0, type: 3}
+  - languageCode: es-MX
+    text: Quédate todo lo que quieras, me gusta mucho tenerte aquí.
+    voiceClip: {fileID: 0}
+  - languageCode: zh-CN
+    text: 你慢慢待吧，有你陪着我很开心。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Non t'en fais pas, prends ton temps, je suis contente de t'avoir avec moi.
+    voiceClip: {fileID: 8300000, guid: f69af003e7e332a4ba7fabd60680f4a2, type: 3}
+  - languageCode: pl
+    text: Nie spiesz się. Cieszę się, że tu jesteś.
+    voiceClip: {fileID: 8300000, guid: 6c0ae2479ccf19a4f82df0b8da5107f1, type: 3}
+  - languageCode: vi
+    text: Cứ thong thả, mình vui vì có cậu ở đây.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Stai cât vrei, mă bucur că ești aici.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Santai saja di sini, aku senang kok ada kamu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Walang problema, natutuwa ako na nandito ka.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: İstediğin kadar kal, burada olmandan mutluluk duyuyorum.
+    voiceClip: {fileID: 8300000, guid: 08a6c03666102d04caf41cb8313ba015, type: 3}
+  - languageCode: it
+    text: Resta pure quanto vuoi. Sono contenta che tu sia qui.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nemusíš sa ponáhľať. Som rada, že si tu.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Bleib ruhig so lange du möchtest. Ich freue mich, dass du hier bist.
+    voiceClip: {fileID: 8300000, guid: 79db0d739eaa9d64dbd8b000137e4dfe, type: 3}
+  - languageCode: pt-BR
+    text: Fique à vontade; fico feliz com a sua companhia.
+    voiceClip: {fileID: 8300000, guid: 80703ac929a02f340b400fb1cc5788f2, type: 3}
+  - languageCode: nl
+    text: Doe rustig aan. Ik vind het fijn dat je er bent.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ええ。ゆっくりしていって。あなたが居てくれると嬉しいから。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Залишайся стільки, скільки хочеш. Я рада тобі.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හදිසියක් නෑ. ඔයා මෙහෙ ඉන්න එක ගැන මට සතුටුයි.
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 3228ea5a9270e2344a2f9680f25ecddb, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,28 @@
+// Information and Credits (1)
+DONATE
+DISCORD
+REDDIT
+
+// Actual Credits (6)
+CREDITS
+Development
+Writing
+Lighting
+Texturing
+Visuals
+Rigging
+Animations
+Modeling
+Soundtrack
+Audio
+
+// Aihasto Section (19)
+AIHASTO
+Original Developers
+Original Publisher
+
+// Translators, shown as their preferred display names (24)
+TRANSLATORS
+
+// Special Thanks (27)
+SPECIAL THANKS

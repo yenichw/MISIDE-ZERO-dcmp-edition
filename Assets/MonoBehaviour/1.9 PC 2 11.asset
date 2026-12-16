@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 PC 2 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Yeah, riiiiight...
+  localizedText:
+  - languageCode: ru
+    text: Ну да-а-а, конечно...
+    voiceClip: {fileID: 8300000, guid: a604f005547bed249a040d4a691932b9, type: 3}
+  - languageCode: pt-PT
+    text: Sim, claaaaaro…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sí, y yo voy y me lo creo...
+    voiceClip: {fileID: 8300000, guid: 742c22c11ddd10a46944e169170aedee, type: 3}
+  - languageCode: es-MX
+    text: Sí, claaaaro…
+    voiceClip: {fileID: 8300000, guid: 76f6dfb92196130438a7601a6b2dc114, type: 3}
+  - languageCode: zh-CN
+    text: 是吗——我才不信呢……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais ouiiii, c'est çaa...
+    voiceClip: {fileID: 8300000, guid: 5d74ffc38130caa44adf61d68a042398, type: 3}
+  - languageCode: pl
+    text: Taa, jasne…
+    voiceClip: {fileID: 8300000, guid: 348f15221e1ed4846a8bc9cd165ed7e0, type: 3}
+  - languageCode: vi
+    text: Ừ, tin liền luôn…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Da, da, sigur...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Iya deh, percayaaaa...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo, suuure...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tabii, kesin öyledir.
+    voiceClip: {fileID: 8300000, guid: f08a071e429f44442912800f8a52b9be, type: 3}
+  - languageCode: it
+    text: Sì, cooome no…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Jasnééé…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Jaaaa, genau
+    voiceClip: {fileID: 8300000, guid: c00b79a0d64d5e548a8b7b102d338d65, type: 3}
+  - languageCode: pt-BR
+    text: É, seeeeeei...
+    voiceClip: {fileID: 8300000, guid: 2bdf9515a7b81a843a3332822ed53432, type: 3}
+  - languageCode: nl
+    text: Ja hoor, tuurlijk…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: はは…そういうことにしとくよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ага-а-а, звісно...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව් ඔව්, මම විශ්වාස කළා…
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 87f3961482feed248bc08c0dee829ebc, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

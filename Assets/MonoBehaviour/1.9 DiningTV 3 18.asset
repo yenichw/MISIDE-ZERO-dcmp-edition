@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 DiningTV 3 18
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Either way, I'm glad you like it.
+  localizedText:
+  - languageCode: ru
+    text: В любом случае, я рада, что он тебе нравится.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: De qualquer forma, ainda bem que gostas.
+    voiceClip: {fileID: 8300000, guid: 67f4393bf82faf0489b9b18ea1974981, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: En cualquier caso, me alegro de que te guste.
+    voiceClip: {fileID: 8300000, guid: d9dcf9db7e19a464cb4307a9e6db25b9, type: 3}
+  - languageCode: es-MX
+    text: De cualquier manera, me alegra que te guste.
+    voiceClip: {fileID: 8300000, guid: 9ba3fd7ab2eab0149b15685f233a6d41, type: 3}
+  - languageCode: zh-CN
+    text: 不管怎样，你喜欢就好。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Quoi qu’il en soit, je suis ravie qu’elle te plaise.
+    voiceClip: {fileID: 8300000, guid: e3e10c68d467e3042a5379b8d2f4e60c, type: 3}
+  - languageCode: pl
+    text: Tak czy siak, cieszę się, że ci się podoba.
+    voiceClip: {fileID: 8300000, guid: 81c3df1ce0af9d74099b1f05946e20bd, type: 3}
+  - languageCode: vi
+    text: Dù bằng cách nào, tôi rất vui vì bạn thích nó.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Oricum ar fi, mă bucur că îți place.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ya sudah, aku senang kalau kamu suka.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Natutuwa ako at nagustuhan mo 'yan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Her türlü hoşuna gitmesine sevindim.
+    voiceClip: {fileID: 8300000, guid: a89c6be536e72a444bbabe274c5f0edf, type: 3}
+  - languageCode: it
+    text: In ogni caso, sono lieta che ti piaccia.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Každopádne som rada, že sa ti páči.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wie auch immer, ich freue mich, dass er dir gefällt.
+    voiceClip: {fileID: 8300000, guid: e9fca82ff3619434188c5a275dd0b76d, type: 3}
+  - languageCode: pt-BR
+    text: De qualquer forma, que bom que você gostou.
+    voiceClip: {fileID: 8300000, guid: 31a5c0dadf2340647a3182c0d486c17f, type: 3}
+  - languageCode: nl
+    text: Hoe dan ook, ik ben blij dat je hem leuk vindt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: とにかく、気に入ってもらえてよかったです！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Так чи інакше, я рада, що він тобі подобається.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: කොහොම වුණත් ඔයා ඒකට කැමති එක ගැන සතුටුයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 0}
+  voiceClip: {fileID: 8300000, guid: c7d6aa5bf458a1d43aafa88c6a6cdebd, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

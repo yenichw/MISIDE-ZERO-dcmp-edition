@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 2 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: That's... really trippy.
+  localizedText:
+  - languageCode: ru
+    text: Это... действительно странно.
+    voiceClip: {fileID: 8300000, guid: ecb8c14d3c56a0e479705a9c445c7c63, type: 3}
+  - languageCode: pt-PT
+    text: Isso... É marado.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Eso es... muy raro.
+    voiceClip: {fileID: 8300000, guid: c74a392035e34c743a9c6a3a754dded0, type: 3}
+  - languageCode: es-MX
+    text: Eso... es interesante.
+    voiceClip: {fileID: 8300000, guid: 04187a9909f93924988cfed9b0a12b38, type: 3}
+  - languageCode: zh-CN
+    text: 这……也太超现实了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oh wow, c’est... fascinant.
+    voiceClip: {fileID: 8300000, guid: 698393900aa52e44e814dbdeaebef94a, type: 3}
+  - languageCode: pl
+    text: To... strasznie schizowe.
+    voiceClip: {fileID: 8300000, guid: 1ca9eb957002a0e49bdf865aae965706, type: 3}
+  - languageCode: vi
+    text: Điều đó... thực sự khó hiểu.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: E... destul de ciudat.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Itu... aneh banget ya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Parang... nakakabagot 'yan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu baya... tuhaf bir şey.
+    voiceClip: {fileID: 8300000, guid: 5b6785cc644977a4bb7bf4fdf6b15015, type: 3}
+  - languageCode: it
+    text: È... davvero surreale.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To je... naozaj podraz.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das ist... ziemlich verrückt.
+    voiceClip: {fileID: 8300000, guid: b659d81c557d2f34c83c193b1b189d38, type: 3}
+  - languageCode: pt-BR
+    text: Isso é... muito doido.
+    voiceClip: {fileID: 8300000, guid: b9e28fa435a01a94aa0708405aa2083f, type: 3}
+  - languageCode: nl
+    text: Dat is… echt bizar.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それって…すごく不思議だね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Це... справді химерно.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක නම්… හෙන අමුතුයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c35f22729d51c684e9a9e500ce8147cb, type: 2}
+  voiceClip: {fileID: 8300000, guid: 5ab056f41d228e4488638f5848e547f7, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Nervous
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

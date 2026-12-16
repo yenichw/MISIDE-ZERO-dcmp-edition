@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 16
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I know that's confusing... but it's the best I can come up with.
+  localizedText:
+  - languageCode: ru
+    text: Я понимаю, это звучит запутанно... но это лучшее, что я смогла придумать.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Sei que é confuso... Mas é o melhor que consigo explicar.
+    voiceClip: {fileID: 8300000, guid: 5444d76be94259d468774b94cfd7127d, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Suena raro... pero no sé cómo explicarlo de otra forma.
+    voiceClip: {fileID: 8300000, guid: 68b1ec0d109b5c041be864168f3544b8, type: 3}
+  - languageCode: es-MX
+    text: Sé que es confuso... pero no sé otra forma de explicarlo.
+    voiceClip: {fileID: 8300000, guid: 6cb20599a705b2342bd15984ca556946, type: 3}
+  - languageCode: zh-CN
+    text: 我知道这听起来很难理解……但我也只能这么解释。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je sais que c'est troublant... mais c'est la meilleure explication que j'ai.
+    voiceClip: {fileID: 8300000, guid: fc073a33ff0ec5e4fba67427eab69917, type: 3}
+  - languageCode: pl
+    text: Wiem, że to może być mylące… ale nie potrafię wyjaśnić tego lepiej.
+    voiceClip: {fileID: 8300000, guid: 986ca15838c2c1b4e89a2743348c1784, type: 3}
+  - languageCode: vi
+    text: Tôi biết điều đó thật khó hiểu... nhưng đó là cách tốt nhất tôi có thể nghĩ ra.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Știu că sună confuz... dar asta e cea mai bună explicație pe care o am.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku tahu itu membingungkan... tapi cuma itu penjelasan yang aku punya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Alam kong nakakalito yun... pero yun lang maipapaliwanag ko.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Kulağa kafa karıştırıcı geldiğinin farkındayım... ama en temiz böyle açıklayabilirim sanırım.
+    voiceClip: {fileID: 8300000, guid: 63a9189e3e1108b46913c251eeb2fe8c, type: 3}
+  - languageCode: it
+    text: So che è complicato... ma non riesco ad esprimermi meglio di così .
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Viem, že je to mätúce… ale lepšie to vysvetliť neviem.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich weiß, das ist verwirrend... aber mehr kann ich mir dazu nicht zusammenreimen.
+    voiceClip: {fileID: 8300000, guid: 8ef97ed238d1ded4d9049f5dcbc441d3, type: 3}
+  - languageCode: pt-BR
+    text: Sei que é confuso... mas é a melhor forma de explicar eu acho...
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Ik weet dat het verwarrend klinkt… maar beter kan ik het niet uitleggen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 少しわかりにくいかもしれませんが…これが私にできる説明です
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Розумію, це звучить плутано... але краще я нічого не вигадала.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක පැටලිලි සහගතයි කියලා දන්නවා… ඒත් මට පුළුවන් හොඳම පැහැදිලි කිරීම ඒකයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 80cfb0517629547498a4e81247368aeb, type: 2}
+  voiceClip: {fileID: 8300000, guid: f42a77c06d580af418266b65a5b4af61, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

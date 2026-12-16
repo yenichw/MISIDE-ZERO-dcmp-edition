@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Not necessarily... it's hard to explain.
+  localizedText:
+  - languageCode: ru
+    text: Не обязательно... это сложно объяснить.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Não necessariamente... É difícil de explicar.
+    voiceClip: {fileID: 8300000, guid: 7511c95129218914bb06409604b8532f, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No exactamente... es un poco complicado de explicar.
+    voiceClip: {fileID: 8300000, guid: b7602450b6724bc46a455ccd5c74b5d7, type: 3}
+  - languageCode: es-MX
+    text: No siempre... es... complicado.
+    voiceClip: {fileID: 8300000, guid: ca62fd9e7fec9b54887cb71c47938b3f, type: 3}
+  - languageCode: zh-CN
+    text: 倒也不一定……这有点难解释。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mmmh, pas forcément... c'est difficile à expliquer.
+    voiceClip: {fileID: 8300000, guid: ce9add36e970bcb41936c08d0328e052, type: 3}
+  - languageCode: pl
+    text: Niekoniecznie... ciężko to wyjaśnić.
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Không nhất thiết... thật khó để giải thích.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu neapărat... e greu de explicat.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nggak juga sih... susah jelasinnya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi sa ganun... ang hirap ipaliwanag.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ne zaman rahatsız olmaya başladığımı düşünsem, bir nevi bana ayak uyduruyor gibi bir şey.
+    voiceClip: {fileID: 8300000, guid: d5e937d9061c26743b42193d06a20545, type: 3}
+  - languageCode: it
+    text: Non necessariamente... È difficile da spiegare.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ani nie… ťažko sa to vysvetľuje.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nicht unbedingt... das ist schwer zu erklären.
+    voiceClip: {fileID: 8300000, guid: 4967f976bb71ccc46b13216e60d2d260, type: 3}
+  - languageCode: pt-BR
+    text: Não necessariamente... é difícil explicar.
+    voiceClip: {fileID: 8300000, guid: bf45c08aea605e640a56c2e5d2570e81, type: 3}
+  - languageCode: nl
+    text: Niet echt… het is lastig uit te leggen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そうでもないですよ…ちょっと説明しにくいんですけど
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Не обов'язково... це важко пояснити.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එහෙමම නෑ… පැහැදිලි කරන්න ටිකක් අමාරුයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c7a284a5148f7214d8fa86800661ba6f, type: 2}
+  voiceClip: {fileID: 8300000, guid: f416504fe9393d7469cc7faf2ed86d9a, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

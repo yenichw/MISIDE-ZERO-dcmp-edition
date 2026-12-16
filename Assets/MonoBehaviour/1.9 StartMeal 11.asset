@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 StartMeal 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Mmm? Say something, Mita?
+  localizedText:
+  - languageCode: ru
+    text: М-м-м? А подробнее, Мита?
+    voiceClip: {fileID: 8300000, guid: 0a0ad63159cc7d24daa108ab220c1abd, type: 3}
+  - languageCode: pt-PT
+    text: Mmm? Disseste alguma coisa, Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Mmm? ¿Has dicho algo?
+    voiceClip: {fileID: 8300000, guid: c4030ccd865fbf14a8ded8026bab7f56, type: 3}
+  - languageCode: es-MX
+    text: ¿Mmm? ¿Dijiste algo, Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: zh-CN
+    text: 嗯？米塔，你刚才说什么了吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Hm ? Tu as dit quelque chose, Mita ?
+    voiceClip: {fileID: 8300000, guid: bc1b573083e89124cb38472bf331548e, type: 3}
+  - languageCode: pl
+    text: Mmm? Coś mówiłaś?
+    voiceClip: {fileID: 8300000, guid: bd2778729df55df4fb03ba5c74c04133, type: 3}
+  - languageCode: vi
+    text: Ừm? Nói gì đó đi, Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mmm? Spune ceva, Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Mmm? Kamu bilang sesuatu, Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Mmm? May sasabihin ka ba, Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Mmm, bir şey söyle Mita.
+    voiceClip: {fileID: 8300000, guid: 3865daaa762e2b748a2d6e68aeacad18, type: 3}
+  - languageCode: it
+    text: Mmm? Hai detto qualcosa, Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Hm? Niečo si povedala, Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hm? Hast du etwas gesagt, Mita?
+    voiceClip: {fileID: 8300000, guid: 9843c9f02af9af64c8e2c8f0dcb837ba, type: 3}
+  - languageCode: pt-BR
+    text: Hum? Disse alguma coisa?
+    voiceClip: {fileID: 8300000, guid: 7162fada36883e14f9b00e40d63de5b5, type: 3}
+  - languageCode: nl
+    text: Hm? Zei je iets, Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ん？なんか言ってよ、ミタ？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: М-м? Щось сказала, Міто?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ම්? මොනවහරි කිව්වද, මීටා?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: cb0a4079c4dcf334790d38c2edf40875, type: 2}
+  voiceClip: {fileID: 8300000, guid: 72fcc41575f45724c89ea0725ef8cbe7, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

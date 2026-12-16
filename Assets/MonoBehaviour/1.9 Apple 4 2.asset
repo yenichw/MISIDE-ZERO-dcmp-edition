@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Apple 4 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Are you still hungry?
+  localizedText:
+  - languageCode: ru
+    text: До сих пор голоден?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Ainda estás com fome?
+    voiceClip: {fileID: 8300000, guid: 20c4260a4cd828f4e9b154db30d575db, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Todavía tienes hambre?
+    voiceClip: {fileID: 8300000, guid: 2ea049cae97a08a4ead7f7871e9269e6, type: 3}
+  - languageCode: es-MX
+    text: ¿Aún tienes hambre?
+    voiceClip: {fileID: 8300000, guid: 0f59efe91890b5b46a030ecd15f702a0, type: 3}
+  - languageCode: zh-CN
+    text: 你还饿吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu as encore faim ?
+    voiceClip: {fileID: 8300000, guid: 081297c4e2248de4aa46de67b4b11dd6, type: 3}
+  - languageCode: pl
+    text: Nadal jesteś głodny?
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Cậu vẫn còn đói à?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Încă ți-e foame?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apa kamu masih lapar?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Gutom ka pa ba?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hala aç mısın?
+    voiceClip: {fileID: 8300000, guid: eaef77b492b2a7646bd3f064fdb4a4d8, type: 3}
+  - languageCode: it
+    text: Hai ancora fame?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ešte si hladný?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hast du etwa immer noch Hunger?
+    voiceClip: {fileID: 8300000, guid: 56cc1b096676bee47b6c67030ca46a84, type: 3}
+  - languageCode: pt-BR
+    text: Ainda está com fome?
+    voiceClip: {fileID: 8300000, guid: 249db34ab40684647826cdf36a27e3d8, type: 3}
+  - languageCode: nl
+    text: Heb je nog trek?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: まだお腹空いているんですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти ще голодний?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාට තාම බඩගිනිද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f4a3412ee134783448d5bd83a942c3be, type: 2}
+  voiceClip: {fileID: 8300000, guid: b1f6456cb44b70c4aa5d894228bb5c29, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

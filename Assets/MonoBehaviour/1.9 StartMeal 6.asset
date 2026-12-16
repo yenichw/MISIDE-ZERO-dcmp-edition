@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 StartMeal 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Aw, thank you!
+  localizedText:
+  - languageCode: ru
+    text: Оу, спасибо!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Aw, obrigada!
+    voiceClip: {fileID: 8300000, guid: 9aa71415d387b2349b5506acd93476ad, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ay, ¡gracias!
+    voiceClip: {fileID: 8300000, guid: bd7e2152e1e2781419b4bdbb1d7fe09e, type: 3}
+  - languageCode: es-MX
+    text: ¡Aw, gracias!
+    voiceClip: {fileID: 0}
+  - languageCode: zh-CN
+    text: 哎呀，谢谢夸奖！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oh, c’est gentil, merci.
+    voiceClip: {fileID: 8300000, guid: f8a5e2e9e38d2a340a11583aefd2bb66, type: 3}
+  - languageCode: pl
+    text: Aww, dziękuję.
+    voiceClip: {fileID: 8300000, guid: 07bcdda02510a064bb59f76da22eab3d, type: 3}
+  - languageCode: vi
+    text: Mmm...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Aww, mulțumesc!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aw, makasih!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Aw, salamat!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yaa, çok naziksin.
+    voiceClip: {fileID: 8300000, guid: 1a6067beb91f2734f9f0f982674660f6, type: 3}
+  - languageCode: it
+    text: Aw, grazie!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Jéj, ďakujem!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Aww, danke!
+    voiceClip: {fileID: 8300000, guid: 5a1571f7fd162d842bf307e71245b86d, type: 3}
+  - languageCode: pt-BR
+    text: Ah, que bom!
+    voiceClip: {fileID: 8300000, guid: c77dde98460030d4aa214162e8872977, type: 3}
+  - languageCode: nl
+    text: Mmm...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: わぁ、ありがとうございます！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ой, дякую!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අනේ, ස්තූතියි!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2e12694ab3fe38a4ba496697d8c8615f, type: 2}
+  voiceClip: {fileID: 8300000, guid: 05ef1b014dddd5f4fabdaca6341cb0a1, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: BigSmile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

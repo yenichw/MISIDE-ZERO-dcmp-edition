@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 2 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Think of it like this.
+  localizedText:
+  - languageCode: ru
+    text: Представь это так.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Pensa nisto assim.
+    voiceClip: {fileID: 8300000, guid: 81ae76145dbefe04fa7594aa0a2864f5, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: 'Piensalo de esta forma:'
+    voiceClip: {fileID: 8300000, guid: f927dc5e673382442a86ee34453e845b, type: 3}
+  - languageCode: es-MX
+    text: 'Piensalo así:'
+    voiceClip: {fileID: 8300000, guid: fcedf813bd43ed14d963c4438ac02a9e, type: 3}
+  - languageCode: zh-CN
+    text: 你可以这么理解。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: 'Pour te la faire courte :'
+    voiceClip: {fileID: 8300000, guid: f026b60a96002394a8b7725a63616a4c, type: 3}
+  - languageCode: pl
+    text: Pomyśl o tym w ten sposób.
+    voiceClip: {fileID: 8300000, guid: 7c2080b90f624ed4295fce0d81aeda3a, type: 3}
+  - languageCode: vi
+    text: Hãy nghĩ về nó như thế này.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Gândește-te așa.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Coba bayangkan kayak gini.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Isipin mo na ganito.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Şöyle düşün.
+    voiceClip: {fileID: 8300000, guid: be5866f7c81e9094e919b6b40e16d26b, type: 3}
+  - languageCode: it
+    text: Pensala così.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Myslite na to takto.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Stell es dir so vor.
+    voiceClip: {fileID: 8300000, guid: e9140f9843381c744aacbc7ebd6afc13, type: 3}
+  - languageCode: pt-BR
+    text: Vamos pensar dessa forma.
+    voiceClip: {fileID: 8300000, guid: 157512bd2f345bf4f82ea8c99fd79ba9, type: 3}
+  - languageCode: nl
+    text: Je kunt het zo zien.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: こう考えてみてください
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Уяви це так.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මෙහෙම හිතන්නකෝ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4747a511c15b99741bb7946376cd2665, type: 2}
+  voiceClip: {fileID: 8300000, guid: 8932fc62daed3d6468f2b3dc908df91d, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 28
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Well then, maybe I should stick around more, yeah?
+  localizedText:
+  - languageCode: ru
+    text: Ну что ж, может, мне стоит задержаться наподольше, да?
+    voiceClip: {fileID: 8300000, guid: aed70af9738eb2d4087dc1446cf1c80b, type: 3}
+  - languageCode: pt-PT
+    text: Bem, então talvez deva passar por cá mais vezes, não é?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Entonces, supongo que debería quedarme más seguido, ¿no?
+    voiceClip: {fileID: 8300000, guid: 6df6cb0c77021034fafe20835eeab764, type: 3}
+  - languageCode: es-MX
+    text: Entonces, tal vez debería pasar más tiempo por aquí, ¿no?
+    voiceClip: {fileID: 8300000, guid: 4586000a3ee01454f8c05f02cfa8cd34, type: 3}
+  - languageCode: zh-CN
+    text: 那看来我以后得多陪陪你了，对吧？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Eh bien, dans ce cas, je devrais peut-être rester dans le coin plus souvent, non ?
+    voiceClip: {fileID: 8300000, guid: 83d3c3b7f8e6f4044899473f73a6f853, type: 3}
+  - languageCode: pl
+    text: To może powinienem częściej tu zaglądać, co?
+    voiceClip: {fileID: 8300000, guid: d71d81f58058d0c46bd61445aba1d50c, type: 3}
+  - languageCode: vi
+    text: Vậy thì có lẽ tôi nên ở lại nhiều hơn nhỉ?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Atunci, poate ar trebui să stau mai mult pe aici, nu?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kalau gitu, mungkin aku harus sering-sering di sini ya?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Eh di siguro, dapat mas madalas na lang akong nandito, no?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Peki o zaman, buralarda biraz daha takılsam iyi olur herhalde?
+    voiceClip: {fileID: 8300000, guid: e49a2cecda713084eba712cb8ec8023d, type: 3}
+  - languageCode: it
+    text: Allora penso che dovrei restare di più qui?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tak to by som tu asi mal zostávať častejšie, čo?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Dann sollte ich vielleicht öfter hierbleiben, hm?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Bom, então eu devia aparecer mais vezes, né?
+    voiceClip: {fileID: 8300000, guid: 17e2da1789368bf4ab0748c1cce605dd, type: 3}
+  - languageCode: nl
+    text: Dan moet ik misschien wat vaker blijven hangen, hè?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: じゃあさ、俺がもっとここにいればいいってことかな？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну що ж, може, мені варто бувати тут частіше, так?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එහෙනම් මම තව වැඩිපුර මෙහෙ ඉන්න ඕනෙ නේද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: ad7b7ae9960b1de44a7839f26c5a2922, type: 2}
+  voiceClip: {fileID: 8300000, guid: e6e413e72a389b64480ba72cf1253b7d, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

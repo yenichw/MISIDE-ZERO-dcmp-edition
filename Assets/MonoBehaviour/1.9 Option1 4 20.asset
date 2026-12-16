@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 20
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Do you like, get headaches at all or anything like that?
+  localizedText:
+  - languageCode: ru
+    text: У тебя вообще бывают головные боли или что-то подобное?
+    voiceClip: {fileID: 8300000, guid: 73175b6c31bb5f546b85432422a7c4da, type: 3}
+  - languageCode: pt-PT
+    text: Tens tipo, dores de cabeça ou coisas do tipo?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Te dan dolores de cabeza o algo así?
+    voiceClip: {fileID: 8300000, guid: bf4ade3637945bf4d8b2a2dd234f05b3, type: 3}
+  - languageCode: es-MX
+    text: Dime, ¿alguna vez te dieron dolores de cabeza o algo así?
+    voiceClip: {fileID: 8300000, guid: aed1f690e18d13d4eb938bacd79b8a8b, type: 3}
+  - languageCode: zh-CN
+    text: 你平时会头疼之类的吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Est-ce que ça t’arrive d’avoir... je sais pas, des maux de tête ou un truc dans le genre ?
+    voiceClip: {fileID: 8300000, guid: c8b9d5177285eb94ca3a02f518940464, type: 3}
+  - languageCode: pl
+    text: Boli cię czasami głowa, albo coś w ten deseń?
+    voiceClip: {fileID: 8300000, guid: d8fc5170d28f6d44592ba41404b6964b, type: 3}
+  - languageCode: vi
+    text: Bạn có thích bị đau đầu hay bất cứ điều gì tương tự không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Te doare capul des sau ceva de genul?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apa kamu sering ngerasa pusing atau semacamnya?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nagkakaroon ka ba ng sakit ng ulo o kahit ano?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hiç baş ağrın oldu mu ya da o tarz bir şey?
+    voiceClip: {fileID: 8300000, guid: b920927441941e2478068cf3affdef18, type: 3}
+  - languageCode: it
+    text: Non ti capita di avere mal di testa o roba del genere?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nebolieva ťa hlava alebo niečo podobné?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hast du manchmal Kopfschmerzen oder so etwas?
+    voiceClip: {fileID: 8300000, guid: 98b64e6e28047a648a2ba9fa232657fa, type: 3}
+  - languageCode: pt-BR
+    text: Você... tem dores de cabeça ou algo do tipo?
+    voiceClip: {fileID: 8300000, guid: 85c384f8dbecb794085ffeb7343e33fb, type: 3}
+  - languageCode: nl
+    text: Heb je weleens hoofdpijn of zo?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 頭痛とかしないの…？そういうのない？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: А в тебе взагалі бувають головні болі чи щось таке?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාට ඔළුව රිදෙනවා වගේ දේවල් වෙලා නැද්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 681de31311ac61e4180182b58730755d, type: 2}
+  voiceClip: {fileID: 8300000, guid: a6ced7a9ff225334f8698c55e30719c7, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

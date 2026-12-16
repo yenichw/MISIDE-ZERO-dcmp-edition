@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Summer 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: THAT'S Mita?
+  localizedText:
+  - languageCode: ru
+    text: ЭТО Мита?
+    voiceClip: {fileID: 8300000, guid: 74bd3bd0c3fe31a4f97306846c938a6a, type: 3}
+  - languageCode: pt-PT
+    text: ESTA é a Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿ESA es Mita?
+    voiceClip: {fileID: 8300000, guid: 1d4e3c6d64ec8974792e0362d022e18f, type: 3}
+  - languageCode: es-MX
+    text: ¿ESA es Mita?
+    voiceClip: {fileID: 8300000, guid: d1bed33450aa41b4694388a516bc028e, type: 3}
+  - languageCode: zh-CN
+    text: 那、那就是米塔？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C-C'est Mita ?!
+    voiceClip: {fileID: 8300000, guid: e22c12fb92df87f44b2bd5255c2d0297, type: 3}
+  - languageCode: pl
+    text: TO jest Mita?
+    voiceClip: {fileID: 8300000, guid: 5dace8b08e4ed1543bc8f0a2baa4074c, type: 3}
+  - languageCode: vi
+    text: ĐÓ LÀ Mita sao?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ASTA e Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ITU Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: SIYA si Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu Mita mı?
+    voiceClip: {fileID: 8300000, guid: 998a3ea874a487243a630252dd926ef7, type: 3}
+  - languageCode: it
+    text: QUELLA è Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To je Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: DAS ist Mita?
+    voiceClip: {fileID: 8300000, guid: c086bf3fd1b713142aa77d16ce3266d6, type: 3}
+  - languageCode: pt-BR
+    text: ESSA é a mita?
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: DAT is Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あれがミタ…？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ЦЕ Міта?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අර ඉන්නේ මීටාද?!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 768063cddb98a7945b0fbea4312a5fdd, type: 2}
+  voiceClip: {fileID: 8300000, guid: 069339a4a1a990144817bfd1803c62c5, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Surprised
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

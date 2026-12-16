@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 LivingTV 4 16
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...!
+  localizedText:
+  - languageCode: ru
+    text: ...!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: ...!
+    voiceClip: {fileID: 8300000, guid: e0c1ff826cfc3c34690d2abc4dd9411e, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡...!
+    voiceClip: {fileID: 8300000, guid: 494849d897bdcf14893e6735cb410fa6, type: 3}
+  - languageCode: es-MX
+    text: ¡...!
+    voiceClip: {fileID: 8300000, guid: e1dc710cb4fcb68488bf498d690c2b5c, type: 3}
+  - languageCode: zh-CN
+    text: ……！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ... !
+    voiceClip: {fileID: 8300000, guid: 9ade198f558f98a4c8707542ca652e5f, type: 3}
+  - languageCode: pl
+    text: ...!
+    voiceClip: {fileID: 8300000, guid: 9d25476717bc55d478876cded8e9eacd, type: 3}
+  - languageCode: vi
+    text: …!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ...!
+    voiceClip: {fileID: 8300000, guid: 4a7e68f46bce5bc4d9773d8b28148423, type: 3}
+  - languageCode: it
+    text: …!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: ...!
+    voiceClip: {fileID: 8300000, guid: 61a07756b41f80a47a6b89a69fcd9e94, type: 3}
+  - languageCode: nl
+    text: …!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c8b1984253758994caf1978783d38784, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kind
+  delay: 0.75
+  expression: Nervous
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

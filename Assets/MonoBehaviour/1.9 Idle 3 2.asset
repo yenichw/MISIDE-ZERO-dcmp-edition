@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Idle 3 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Zero? Is everything okay?
+  localizedText:
+  - languageCode: ru
+    text: Зеро? Всё в порядке?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: Zero? Está tudo bem?
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Zero? ¿Va todo bien?
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: ¿Zero? ¿Todo bien?
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Zero ? Tout va bien ?
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Zero? Wszystko w porządku?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Zero? E totul în regulă?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Zero? Kamu baik-baik aja?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Zero? Okay ka lang ba?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Zero? Her şey yolunda mı?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Zero? Alles in Ordnung?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: Zero? Tá tudo bem?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ゼロ？ 大丈夫？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Зеро? Усе гаразд?
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 零？你还好吗？
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Zero? Cậu ổn chứ?
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Zero? Tutto bene?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Zero? Je všetko v poriadku?
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Zero? Gaat het wel?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: සීරෝ? ඔයා හොඳින්ද?
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 0}
+  speakerName: Kind
+  delay: 0.75
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

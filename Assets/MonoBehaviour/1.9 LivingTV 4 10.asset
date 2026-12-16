@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 LivingTV 4 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Yes, my TV does in fact work.
+  localizedText:
+  - languageCode: ru
+    text: Да, мой телевизор и правда работает.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Sim, a minha TV, de facto, funciona.
+    voiceClip: {fileID: 8300000, guid: 5cb934fe1696a924da4b077f727febd8, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sí, mi tele funciona perfectamente.
+    voiceClip: {fileID: 8300000, guid: f91f06d8f569ba042ad3de649d434e6c, type: 3}
+  - languageCode: es-MX
+    text: Y sí, mi TV funciona.
+    voiceClip: {fileID: 8300000, guid: 62e22926c107b344184f651021663d27, type: 3}
+  - languageCode: zh-CN
+    text: 没错，我的电视确实能用。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oui, ma télé fonctionne parfaitement.
+    voiceClip: {fileID: 8300000, guid: aa201c9695f5a7c4ebd0e760ae1f3b5e, type: 3}
+  - languageCode: pl
+    text: Tak, mój telewizor naprawdę działa.
+    voiceClip: {fileID: 8300000, guid: b438f1e75abd9864b91850265efabfc0, type: 3}
+  - languageCode: vi
+    text: TV của mình bật được thật đấy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Da, televizorul meu chiar funcționează.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tentu saja TV-ku ini bisa nyala.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo, gumagana talaga yung TV ko.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evet, televizyonum gerçekten çalışıyor.
+    voiceClip: {fileID: 8300000, guid: 5255a01dc2670c641874c83cbc57d70d, type: 3}
+  - languageCode: it
+    text: Sì, la mia TV funziona davvero.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Áno, môj televízor naozaj funguje.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ja, mein Fernseher funktioniert tatsächlich.
+    voiceClip: {fileID: 8300000, guid: 7d4e974016186a24d93586b5a78060b0, type: 3}
+  - languageCode: pt-BR
+    text: Sim, minha TV realmente funciona.
+    voiceClip: {fileID: 8300000, guid: 8808d52505793da41a08335d3dda340b, type: 3}
+  - languageCode: nl
+    text: Mijn tv doet het dus echt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 安心してください。このテレビはちゃんと動きます。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Так, мій телевізор справді працює.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්, මගේ ටීවී එක ඇත්තටම වැඩ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 5750e9c8b21587d47b7b3c790bfd0d60, type: 2}
+  voiceClip: {fileID: 8300000, guid: d02323f5d66268f4cb4b7c8c81ba3325, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

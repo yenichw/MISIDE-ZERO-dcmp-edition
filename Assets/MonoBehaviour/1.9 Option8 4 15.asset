@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 15
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I suppose studying biology would make you a scientist, correct?
+  localizedText:
+  - languageCode: ru
+    text: Я полагаю, изучение биологии делает тебя учёным, верно?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Suponho que estudar biologia te torna um cientista, não é?
+    voiceClip: {fileID: 8300000, guid: c37a8f0c6a01c034f81c2cb23893d06d, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Supongo que estudiar biología te convertiría en científico, ¿no?
+    voiceClip: {fileID: 8300000, guid: 39be3430159e11e499ddadbf7281f652, type: 3}
+  - languageCode: es-MX
+    text: Supongo que estudiando biología serás un científico, ¿no?
+    voiceClip: {fileID: 8300000, guid: 8432e4ae0792e504aa3d7441d8a5e5f6, type: 3}
+  - languageCode: zh-CN
+    text: 所以，学习生物学的话，你以后会成为一名科学家，对吧？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: J’imagine qu’étudier la biologie fera de toi un futur scientifique, c’est bien ça ?
+    voiceClip: {fileID: 8300000, guid: 653093b68a2a54c41a7c421a6f352c6d, type: 3}
+  - languageCode: pl
+    text: Czyli jeśli studiujesz biologię, to będziesz kiedyś naukowcem, prawda?
+    voiceClip: {fileID: 8300000, guid: 509dc9fa6d49ae348a79cc12c282f7ab, type: 3}
+  - languageCode: vi
+    text: Tôi cho rằng nghiên cứu sinh học sẽ giúp bạn trở thành nhà khoa học, đúng không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Presupun că studiind biologia ai deveni un om de știință, corect?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku rasa belajar biologi bakal bikin kamu jadi ilmuwan, benar kan?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ibig sabihin, kung nag-aaral ka ng biology, gusto mong maging scientist, tama?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Biyoloji okuduğun için bir nevi bilim adamı gibi bir şeysin sanırım?
+    voiceClip: {fileID: 8300000, guid: 717528b14a4233b4cafdbabd9e261969, type: 3}
+  - languageCode: it
+    text: Quindi se studi biologia diventerai uno scienziato, giusto?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Takže keď študuješ biológiu, bude z teba vedec, však?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich nehme an, wenn du Biologie studierst, wirst du Wissenschaftler, richtig?
+    voiceClip: {fileID: 8300000, guid: 55ba004693d9c674da834c5270b6ab6a, type: 3}
+  - languageCode: pt-BR
+    text: Acho que estudar biologia faz de você um cientista, certo?
+    voiceClip: {fileID: 8300000, guid: 4139d927eb5b0ab4089fdddf8c6205cf, type: 3}
+  - languageCode: nl
+    text: Als je biologie studeert, word je dus wetenschapper, toch?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 生物学を勉強しているということは、将来的には科学者になるんですよね？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Гадаю, вивчення біології робить тебе науковцем, так?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එහෙනම් ජීව විද්‍යාව ඉගෙනගන්න නිසා ඔයා විද්‍යාඥයෙක් වෙයි නේද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 982ff8601c58265409060ef031d47214, type: 2}
+  voiceClip: {fileID: 8300000, guid: 386d4b5ed4398d7469c9f63a5c6a5234, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

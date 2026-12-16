@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloMita 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You're a player, I suppose?
+  localizedText:
+  - languageCode: ru
+    text: Ты игрок, я полагаю?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: És um jogador, não é?
+    voiceClip: {fileID: 8300000, guid: 2bc6e43efbef497448d4482b41411b3f, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Eres un jugador, ¿verdad?
+    voiceClip: {fileID: 8300000, guid: a32374c26b877144b9988677c66b5d77, type: 3}
+  - languageCode: es-MX
+    text: Supongo que eres un jugador, ¿no?
+    voiceClip: {fileID: 8300000, guid: fec94a3f426bdb64fa98aa60e6f743ea, type: 3}
+  - languageCode: zh-CN
+    text: 你应该就是玩家吧？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu es un joueur, j’imagine ?
+    voiceClip: {fileID: 8300000, guid: 1e6e5d7059054e44cb20fdf709b91cc7, type: 3}
+  - languageCode: pl
+    text: Domyślam się, że jesteś graczem?
+    voiceClip: {fileID: 8300000, guid: c276a5ebac1aa92498af2fbb11fadb7a, type: 3}
+  - languageCode: vi
+    text: Anh là một người chơi, đúng chứ?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Tu ești un jucător, presupun?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu seorang pemain, ya?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Isa kang player, tama?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sen oyuncu olmalısın.
+    voiceClip: {fileID: 8300000, guid: f7c2919f72a1de24b91b6f3831d9f64f, type: 3}
+  - languageCode: it
+    text: Presumo tu debba essere un giocatore?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ty si asi hráč?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du bist wohl ein Spieler, oder?
+    voiceClip: {fileID: 8300000, guid: 61976678bfd2115458cad854827c1aa3, type: 3}
+  - languageCode: pt-BR
+    text: Imagino que seja o jogador.
+    voiceClip: {fileID: 8300000, guid: 2c5bd9f4f30a8f64a8ce3b25a1123801, type: 3}
+  - languageCode: nl
+    text: Jij bent een speler, gok ik?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: もしかしてプレイヤーさんですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти, мабуть, гравець?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා මේ ගේම් එක සෙල්ලම් කරන කෙනෙක් නේද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: fb9dec8ed3804404c9dca02537319be7, type: 2}
+  voiceClip: {fileID: 8300000, guid: b7e1f8324c9b3eb4bb32b7d74bbc843a, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

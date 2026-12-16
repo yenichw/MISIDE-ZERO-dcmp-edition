@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life22 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You know, now that you mention it, I am feeling a bit peckish.
+  localizedText:
+  - languageCode: ru
+    text: Знаешь, теперь, когда ты об этом упомянула, я почувствовал легкий голод.
+    voiceClip: {fileID: 8300000, guid: 3fbdb8ba913fd73459f30bb082346a7d, type: 3}
+  - languageCode: pt-PT
+    text: Sabes, agora que falas nisso, já comia.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ahora que lo dices, me están entrando ganas de picar algo.
+    voiceClip: {fileID: 8300000, guid: c65b0b3106f9dce4aa1424c338a603d2, type: 3}
+  - languageCode: es-MX
+    text: Ahora que lo dices, me estan empezando a rugir las tripas.
+    voiceClip: {fileID: 8300000, guid: 99cbeb15c1c714846a9f284c385f1a5d, type: 3}
+  - languageCode: zh-CN
+    text: 你这么一说，我好像确实有点饿了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu sais, maintenant que tu le dis, c'est vrai que je commence à avoir faim.
+    voiceClip: {fileID: 8300000, guid: c1d0e41cb1bcc90448f1d06a01e0fe5f, type: 3}
+  - languageCode: pl
+    text: Teraz, jak o tym wspomniałaś, to faktycznie czuję lekki głód.
+    voiceClip: {fileID: 8300000, guid: 9839a5676eba36d40bca0fa50c6f3d1b, type: 3}
+  - languageCode: vi
+    text: Bạn biết đấy, bây giờ bạn nhắc đến chuyện đó, tôi cảm thấy hơi đói bụng.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Acum că spui asta, parcă mi s-a făcut puțin foame.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Pas kamu bilang gitu, aku memang kerasa agak lapar sih.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Alam mo ba, ngayon na binanggit mo iyan, parang nagugutom ako.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sen söyleyince fark ettim, biraz aç gibiyim.
+    voiceClip: {fileID: 8300000, guid: 3f959d69e6bf7ae4ca9f27a2b02b5247, type: 3}
+  - languageCode: it
+    text: Sai, ora che lo dici, un po' si.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Viete, teraz, keď to spomínate, cítim sa trochu nervózny.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Weißt du, jetzt wo du es sagst, habe ich tatsächlich ein bisschen Hunger.
+    voiceClip: {fileID: 8300000, guid: 1705d5dd8d6a6704f83143e2e3b6ff0f, type: 3}
+  - languageCode: pt-BR
+    text: Agora que você falou, bateu uma fome.
+    voiceClip: {fileID: 8300000, guid: 7a0bd260f26700c48928258538bc7ec3, type: 3}
+  - languageCode: nl
+    text: Nu je het zegt, ik lust wel wat.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そう言われてみると、ちょっとお腹が空いてきたかも。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Знаєш, тепер, коли ти про це згадала, я таки відчуваю легкий голод.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා කිව්වමයි මතක් වුණේ, මටත් පොඩි බඩගින්නක් තියෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 9a6b772fe5e38c443bd7850b5ec85c92, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3af407b6bf7b7324bb3f22bc2bda582c, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

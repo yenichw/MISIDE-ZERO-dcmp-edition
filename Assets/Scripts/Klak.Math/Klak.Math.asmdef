@@ -1,0 +1,7 @@
+{
+  "name": "Klak.Math",
+  "references": [
+    "Klak.Extensions"
+  ],
+  "allowUnsafeCode": true
+}

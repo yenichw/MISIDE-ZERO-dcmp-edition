@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloAlt 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I can hardly blame your curiousity.
+  localizedText:
+  - languageCode: ru
+    text: Я не могу винить тебя за любопытство.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Não posso censurar-te pela curiosidade.
+    voiceClip: {fileID: 8300000, guid: b83ab1efb4da5d44f9962c0ebcd32d2f, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No puedo culparte por ser curioso.
+    voiceClip: {fileID: 8300000, guid: e29966b45f10e5a43b6a88f14287dcc6, type: 3}
+  - languageCode: es-MX
+    text: No puedo culparte por tu curiosidad.
+    voiceClip: {fileID: 8300000, guid: e8fd7d88cead3384eb5e67cc774c7694, type: 3}
+  - languageCode: zh-CN
+    text: 我也不能怪你这么好奇。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je peux difficilement te blâmer d'être curieux.
+    voiceClip: {fileID: 8300000, guid: 5036e73f82491054683f15d80ee2cb16, type: 3}
+  - languageCode: pl
+    text: Nie mogę cie winić za twoją ciekawość.
+    voiceClip: {fileID: 8300000, guid: e5eb7d746d378894f97ff7404ace0e2e, type: 3}
+  - languageCode: vi
+    text: Em khó có thể trách sự tò mò của anh
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Cu greu îți pot învinovăți curiozitatea.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku nggak bakal nyalahin rasa penasaranmu itu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi ko rin masisisi ang pagiging curious mo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bunun için seni suçlayamam.
+    voiceClip: {fileID: 8300000, guid: d221e69d667e71a44b6db9b838e78e82, type: 3}
+  - languageCode: it
+    text: Non posso dirti nulla.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Len ťažko môžem viniť tvoju zvedavosť.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Da kann ich deine Neugier kaum verübeln
+    voiceClip: {fileID: 8300000, guid: 0fec8698d878c0343985ad692312b158, type: 3}
+  - languageCode: pt-BR
+    text: Não posso te culpar pela curiosidade.
+    voiceClip: {fileID: 8300000, guid: 272bb57b66950194a960bba360a1da82, type: 3}
+  - languageCode: nl
+    text: ik neem het je niet kwalijk.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 好奇心を持つのは自然なことです！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тож важко тебе звинувачувати за цікавість.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒ ගැන දැනගන්න ආස වෙන එක පුදුමයක් නෙවෙයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4f5c2a628e5e74342915de17a329e9d4, type: 2}
+  voiceClip: {fileID: 8300000, guid: 1937664de03fc4f428a54c2d2a96bc3c, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id: Sideye
+    emotion: Annoyed
+    duration: 3
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 1}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.9
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Vent 4 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I find the large vent useful for removing steam after showers.
+  localizedText:
+  - languageCode: ru
+    text: Как по мне, в таком виде она очень полезна, чтобы вытягивать пар после душа
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Acho que é útil para ajudar a tirar o vapor depois de tomar banho.
+    voiceClip: {fileID: 8300000, guid: 038e52a18daa0dd42a580f392c615dd0, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: A mí me viene genial para sacar el vapor después de ducharme.
+    voiceClip: {fileID: 8300000, guid: ec7b9c76a9f7da24fb06c75a94c9e417, type: 3}
+  - languageCode: es-MX
+    text: La verdad, prefiero que sea así de grande; el vapor de la ducha se va más rápido.
+    voiceClip: {fileID: 8300000, guid: da0538b748b73604c8330da003397c1a, type: 3}
+  - languageCode: zh-CN
+    text: 我觉得这个大通风口很实用，洗完澡后可以把水蒸气排出去。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je trouve ça plutôt pratique pour évacuer la vapeur après une bonne douche.
+    voiceClip: {fileID: 8300000, guid: 785dd91cbab8a8b40b128dadbe7f8a3e, type: 3}
+  - languageCode: pl
+    text: Duży się przydaje. Po prysznicu szybciej znika para.
+    voiceClip: {fileID: 8300000, guid: e41516625e5529a4b84086de9c68f5ff, type: 3}
+  - languageCode: vi
+    text: To thế này thì tắm xong hơi nước thoát nhanh hơn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Eu o găsesc utilă pentru a scoate aburul după duș.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Menurutku ventilasi gede ini berguna buat buang uap air setelah mandi.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sakto lang sa'kin yung malaking vent para mawala yung steam pagkatapos maligo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bence uzun bir duştan sonra oluşan buharı atmak için büyük bir havalandırma çok kullanışlı.
+    voiceClip: {fileID: 8300000, guid: 70bef81bcd1186b4a9b6f926900898c6, type: 3}
+  - languageCode: it
+    text: Una presa grande è comoda per far uscire il vapore dopo la doccia.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Väčší otvor dobre odvádza paru po sprchovaní.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich finde die große Lüftung praktisch, um nach dem Duschen den Dampf loszuwerden.
+    voiceClip: {fileID: 8300000, guid: fbabbaa182fdfed47aab44ca180dc60f, type: 3}
+  - languageCode: pt-BR
+    text: Eu acho essa saída grande útil para remover o vapor depois do banho.
+    voiceClip: {fileID: 8300000, guid: e5d7331a7e50e6941a82456cdc3e568f, type: 3}
+  - languageCode: nl
+    text: Zo’n groot gat is handig om de stoom na het douchen af te voeren.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: シャワーの蒸気を逃がすのに便利なんですよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Як на мене, велика вентиляція дуже зручна - після душу швидко витягує пару.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ලොකු එකක් තිබුණාම නාලා ඉවර වෙලා වාෂ්ප ඉක්මනට පිට වෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 680ec20b61479d1459b48dbe75af3475, type: 2}
+  voiceClip: {fileID: 8300000, guid: 469d357fc28f6de41b7d4d7e468d163e, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

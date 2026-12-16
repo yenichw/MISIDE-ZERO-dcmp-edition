@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Vent 4 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I really need to stop underestimatng your world...
+  localizedText:
+  - languageCode: ru
+    text: Мне и правда пора перестать недооценивать твой мир...
+    voiceClip: {fileID: 8300000, guid: c1f4af1752ef2ac478cb0f392455ac85, type: 3}
+  - languageCode: pt-PT
+    text: Preciso de parar de substimar o teu mundo…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: De verdad que tengo que dejar de subestimar tu mundo...
+    voiceClip: {fileID: 8300000, guid: d4f4c829ca9403f428430a8973217cd6, type: 3}
+  - languageCode: es-MX
+    text: Creo que no debería tomar tu mundo a la ligera...
+    voiceClip: {fileID: 8300000, guid: 32225e90900f98941bb9ff8cf66b058a, type: 3}
+  - languageCode: zh-CN
+    text: 我真得停止低估你的世界了……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Il faut vraiment que j'arrête de sous-estimer ton monde...
+    voiceClip: {fileID: 8300000, guid: 122102cbca010e6419cf6afc3ffe9f92, type: 3}
+  - languageCode: pl
+    text: Naprawdę muszę przestać nie doceniać twojego świata…
+    voiceClip: {fileID: 8300000, guid: e792042d3019199478e1493953fe8db2, type: 3}
+  - languageCode: vi
+    text: Mình đúng là không nên coi thường thế giới của cậu nữa…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Chiar trebuie să nu-ți mai subestimez lumea...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku beneran harus berhenti ngeremehin duniamu...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sobrang kailangan ko talagang tumigil sa pag-underestimate sa mundo mo...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Dünyanı hafife almayı bırakmam lazım sanırım...
+    voiceClip: {fileID: 8300000, guid: 1b219d342e0b82e46a113a8d80042162, type: 3}
+  - languageCode: it
+    text: Devo proprio smetterla di sottovalutare il tuo mondo…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Fakt by som už nemal podceňovať tvoj svet…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich muss wirklich aufhören, deine Welt zu unterschätzen...
+    voiceClip: {fileID: 8300000, guid: 08c4df97ce966144f97793eadcd310c7, type: 3}
+  - languageCode: pt-BR
+    text: Preciso mesmo parar de subestimar esse mundo...
+    voiceClip: {fileID: 8300000, guid: 5baf09009e1b99d48b5b167b7aeda888, type: 3}
+  - languageCode: nl
+    text: Ik moet jouw wereld echt niet meer onderschatten…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 俺、君の世界をまだまだ甘く見てたみたいだ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Мені й справді треба перестати недооцінювати твій світ...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම ඇත්තටම ඔයාගේ ලෝකේ අඩුවෙන් තක්සේරු කරන එක නවත්තන්න ඕනේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c4842e1bf41ae7342b4fdce48a7e9108, type: 2}
+  voiceClip: {fileID: 8300000, guid: cb91270a3ec32bd468ec9649d89a21a1, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Surpised
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

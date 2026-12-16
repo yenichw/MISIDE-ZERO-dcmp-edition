@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Fridge 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Sure. Is your stomach growling a symptom of your interest as well~?
+  localizedText:
+  - languageCode: ru
+    text: Конечно. Урчание в животе тоже является симптомом твоего интереса?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Claro. E o teu estômago a roncar também é uma manifestação de interesse?
+    voiceClip: {fileID: 8300000, guid: 261af85bb1ef77f46a82cd0d05ca4ddc, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Claro. ¿Supongo que los rugidos de tu estómago son un síntoma de tu interés?
+    voiceClip: {fileID: 8300000, guid: 4aa399eeb8425324a8e7551864dbaf61, type: 3}
+  - languageCode: es-MX
+    text: Por supuesto. ¿Los rugidos de tu estómago son causa del interés, no~?
+    voiceClip: {fileID: 8300000, guid: baf70febab0987540b54701754f21e45, type: 3}
+  - languageCode: zh-CN
+    text: 是吗？那你的肚子咕咕叫，也是因为觉得它有意思吗～？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et ton estomac qui gargouille, lui aussi est intéressé ?~
+    voiceClip: {fileID: 8300000, guid: d7212316348c8834792e9b68555f63d6, type: 3}
+  - languageCode: pl
+    text: Pewnie. A burczenie twojego brzuszka też jest objawem twojego zainteresowania~?
+    voiceClip: {fileID: 8300000, guid: ef2f8d4e1e705344eb0697648e0a2e01, type: 3}
+  - languageCode: vi
+    text: Chắc chắn. Bụng cậu đang gầm gừ cũng là một triệu chứng mà cậu quan tâm à~?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sigur. Și stomacul care îți mârâie face parte din interesul ăsta~?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tentu. Apa suara perutmu itu juga gejala dari rasa tertarikmu~?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sige. Sintomas din ba ng pagkainteresado yung pagkulo ng tiyan mo~?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Kesin öyledir. Midenin guruldaması da buna bir işaret.
+    voiceClip: {fileID: 8300000, guid: 1d53c65da2cb8dd4cb67c94e0c57c64b, type: 3}
+  - languageCode: it
+    text: Certo, anche il tuo stomaco brontola dall'interesse~?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Jasné. Je aj tvoje škvŕkanie v žalúdku príznakom tvojho záujmu~?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Na Klar. Ist dein knurrender Magen auch nur ein Zeichen deines Interesses~?
+    voiceClip: {fileID: 8300000, guid: ca58b44526968d446bf707625e455f61, type: 3}
+  - languageCode: pt-BR
+    text: Claro. Seu estômago roncando também é sinal de interesse~?
+    voiceClip: {fileID: 8300000, guid: f4474cdff0ac92f4b8635275f1dc585b, type: 3}
+  - languageCode: nl
+    text: Tuurlijk. En knort je maag ook uit pure interesse?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ふふ、気になってお腹鳴っちゃったんですか〜？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Звісно. А бурчання в животі теж ознака твого інтересу~?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි හරි. ඔයාගේ බඩ සද්ද කරන්නේත් ෆ්‍රිජ් එකට ආස හින්දද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d3640c5ef532d1447bd1e8565245b247, type: 2}
+  voiceClip: {fileID: 8300000, guid: 767c1be82792ac148bf7c0807798b150, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

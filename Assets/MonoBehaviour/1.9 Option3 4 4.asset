@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I sure do~!
+  localizedText:
+  - languageCode: ru
+    text: Конечно же есть~!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Tenho pois!
+    voiceClip: {fileID: 8300000, guid: 578c36e9858548349935f0e76cb1194c, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Pues sí~!
+    voiceClip: {fileID: 8300000, guid: 6314be313358df445b87d76048cbad66, type: 3}
+  - languageCode: es-MX
+    text: ¡Pues sí~!
+    voiceClip: {fileID: 8300000, guid: c00a2d2bf681dd5439fc91c4839773bc, type: 3}
+  - languageCode: zh-CN
+    text: 当然有啦～！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et comment que j'en ai une !~
+    voiceClip: {fileID: 8300000, guid: 0ea2b45b2ec29c243a3558340eb466f6, type: 3}
+  - languageCode: pl
+    text: Pewnie że mam~!
+    voiceClip: {fileID: 8300000, guid: 81da3e2f04b158644bee85c3104b2dcb, type: 3}
+  - languageCode: vi
+    text: Tôi chắc chắn vậy~!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Da, chiar am~!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tentu saja punya~!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sigurado ako~!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Elbette
+    voiceClip: {fileID: 8300000, guid: 332d11e7e4e8548408a70da316c02c22, type: 3}
+  - languageCode: it
+    text: Certo~!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To sa vie, že mám!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich habe tatsächlich einen~!
+    voiceClip: {fileID: 8300000, guid: e03c08ccbd2f4214da077373c82c3b90, type: 3}
+  - languageCode: pt-BR
+    text: É claro que tenho~!
+    voiceClip: {fileID: 8300000, guid: cd184604127667d459221534f8d05ae9, type: 3}
+  - languageCode: nl
+    text: Jazeker!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ええ、ありますよ！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ще б пак є~!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්, තියෙනවා~!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: a4cccdd6c515b0148b10f90044b36474, type: 2}
+  voiceClip: {fileID: 8300000, guid: 683a7d6f2723a414380aca7c9c886d16, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: BigSmirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

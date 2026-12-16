@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloMita 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Zero... what an interesting name.
+  localizedText:
+  - languageCode: ru
+    text: Зеро... какое интересное имя.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Zero... que nome interessante.
+    voiceClip: {fileID: 8300000, guid: 34f14d654ade798419805902cf15673e, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Zero... que nombre tan interesante.
+    voiceClip: {fileID: 8300000, guid: 4eca4a4bf5c0e2742a5d08a4d4762c00, type: 3}
+  - languageCode: es-MX
+    text: Zero... Es un nombre interesante.
+    voiceClip: {fileID: 8300000, guid: f4f2cba3f160185449f04c0aa992ef4f, type: 3}
+  - languageCode: zh-CN
+    text: Zero……真是个有意思的名字。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Zéro... Mmh c'est... spécial.
+    voiceClip: {fileID: 8300000, guid: a210685d25b9e804e81be416354a2bc0, type: 3}
+  - languageCode: pl
+    text: Zero... co za interesujące imię.
+    voiceClip: {fileID: 8300000, guid: 255cb3e6dde364e4189523588138751f, type: 3}
+  - languageCode: vi
+    text: Zero... một cái tên thật thú vị.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Zero... ce nume interesant.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Zero... nama yang menarik.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Zero... interesadong pangalan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Zero... ilginçmiş.
+    voiceClip: {fileID: 8300000, guid: 7bc4f61a47a7b7745ae3bb2927254f0b, type: 3}
+  - languageCode: it
+    text: Zero... che nome interessante.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nula... aké zaujímavé meno.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Zero... was für ein interessanter Name.
+    voiceClip: {fileID: 8300000, guid: aec37a0ffea7db0419b41a5b2945e9bd, type: 3}
+  - languageCode: pt-BR
+    text: Zero... que nome interessante.
+    voiceClip: {fileID: 8300000, guid: c72ea5e235746a846bd572d1278ecabb, type: 3}
+  - languageCode: nl
+    text: Zero... interessante naam.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: Zero…面白い名前ですね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Зеро... яке цікаве ім’я.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: සීරෝ… හරි අමුතු නමක්නේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2de5ea3aefec5f949b19000407000e6a, type: 2}
+  voiceClip: {fileID: 8300000, guid: 83a9f5ea4b0f39047a8fc4b4f62220b9, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

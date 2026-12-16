@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 ExitDoor 2 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Eh... it's fine.
+  localizedText:
+  - languageCode: ru
+    text: Э... всё нормально.
+    voiceClip: {fileID: 8300000, guid: b35c957f35806fc47bf3eb6dc1c93699, type: 3}
+  - languageCode: pt-PT
+    text: Eh... Tudo bem.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: A ver... está bien.
+    voiceClip: {fileID: 8300000, guid: 5b1c52ac187685d43bc36ac3848d16b4, type: 3}
+  - languageCode: es-MX
+    text: No te preocupes.
+    voiceClip: {fileID: 8300000, guid: 8db5d9229d8d79f43aa3f1c9382a6066, type: 3}
+  - languageCode: zh-CN
+    text: 呃……没事。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oh, euh... ça va.
+    voiceClip: {fileID: 8300000, guid: aaee3ffb61e263f4fa726fe4fb81d5e6, type: 3}
+  - languageCode: pl
+    text: Eh... jest dobrze.
+    voiceClip: {fileID: 8300000, guid: 4bccdca9a3d015f45b124ef29f18ea4b, type: 3}
+  - languageCode: vi
+    text: Eh... không sao mà.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Eh... e în regulă.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Eh... nggak apa-apa kok.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Eh... ayos lang.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Eh, idare eder.
+    voiceClip: {fileID: 8300000, guid: 2a6631300e819cc4c8c0c15abfcb4419, type: 3}
+  - languageCode: it
+    text: Eh... tutto a posto.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Eh... to je v pohode.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ach... geht schon.
+    voiceClip: {fileID: 8300000, guid: 48cd6ddc0f144eb4eb700efbbd2d91ca, type: 3}
+  - languageCode: pt-BR
+    text: Eh... tudo bem.
+    voiceClip: {fileID: 8300000, guid: 2b04a7dc2f2b6054ba0d060db73df620, type: 3}
+  - languageCode: nl
+    text: Eh... het is oke.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: まあ…大丈夫だよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Е... нічого страшного.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අහ්… අවුලක් නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: bcac7affaa611614e9285cedab4a33b9, type: 2}
+  - {fileID: 11400000, guid: bcac7affaa611614e9285cedab4a33b9, type: 2}
+  voiceClip: {fileID: 8300000, guid: b5ada3c6fe5c83c4396fad2b146f25dc, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Neutral
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

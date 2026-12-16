@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Drawings 4 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Do they... look good?
+  localizedText:
+  - languageCode: ru
+    text: Они… тебе нравятся?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: Estão… bonitos?
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Te… gustan?
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: ¿Se ven… bien?
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu les trouves… beaux ?
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Ładnie… wyszły?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ți se par... reușite?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Menurutmu… bagus nggak?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Maganda ba… sa tingin mo?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Güzel… olmuşlar mı?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Sehen sie … gut aus?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: Você… gostou?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: その…どうかな？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Вони… тобі подобаються?
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 那……好看吗？
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Cậu thấy… có đẹp không?
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Ti sembrano… belli?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Vyzerajú… dobre?
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Zijn ze… mooi?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒවා… ලස්සනයිද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 46523c6a7f9543e4da7c6fe6f4304bfd, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kind
+  delay: 1
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

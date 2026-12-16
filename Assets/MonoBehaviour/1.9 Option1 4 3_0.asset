@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: But mixed with the soy sauce, isn't that a lot of sodium...?
+  localizedText:
+  - languageCode: ru
+    text: Но разве в сочетании с соевым соусом это не очень много натрия...?
+    voiceClip: {fileID: 8300000, guid: d9245f12514587f42ac3a8786a014e1e, type: 3}
+  - languageCode: pt-PT
+    text: Mas misturado com o molho de soja, não fica demasiado sódio?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: pero mezclado con la salsa de soja... ¿no es demasiado sodio...?
+    voiceClip: {fileID: 8300000, guid: 384bc515e4ee5d143af5bc40539e39ef, type: 3}
+  - languageCode: es-MX
+    text: Pero junto a la salsa de soja, ¿no es mucho sodio...?
+    voiceClip: {fileID: 8300000, guid: 6add61a02561f9347ae8387dee63a1b8, type: 3}
+  - languageCode: zh-CN
+    text: 但已经加了酱油，再放盐的话，钠含量不会太高吗……？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais avec la sauce soja, ça ne fait pas un peu trop de sodium ?
+    voiceClip: {fileID: 8300000, guid: 747133809a78620428313f423e02f9d7, type: 3}
+  - languageCode: pl
+    text: Ale sól zmieszana z sosem sojowym... nie za dużo tego sodu?
+    voiceClip: {fileID: 8300000, guid: 3e7c53136aa049c468bd56bbe7094a8c, type: 3}
+  - languageCode: vi
+    text: Nhưng trộn với nước tương thì chẳng phải là rất nhiều natri sao...?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dar cu sosul de soia, nu e cam mult sodiu...?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi kalau ditambah kecap asin juga, bukannya natriumnya jadi kebanyakan...?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero may halong soy sauce, hindi ba't maraming sodium 'yon...?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama soya sosu ile çok fazla sodyum olmuyor mu?
+    voiceClip: {fileID: 8300000, guid: 14f4cc26f5d6e994183857792e982408, type: 3}
+  - languageCode: it
+    text: Ma mescolato con la salsa di soia, non è un sacco di sodio...?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: ale nie je v tom spolu so sójovou omáčkou priveľa sodíka?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: aber zusammen mit der Sojasauce ist das nicht ziemlich viel Natrium...?
+    voiceClip: {fileID: 8300000, guid: f6fa9167b8d2633429af0c22874cd8a2, type: 3}
+  - languageCode: pt-BR
+    text: Mas misturado com o molho de soja, isso não é muito sódio...?
+    voiceClip: {fileID: 8300000, guid: a65a05832cb0f98449dcb9133ce4fd7b, type: 3}
+  - languageCode: nl
+    text: maar samen met die sojasaus zit daar toch wel erg veel natrium in…?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 醤油と混ぜちゃうと、塩分すごくない…？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Але разом із соєвим соусом хіба це не забагато натрію...?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒත් සෝයා සෝස් එක්ක එකතු වුණාම සෝඩියම් ගොඩක් වැඩි නැද්ද…?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7ef02738032843145a6a9a0863bfcc6a, type: 2}
+  voiceClip: {fileID: 8300000, guid: f176f4d476f79e14e894df8e11201c46, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

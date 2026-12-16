@@ -1,0 +1,21 @@
+// Version (1)
+VERSION: ALPHA 0.5
+
+// Main Text (4)
+PRESS ANY BUTTON
+MAIN MENU
+START
+SETTINGS
+LANGUAGES
+INFO
+EXIT
+
+// Generic Text cause I am NOT typing "back" in EVERY GOD DAMN CONTEXT MENU! (13)
+RESUME
+RETURN
+BACK
+APPLY
+YES
+NO
+Return to Main Menu?
+Quit Game?

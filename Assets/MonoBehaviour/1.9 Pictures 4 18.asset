@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Pictures 4 18
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Fine. If I can find my sketchbook later,
+  localizedText:
+  - languageCode: ru
+    text: Ладно. Если я потом найду свой альбом,
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Está bem, se conseguir encontrar o meu caderno de esboços,
+    voiceClip: {fileID: 8300000, guid: 3ee661fc3b6058547a7590b8e09ff78e, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Vale. Si encuentro mi cuaderno de bocetos más tarde,
+    voiceClip: {fileID: 8300000, guid: 26c390d3fb7d761488abb11c49c71647, type: 3}
+  - languageCode: es-MX
+    text: Okey. Te mostraré mi cuaderno de bocetos.
+    voiceClip: {fileID: 8300000, guid: 8cde4a2d87cc26246aadf3cb01af825f, type: 3}
+  - languageCode: zh-CN
+    text: 好吧。要是我之后能找到速写本，
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bon, d'accord. Si je remets la main sur mon carnet,
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Dobrze. Jak znajdę później szkicownik,
+    voiceClip: {fileID: 8300000, guid: 08e390e50df98f343b0fc78f058ddc55, type: 3}
+  - languageCode: vi
+    text: Được rồi. Lát nữa nếu tìm thấy sổ vẽ,
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Bine. Dacă îmi găsesc caietul de schițe mai târziu,
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Baiklah. Kalau nanti aku bisa nemuin buku sketsaku,
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sige. Kung mahanap ko yung sketchbook ko mamaya,
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tamam.. eğer eskiz defterimi bulursam,
+    voiceClip: {fileID: 8300000, guid: fe9145623d20ab545bb4fa3e14dda049, type: 3}
+  - languageCode: it
+    text: E va bene. Se più tardi trovo il mio album da disegno,
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Dobre. Ak neskôr nájdem svoj skicár,
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Na gut. Wenn ich später mein Skizzenbuch finde,
+    voiceClip: {fileID: 8300000, guid: bf4cc1f80bd52e64db8272f8afd50397, type: 3}
+  - languageCode: pt-BR
+    text: Tá bom. Se eu achar meu caderno de desenho mais tarde,
+    voiceClip: {fileID: 8300000, guid: e03eafeae83b63b459b92058b96a59d7, type: 3}
+  - languageCode: nl
+    text: Vooruit. Als ik straks m’n schetsboek kan vinden,
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 分かりました
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Гаразд. Якщо потім знайду свій альбом,
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි හරි. පස්සේ මගේ චිත්‍ර පොත හම්බුණොත්,
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 78cbcdf66c4565c4ca94ab6d96978492, type: 2}
+  voiceClip: {fileID: 8300000, guid: 861cede8e67930549b9b70471eee6f84, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 3
+    useOffset: 0
+    offset: {x: -0.4, y: -0.4, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

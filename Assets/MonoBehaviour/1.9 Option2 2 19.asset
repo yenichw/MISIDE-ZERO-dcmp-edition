@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 2 19
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'd love to learn more about it sometime.
+  localizedText:
+  - languageCode: ru
+    text: Я бы хотела когда-нибудь узнать об этом побольше.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Gostava de ouvir sobre isso algum dia.
+    voiceClip: {fileID: 8300000, guid: 58fe9fbffa3b54a40aef7bfcd82d8fee, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Me gustaría aprender sobre ello en algun momento.
+    voiceClip: {fileID: 8300000, guid: 5addadf3c9b26b1469533c95ecae11f0, type: 3}
+  - languageCode: es-MX
+    text: Me gustaría aprender sobre eso algun día.
+    voiceClip: {fileID: 8300000, guid: aa11e72292e287f4baad4e3093dffaa1, type: 3}
+  - languageCode: zh-CN
+    text: 以后有机会的话，我很想多了解一些。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: J'aimerais beaucoup que tu m'expliques ça à l'occasion.
+    voiceClip: {fileID: 8300000, guid: 3f6023940296494408894424789f2a28, type: 3}
+  - languageCode: pl
+    text: Chętnie kiedyś dowiem się więcej.
+    voiceClip: {fileID: 8300000, guid: 37f2fbd516d61af44a37e76b90cfc5a7, type: 3}
+  - languageCode: vi
+    text: Tôi rất muốn tìm hiểu thêm về nó vào lúc nào đó.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mi-ar plăcea să aflu mai multe cândva.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku ingin tahu lebih banyak soal itu kapan-kapan.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Gusto ko pang pagaralan yan ng higit pa minsan minsan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bir ara bu konuyu anlatman güzel olur.
+    voiceClip: {fileID: 8300000, guid: 2fc16500e2231ca4798a8c98ca3cdbcb, type: 3}
+  - languageCode: it
+    text: Mi piacerebbe saperne di più qualche volta.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Rád by som sa o tom niekedy dozvedel viac.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich würde irgendwann gerne mehr darüber lernen.
+    voiceClip: {fileID: 8300000, guid: 0fb7b4732ecdc064c9999b3e52b02fbc, type: 3}
+  - languageCode: pt-BR
+    text: Eu adoraria aprender mais sobre isso qualquer hora.
+    voiceClip: {fileID: 8300000, guid: f644e5663cd44f54dbaca5827ceb96da, type: 3}
+  - languageCode: nl
+    text: Ik zou er graag eens meer over horen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いつかぜひ教えてくださいね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я б залюбки колись дізналася про це більше.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: වෙලාවක මට ඒ ගැන තව දැනගන්න ආසයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 8f13c682296dcca4fbb68d6ba721de4f, type: 2}
+  voiceClip: {fileID: 8300000, guid: dbc6ad2e716b4894daecbbf6ed401afc, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

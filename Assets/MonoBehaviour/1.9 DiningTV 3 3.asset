@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 DiningTV 3 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Wait, no! That's not what I meant!
+  localizedText:
+  - languageCode: ru
+    text: Погоди, нет. Я не это имел в виду!
+    voiceClip: {fileID: 8300000, guid: 21596b8af49b9d748a9ef47e8f77710b, type: 3}
+  - languageCode: pt-PT
+    text: Não, espera! Não é o que eu quis dizer!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Espera, no! ¡No es eso lo que quería decir!
+    voiceClip: {fileID: 8300000, guid: c0fd9b9d40dde6d449c7fefcc8f3577c, type: 3}
+  - languageCode: es-MX
+    text: ¡Espera, no! ¡Eso no es lo que quise decir!
+    voiceClip: {fileID: 8300000, guid: 51623c33c616a884fae74d86a0541bc3, type: 3}
+  - languageCode: zh-CN
+    text: 等等，不是！我不是那个意思！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ah euh, non ! C’est pas ce que je voulais dire !
+    voiceClip: {fileID: 8300000, guid: 7ea51cc9583a8d74aa22017268831752, type: 3}
+  - languageCode: pl
+    text: Czekaj, nie! Nie o to mi chodziło!
+    voiceClip: {fileID: 8300000, guid: 05fae52fd47ea164b9255e7d88b05e4f, type: 3}
+  - languageCode: vi
+    text: Đợi đã, không! Ý tôi không phải vậy!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Stai, nu! Nu asta am vrut să spun!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Eh, bukan! Bukan itu maksudku!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Teka, hindi! Hindi yan ibig kong sabihin!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hayır, onu kast etmemiştim.
+    voiceClip: {fileID: 8300000, guid: 4fdb79307aae79449afa0a250f86d1f2, type: 3}
+  - languageCode: it
+    text: Aspetta, no! Non intendevo questo!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Počkaj, nie! Tak som to nemyslel!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nein, nein! So war das nicht gemeint!
+    voiceClip: {fileID: 8300000, guid: e0f3ea97aceb43f469a51de0b3e7c307, type: 3}
+  - languageCode: pt-BR
+    text: Não é isso que eu quis dizer!
+    voiceClip: {fileID: 8300000, guid: b41ac0302fa7f7542863074223d1c760, type: 3}
+  - languageCode: nl
+    text: Wacht, nee! Zo bedoelde ik het niet!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ち、違う！そういう意味じゃないよ！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Стривай, ні! Я не це мав на увазі!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: පොඩ්ඩක් ඉන්න, නෑ! මම කිව්වේ ඒක නෙවෙයි!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 08f446586aace6a4b9a0892e639325a1, type: 2}
+  voiceClip: {fileID: 8300000, guid: 38a69a07d25b3eb41be92cd3582c34b3, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Nervous
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

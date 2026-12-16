@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloMita 19
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Sure thing. Let's go.
+  localizedText:
+  - languageCode: ru
+    text: Конечно. Пойдем.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Claro que sim. Vamos.
+    voiceClip: {fileID: 8300000, guid: a1aa5ba8488a8674e8ae536dada211a3, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Claro. Vamos.
+    voiceClip: {fileID: 8300000, guid: 039cc96bcfa85b44d89f0d867daa673e, type: 3}
+  - languageCode: es-MX
+    text: Encantada. Vamos.
+    voiceClip: {fileID: 8300000, guid: f89b54e2ff93f3541b310203d38c095b, type: 3}
+  - languageCode: zh-CN
+    text: 当然可以。我们走吧。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bien sûr. Allons-y.
+    voiceClip: {fileID: 8300000, guid: fe2e4e8a19ccb9643865b62bc3dbb627, type: 3}
+  - languageCode: pl
+    text: Pewnie. Chodźmy.
+    voiceClip: {fileID: 8300000, guid: 19b0e545f71b1584881e5a79fa2e4433, type: 3}
+  - languageCode: vi
+    text: Được chứ. Đi thôi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sigur. Hai să mergem.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tentu saja. Ayo.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sige ba. Tara.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tabii ki, gel hadi.
+    voiceClip: {fileID: 8300000, guid: 25527c9a54756894883e41ce6d3e915e, type: 3}
+  - languageCode: it
+    text: Certo!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Jasná vec. Poďme.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Klar. Komm mit.
+    voiceClip: {fileID: 8300000, guid: 561dc7cdc4d948944b1282c3f7584d47, type: 3}
+  - languageCode: pt-BR
+    text: Claro que sim. Vamos.
+    voiceClip: {fileID: 8300000, guid: 70123df73803a3e44b3e402151c99912, type: 3}
+  - languageCode: nl
+    text: Oke! gaan we doen!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えぇ、もちろんです。行きましょう
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Звісно. Ходімо.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: පුළුවන්. එන්න, යමු.
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: f05196ac03b7ece44ba520d2a0e55ada, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

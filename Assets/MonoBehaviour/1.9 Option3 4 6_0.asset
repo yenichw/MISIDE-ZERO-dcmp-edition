@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Color me impressed, you answered my question before I could even ask it!
+  localizedText:
+  - languageCode: ru
+    text: Я впечатлен тем, что ты ответила на мой вопрос еще до того, как я успел его задать!
+    voiceClip: {fileID: 8300000, guid: 696fd2baec801a04aa914fa4b714dffd, type: 3}
+  - languageCode: pt-PT
+    text: Estou surpreendido que tenhas respondido tão depressa, mal tinha perguntado!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Estoy flipando. Me has leído el pensamiento.
+    voiceClip: {fileID: 8300000, guid: e8ea3e2a3748b3346b01b36b66a2e593, type: 3}
+  - languageCode: es-MX
+    text: Me sorprendes, Mita, ¡contestaste antes de que preguntará!
+    voiceClip: {fileID: 8300000, guid: 6be7974d9baac9046b8469c3b4039f38, type: 3}
+  - languageCode: zh-CN
+    text: 我真是佩服，你居然在我开口之前就回答了我的问题！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Wow, je suis impressionné... Tu as répondu avant même que je puisse demander !
+    voiceClip: {fileID: 8300000, guid: f57013ac93b8f8c41b3e98cd1b7be70c, type: 3}
+  - languageCode: pl
+    text: No, zaimponowałaś mi. Odpowiedziałaś zanim miałem okazję spytać!
+    voiceClip: {fileID: 8300000, guid: 767e3f034effc5c4d97f7e261562e901, type: 3}
+  - languageCode: vi
+    text: Làm tôi ấn tượng, bạn đã trả lời câu hỏi của tôi trước khi tôi kịp hỏi!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: M-ai impresionat, mi-ai răspuns înainte să apuc să întreb!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Wah keren, kamu jawab pertanyaanku bahkan sebelum aku tanya!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Napahanga mo'ko, nasagot mo mga tanong ko bago pa man ako magtanong!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Vay be, ben leb demeden leblebiyi anladın. Etkilendim açıkçası.
+    voiceClip: {fileID: 8300000, guid: 69f122f4385e83b4fa5f7d38734b6236, type: 3}
+  - languageCode: it
+    text: Mi hai proprio stupito, hai risposto alla mia domanda prima ancora che la facessi
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tak to klobúk dolu! Odpovedala si skôr, než som sa stihol spýtať.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich bin beeindruckt. Du hast meine Frage beantwortet, bevor ich sie überhaupt stellen konnte!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Estou impressionado; era exatamente o que eu estava pensando!
+    voiceClip: {fileID: 8300000, guid: 0ab024ac95c9a0f4bbdf927028ffc4e6, type: 3}
+  - languageCode: nl
+    text: Ik ben onder de indruk. Je beantwoordde m’n vraag voor ik hem kon stellen!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えっそうなの！？驚いた。俺が聞く前に答えるなんて！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: 'Вражений: ти відповіла на моє питання ще до того, як я встиг його поставити!'
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ෂා! මම අහන්නත් කලින් ඔයා උත්තරේ දුන්නනේ!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 149ebbb2bbe6a1e42858430dca1adb7d, type: 2}
+  voiceClip: {fileID: 8300000, guid: 6292db71fe658814d903737472802a63, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

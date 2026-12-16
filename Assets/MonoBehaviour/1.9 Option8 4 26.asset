@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 26
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Wait, do you not have time to yourself?
+  localizedText:
+  - languageCode: ru
+    text: Погоди, у тебя что, нет времени для себя?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Espera, não tens tempo para ti?
+    voiceClip: {fileID: 8300000, guid: 110c45ec284e1e74c8e9023eef172e83, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Espera, ¿no tienes tiempo para ti?
+    voiceClip: {fileID: 8300000, guid: 2de01ecdb7509f841a07f45fab91b556, type: 3}
+  - languageCode: es-MX
+    text: Espera, ¿no tienes tiempo para ti?
+    voiceClip: {fileID: 8300000, guid: f2abaddb3e491eb4a8657aa81a339d55, type: 3}
+  - languageCode: zh-CN
+    text: 等等，你连自己的时间都没有吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Attends, tu n’as pas de temps pour toi ?
+    voiceClip: {fileID: 8300000, guid: d4643ce4eb900ae4291028c2556045b0, type: 3}
+  - languageCode: pl
+    text: Czekaj, nie masz czasu dla siebie?
+    voiceClip: {fileID: 8300000, guid: a11695286faa43a418f118f76da1757f, type: 3}
+  - languageCode: vi
+    text: Đợi đã, bạn không có thời gian cho riêng mình à?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Stai, nu ai timp pentru tine?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tunggu, apa kamu nggak punya waktu buat diri sendiri?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Tekaaa, wala ka bang oras para sa sarili mo?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bir dakika, kendine ayıracak hiç zamanın olmuyor mu?
+    voiceClip: {fileID: 8300000, guid: f900b8d002f372a419f8653165cfdeff, type: 3}
+  - languageCode: it
+    text: Aspetta, non hai mai un po’ di tempo per te?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Počkaj, ty nemáš žiadny čas pre seba?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Warte, hast du keine Zeit für dich selbst?
+    voiceClip: {fileID: 8300000, guid: 546bbb08241a2744392db575707ce0c9, type: 3}
+  - languageCode: pt-BR
+    text: Espere, você não tem tempo para você?
+    voiceClip: {fileID: 8300000, guid: 327df381619412341b274a0bdf713659, type: 3}
+  - languageCode: nl
+    text: Wacht, heb je dan helemaal geen tijd voor jezelf?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えっ、普段ひとりの時間ってあまりないんですか…？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Стривай, у тебе що, немає часу для себе?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: පොඩ්ඩක් ඉන්න, ඔයාට ඔයා වෙනුවෙන් වෙලාවක් නැද්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: ae36cd67a89ba4041a49204ac0a15b0e, type: 2}
+  voiceClip: {fileID: 8300000, guid: cc7e285293a8f7a4f8c54a533412f0d2, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

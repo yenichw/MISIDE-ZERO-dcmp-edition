@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'm glad to hear that.
+  localizedText:
+  - languageCode: ru
+    text: Я рада это слышать.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Ainda bem, fico feliz.
+    voiceClip: {fileID: 8300000, guid: 169eafc909c7f194cb016a94e9e538a2, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Me alegra escuchar eso.
+    voiceClip: {fileID: 8300000, guid: f91fac5cff47e3e4bac4421aac956bb9, type: 3}
+  - languageCode: es-MX
+    text: Me alegra escuchar eso.
+    voiceClip: {fileID: 8300000, guid: 009deb7588491a74b9ab2f80d8a28cf9, type: 3}
+  - languageCode: zh-CN
+    text: 那我就放心了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Heureuse de l'entendre, alors.
+    voiceClip: {fileID: 8300000, guid: a39d018107117bb438aa18ff0c0ad052, type: 3}
+  - languageCode: pl
+    text: Cieszę się.
+    voiceClip: {fileID: 8300000, guid: 4602818d70fee2d4a9233ffe92b43bc6, type: 3}
+  - languageCode: vi
+    text: Tôi rất vui khi nghe điều đó.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mă bucur să aud asta.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Senang mendengarnya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Natutuwa akong marinig iyan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bunu duymak güzel.
+    voiceClip: {fileID: 8300000, guid: 9f4e760957f6e4942841f2ed93ca8b78, type: 3}
+  - languageCode: it
+    text: Felice di sentirtelo dire.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To rád počujem.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das freut mich zu hören.
+    voiceClip: {fileID: 8300000, guid: abf7460a2029cf944a463be2e31789c5, type: 3}
+  - languageCode: pt-BR
+    text: Que bom então.
+    voiceClip: {fileID: 8300000, guid: 1d8cdaa5b5ea0754b879d169befc40b4, type: 3}
+  - languageCode: nl
+    text: Fijn om te horen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そう聞けてよかったです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Рада це чути.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක අහන්න ලැබුණු එක හොඳයි.
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 996ea36aabfe1fe4494475dfcaab7871, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

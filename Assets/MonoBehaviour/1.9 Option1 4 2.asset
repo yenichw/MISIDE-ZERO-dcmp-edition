@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It smells good, don't get me wrong,
+  localizedText:
+  - languageCode: ru
+    text: Пахнет вкусно, ты ничего такого не подумай.
+    voiceClip: {fileID: 8300000, guid: fe2dc718c8e3c444ab8be6105c12e602, type: 3}
+  - languageCode: pt-PT
+    text: Cheira bem, não me interpretes mal.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: A ver, que huele bien,
+    voiceClip: {fileID: 8300000, guid: b76eb96d0ec39a64193a6b0a25d2c90f, type: 3}
+  - languageCode: es-MX
+    text: Huele bien, no te voy a mentir.
+    voiceClip: {fileID: 8300000, guid: aa873ab5e722a544991b8dea047b3432, type: 3}
+  - languageCode: zh-CN
+    text: 闻起来确实不错，我不是在说它不好吃，
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ne me fais pas dire ce que je n'ai pas dit, ça sent super bon !
+    voiceClip: {fileID: 8300000, guid: 694f87468cb49fa48a0488fc91701d4c, type: 3}
+  - languageCode: pl
+    text: Nie żeby coś, pachnie świetnie.
+    voiceClip: {fileID: 8300000, guid: ba3e552f1648d1d41aa5891185be8438, type: 3}
+  - languageCode: vi
+    text: Mùi thơm lắm, đừng hiểu lầm tôi,
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Miroase bine, să nu mă înțelegi greșit,
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Baunya memang enak sih, jangan salah paham,
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Mabango siya, di ako nagkakamali,
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yanlış anlama, güzel kokuyor.
+    voiceClip: {fileID: 8300000, guid: 86b9a851234755445a98018045ef1ee7, type: 3}
+  - languageCode: it
+    text: Ha un buon profumo, non fraintendermi,
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Necháp ma zle, vonia to skvele,
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Versteh mich nicht falsch, es riecht wirklich gut,
+    voiceClip: {fileID: 8300000, guid: 45d708d9533447f47a122f2ddcec9bff, type: 3}
+  - languageCode: pt-BR
+    text: O cheiro é bom, não me leve a mal,
+    voiceClip: {fileID: 8300000, guid: 1cbaadc9102b9a14b9c84fb5e1474b95, type: 3}
+  - languageCode: nl
+    text: Begrijp me goed, het ruikt heerlijk,
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: においは悪くないけどさ…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Пахне смачно, не зрозумій мене хибно,
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: වැරදියට හිතන්න එපා, සුවඳ නම් හොඳයි,
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2de59659a1b825246bfd91c880740e25, type: 2}
+  voiceClip: {fileID: 8300000, guid: 2bdf06ba5d576c748bab433f96bb6a79, type: 3}
+  speakerName: Kiri
+  delay: 0.5
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

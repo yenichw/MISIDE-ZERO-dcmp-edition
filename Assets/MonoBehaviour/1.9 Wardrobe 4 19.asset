@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Wardrobe 4 19
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Alright, I believe ya. I won't look.
+  localizedText:
+  - languageCode: ru
+    text: Ладно, я верю тебе. Не буду туда заглядывать.
+    voiceClip: {fileID: 8300000, guid: 197e9388df1058444a2356bbe72b418c, type: 3}
+  - languageCode: pt-PT
+    text: Muito bem, eu acredito em ti. Não vou espreitar.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Vale, te creo. No miraré.
+    voiceClip: {fileID: 8300000, guid: 5ed9cfff9d3b87b4396b5f18f69b9d70, type: 3}
+  - languageCode: es-MX
+    text: Está bien, te creo. No voy a mirar.
+    voiceClip: {fileID: 8300000, guid: e3d0ffb271d91df4caeee5944c252600, type: 3}
+  - languageCode: zh-CN
+    text: 好吧，我信你。我不看就是了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oui oui, je te crois. Je ne faisais que regarder.
+    voiceClip: {fileID: 8300000, guid: c8f578c9c12643749a01a0bd54277177, type: 3}
+  - languageCode: pl
+    text: Dobra, wierzę ci. Nie zajrzę.
+    voiceClip: {fileID: 8300000, guid: d24e7db23b923e7429e72b1b2d5bfae3, type: 3}
+  - languageCode: vi
+    text: Rồi, mình tin cậu. Không ngó nữa.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Bine, te cred. Nu mă uit.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Oke, aku percaya. Aku nggak bakal ngintip.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sige, naniniwala naman ako. Hindi na ako titingin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tamam, sana inanıyorum. Kurcalamayacağım.
+    voiceClip: {fileID: 8300000, guid: e0d355a82ec0ab846acf6d2a179d43ea, type: 3}
+  - languageCode: it
+    text: Va bene, ti credo. Non guardo.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Dobre, verím ti. Nebudem do nej pozerať.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Okay, ich glaube dir. Ich werde nicht nachsehen.
+    voiceClip: {fileID: 8300000, guid: c7bc14d827fb3464a803b92e6aa5292a, type: 3}
+  - languageCode: pt-BR
+    text: Beleza, eu acredito em você. Não vou olhar.
+    voiceClip: {fileID: 8300000, guid: 553aff44699e73549bbd04f0cd1b5dd1, type: 3}
+  - languageCode: nl
+    text: Oké, ik geloof je. Ik kijk niet.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: わかった信じるよ開けない
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Гаразд, я тобі вірю. Не заглядатиму.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි, මම ඔයාව විශ්වාස කරනවා. බලන්නේ නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7c42bbdaac489a94690949d0574b9202, type: 2}
+  voiceClip: {fileID: 8300000, guid: 0c073f92e232fbb4d8c07af05cc5758e, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Neutral
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

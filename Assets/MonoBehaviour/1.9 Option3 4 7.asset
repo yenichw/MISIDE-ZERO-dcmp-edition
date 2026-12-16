@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Electronics...?
+  localizedText:
+  - languageCode: ru
+    text: Техника...?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Eletricidade…?
+    voiceClip: {fileID: 8300000, guid: 4261f0617cee83f4a97f15f4402cac84, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Los aparatos electrónicos...?
+    voiceClip: {fileID: 8300000, guid: 20cc1dcd51f4b724ca6084a31ae6c3d6, type: 3}
+  - languageCode: es-MX
+    text: ¿Los electrónicos...?
+    voiceClip: {fileID: 8300000, guid: a686b051478ae0440aa9d8176595e99f, type: 3}
+  - languageCode: zh-CN
+    text: 电子设备……？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: L'électronique... ?
+    voiceClip: {fileID: 8300000, guid: 300026451412cec478a41116f08aaa29, type: 3}
+  - languageCode: pl
+    text: Electronics...?
+    voiceClip: {fileID: 8300000, guid: 13b8006fb10eced4dbbda3d0f04e238e, type: 3}
+  - languageCode: vi
+    text: Thiết bị điện tử…?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Electronicele...?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Barang elektronik...?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Electronics...?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Elektronikler mi...?
+    voiceClip: {fileID: 8300000, guid: a162529ccf5064c44a1b3de5c1397f95, type: 3}
+  - languageCode: it
+    text: Gli apparecchi elettronici…?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Elektroniku…?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Elektronik...?
+    voiceClip: {fileID: 8300000, guid: b9fb26e4ec11ec74ca51429189361aed, type: 3}
+  - languageCode: pt-BR
+    text: Eletrônicos...?
+    voiceClip: {fileID: 8300000, guid: 1ce0d8fe35e3e954eb9444f7024ee800, type: 3}
+  - languageCode: nl
+    text: De elektronica…?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 電子機器？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Електроніка...?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඉලෙක්ට්‍රොනික බඩු…?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: bc5c69c7102c83144bf886b4279c0c06, type: 2}
+  voiceClip: {fileID: 8300000, guid: cdbc7b0aa802aa24f95bee15854ecee4, type: 3}
+  speakerName: Kind
+  delay: 1.25
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Make-Up 2 17
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: So wait, if I were to interact with your make-up...
+  localizedText:
+  - languageCode: ru
+    text: Подожди, если бы я взаимодействовал с твоей косметикой...
+    voiceClip: {fileID: 8300000, guid: c1dbd0a6c0bcd604a83d59eeaf26055c, type: 3}
+  - languageCode: pt-PT
+    text: Então espera, se eu quisesse interagir com a tua maquihagem...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Osea, que si interactuo con tu maquillaje...
+    voiceClip: {fileID: 8300000, guid: a93ef8fccf41f5e40a57d95148d436bc, type: 3}
+  - languageCode: es-MX
+    text: Entonces, espera, si interactuó con tu maquillaje...
+    voiceClip: {fileID: 8300000, guid: 7011d4c8033d88c4884ff00046e8baba, type: 3}
+  - languageCode: zh-CN
+    text: 等等，那如果我去动你的化妆品……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Attends, du coup, si moi j'utilisais ton maquillage...
+    voiceClip: {fileID: 8300000, guid: 4a4ec1ea495b9cd4799af31baf4c9565, type: 3}
+  - languageCode: pl
+    text: Czyli czekaj, gdybym wszedł w interakcję z twoją paletką do makijażu...
+    voiceClip: {fileID: 8300000, guid: 772bb8769b60c3b4198f78070c15d03c, type: 3}
+  - languageCode: vi
+    text: Đợi đã, nếu tôi tương tác với đồ trang điểm của bạn...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Deci stai, dacă aș interacționa cu machiajul tău...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Jadi tunggu, kalau aku berinteraksi sama meja riasmu...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Teka, kung gagalawin ko yung make-up mo...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bekle, şimdi ben makyaj yapsam...
+    voiceClip: {fileID: 8300000, guid: d7f7a9f3bae90c74686f5e14071b4071, type: 3}
+  - languageCode: it
+    text: Quindi aspetta, se volessi interagire con il tuo make-up...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Takže počkaj, ak by som mal komunikovať s tvojím make-upom...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Moment mal, wenn ich also mit deinem Make-up interagieren würde...
+    voiceClip: {fileID: 8300000, guid: fc4d3e5904e9f7f4db18f098e342f4cd, type: 3}
+  - languageCode: pt-BR
+    text: 'Então, espera aí: se eu fosse usar maquiagem...'
+    voiceClip: {fileID: 8300000, guid: 5474e39474abc7d48b7bfe56a5d35808, type: 3}
+  - languageCode: nl
+    text: Dus wacht, als aan je makeup tafel zou gaan zitten...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: じゃあもし、俺がこのメイクに触ったら…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Зачекай, якби я взаємодіяв з твоєю косметикою...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: පොඩ්ඩක් ඉන්න, එහෙනම් මම ඔයාගේ මේක්අප් බඩු පාවිච්චි කළොත්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 84ac0f0ba0f361343b7da78023fa52e9, type: 2}
+  voiceClip: {fileID: 8300000, guid: 0b76dd7a93c868540b223d33c3d09d11, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

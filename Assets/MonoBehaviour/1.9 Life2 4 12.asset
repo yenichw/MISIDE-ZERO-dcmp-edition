@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life2 4 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It's also possible that the time of day is making us feel this way.
+  localizedText:
+  - languageCode: ru
+    text: Также возможно, что всё дело в самом времени суток.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Também pode ser o tempo a passar que nos está a fazer sentir assim.
+    voiceClip: {fileID: 8300000, guid: 7293deecd44f14f44a1795a71bbb07c2, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: También es posible que sea la hora del día lo que nos hace sentirlo.
+    voiceClip: {fileID: 8300000, guid: 430275e2476b4cb49a35ed14d3cd2f17, type: 3}
+  - languageCode: es-MX
+    text: También puede que sea por la hora del día.
+    voiceClip: {fileID: 8300000, guid: 767471634dea8b44badfc7ed2716d11f, type: 3}
+  - languageCode: zh-CN
+    text: 也可能是一天中的这个时间段让我们产生了困意。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ou alors, c'est simplement le fait qu'il soit aussi tard.
+    voiceClip: {fileID: 8300000, guid: 59f5b6200f75fb646bd1d987b3dc280a, type: 3}
+  - languageCode: pl
+    text: Może to też przez porę dnia.
+    voiceClip: {fileID: 8300000, guid: e2239a9a3b14a39498b7715b34d9ef0e, type: 3}
+  - languageCode: vi
+    text: Cũng có thể do giờ giấc ở đây nữa.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: E posibil și ca ora din zi să ne facă să ne simțim așa.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Bisa jadi juga karena waktu sudah makin sore yang bikin kita ngerasa gini.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pwede rin na yung oras ng araw yung nagpaparamdam sa atin ng ganito.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Günün saati de böyle hissetmemize neden oluyor olabilir.
+    voiceClip: {fileID: 8300000, guid: 101e0a54121beba4b8de0ade27e4ec51, type: 3}
+  - languageCode: it
+    text: O magari è l’ora che ci fa sentire così.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Možno je to aj tým, aká je časť dňa.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Es könnte aber auch einfach an der Tageszeit liegen.
+    voiceClip: {fileID: 8300000, guid: bc8daa9b462d2be4abab4143b66a30bb, type: 3}
+  - languageCode: pt-BR
+    text: Também é possível que o horário do dia esteja nos deixando assim.
+    voiceClip: {fileID: 8300000, guid: 1a8a2541ae7e4e84588ab665bdf9e3bd, type: 3}
+  - languageCode: nl
+    text: Het kan ook gewoon aan het tijdstip liggen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それに、外が暗くなると自然と眠くなるの。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Можливо, на нас так впливає й час доби.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: දවසේ මේ වෙලාව හින්දත් වෙන්න පුළුවන්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d5862f1ae2030aa43a6a222bae4e3557, type: 2}
+  voiceClip: {fileID: 8300000, guid: ad69a6c3cfdde2547a3fef5ba32d6642, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.75
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

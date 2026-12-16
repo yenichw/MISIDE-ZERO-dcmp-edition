@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Though... it's not something I do often.
+  localizedText:
+  - languageCode: ru
+    text: Хотя... не то чтобы я делаю это часто.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Mas... Não é algo que faça muito.
+    voiceClip: {fileID: 8300000, guid: b5ddba182dd965a42850ad12a9d7fc12, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aunque... no es como si lo hiciera mucho.
+    voiceClip: {fileID: 8300000, guid: 484d7f9531202fb47bd6d707253461d1, type: 3}
+  - languageCode: es-MX
+    text: Aunque... No es algo que haga muy seguido.
+    voiceClip: {fileID: 8300000, guid: 66735bbbca8e7e64aaf6f9546b0d640b, type: 3}
+  - languageCode: zh-CN
+    text: 不过……平时读得不算多。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Même si... ce n'est pas quelque chose que je fais très souvent.
+    voiceClip: {fileID: 8300000, guid: ab184a7b2d000b645816752182906a97, type: 3}
+  - languageCode: pl
+    text: Ale... to nie jest coś, co robię często.
+    voiceClip: {fileID: 8300000, guid: dfc82dc54ceff8249a979c56a594951e, type: 3}
+  - languageCode: vi
+    text: Mặc dù... đó không phải là việc em thường làm.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Deși... nu e ceva ce fac foarte des.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi... nggak terlalu sering juga sih.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero... hindi rin 'yan ang bagay na ginagawa ko madalas.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama çok sık yaptığım birşey değil.
+    voiceClip: {fileID: 8300000, guid: d4004401077faf24d921d34d019399fd, type: 3}
+  - languageCode: it
+    text: Però... non così spesso.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Aj keď... to nie je niečo, čo robím často.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Aber... so oft mache ich das nicht.
+    voiceClip: {fileID: 8300000, guid: 05bf36d32f6604a49a06212a03282b8f, type: 3}
+  - languageCode: pt-BR
+    text: Embora... não seja algo que eu faça com tanta frequência.
+    voiceClip: {fileID: 8300000, guid: 32ad3da8e52c9f7469b4196a7fc05b06, type: 3}
+  - languageCode: nl
+    text: Alhoewel, ik doe het tegenwoordig niet vaak meer.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そんな頻繁には読みませんが
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хоча... не те щоб я робила це часто.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හැබැයි… නිතර කියවන්නේ නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 88926d2d406252441953ac199c3f2d3b, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3a9991b4d68614740be8ab9b2ccef6a0, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

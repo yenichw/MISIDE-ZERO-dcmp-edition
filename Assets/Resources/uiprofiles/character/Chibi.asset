@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e10192b5f2cb592ffc62303c55409cc, type: 3}
+  m_Name: Chibi
+  m_EditorClassIdentifier:
+  characterName: Chibi
+  mainColor: {r: 0.3754716, g: 0.39751375, b: 1, a: 1}
+  mainColorAlpha: {r: 0.3764706, g: 0.39607844, b: 1, a: 0.60784316}
+  secondaryColor: {r: 0.75483483, g: 0.33018857, b: 1, a: 1}
+  secondaryColorAlpha: {r: 0.7529412, g: 0.32941177, b: 1, a: 0.60784316}
+  tertiaryColor: {r: 0.05507297, g: 0.058058094, b: 0.3207547, a: 0.60784316}
+  textColor: {r: 0.4550302, g: 0.48128483, b: 0.9169811, a: 1}
+  highlight: {r: 0, g: 0, b: 0, a: 0}
+  highlight2: {r: 0, g: 0, b: 0, a: 0}
+  primaryGradientColor: {r: 0.3801281, g: 0.5732034, b: 0.9924528, a: 1}
+  secondaryGradientColor: {r: 0.7842312, g: 0.24530435, b: 0.9924528, a: 1}
+  tertiaryGradientColor: {r: 0.28235295, g: 0.5058824, b: 0.99215686, a: 1}
+  quaterniaryGradientColor: {r: 0.73333335, g: 0.043137256, b: 1, a: 1}
+  backingColor: {r: 1, g: 1, b: 1, a: 1}
+  backingColor2: {r: 1, g: 1, b: 1, a: 0.29411766}
+  tmpGradient: {fileID: 0}
+  material: {fileID: 0}

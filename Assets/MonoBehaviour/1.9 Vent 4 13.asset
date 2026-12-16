@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Vent 4 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You... gave me a bit of a scare there.
+  localizedText:
+  - languageCode: ru
+    text: Ты... даже немножко напугал меня...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Tu… Assustaste-me um pouco aqui.
+    voiceClip: {fileID: 8300000, guid: 91418579a2629be4791089853ab617a3, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Me... has dado un buen susto.
+    voiceClip: {fileID: 8300000, guid: 6f2c5b54566099b44aa37bf0da391b04, type: 3}
+  - languageCode: es-MX
+    text: M-Me diste un buen susto.
+    voiceClip: {fileID: 8300000, guid: feaadce0680271244948bbf54bdb9ff1, type: 3}
+  - languageCode: zh-CN
+    text: 你……刚才真的吓了我一跳。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu... tu m'as fait froid dans le dos, là.
+    voiceClip: {fileID: 8300000, guid: f758439f28f0f7e4984b8db6940f1f88, type: 3}
+  - languageCode: pl
+    text: Trochę mnie… nastraszyłeś.
+    voiceClip: {fileID: 8300000, guid: 3d9436a17e254a545aa51d565c3c67a9, type: 3}
+  - languageCode: vi
+    text: Cậu… làm mình hơi sợ đấy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: M-ai speriat puțin...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu... bikin aku kaget saja.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: N... nilagay mo ako sa konting takot.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Beni... biraz korkuttun.
+    voiceClip: {fileID: 8300000, guid: 1340937d2621be74f866abc2894fde30, type: 3}
+  - languageCode: it
+    text: Mi hai… fatto prendere un piccolo spavento.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Trochu si ma… vyľakal.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du... hast mir gerade ein bisschen Angst gemacht.
+    voiceClip: {fileID: 8300000, guid: ed9db3ba3d03f5d4081330678fdcb107, type: 3}
+  - languageCode: pt-BR
+    text: Ufa, que bom... Você me assustou um pouco.
+    voiceClip: {fileID: 8300000, guid: f12cc0ffbf6e10c4ca9c303130f0c64a, type: 3}
+  - languageCode: nl
+    text: Je liet me… toch even schrikken.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 今のは…少しびっくりしました。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти... трохи мене налякав. >:(
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා… මාව ටිකක් බය කළානේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 905cf038db8fab741aa87bc8ec8be8be, type: 2}
+  voiceClip: {fileID: 8300000, guid: 29ee7647ed2500840a1506218350c81a, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

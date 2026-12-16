@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: This question may be a bit intrusive, but...
+  localizedText:
+  - languageCode: ru
+    text: Возможно, этот вопрос покажется тебе немного неуместным, но...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Esta pergunta pode ser invasiva, mas…
+    voiceClip: {fileID: 8300000, guid: dd2fe511c287f5b46be2fb636bb08b4f, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Esta pregunta puede ser un poco indiscreta, pero...
+    voiceClip: {fileID: 8300000, guid: 80a0b10da15e10f4f8ac82518937dd9a, type: 3}
+  - languageCode: es-MX
+    text: Esta pregunta quizás es un poco impertinente, pero...
+    voiceClip: {fileID: 8300000, guid: 847ec5c5ea568c1449ccd21f32db4f28, type: 3}
+  - languageCode: zh-CN
+    text: 这个问题可能有点冒昧，不过……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ma question sera peut-être un peu indiscrète, mais...
+    voiceClip: {fileID: 8300000, guid: 3b78121bef956c149ad01780dc21d84c, type: 3}
+  - languageCode: pl
+    text: To pytanie może być trochę wścibskie, ale...
+    voiceClip: {fileID: 8300000, guid: 65c2e5ce39fbabd40a109668b7a0e4a5, type: 3}
+  - languageCode: vi
+    text: Câu hỏi này có thể hơi xâm phạm một chút, nhưng...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Întrebarea asta poate fi puțin indiscretă, dar...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Pertanyaan ini mungkin agak lancang, tapi...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Medyo nakakapanghimasok 'tong tanong na 'to, pero...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu soru biraz özel hayatına burnumu sokmak gibi ama...
+    voiceClip: {fileID: 8300000, guid: 3e759eacbb7ab6a4e825c00e37b3779d, type: 3}
+  - languageCode: it
+    text: Forse è una domanda un po’ indiscreta, ma…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Možno je to trochu osobná otázka, ale…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Diese Frage könnte etwas zu persönlich sein, aber...
+    voiceClip: {fileID: 8300000, guid: 14dedc580e1348e4ea30e24e210ef83a, type: 3}
+  - languageCode: pt-BR
+    text: Talvez seja uma pergunta intrusiva, mas...
+    voiceClip: {fileID: 8300000, guid: 4eeafcdaab220ad44aa6869f1730dbbe, type: 3}
+  - languageCode: nl
+    text: Dit is misschien een persoonlijke vraag, maar…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ちょっと踏み込んだ質問かもしれませんが…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Це питання може здатися трохи нескромним, але...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේක ටිකක් පෞද්ගලික ප්‍රශ්නයක් වෙන්න පුළුවන්, ඒත්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 5fef2bd0a1a88b248a43d986e46a9d03, type: 2}
+  voiceClip: {fileID: 8300000, guid: d57630551ddae794e847eaa86d84933a, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

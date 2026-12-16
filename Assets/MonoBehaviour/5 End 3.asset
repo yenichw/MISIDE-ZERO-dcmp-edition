@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 5 End 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'What-?! '
+  localizedText:
+  - languageCode: ru
+    text: Что-?!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: O quê-?!
+    voiceClip: {fileID: 8300000, guid: 23c616dece663704b89180c0a8fb56a6, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿¡Qué?!
+    voiceClip: {fileID: 0}
+  - languageCode: es-MX
+    text: ¿¡Pero qué...!?
+    voiceClip: {fileID: 8300000, guid: 7198fe079d2abe749b24381689c1c49a, type: 3}
+  - languageCode: zh-CN
+    text: 什——？！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Quoi-?!
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Co…?!
+    voiceClip: {fileID: 8300000, guid: 7e210cf01e692e74690141966481749f, type: 3}
+  - languageCode: vi
+    text: Cái gì—?!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ce-?!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apaan-?!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ano-?!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ne—?!
+    voiceClip: {fileID: 8300000, guid: ee6531b51b7697b45910f4ef9df3d9f7, type: 3}
+  - languageCode: it
+    text: Ma che—?!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Čo—?!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Was-?!
+    voiceClip: {fileID: 8300000, guid: 25860c4dbf1b26b448ef4ddad36cedfb, type: 3}
+  - languageCode: pt-BR
+    text: O quê...?!
+    voiceClip: {fileID: 8300000, guid: 6b48e8b1d3a86784fb07d359686212ab, type: 3}
+  - languageCode: nl
+    text: Wat—?!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えっ――！？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Що-?!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මොක—
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b4ff60df195418c4e9f281a4b0f08a88, type: 2}
+  voiceClip: {fileID: 8300000, guid: 18f8d63ff7ee96949b748344c53bc037, type: 3}
+  speakerName: Kind
+  delay: 0.25
+  expression: Surprise
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

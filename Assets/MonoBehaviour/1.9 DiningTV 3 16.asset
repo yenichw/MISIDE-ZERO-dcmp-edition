@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 DiningTV 3 16
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I used to watch cartoons on it when I was younger.
+  localizedText:
+  - languageCode: ru
+    text: В детстве я на нём смотрел мультики.
+    voiceClip: {fileID: 8300000, guid: fc905196a940e024593d5fea786250e2, type: 3}
+  - languageCode: pt-PT
+    text: Costumava ver desenhos animados nela quando era mais novo.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Veía dibujos animados en ella cuando era pequeño.
+    voiceClip: {fileID: 8300000, guid: b7d1f76757c161944b73931ce3ad9dbc, type: 3}
+  - languageCode: es-MX
+    text: Me dejaba mirar caricaturas ahí cuando era pequeño.
+    voiceClip: {fileID: 8300000, guid: dd8985239187bb649aacd0744dc19204, type: 3}
+  - languageCode: zh-CN
+    text: 小时候我经常用它看动画片。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je passais mon temps devant à regarder des dessins animés quand j’étais petit.
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Oglądałem na nim kreskówki, kiedy byłem młodszy.
+    voiceClip: {fileID: 8300000, guid: 71c297ec2c9468d4e8495564a4449af6, type: 3}
+  - languageCode: vi
+    text: Tôi đã từng xem phim hoạt hình trên đó khi tôi còn nhỏ.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mă uitam la desene pe el când eram mai mic.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Dulu aku sering nonton kartun di TV itu waktu masih kecil.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nanonood ako palagi ng cartoons doon noong bata pa ako.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Eskiden çok çizgi film izlerdim o televizyonda.
+    voiceClip: {fileID: 8300000, guid: 018e156128c44d34496820aa700cab5c, type: 3}
+  - languageCode: it
+    text: Quand'ero più piccolo guardavo i cartoni lì.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ako malý som na ňom pozerával rozprávky.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Als Kind habe ich darauf oft Zeichentrickfilme geschaut.
+    voiceClip: {fileID: 8300000, guid: 28a07f98db3e90b459ff21cf51a198bd, type: 3}
+  - languageCode: pt-BR
+    text: Eu costumava assistir nela quando era mais novo.
+    voiceClip: {fileID: 8300000, guid: 4812242b20d9dd2478ebd813091a835b, type: 3}
+  - languageCode: nl
+    text: Daar keek ik vroeger tekenfilms op.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 子どもの頃、そこでアニメを見てたんだ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Малим я дивився на ньому мультики.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: පොඩි කාලේ මම ඒකෙන් කාටූන් බැලුවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4487984c005c30e44904ab515b38b5e9, type: 2}
+  voiceClip: {fileID: 8300000, guid: a8baa95c317ecbf43ad942fe0913e463, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

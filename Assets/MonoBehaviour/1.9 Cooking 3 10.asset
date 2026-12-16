@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Cooking 3 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Excellent job, Zero!
+  localizedText:
+  - languageCode: ru
+    text: Отличная работа, Зеро!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Bom trabalho, Zero!
+    voiceClip: {fileID: 8300000, guid: 67bcace9dd421654bb1be8a45a250d41, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Muy bien hecho, Zero!
+    voiceClip: {fileID: 8300000, guid: 099453f8aaf75b446875c71ba48504f6, type: 3}
+  - languageCode: es-MX
+    text: ¡Un trabajo excelente, Zero!
+    voiceClip: {fileID: 8300000, guid: cd67c3a1bda49a743a6a04a8426894b5, type: 3}
+  - languageCode: zh-CN
+    text: 干得漂亮，Zero！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bon travail, Zéro !
+    voiceClip: {fileID: 8300000, guid: be4cf34e40b88ac4cb545b8c771bdcf6, type: 3}
+  - languageCode: pl
+    text: Świetna robota, Zero!
+    voiceClip: {fileID: 8300000, guid: a97049c23f08d8f498c8768be731c77a, type: 3}
+  - languageCode: vi
+    text: Làm tốt lắm, Zero!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Excelent, Zero!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kerja bagus, Zero!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Magaling, Zero!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: İyi iş, Zero!
+    voiceClip: {fileID: 8300000, guid: 551621c9eb71681459a1b5fb8ae262fa, type: 3}
+  - languageCode: it
+    text: Ben fatto, Zero!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Výborne, Zero!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Klasse gemacht, Zero!
+    voiceClip: {fileID: 8300000, guid: c2dc73859c8e8de48b9140956a897d6f, type: 3}
+  - languageCode: pt-BR
+    text: Excelente trabalho, Zero!
+    voiceClip: {fileID: 8300000, guid: 65aaf35034b71d84c9ca3461cb543ccb, type: 3}
+  - languageCode: nl
+    text: Goed gedaan, Zero!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: よくやりましたね！Zeroさん！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Чудова робота, Зеро!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: නියමයි, සීරෝ!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e89b338a3f892604393a26b2bb491afa, type: 2}
+  voiceClip: {fileID: 8300000, guid: 99502e7cd1efb6848bf4fd4e16ecb1a1, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: BigSmile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

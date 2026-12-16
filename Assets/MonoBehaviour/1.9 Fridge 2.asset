@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Fridge 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Eh?!
+  localizedText:
+  - languageCode: ru
+    text: Э?!
+    voiceClip: {fileID: 8300000, guid: aa457805ec0146c4488a9dc86cb7e586, type: 3}
+  - languageCode: pt-PT
+    text: Eh?!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡¿Eh?!
+    voiceClip: {fileID: 8300000, guid: 0ea443d9051c5f943b501b7218f6e6c1, type: 3}
+  - languageCode: es-MX
+    text: ¡¿Qué?!
+    voiceClip: {fileID: 8300000, guid: e73031f17da9e454b90f61f194a2efec, type: 3}
+  - languageCode: zh-CN
+    text: 欸？！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Hein ?!
+    voiceClip: {fileID: 8300000, guid: 1c80708d855e1d848ab64cf87a7365a7, type: 3}
+  - languageCode: pl
+    text: Eh?!
+    voiceClip: {fileID: 8300000, guid: 42b780fc51033a9439eb058a322b002a, type: 3}
+  - languageCode: vi
+    text: Ơ?!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Eh?!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Eh?!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Eh?!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Eh?!
+    voiceClip: {fileID: 8300000, guid: 8e2b5c43109517243b4b52b58b70315c, type: 3}
+  - languageCode: it
+    text: Eh?!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Eh?!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hä?!
+    voiceClip: {fileID: 8300000, guid: 7aa1b0a4cb65aa744a727b63fc070905, type: 3}
+  - languageCode: pt-BR
+    text: Hã?!
+    voiceClip: {fileID: 8300000, guid: 3efd6bfb6436d8142ac82e6cd936132a, type: 3}
+  - languageCode: nl
+    text: Eh?!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えっ？！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Га?!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඈ?!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 546b3619e333e524fb50010360499a5f, type: 2}
+  voiceClip: {fileID: 8300000, guid: c4b26c2629b75da44baec4f758ea8eb8, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Shock
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

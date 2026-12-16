@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 PC 2 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I can't help but say you got a solid setup here.
+  localizedText:
+  - languageCode: ru
+    text: Не могу не отметить, у тебя тут солидный сетап.
+    voiceClip: {fileID: 8300000, guid: f2d99cfa8fa80064a9285fa2917e2489, type: 3}
+  - languageCode: pt-PT
+    text: Não consigo não reparar no ótimo setup que tens aqui.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: 'No puedo evitar decirlo: tienes un pedazo de setup aquí.'
+    voiceClip: {fileID: 8300000, guid: 746f8b31ffab43a4389ac9cc14144b4f, type: 3}
+  - languageCode: es-MX
+    text: 'Tengo que decirlo: tienes un buen setup montado.'
+    voiceClip: {fileID: 8300000, guid: 8e8f2e24446a7724980316e685023056, type: 3}
+  - languageCode: zh-CN
+    text: 我不得不说，你这套设备相当不错啊。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Wow, je dois bien l'avouer, t'as une sacrée config ici.
+    voiceClip: {fileID: 8300000, guid: c22fcfd69a51f304785579293cf06acb, type: 3}
+  - languageCode: pl
+    text: Muszę przyznać, masz tu porządny sprzęt.
+    voiceClip: {fileID: 8300000, guid: 58a74c9e25bae9b41b347182ab0f9f74, type: 3}
+  - languageCode: vi
+    text: Phải công nhận dàn máy của cậu xịn thật.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: 'Nu pot să nu spun: ai un setup foarte bun aici.'
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku harus bilang kalau setup PC-mu di sini mantap juga.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Di ko maiwasang sabihin na ang solid ng setup mo dito.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bilgisayar sistemin baya güzelmiş.
+    voiceClip: {fileID: 8300000, guid: fe7de0cb414737f40af681c33448758f, type: 3}
+  - languageCode: it
+    text: Devo dire che hai una gran postazione.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Musím uznať, že máš parádnu zostavu.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich muss schon sagen, du hast hier ein ziemlich ordentliches Setup.
+    voiceClip: {fileID: 8300000, guid: 4eae6ceccaace6e47bd96b485176d291, type: 3}
+  - languageCode: pt-BR
+    text: 'Tenho que admitir: seu setup é muito bonito.'
+    voiceClip: {fileID: 8300000, guid: 4cdc5d4bc47263a48afbdd0c9ccddaca, type: 3}
+  - languageCode: nl
+    text: Je hebt hier echt een goede setup, moet ik zeggen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: しかし、いいPC環境だね。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Не можу не сказати - у тебе тут непоганий комплект.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: කියන්නම ඕනේ, ඔයාගේ සෙටප් එක නම් නියමයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 3a8ec6f0492dc4541bb25f349879c4fe, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3c8510510b65d0c4ca161a124304e757, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

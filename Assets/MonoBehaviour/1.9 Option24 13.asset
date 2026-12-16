@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option24 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I suppose that's not a bad way of thinking...
+  localizedText:
+  - languageCode: ru
+    text: Определённая логика в этом есть, полагаю...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Suponho que não seja uma má forma de pensar…
+    voiceClip: {fileID: 8300000, guid: 2319dc7da9697bf4e8ecfcd128c60466, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Supongo que no es mala forma de pensar...
+    voiceClip: {fileID: 8300000, guid: b7db9b1e57323514da9c4349971ddcab, type: 3}
+  - languageCode: es-MX
+    text: Supogo que no es una mala forma de ver las cosas...
+    voiceClip: {fileID: 0}
+  - languageCode: zh-CN
+    text: 我觉得这种想法倒也没什么问题……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C’est une façon de voir les choses, j'imagine...
+    voiceClip: {fileID: 8300000, guid: 44eaf30c31818e84196671171840ef99, type: 3}
+  - languageCode: pl
+    text: Chyba nie ma nic złego w takim podejściu…
+    voiceClip: {fileID: 8300000, guid: 37f1ef96dc2039544b66bbd796c47cbb, type: 3}
+  - languageCode: vi
+    text: Nghĩ vậy cũng có lý…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Presupun că nu e un mod rău de a gândi...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku rasa itu bukan cara pikir yang buruk...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sa tingin ko hindi naman masamang pag-iisip yun...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Pekte haksız değilsin..
+    voiceClip: {fileID: 8300000, guid: b0c3169030d87fc4c8d373dbe36da003, type: 3}
+  - languageCode: it
+    text: Non mi sembra un ragionamento sbagliato…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To vôbec nie je zlý spôsob uvažovania…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich verstehe, warum du so denkst...
+    voiceClip: {fileID: 8300000, guid: f65dd66ffd5aa544ab5b8d2287eeff08, type: 3}
+  - languageCode: pt-BR
+    text: Acho que não é um jeito ruim de pensar...
+    voiceClip: {fileID: 8300000, guid: b28bae29708481344b9d003d50600ea6, type: 3}
+  - languageCode: nl
+    text: Op zich is dat geen gekke gedachte…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: その考え方も悪くないと思うわ。でも私は…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Гадаю, це не така вже й погана думка...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එහෙම හිතන එකත් නරක නෑ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 68f559bec97cd534892e4b16471f56f9, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3d237e3d9dd300d44bcb03406fd17e36, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

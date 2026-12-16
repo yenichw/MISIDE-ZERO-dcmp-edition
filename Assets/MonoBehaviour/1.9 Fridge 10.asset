@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Fridge 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Why don't I help you out?
+  localizedText:
+  - languageCode: ru
+    text: Почему бы мне не помочь тебе?
+    voiceClip: {fileID: 8300000, guid: f99f29316bf60de4f9cb80ab96dccd99, type: 3}
+  - languageCode: pt-PT
+    text: Posso ajudar-te a fazer?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Por qué no te hecho un cable?
+    voiceClip: {fileID: 8300000, guid: ba3743810df75bb468aba5c7e2e4c858, type: 3}
+  - languageCode: es-MX
+    text: ¿Qué tal si te ayudo a cocinarlo?
+    voiceClip: {fileID: 8300000, guid: a2c632d16b4b3f349be8002f9ca1af30, type: 3}
+  - languageCode: zh-CN
+    text: 不如让我也来帮忙吧？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je t'aidais ?
+    voiceClip: {fileID: 8300000, guid: 4a56d3b46130b5d4d8042533a2b6892a, type: 3}
+  - languageCode: pl
+    text: Może ci pomogę?
+    voiceClip: {fileID: 8300000, guid: 08451aa04d2d3934f845323ae6c7b519, type: 3}
+  - languageCode: vi
+    text: Tại sao tôi không giúp bạn?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: De ce să nu te ajut?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Gimana kalau aku bantuin?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Paano kaya kung tulungan kita?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sana neden yardım etmeyeyim?
+    voiceClip: {fileID: 8300000, guid: ee1ae276d5dce7041902dae278610731, type: 3}
+  - languageCode: it
+    text: Vorrei darti una mano.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Prečo ti nepomôžem?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Warum helfe ich dir nicht einfach?
+    voiceClip: {fileID: 8300000, guid: fab03bc112f4c5440a48f00a0aeed608, type: 3}
+  - languageCode: pt-BR
+    text: Por que eu não te ajudo?
+    voiceClip: {fileID: 8300000, guid: 131ffcd993b8e1042887f5275d61a78e, type: 3}
+  - languageCode: nl
+    text: Zal ik je helpen?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 俺も手伝うよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: А може, я тобі допоможу?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මමත් උදව් කරන්නද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b2da7207e18701f4da0a8ed1a5db795f, type: 2}
+  voiceClip: {fileID: 8300000, guid: ce9ed1f4472b1fc478e626f960328be4, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

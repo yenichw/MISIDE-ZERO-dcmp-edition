@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stereo22 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I can hardly hold it against you.
+  localizedText:
+  - languageCode: ru
+    text: Я не могу винить тебя за это.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Não te posso julgar.
+    voiceClip: {fileID: 8300000, guid: 498822146f4896847a05323ec235e31f, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No puedo culparte.
+    voiceClip: {fileID: 8300000, guid: e074f036dd019df47af150ee37057ccb, type: 3}
+  - languageCode: es-MX
+    text: No te culpo.
+    voiceClip: {fileID: 8300000, guid: 2e508adc27a25244297a0271a9fcf642, type: 3}
+  - languageCode: zh-CN
+    text: 我也没理由因此责怪你。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je ne peux pas vraiment t’en vouloir.
+    voiceClip: {fileID: 8300000, guid: 8a78b2a0e03275b4e87554916a73caf5, type: 3}
+  - languageCode: pl
+    text: Nie mogę mieć ci tego za złe.
+    voiceClip: {fileID: 8300000, guid: 30c7aedef74c8fc489a13359c8630d23, type: 3}
+  - languageCode: vi
+    text: Tôi khó có thể chống lại bạn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu pot să te învinovățesc.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku nggak bakal nyalahin kamu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi ako makapaniwala sa'yo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bunun için seni suçlayamam.
+    voiceClip: {fileID: 8300000, guid: 043007aced8d0b441ae2a82d985cb18a, type: 3}
+  - languageCode: it
+    text: Non ti biasimo.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Sotva to môžem proti tebe držať.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich kann es dir kaum verübeln.
+    voiceClip: {fileID: 8300000, guid: 4c6bbbffaf030a648893b5369db024da, type: 3}
+  - languageCode: pt-BR
+    text: Não posso te culpar por isso.
+    voiceClip: {fileID: 8300000, guid: cb9d5f65610d10940a9dd37b1858818c, type: 3}
+  - languageCode: nl
+    text: Ik neem het je niet kwalijk.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あなたを責める気はありません。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я навряд чи можу тебе за це винити.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම ඔයාට දොස් කියන්නේ නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 160c9f802235ead4c909f03eb04a1200, type: 2}
+  voiceClip: {fileID: 8300000, guid: 35662f9a93f11f74f9c0555c68b199cb, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

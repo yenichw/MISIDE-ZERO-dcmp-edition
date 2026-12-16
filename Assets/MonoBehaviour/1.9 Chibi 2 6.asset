@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Chibi 2 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: They're called "chibis".
+  localizedText:
+  - languageCode: ru
+    text: Их называют «чиби».
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: São chamados "chibis".
+    voiceClip: {fileID: 8300000, guid: 8471a41f4118ef640ba9b902aace7449, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Se llaman "chibis".
+    voiceClip: {fileID: 8300000, guid: d0fc664d63e184e4fb55f696e0ab19a4, type: 3}
+  - languageCode: es-MX
+    text: Se llaman "chibis".
+    voiceClip: {fileID: 8300000, guid: bc79ba95b61cb90488f46b3554383d61, type: 3}
+  - languageCode: zh-CN
+    text: 它们被称为“Q版小人”。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et on appelle cela, des "chibis".
+    voiceClip: {fileID: 8300000, guid: f13f54683265d1c4f83a6f2539ddd1f0, type: 3}
+  - languageCode: pl
+    text: I nazywają się one "chibi".
+    voiceClip: {fileID: 8300000, guid: 1d47122295fb94049a0b6872fce228af, type: 3}
+  - languageCode: vi
+    text: Chúng được gọi là "chibis".
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Se numesc „chibi”.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Namanya "chibi".
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ang tawag sa kanila ay "chibis".
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bunlara ''chibi'' deniyor.
+    voiceClip: {fileID: 8300000, guid: 48eb5dc01da453c4a967aaceaddd47d6, type: 3}
+  - languageCode: it
+    text: Si chiamano "chibi".
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nazývajú sa „chibis“.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Die nennt man "Chibis".
+    voiceClip: {fileID: 8300000, guid: 5b101987c0941d94da5f40909d8d885a, type: 3}
+  - languageCode: pt-BR
+    text: Eles se chamam "chibis".
+    voiceClip: {fileID: 8300000, guid: e92f97e87a2f1c848a35bf45ee75d483, type: 3}
+  - languageCode: nl
+    text: We noemen ze "Chibis".
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 私たちはそれを「チビ」って呼んでます
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Їх називають «чібі».
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අපි ඒවාට කියන්නේ “චිබි” කියලා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e6296a6ac27633243a5336d048805620, type: 2}
+  voiceClip: {fileID: 8300000, guid: 107d5792f98fe114a9c561c3cf53fbf1, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloMita 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: '"Player" sounds... '
+  localizedText:
+  - languageCode: ru
+    text: '"Игрок" звучит...'
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: '"Jogador" parece...'
+    voiceClip: {fileID: 8300000, guid: bb3336b6d3fc947418c59bdf292c595f, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Porque "Jugador" suena un poco...
+    voiceClip: {fileID: 8300000, guid: d191787ae39eaaf479b9b10aec6d67f3, type: 3}
+  - languageCode: es-MX
+    text: '"Jugador" suena algo...'
+    voiceClip: {fileID: 8300000, guid: 6cbe80d7ce1ffec4ca1ecd7cb571288c, type: 3}
+  - languageCode: zh-CN
+    text: “玩家”这个称呼听起来……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: '"Joueur", ça sonne très...'
+    voiceClip: {fileID: 8300000, guid: 71952547b1d529e4f880d34be9542b8d, type: 3}
+  - languageCode: pl
+    text: '"Gracz" brzmi...'
+    voiceClip: {fileID: 8300000, guid: 456a936e073d43741b884cd6c2747c2e, type: 3}
+  - languageCode: vi
+    text: Âm thanh "người chơi" ...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: „Jucător” sună...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Panggilan "Player" kedengarannya...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kasi ang tawag na “manlalaro,” parang…
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: '''Oyuncu'''' biraz...'
+    voiceClip: {fileID: 8300000, guid: 6803765cf32419e40b33fe8e4f2a3a2e, type: 3}
+  - languageCode: it
+    text: '"Giocatore" sembra così...'
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Znie „prehrávač“...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: '"Spieler" klingt...'
+    voiceClip: {fileID: 8300000, guid: f56e12296cc4afd45beb7a9eef883997, type: 3}
+  - languageCode: pt-BR
+    text: É que Jogador soa meio...
+    voiceClip: {fileID: 8300000, guid: 886ae2b20d0bce8489040f921631e259, type: 3}
+  - languageCode: nl
+    text: '"Speler" klinkt...'
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 「プレイヤーさん」っていうのも…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: «Гравець» звучить...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාට “ක්‍රීඩකයා” කියන එක ටිකක්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 74b96fd25b1d41147b66f05f3e3a2557, type: 2}
+  voiceClip: {fileID: 8300000, guid: 4e9d67bfbf2e3ad4da2d0c291fec64d6, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 StartMeal 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Unless... you'd like a side of chatter with your meal?
+  localizedText:
+  - languageCode: ru
+    text: Если только... не бы не хотел поболтать перед трапезой?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: A menos... Que queiras um acompanhamento de conversa com a tua refeição?
+    voiceClip: {fileID: 8300000, guid: 5cb781f540ee3fc48955b5f72ac976ed, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: A no ser... que prefieras charlar un poco mientras comemos.
+    voiceClip: {fileID: 8300000, guid: 8facfa175ef537e48ae389c2f60e50e1, type: 3}
+  - languageCode: es-MX
+    text: A no ser... que quieras hablar antes de comer?
+    voiceClip: {fileID: 0}
+  - languageCode: zh-CN
+    text: 除非……你想边吃边聊点什么？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: À moins que... tu ne préfères un peu de compagnie pour discuter pendant ton repas ?
+    voiceClip: {fileID: 8300000, guid: a4dfdfa045ac0e444849f0b255cd1de2, type: 3}
+  - languageCode: pl
+    text: Chyba że… wolisz pogadać na przystawkę?
+    voiceClip: {fileID: 8300000, guid: 97b7f7a5363cf8e43a5701740da40894, type: 3}
+  - languageCode: vi
+    text: Trừ khi... bạn muốn trò chuyện một chút trong bữa ăn của mình?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Doar dacă... nu vrei și o porție de vorbă alături de masă?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kecuali... kamu mau makan sambil ngobrol?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero... gusto mo bang makipagchikahan habang kumakain?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yemeğe başlayalım.
+    voiceClip: {fileID: 8300000, guid: 7e4245824094a024a80fef02ff9cdd66, type: 3}
+  - languageCode: it
+    text: A meno che... tu non voglia chicchierare un po'?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Alebo by si si k jedlu dal aj trochu rozhovoru?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Es sei denn... du möchtest beim Essen lieber ein bisschen plaudern?
+    voiceClip: {fileID: 8300000, guid: 6a17e76c5ed9a09429b93e38e302e1f1, type: 3}
+  - languageCode: pt-BR
+    text: A menos que... você queira bater um papo com a sua refeição?
+    voiceClip: {fileID: 8300000, guid: d74a5c54684496840ace121e02182ff6, type: 3}
+  - languageCode: nl
+    text: Of wil je bij het eten nog wat kletsen?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あの…もしよかったら、ごはんのお供におしゃべりでもどうですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хіба що... ти хотів би побалакати за їжею?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: නැත්නම්… කන ගමන් ටිකක් කතා කරන්න කැමතිද?
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: a15add8157d9a44409521d7b5919a404, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

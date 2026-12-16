@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Fridge 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I knew you were hungry!
+  localizedText:
+  - languageCode: ru
+    text: Так и знала, что ты голоден!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Eu sabia que estavas com fome!
+    voiceClip: {fileID: 8300000, guid: c8cc690a792fb1e4fbaa1494fb8ef4eb, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Sabía que tenías hambre!
+    voiceClip: {fileID: 8300000, guid: ba2c15cba9e90da4b9c260aa4aafdb95, type: 3}
+  - languageCode: es-MX
+    text: ¡Sabía que tenías hambre!
+    voiceClip: {fileID: 8300000, guid: f67b5a54fd0ac424ba53edeb82ef9141, type: 3}
+  - languageCode: zh-CN
+    text: 我就知道你饿了！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je savais bien que tu avais faim.
+    voiceClip: {fileID: 8300000, guid: 6d5e6dcb2a9fb32419c8477853bae230, type: 3}
+  - languageCode: pl
+    text: Wiedziałam, że jesteś głodny!
+    voiceClip: {fileID: 8300000, guid: 4a90782c35023f7428696c0fa447637e, type: 3}
+  - languageCode: vi
+    text: Tôi biết bạn đang đói!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Știam că ți-e foame!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku tahu kamu pasti lapar!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sabi na alam kong nagugutom ka!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Aç olduğunu biliyordum!
+    voiceClip: {fileID: 8300000, guid: 6f955a1105c1cb748bbd3aceaf8ff855, type: 3}
+  - languageCode: it
+    text: Lo sapevo che avevi fame!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Vedel som, že si hladný!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich wusste, dass du hungrig bist!
+    voiceClip: {fileID: 8300000, guid: 177df8ac02c67f94c89ad75fba284438, type: 3}
+  - languageCode: pt-BR
+    text: Eu sabia que você estava com fome!
+    voiceClip: {fileID: 8300000, guid: a04065f39c0df7246b301b0112f34686, type: 3}
+  - languageCode: nl
+    text: Ik wist wel dat je honger had!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: やっぱりお腹空いてたんですね！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я так і знала, що ти голодний!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාට බඩගිනියි කියලා මම දැනගෙන හිටියා!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: abd6aa1cb35986a4da254fdc614bab0f, type: 2}
+  voiceClip: {fileID: 8300000, guid: 9abbab5fa8102c04aa3f26b0dc386626, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: BigSmirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

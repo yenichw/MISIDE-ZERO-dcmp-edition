@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option4 4 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Yeah, it does get lonely around here.
+  localizedText:
+  - languageCode: ru
+    text: Да, здесь бывает довольно одиноко.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Sim, a vida aqui é solitária.
+    voiceClip: {fileID: 8300000, guid: c482d8be008862346898d68c215f78bb, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sí, a veces me siento muy sola aquí.
+    voiceClip: {fileID: 8300000, guid: 30747dcc9baafde41b5fb4fad54d8eb8, type: 3}
+  - languageCode: es-MX
+    text: Sí, a veces me siento muy sola aquí.
+    voiceClip: {fileID: 8300000, guid: 4e06f5564617156469403d2995d369bc, type: 3}
+  - languageCode: zh-CN
+    text: 嗯，我确实会觉得孤独。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oui, on se sent seule ici, par moments.
+    voiceClip: {fileID: 8300000, guid: 4158d5501bde2714ba369efcb55c55b9, type: 3}
+  - languageCode: pl
+    text: Tak, bywa tu trochę samotnie.
+    voiceClip: {fileID: 8300000, guid: 8eb95cd3a21cc7041aa0f5aad146454c, type: 3}
+  - languageCode: vi
+    text: Ừ, quanh đây thật cô đơn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Da, uneori mă simt singură pe aici.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Iya, di sini memang terasa sepi.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo, nakakalungkot din dito minsan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evet, buralarda insan bazen yalnız hissediyor.
+    voiceClip: {fileID: 8300000, guid: 0372201adfd3c524295f5f6d9f909db7, type: 3}
+  - languageCode: it
+    text: Sì, a volte qui intorno si soffre molto la solitudine.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Hej, občas sa tu cítim osamelá.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ja, hier wird es manchmal einsam.
+    voiceClip: {fileID: 8300000, guid: 26f7e5606c2ccc447b409b1b81515664, type: 3}
+  - languageCode: pt-BR
+    text: É, às vezes eu me sinto sozinha por aqui.
+    voiceClip: {fileID: 8300000, guid: 4e87c75a0587e9f45b1af48b9a83bc39, type: 3}
+  - languageCode: nl
+    text: Ja, het wordt hier soms best eenzaam.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: はい、ここにいるとやっぱり寂しくなることはあります。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Так, тут буває досить самотньо.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්, මෙහෙදි සමහර වෙලාවට තනිකමක් දැනෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d123c8f53654ec34caad6cd52ce4b720, type: 2}
+  voiceClip: {fileID: 8300000, guid: 558191e0574f2164c8565642052a17f3, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Sad
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0.04, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.4
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

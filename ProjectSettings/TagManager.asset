@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Game
+  - World
+  - Wood
+  - Carpet
+  - Water
+  - Tile
+  - Gravel
+  - Marble
+  - Door
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Symbol
+  - Player
+  - Mita
+  - Item
+  - Camera2
+  - Noclip
+  - TriggerEvent
+  - DefaultLegIK
+  - ForMirror
+  - Interact
+  - NoAmbientLight
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - PP
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0

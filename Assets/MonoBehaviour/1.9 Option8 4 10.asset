@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Though... ceaseless studying is starting to have its effect on me.
+  localizedText:
+  - languageCode: ru
+    text: Хотя... постоянная учеба начинает сказываться на мне.
+    voiceClip: {fileID: 8300000, guid: df9610c4fbd2d59419c42c4286d51949, type: 3}
+  - languageCode: pt-PT
+    text: Mas… Estudar incessantemente está a começar a afetar-me.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aunque... tanto estudiar sin parar me está pasando factura.
+    voiceClip: {fileID: 8300000, guid: 07b3e51972980234c8d55e0f643c03f1, type: 3}
+  - languageCode: es-MX
+    text: Aunque... estudiar sin descansos me está agotando mentalmente.
+    voiceClip: {fileID: 8300000, guid: 694466dcd1becb545b6fee08f90c7147, type: 3}
+  - languageCode: zh-CN
+    text: 不过……没完没了的学习已经开始让我吃不消了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais... Les révisions à n’en plus finir commencent pas mal à me peser.
+    voiceClip: {fileID: 8300000, guid: edf22c347dfb67e4a9a0ed9ab5678635, type: 3}
+  - languageCode: pl
+    text: Chociaż… ciągłe wkuwanie zaczyna dawać mi się we znaki.
+    voiceClip: {fileID: 8300000, guid: c1cf8274e2a5cb14a9e6449348eca535, type: 3}
+  - languageCode: vi
+    text: Mặc dù... việc học tập không ngừng đang bắt đầu ảnh hưởng đến tôi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Deși... învățatul fără oprire începe să-și spună cuvântul.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi... belajar terus-menerus mulai kerasa efeknya buatku.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kasoo... unti-unti na akong naaubos sa kakapaaral.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Gerçi... durmaksızın ders çalışmak üzerimde etkisini göstermeye başladı.
+    voiceClip: {fileID: 8300000, guid: 017bf940cd2c3f04daa6b8c02b6a30e5, type: 3}
+  - languageCode: it
+    text: Però… studiare senza sosta comincia a farsi sentire.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Lenže… z toho neustáleho učenia som už dosť unavený.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Allerdings... das ununterbrochene Lernen macht sich langsam bemerkbar.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Embora que... estudar sem parar esteja começando a me encher.
+    voiceClip: {fileID: 8300000, guid: 30a2abf52103e8944a476360951a8f71, type: 3}
+  - languageCode: nl
+    text: Al begint dat eindeloze studeren me wel op te breken…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でも…勉強ばかりで、ちょっと疲れが出てきてるんだ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хоча... безперервне навчання починає на мені позначатися.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හැබැයි… ඉවරයක් නැතුව පාඩම් කරලා දැන් නම් මට ටිකක් එපා වෙලා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d41e0f9023bdae6458a149df759a659c, type: 2}
+  voiceClip: {fileID: 8300000, guid: 90aca24e22aa42a4d97ed62c1ac39440, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Eh? Yeah, I'm fine. Why do you ask?
+  localizedText:
+  - languageCode: ru
+    text: Э? Да, я в порядке. Почему ты спрашиваешь?
+    voiceClip: {fileID: 8300000, guid: 313762e1a214d21478f4fed364ba8238, type: 3}
+  - languageCode: pt-PT
+    text: Eh? Sim, estou bem. Porque é que perguntas?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Eh? Si, estoy bien. ¿Por qué preguntas?
+    voiceClip: {fileID: 8300000, guid: 0ae2f696ab53bd34281672b9ab5256a3, type: 3}
+  - languageCode: es-MX
+    text: ¿Eh? Estoy perfectamente. ¿Por?
+    voiceClip: {fileID: 8300000, guid: 97710c2e1c06af14285f3f1ee872e077, type: 3}
+  - languageCode: zh-CN
+    text: 嗯？我没事啊。怎么这么问？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Hein ? Euh oui, ça va. Pourquoi tu me poses cette question ?
+    voiceClip: {fileID: 8300000, guid: 46e46bcd54ed7ec47831047bbe9982bf, type: 3}
+  - languageCode: pl
+    text: Tak, wszystko w porządku. Dlaczego pytasz?
+    voiceClip: {fileID: 8300000, guid: 20b98e9ccd90b3945bb4870adda9f394, type: 3}
+  - languageCode: vi
+    text: Ơ? Vâng, tôi ổn. Tại sao bạn hỏi?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Eh? Da, sunt bine. De ce întrebi?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Eh? Iya, aku nggak apa-apa. Kenapa tanya gitu?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Eh? oo, ayos lang ako. Bakit napatanong ka?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Eh, idare eder. Neden sordun?
+    voiceClip: {fileID: 8300000, guid: 4a212df5da6724e48b95b6a98fdd2b66, type: 3}
+  - languageCode: it
+    text: Eh? Si, sto bene. Perché lo chiedi?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Eh? Áno, mám sa dobre. prečo sa pýtaš?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hm? Ja, mir geht es gut. Warum fragst du?
+    voiceClip: {fileID: 8300000, guid: 6e209e91b53c4db46bc98a4ecdf7605f, type: 3}
+  - languageCode: pt-BR
+    text: Hã? É, estou bem. Por que a pergunta?
+    voiceClip: {fileID: 8300000, guid: bf09ae4fb14d64647b83a9f83c676a0c, type: 3}
+  - languageCode: nl
+    text: Hè? Ja, hoor. Hoezo?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: え？あぁ、大丈夫だよ。でもどうして？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: А? Так, усе гаразд. Чому питаєш?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඈ? ඔව්, මම හොඳින්. ඇයි අහන්නේ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b8474bd500dd3ca4e9b980a1823a5fd1, type: 2}
+  voiceClip: {fileID: 8300000, guid: 554161302f36c1a48826ef3e77807cba, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

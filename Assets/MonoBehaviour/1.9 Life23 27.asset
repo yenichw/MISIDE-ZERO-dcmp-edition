@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 27
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It's... got its moments.
+  localizedText:
+  - languageCode: ru
+    text: В нём... есть определённые моменты.
+    voiceClip: {fileID: 8300000, guid: 664372d43fee0bb4d8259dcb123e159a, type: 3}
+  - languageCode: pt-PT
+    text: Tem… Os seus momentos.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Tiene sus movidas.
+    voiceClip: {fileID: 8300000, guid: 392ade157beae5a4f900fa7643d130ba, type: 3}
+  - languageCode: es-MX
+    text: Es solo que... tiene sus cosas.
+    voiceClip: {fileID: 8300000, guid: 47e3875111b56144ea67cbd4586cbd66, type: 3}
+  - languageCode: zh-CN
+    text: 也不是……那里也有值得留恋的时刻。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Disons qu’il y a des hauts et des bas...
+    voiceClip: {fileID: 8300000, guid: 4a8b12a7e3497984f9866d3735f80c59, type: 3}
+  - languageCode: pl
+    text: Nie zawsze jest łatwo...
+    voiceClip: {fileID: 8300000, guid: dd11f56db08aaa54d8992018e5a4a5c8, type: 3}
+  - languageCode: vi
+    text: Nó... có những khoảnh khắc của nó.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Are... momentele ei.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ada... momen-momen bagusnya kok.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: May... mga magagandang sandali naman.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Şey... güzel yanları da var.
+    voiceClip: {fileID: 8300000, guid: b8140d511a6e03947ad503d355c06713, type: 3}
+  - languageCode: it
+    text: Beh… ha i suoi bei momenti.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Má aj… svetlé chvíľky.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Sie hat... ihre guten Momente.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Ele... tem seus momentos.
+    voiceClip: {fileID: 8300000, guid: b249d6f040d187949b98660328c5b1e3, type: 3}
+  - languageCode: nl
+    text: Het heeft… z’n goede momenten.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: まあ、たまにはいいこともあるかな。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: У ньому... бувають і хороші моменти.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒකෙත්… හොඳ වෙලාවල් තියෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: df50df1b6651ca6439080ae3633d3c55, type: 2}
+  voiceClip: {fileID: 8300000, guid: 77a99527f3a56534698296252026cba9, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Neutral
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

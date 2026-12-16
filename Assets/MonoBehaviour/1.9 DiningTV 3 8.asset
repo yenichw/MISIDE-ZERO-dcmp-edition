@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 DiningTV 3 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Does preserving old equipment frequently invoke nostalgia in you, Zero?
+  localizedText:
+  - languageCode: ru
+    text: Старые вещи часто вызывают у тебя ностальгию, Зеро?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Preservar equipamentos velhos costuma evocar essa nostalgia em ti, Zero?
+    voiceClip: {fileID: 8300000, guid: b33e045dc0d0f9d49b401c207ee62d8d, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Te suele dar nostalgia conservar aparatos viejos, Zero?
+    voiceClip: {fileID: 8300000, guid: 9f23bccb105fd7440ac5b7ef9314b749, type: 3}
+  - languageCode: es-MX
+    text: ¿Guardar cosas antiguas siempre te da tanta nostalgia, Zero?
+    voiceClip: {fileID: 8300000, guid: f46ffa6de9413a94abcbdf7be0581e36, type: 3}
+  - languageCode: zh-CN
+    text: Zero，保存老旧设备是不是经常会让你产生怀旧之情？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Garder tout ce vieil équipement te rend nostalgique, Zéro ?
+    voiceClip: {fileID: 8300000, guid: 89111d451fe68e84399a23f701e4b76f, type: 3}
+  - languageCode: pl
+    text: Czy stary sprzęt często wywołuje u ciebie nostalgię, Zero?
+    voiceClip: {fileID: 8300000, guid: ceb1244738599f54db031ea1a1f6f24f, type: 3}
+  - languageCode: vi
+    text: Việc bảo quản những thiết bị cũ có thường xuyên gợi lên nỗi nhớ trong bạn không, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Păstrarea echipamentelor vechi îți trezește des nostalgia, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apa menyimpan barang lama sering bikin kamu nostalgia, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nakaka nostalgic ba mag preserve ng mga lumang gamit, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Eski eşyaları evde tutmak nostalji hissi mi veriyor sana?
+    voiceClip: {fileID: 8300000, guid: 627559142f849d6478ad97bfef9572c9, type: 3}
+  - languageCode: it
+    text: Conservare le vecchie attrezzature ti suscita spesso nostalgia, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Často v tebe staré prístroje vyvolávajú nostalgiu, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Lösen alte Geräte bei dir oft nostalgische Gefühle aus, Zero?
+    voiceClip: {fileID: 8300000, guid: 7967bb08f6ab176428a71cd12cd7fffe, type: 3}
+  - languageCode: pt-BR
+    text: Coisas antigas como essa costumam te trazer memórias?
+    voiceClip: {fileID: 8300000, guid: 2a6b92e4fb1e55a4daa4799a175a1fa4, type: 3}
+  - languageCode: nl
+    text: Word je vaker nostalgisch van oude apparaten, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: Zeroさんは古いものを大事にしておくと、懐かしい気持ちになることはありますか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Старі речі часто викликають у тебе ностальгію, Зеро?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: සීරෝ, පරණ බඩු දැක්කම ඔයාට නිතරම පරණ කාලේ මතක් වෙනවද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: be199c5189cdeb54d890d60bc6cdefc9, type: 2}
+  voiceClip: {fileID: 8300000, guid: a99c5c0afc9af5b47b5fbacbde966816, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

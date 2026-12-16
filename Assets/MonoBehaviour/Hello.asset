@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1540dbdea24b88d2faa5c3f7a6ab80c4, type: 3}
+  m_Name: Hello
+  m_EditorClassIdentifier:
+  themeName: Hello
+  ambientLight: {r: 0.03137255, g: 0.015686275, b: 0.07450981, a: 1}
+  fogColor: {r: 0, g: 0, b: 0, a: 0}
+  outlineColor: {r: 0, g: 0, b: 0, a: 0}
+  lightColors:
+  - {r: 0.4554112, g: 0.54725885, b: 0.8113208, a: 0}
+  - {r: 0.377136, g: 0.48273593, b: 0.7075472, a: 0}
+  - {r: 0.6313726, g: 0.41960785, b: 0.3254902, a: 0}
+  - {r: 0.32079923, g: 0.4749493, b: 0.764151, a: 0}
+  emissiveColors:
+  - {r: 0, g: 0, b: 0, a: 0}
+  - {r: 0.1764706, g: 0.09803922, b: 0.09803922, a: 0}
+  - {r: 0.27450982, g: 0.1764706, b: 0.1764706, a: 0}
+  - {r: 1, g: 1, b: 1, a: 0}
+  - {r: 0.64705884, g: 0.64705884, b: 0.78431374, a: 0}
+  - {r: 1, g: 1, b: 1, a: 0}
+  - {r: 1, g: 0.4470588, b: 0.58120626, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 1, g: 0.6745098, b: 0.79308164, a: 1}
+  - {r: 1, g: 0.8509804, b: 0.8898594, a: 0.9843137}
+  particleColor: {r: 0, g: 0, b: 0, a: 0}

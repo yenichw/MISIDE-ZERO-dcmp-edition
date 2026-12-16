@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 ExitDoor 2 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Why is the door locked?!
+  localizedText:
+  - languageCode: ru
+    text: Почему дверь заперта?!
+    voiceClip: {fileID: 8300000, guid: c4495d46f98c07e4d8fdc695af5a1b82, type: 3}
+  - languageCode: pt-PT
+    text: Porque é que a porta está trancada?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡¿Por qué está la puerta bloqueada?!
+    voiceClip: {fileID: 8300000, guid: 3a13d49e1c0bf774b85efd2bd6ee9268, type: 3}
+  - languageCode: es-MX
+    text: ¡¿Por qué está la puerta cerrada?!
+    voiceClip: {fileID: 8300000, guid: 2535aa4e62940fe4fa742c2e8f2739a0, type: 3}
+  - languageCode: zh-CN
+    text: 为什么门锁着？！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Pourquoi la porte est verrouillée ?!
+    voiceClip: {fileID: 8300000, guid: d39d14be80641394da87531531b416c2, type: 3}
+  - languageCode: pl
+    text: Dlaczego drzwi są zamknięte?!
+    voiceClip: {fileID: 8300000, guid: 61b4500fe6ae50749a644cb165d57b6b, type: 3}
+  - languageCode: vi
+    text: Tại sao cửa lại bị khóa vậy?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: De ce e ușa încuiată?!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kenapa pintunya dikunci?!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo... iyon naman talaga ang dahilan kung bakit hindi ko pinakita iyon sa'yo ngayon.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Kapı niye kilitli!?
+    voiceClip: {fileID: 8300000, guid: f7cd54c8741ab6c4aa99eda8f4ea9929, type: 3}
+  - languageCode: it
+    text: Perché la porta non si apre?!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Prečo sú dvere zamknuté?!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Warum ist diese Tür abgeschlossen?!
+    voiceClip: {fileID: 8300000, guid: 349e92c5129071b41a6ff1cbca3f6a97, type: 3}
+  - languageCode: pt-BR
+    text: Por que a porta está trancada?!
+    voiceClip: {fileID: 8300000, guid: 30efc4fd5c91f4045b814ee5eda1b4b5, type: 3}
+  - languageCode: nl
+    text: Waarom zit de deur op slot?!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: なんでこのドア、鍵かかってんの？！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Чому двері замкнені?!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: දොරට අගුළු දාලා තියෙන්නේ ඇයි?!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e9aa2c4dcb713ad45be94eb485c58273, type: 2}
+  - {fileID: 11400000, guid: e9aa2c4dcb713ad45be94eb485c58273, type: 2}
+  voiceClip: {fileID: 8300000, guid: 13f8b1d849a1fb443b083be8869bc093, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Surprised
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

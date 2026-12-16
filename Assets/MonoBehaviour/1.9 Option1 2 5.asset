@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 2 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'I''m doing fine myself. '
+  localizedText:
+  - languageCode: ru
+    text: Я тоже в порядке.
+    voiceClip: {fileID: 8300000, guid: 4cdc3f0beff1a9d44a18f70b06988bab, type: 3}
+  - languageCode: pt-PT
+    text: Estou bem também.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Estoy bien.
+    voiceClip: {fileID: 8300000, guid: bfba5d8c139f42e4094e23fa8d00fff5, type: 3}
+  - languageCode: es-MX
+    text: Estoy bien.
+    voiceClip: {fileID: 8300000, guid: e43d7b288f82c80488ba7ec096b67efd, type: 3}
+  - languageCode: zh-CN
+    text: 我自己也挺好的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ça va, ça va.
+    voiceClip: {fileID: 8300000, guid: 23a8d8bb0a2b7344d877a8915a95d2a6, type: 3}
+  - languageCode: pl
+    text: Jakoś leci...
+    voiceClip: {fileID: 8300000, guid: 4adb2f015e06b634db9b7285df652cb1, type: 3}
+  - languageCode: vi
+    text: Bản thân tôi vẫn ổn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sunt bine și eu.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku juga baik.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Okay lang din ako.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: İdare ediyorum.
+    voiceClip: {fileID: 8300000, guid: ad9a0fd79a417354390cffaf16b47825, type: 3}
+  - languageCode: it
+    text: Sto bene.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Sám sa mám dobre.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Mir geht es auch gut.
+    voiceClip: {fileID: 8300000, guid: 4f5d5df3be34f5a43a572942c6eb5d5d, type: 3}
+  - languageCode: pt-BR
+    text: Eu também estou bem.
+    voiceClip: {fileID: 8300000, guid: ccd67be5f726ab549a347dcf49efb3c8, type: 3}
+  - languageCode: nl
+    text: Met mij gaat het ook goed.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 俺も元気だよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я теж у порядку.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මමත් හොඳින්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d247dcad7fc13db4a9561d96eae9954a, type: 2}
+  voiceClip: {fileID: 8300000, guid: d1d2756dd4038794db4ecfb44568e575, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

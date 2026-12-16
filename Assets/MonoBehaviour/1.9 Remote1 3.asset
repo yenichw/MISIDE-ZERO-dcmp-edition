@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Remote1 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I mean, I'd freak out too if someone just barged in and turned on my TV!
+  localizedText:
+  - languageCode: ru
+    text: Ну, я бы тоже запаниковал, если бы кто-то вломился и включил мой телевизор!
+    voiceClip: {fileID: 8300000, guid: bd64446ba2c3ec1438b2b4a7d61dcabe, type: 3}
+  - languageCode: pt-PT
+    text: Quer dizer, também me passaria se alguém entrasse e ligasse a televisão!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: A ver, ¡yo también me rayaría si alguien apareciera en mi casa y encendiera mi televisión!
+    voiceClip: {fileID: 8300000, guid: b4a7e9b1d1e29ac429c9c753c72b12ee, type: 3}
+  - languageCode: es-MX
+    text: Quiero decir, ¡yo igual me asustaría si alguien entrará en mi casa y encendiera la TV!
+    voiceClip: {fileID: 8300000, guid: 935083dbf5ecc644b80d601bd73a7a2c, type: 3}
+  - languageCode: zh-CN
+    text: 我是说，换成谁，突然有人闯进来打开自己的电视，都会吓一跳吧！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Enfin, je flipperais aussi si quelqu'un débarquait comme ça pour allumer ma télé...
+    voiceClip: {fileID: 8300000, guid: dd41b239c974c8e43bd73ad001ed1e65, type: 3}
+  - languageCode: pl
+    text: Nie żeby coś, ale też byłbym zły, gdyby ktoś wpadł mi do domu i włączył mój telewizor!
+    voiceClip: {fileID: 8300000, guid: a9db26f7b9aedcb41911f61ee9fef250, type: 3}
+  - languageCode: vi
+    text: Ý tôi là, tôi cũng sẽ tức giận nếu có người đột nhập vào nhà và bật TV của tôi!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Adică, și eu m-aș speria dacă cineva ar intra pur și simplu și mi-ar porni televizorul!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Maksudku, aku juga bakal kaget kalau ada orang tiba-tiba masuk terus nyalain TV-ku!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: I mean, magugulat din ako kapag may nanghimasok at binuksan ang TV ko!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani, biri evime girse ve televizyonumu açsa bende çıldırırdım!
+    voiceClip: {fileID: 8300000, guid: 79921dc9f82f6b543847590594082cad, type: 3}
+  - languageCode: it
+    text: Nel senso, anch'io impazzirei se qualcuno irrompesse a casa mia e accendesse la mia TV!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Chcem tým povedať, že by som sa tiež zbláznil, keby niekto vtrhol dnu a zapol mi televízor!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich würde auch ausrasten, wenn einfach jemand reinkommt und meinen Fernseher einschaltet!
+    voiceClip: {fileID: 8300000, guid: c7eb5d10a9beb4442905f4d4a8071d8e, type: 3}
+  - languageCode: pt-BR
+    text: Quer dizer, eu também ia surtar se alguém aparecesse do nada e ligasse minha TV!
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Tja, ik zou ook schrikken als iemand binnen zou komen en mijn TV aan zou zetten!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: だって、誰かが勝手に入ってテレビつけたら俺も焦るしな！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну, я б теж перелякався, якби хтось просто ввалився до мене й увімкнув телевізор!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: කාගෙහරි ගෙදරකට කඩාගෙන ඇවිත් ටීවී එක දැම්මොත් කවුරු වුණත් ගැස්සෙනවනේ. මාත් එහෙමයි!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: a88d051491a03bf4f8a278465d9e2e26, type: 2}
+  voiceClip: {fileID: 8300000, guid: ed6a3699b4dd94441b4e3a9b08bae264, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression:
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

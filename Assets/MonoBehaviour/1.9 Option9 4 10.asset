@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Besides, I do care about people, and you're no exception!
+  localizedText:
+  - languageCode: ru
+    text: К тому же я действительно забочусь о людях, и ты — не исключение!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Para além disso, eu preocupo-me com as pessoas, e tu não és exceção!
+    voiceClip: {fileID: 8300000, guid: 463e91336cde41e4fac6f9f6e525dd8c, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Además, me importan las personas, y tú no eres una excepción.
+    voiceClip: {fileID: 8300000, guid: f6374a629439acd4e965bc9640be5e16, type: 3}
+  - languageCode: es-MX
+    text: Además, me importan las personas, ¡y tú no eres la excepción!
+    voiceClip: {fileID: 8300000, guid: d19823c49257c4840ac10c8b7b0c3560, type: 3}
+  - languageCode: zh-CN
+    text: 而且，我确实关心别人，你当然也不例外！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je tiens aux gens, et tu ne fais pas exception à la règle !
+    voiceClip: {fileID: 8300000, guid: 0e4d446782ab51948939ebc0b888e992, type: 3}
+  - languageCode: pl
+    text: Zresztą, zależy mi na innych, a ty nie jesteś wyjątkiem!
+    voiceClip: {fileID: 8300000, guid: aedc1eacc6e041d43af52f3ab6147304, type: 3}
+  - languageCode: vi
+    text: Hơn nữa, tôi cũng quan tâm đến mọi người, và bạn cũng không ngoại lệ!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: În plus, îmi pasă de oameni, și tu nu faci excepție!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Lagipula, aku peduli sama orang-orang, dan kamu bukan pengecualian!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Tsaka, nagmamalasakit ako sa mga tao, at kasama ka na roon!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani insanları gerçekten önemsiyorum bu özellikle sana sergilediğim bir tutum değil!
+    voiceClip: {fileID: 8300000, guid: 683b85638e530d543992135e03197e52, type: 3}
+  - languageCode: it
+    text: Inoltre, mi preoccupo per tutti, e tu non fai eccezione!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: A okrem toho mi na ľuďoch záleží. Aj na tebe!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Außerdem kümmere ich mich um Menschen, und du bist da keine Ausnahme!
+    voiceClip: {fileID: 8300000, guid: fc1270e67be69f243aecb13ec9953ea8, type: 3}
+  - languageCode: pt-BR
+    text: Além disso, eu me importo com as pessoas, e você não é exceção!
+    voiceClip: {fileID: 8300000, guid: 8ab412e642a02be4d86998a521b36cb9, type: 3}
+  - languageCode: nl
+    text: Ik geef om mensen. Ook om jou!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 私は人のことを大切に思っていますし…あなたも例外ではありません。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: До того ж я справді дбаю про людей, а ти — не виняток!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අනික මම මිනිස්සු ගැන සැලකිලිමත්. ඔයා ගැනත් එහෙමයි!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 1d9a8dbdbc633d34da1d715d80445ed8, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3095f79688ca24846b46fda2d88a5696, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: BigSmile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It can also come from products like sauces or broths.
+  localizedText:
+  - languageCode: ru
+    text: Он также может содержаться в таких продуктах, как соусы или бульоны.
+    voiceClip: {fileID: 8300000, guid: 774360e53daf2684fa5550e417ca2b8b, type: 3}
+  - languageCode: pt-PT
+    text: Também vem de outros produtos como molhos e caldos.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: También está en cosas como salsas o caldos.
+    voiceClip: {fileID: 8300000, guid: f90695497f82a3643844846f4c188412, type: 3}
+  - languageCode: es-MX
+    text: También puede venir de productos como las salsas o caldos.
+    voiceClip: {fileID: 8300000, guid: 9986bf757b57af44cad9d1f65e401998, type: 3}
+  - languageCode: zh-CN
+    text: 酱料、汤底之类的东西里也可能含有钠。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: On en trouve aussi dans les sauces ou les bouillons.
+    voiceClip: {fileID: 8300000, guid: 999f301b74096e8478d86ecc12aaf964, type: 3}
+  - languageCode: pl
+    text: Może również pochodzić z produktów takich jak sosy lub buliony.
+    voiceClip: {fileID: 8300000, guid: 2307a64d2aa0c6c4695e786629ae7ccf, type: 3}
+  - languageCode: vi
+    text: Nó cũng có thể đến từ các sản phẩm như nước sốt hoặc nước dùng.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Poate veni și din produse precum sosuri sau supe concentrate.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Bisa juga dari saus atau kaldu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Puwede rin siya galing sa mga ibang product katulad ng sauces or broths.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sos veya onun gibi ürünlerde de bulunabiliyor.
+    voiceClip: {fileID: 8300000, guid: 0557c4720c5db1740ac2eba619759df0, type: 3}
+  - languageCode: it
+    text: Può anche derivare da prodotti come salse o brodi.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Je aj v omáčkach alebo vývaroch.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Es steckt auch in Dingen wie Saucen oder Brühen.
+    voiceClip: {fileID: 8300000, guid: 65ac02136babe5c47a580a6c2a0aa347, type: 3}
+  - languageCode: pt-BR
+    text: Ele também pode vir de produtos como molhos e caldos.
+    voiceClip: {fileID: 8300000, guid: 10b9e1ae9a9d1f1469c35ef8fc515def, type: 3}
+  - languageCode: nl
+    text: Het zit ook in dingen als sauzen en bouillon.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 調味料や出汁の中にも入ってるんだ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Він також може бути в таких продуктах, як соуси чи бульйони.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: සෝස්වල, සුප් හොද්දෙත් ඒවා තියෙන්න පුළුවන්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c5e794bf64e29c14295a11ebc9c8eeea, type: 2}
+  voiceClip: {fileID: 8300000, guid: 73307c6c1cdaf154da91ec104e580675, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life2 4 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'It''s possible. '
+  localizedText:
+  - languageCode: ru
+    text: Возможно.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: É possível.
+    voiceClip: {fileID: 8300000, guid: 4591cf52aa811424c837fa2bc211a807, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Es posible.
+    voiceClip: {fileID: 8300000, guid: 6e6f6785589299149aea077863b0bc76, type: 3}
+  - languageCode: es-MX
+    text: Puede ser.
+    voiceClip: {fileID: 8300000, guid: 9fd1371267938974b976740b6b3cd293, type: 3}
+  - languageCode: zh-CN
+    text: 有这个可能。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C'est possible.
+    voiceClip: {fileID: 8300000, guid: 7ab255dfa8ccd6a4bb52252b5d353016, type: 3}
+  - languageCode: pl
+    text: Możliwe.
+    voiceClip: {fileID: 8300000, guid: 658095a1b6400f04f857299da99d0e24, type: 3}
+  - languageCode: vi
+    text: Cũng có thể.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: E posibil.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Bisa jadi.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pwede.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Olabilir.
+    voiceClip: {fileID: 8300000, guid: 62098799d11f46944b26291c133c3e38, type: 3}
+  - languageCode: it
+    text: Può darsi.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To je možné.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das ist möglich.
+    voiceClip: {fileID: 8300000, guid: 52b3b82055b589f43bc066a62d026815, type: 3}
+  - languageCode: pt-BR
+    text: É possível.
+    voiceClip: {fileID: 8300000, guid: 31c8fe4a9d0bb4f4791101333db0b645, type: 3}
+  - languageCode: nl
+    text: Zou kunnen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そうかも
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Можливо.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: වෙන්න පුළුවන්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 45521edd23b9b094ab4651bd609207f4, type: 2}
+  voiceClip: {fileID: 8300000, guid: 7e70a3fa05d7d4d4f92ff12264fc1084, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.75
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

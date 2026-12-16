@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 StartMeal 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Hey, you're the one giving me hospitality.
+  localizedText:
+  - languageCode: ru
+    text: Эй, это ты оказываешь мне гостеприимство.
+    voiceClip: {fileID: 8300000, guid: 3c2feb8dd66af224d8eb950f8d0e1b96, type: 3}
+  - languageCode: pt-PT
+    text: Ei, és tu que estás a receber-me bem.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Oye, eres tú la que me está mimando.
+    voiceClip: {fileID: 8300000, guid: 0ebc5dd7f2968584489f4f510ba986cf, type: 3}
+  - languageCode: es-MX
+    text: Ey, tú fuiste la que fue amable recibiéndome.
+    voiceClip: {fileID: 8300000, guid: cb9054515a14b564da038e1e6ada5070, type: 3}
+  - languageCode: zh-CN
+    text: 嘿，毕竟是你在热情招待我。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Écoute, c’est toi qui m’accueilles ici.
+    voiceClip: {fileID: 8300000, guid: 17929fb6e9bf18d42bdf7a2a0030c152, type: 3}
+  - languageCode: pl
+    text: Hej, to ja nadużywam twojej gościnności.
+    voiceClip: {fileID: 8300000, guid: dc7535ff4ccbab845bc7cabeceb908ff, type: 3}
+  - languageCode: vi
+    text: Này, cậu là người tiếp đãi tôi đấy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Hei, tu ești cea care îmi oferă ospitalitate.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Hei, kamu kan sudah menjamuku dengan baik.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Uy, ikaw naman ang nag-aasikaso sa'kin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Burada beni ağırlayan sensin.
+    voiceClip: {fileID: 8300000, guid: e7b0c6df92ea4ac4d89329397bcc0a23, type: 3}
+  - languageCode: it
+    text: Ehi, sei tu che mi stai ospitando.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Hej, veď ty ma tu hostíš.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hey, du bist doch die Gastgeberin hier.
+    voiceClip: {fileID: 8300000, guid: 2f4b0074f463eaf478f56562c71e590c, type: 3}
+  - languageCode: pt-BR
+    text: Ei, você que está fazendo tudo para mim.
+    voiceClip: {fileID: 8300000, guid: c078e1f9a64eabe409ff8571ffd90c8c, type: 3}
+  - languageCode: nl
+    text: Hé, jij bent degene die me hier zo gastvrij ontvangt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いや、だっておもてなしをしてくれてるのは君だろ？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ей, це ж ти мене гостиш.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අයියෝ, මට සලකන්නේ ඔයානේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e652902ba2f2e1041bf274313712ca04, type: 2}
+  voiceClip: {fileID: 8300000, guid: 347d26cf4d04460439788d8fd6aa0e81, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

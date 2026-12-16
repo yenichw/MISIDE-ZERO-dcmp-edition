@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: If that's the case, how do you know about... players in general?
+  localizedText:
+  - languageCode: ru
+    text: Если это так, то откуда ты знаешь о... игроках в целом?
+    voiceClip: {fileID: 8300000, guid: e7b4c761ea16faa4fa4d03260257786b, type: 3}
+  - languageCode: pt-PT
+    text: Se isso é o caso, como é que sabes dos... Outros jogadores, no geral?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Entonces, ¿cómo sabes... que existen los jugadores?
+    voiceClip: {fileID: 8300000, guid: 136e00c40759eb94ab4faf9fe704bb96, type: 3}
+  - languageCode: es-MX
+    text: Si es así, ¿cómo sabes tanto de... los jugadores?
+    voiceClip: {fileID: 8300000, guid: f0cdf5e4e957b4049897af7a7d773846, type: 3}
+  - languageCode: zh-CN
+    text: 既然如此，你又是怎么知道……玩家这些事的？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Si c'est le cas, comment tu es au courant pour... les joueurs en général ?
+    voiceClip: {fileID: 8300000, guid: be0b3818b729fcb4b82e6772fe1bbf49, type: 3}
+  - languageCode: pl
+    text: Jeśli tak, to skąd wiesz cokolwiek o… graczach?
+    voiceClip: {fileID: 8300000, guid: 4ab75302103068b43a7cb9f633bff395, type: 3}
+  - languageCode: vi
+    text: Nếu đúng như vậy thì làm sao bạn biết về... người chơi nói chung?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dacă e așa, de unde știi despre... jucători, în general?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kalau gitu, gimana kamu tahu soal... pemain secara umum?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kung ganun, paano mo nalaman ang tungkol sa... mga player?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Madem öyle, genel olarak oyuncular hakkında nasıl bilgi sahibisin?
+    voiceClip: {fileID: 8300000, guid: 900c1c6c5bef57740bc4235e9ad38709, type: 3}
+  - languageCode: it
+    text: Se è così, come fai a sapere dei... giocatori in generali?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ako potom vôbec vieš o hráčoch?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wenn das so ist, woher weißt du dann überhaupt von... Spielern im Allgemeinen?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Se é assim, como você sabe sobre... jogadores em geral?
+    voiceClip: {fileID: 8300000, guid: d1367c909bdfe934ba717ecc6807b0c0, type: 3}
+  - languageCode: nl
+    text: Hoe weet je dan überhaupt wat spelers zijn?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そうだとしたら…どうしてプレイヤーのことを知ってるの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Якщо так, то звідки ти знаєш про... гравців загалом?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එහෙම නම් ඔයා සාමාන්‍යයෙන්… ක්‍රීඩකයෝ ගැන දන්නේ කොහොමද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4d19393a41d6365459c9e693c38709d3, type: 2}
+  voiceClip: {fileID: 8300000, guid: d069a5edd63fb974ca2514c8cca3654f, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

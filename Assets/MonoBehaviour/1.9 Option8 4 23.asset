@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 23
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Considering your kindness in your occupation alone...
+  localizedText:
+  - languageCode: ru
+    text: Если учесть только твою доброту в твоей профессии...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Considerando a tua gentileza só pela tua ocupação…
+    voiceClip: {fileID: 8300000, guid: 07614a6f9acc0934eae900877226f80d, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Solo con ver la bondad en tu profesión...
+    voiceClip: {fileID: 8300000, guid: 49c0b887d745e8045bb4c0cef6298c6f, type: 3}
+  - languageCode: es-MX
+    text: Considerando lo bueno que eres en tu profesión...
+    voiceClip: {fileID: 8300000, guid: 11cd3daa4f4a28a438888b1d2e071ab8, type: 3}
+  - languageCode: zh-CN
+    text: 光是想到你选择的职业方向，就能看出这一点……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Rien que par ta vocation, on voit toute la gentillesse dont tu fais preuve...
+    voiceClip: {fileID: 8300000, guid: 5f10026c702f81a4fb06ca311d14a558, type: 3}
+  - languageCode: pl
+    text: Patrząc tylko na twoją uprzejmość w tym co robisz…
+    voiceClip: {fileID: 8300000, guid: b7f168c19fd229a41a6530fb55e061a8, type: 3}
+  - languageCode: vi
+    text: Chỉ xét đến lòng tốt của bạn trong nghề nghiệp của bạn...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Având în vedere bunătatea ta doar din ce faci...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Melihat kebaikanmu dari pekerjaanmu saja...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kung iisipin ang kabutihan mo kahit sa trabaho mo pa lang...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: İstediğin meslekte bile bu kadar yardımsever olduğunu düşününce..
+    voiceClip: {fileID: 8300000, guid: 59184a80e127875479a99cb9be4bbeda, type: 3}
+  - languageCode: it
+    text: Già da quello che studi si capisce che sei un ragazzo generoso…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Už len z toho, čo chceš robiť, vidno, aký si láskavý…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Allein schon wenn man deine Freundlichkeit in Bezug auf deinen Beruf betrachtet...
+    voiceClip: {fileID: 8300000, guid: 9092a25a6d31764488d4b66f86837d71, type: 3}
+  - languageCode: pt-BR
+    text: Considerando o seu carinho pela sua ocupação...
+    voiceClip: {fileID: 8300000, guid: 7f7b767e38f1b5b4bb0b1df1f88c12ad, type: 3}
+  - languageCode: nl
+    text: Aan wat je met je studie wilt doen, merk ik al hoe lief je bent…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: その勉強ぶりからしても、優しさが伝わってきます…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Зважаючи вже на саму лише твою доброту у виборі фаху...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා ඉගෙනගෙන කරන්න යන දේවලින්ම ඔයා කොච්චර කරුණාවන්තද කියලා පේනවා…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4c27d7e061417a94db2f931c6e1cab32, type: 2}
+  voiceClip: {fileID: 8300000, guid: 96391fd35112e7a458e2e9353f2f8c7b, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

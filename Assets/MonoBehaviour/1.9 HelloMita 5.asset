@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloMita 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Well it's nice to meet you.
+  localizedText:
+  - languageCode: ru
+    text: Ну, приятно познакомиться с тобой.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Bem, é bom conhecer-te.
+    voiceClip: {fileID: 8300000, guid: fd519d62b03ba444db93b3c1a41915fd, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bueno, encantada de conocerte.
+    voiceClip: {fileID: 8300000, guid: 7485141b74f214c4cbff62c55d5c36fd, type: 3}
+  - languageCode: es-MX
+    text: Bueno, encantada de conocerte.
+    voiceClip: {fileID: 8300000, guid: 75f077fa5db2b6d4487170a17cbbe7e9, type: 3}
+  - languageCode: zh-CN
+    text: 很高兴认识你。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Eh bien, ravie de faire ta connaissance.
+    voiceClip: {fileID: 8300000, guid: 61e03c13ab5b77342bc2bad12df29d63, type: 3}
+  - languageCode: pl
+    text: Cóż, miło mi cię poznać.
+    voiceClip: {fileID: 8300000, guid: e151e057f4f167041868ab595f4bc4ad, type: 3}
+  - languageCode: vi
+    text: Vậy thì xin hân hạnh được gặp mặt.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ei bine, îmi pare bine să te cunosc.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Wah, salam kenal ya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Well ikinagagalak kong makilala ka.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: O zaman tanıştığıma memnun oldum!
+    voiceClip: {fileID: 8300000, guid: 87a429c40f7ee874f84b610c25081a84, type: 3}
+  - languageCode: it
+    text: Piacere di conoscerti.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Som rád, že ťa spoznávam.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Freut mich, dich kennzulernen.
+    voiceClip: {fileID: 8300000, guid: 16bc50551eca03644b262d1c51dc30c5, type: 3}
+  - languageCode: pt-BR
+    text: Bom, é um prazer te conhecer.
+    voiceClip: {fileID: 8300000, guid: 95a1b99203d091d48986d1cabbfd0029, type: 3}
+  - languageCode: nl
+    text: Nou het is leuk je te ontmoeten!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: お会いできて嬉しいです
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Що ж, приємно познайомитися.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාව හම්බවෙච්ච එක ගැන සතුටුයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e95737904f9299942b10eee4458b6b40, type: 2}
+  voiceClip: {fileID: 8300000, guid: 18a043dec31edfb4c89276a5c1ea22bf, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

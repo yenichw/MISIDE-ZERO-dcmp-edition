@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Pictures 4 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: These pictures of you look good.
+  localizedText:
+  - languageCode: ru
+    text: Хорошие у тебя тут картинки.
+    voiceClip: {fileID: 8300000, guid: 2514b0f9b0bd8be4f858c74a84db371f, type: 3}
+  - languageCode: pt-PT
+    text: Estes desenhos teus são bons.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Estas fotos tuyas quedan muy bien.
+    voiceClip: {fileID: 8300000, guid: 4237fde93b3bb45418ae630bef3f0cd2, type: 3}
+  - languageCode: es-MX
+    text: Luces muy bien en estos cuadros.
+    voiceClip: {fileID: 8300000, guid: a5660ec0eac36b74c99fa8835874e908, type: 3}
+  - languageCode: zh-CN
+    text: 这些你的照片挺好看的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Elles sont super, ces illustratons de toi !
+    voiceClip: {fileID: 8300000, guid: 110df0eb517b2d144b7e23721a648cb1, type: 3}
+  - languageCode: pl
+    text: Fajnie wyszłaś na tych obrazkach.
+    voiceClip: {fileID: 8300000, guid: 42aa9d3ec74c9fc4d98d3ab0ecdd3012, type: 3}
+  - languageCode: vi
+    text: Mấy bức hình của cậu đẹp đấy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Pozele astea cu tine arată bine.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Foto-fotomu di sini kelihatan bagus.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Maganda yung mga larawan mo dito.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu resimler çok güzel görünüyor.
+    voiceClip: {fileID: 8300000, guid: 4f8dbc68731132241b5130c53cd92a36, type: 3}
+  - languageCode: it
+    text: Questi ritratti di te sono belli.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Na tých obrázkoch vyzeráš dobre.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Die Bilder von dir sehen echt gut aus.
+    voiceClip: {fileID: 8300000, guid: 65255f8bd44b9324ca7b519e637e3e57, type: 3}
+  - languageCode: pt-BR
+    text: Esses desenhos ficaram ótimos.
+    voiceClip: {fileID: 8300000, guid: cbab471b703881748946166dc5923da5, type: 3}
+  - languageCode: nl
+    text: Je ziet er goed uit op die plaatjes.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: この絵、すごくいいね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ці картини в тебе гарні.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේ පින්තූරවල ඔයා ලස්සනයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 00700bf36f169df44af1ded8e8979d71, type: 2}
+  voiceClip: {fileID: 8300000, guid: a352663382f8104438dcdce3406d957e, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stereo21 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Sooo...
+  localizedText:
+  - languageCode: ru
+    text: Нууу...
+    voiceClip: {fileID: 8300000, guid: 9e24c35c24ff3c64d9aa6255897846bb, type: 3}
+  - languageCode: pt-PT
+    text: Então...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Asi que...
+    voiceClip: {fileID: 8300000, guid: bdc47aab502a9c54fb1b5a5e87959efe, type: 3}
+  - languageCode: es-MX
+    text: Entonces...
+    voiceClip: {fileID: 8300000, guid: 08e57c10ab383f349b7f4c3d83fedde9, type: 3}
+  - languageCode: zh-CN
+    text: 那个……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bonnn...
+    voiceClip: {fileID: 8300000, guid: 91973ecba014c164cb3e5c6ea2bc7e37, type: 3}
+  - languageCode: pl
+    text: Więęęęc...
+    voiceClip: {fileID: 8300000, guid: 4dfdc146f7239c54f98b971f2927fb8d, type: 3}
+  - languageCode: vi
+    text: ôi...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Deci...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Jadiii...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sooo...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Şimdi...
+    voiceClip: {fileID: 8300000, guid: 004ed7cdc6e3a264ba9329eefcc650d8, type: 3}
+  - languageCode: it
+    text: Quindiii...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: taaak...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Alsooo...
+    voiceClip: {fileID: 8300000, guid: 4ea7db5f85aff3c459fd23c7d5a8a1d6, type: 3}
+  - languageCode: pt-BR
+    text: Então...
+    voiceClip: {fileID: 8300000, guid: 55aec6f5db4db2b4eb6967e8fb5732e1, type: 3}
+  - languageCode: nl
+    text: Dussss...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えーっと…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Отжеее...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඉතින්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 143937b92e1dca74884dc8fc6e56b075, type: 2}
+  voiceClip: {fileID: 8300000, guid: 9c70e86a284596742aad740259c8a7c1, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

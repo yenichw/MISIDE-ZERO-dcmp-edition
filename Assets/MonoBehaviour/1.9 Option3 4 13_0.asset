@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Most of the time, it's nice ambience.
+  localizedText:
+  - languageCode: ru
+    text: Большую часть времени здесь царит приятная атмосфера.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: A maior parte das vezes é uma música de ambiente agradável.
+    voiceClip: {fileID: 8300000, guid: 0c3934e8158c5d34a949a8f1f3824f1d, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Casi siempre da una muy buena ambientación.
+    voiceClip: {fileID: 8300000, guid: 629b8801033ef81498a97b3f61bcff9c, type: 3}
+  - languageCode: es-MX
+    text: La mayoria del tiempo da buena ambientación.
+    voiceClip: {fileID: 8300000, guid: 178d778cdb78e8449a1b497e8bb9fe36, type: 3}
+  - languageCode: zh-CN
+    text: 大多数时候，它只是很舒服的背景音。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: La plupart du temps, c'est une ambiance plutôt agréable.
+    voiceClip: {fileID: 8300000, guid: 9b952b59558356a40b7ec943d80c8ab6, type: 3}
+  - languageCode: pl
+    text: Większość czasu to przyjemny ambient.
+    voiceClip: {fileID: 8300000, guid: 709c72088de37374b9494ced7a182217, type: 3}
+  - languageCode: vi
+    text: Hầu hết thời gian, đó là bầu không khí tốt đẹp.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: De cele mai multe ori e un ambient plăcut.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Seringnya sih jadi musik latar yang enak.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero kadalasan maganda yung ambience niya.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Çoğu zaman hoş bir ortamdır.
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Di solito crea una bella atmosfera.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Väčšinou je to len príjemná hudba v pozadí.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Meistens ist es einfach eine angenehme Hintergrundmusik.
+    voiceClip: {fileID: 8300000, guid: 85688f3b7bd31fe4a8320f987182398b, type: 3}
+  - languageCode: pt-BR
+    text: Na maior parte do tempo, é bem agradável.
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Meestal is het gewoon fijne achtergrondmuziek.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: なので大抵は、心地よい環境音になっています
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Здебільшого це приємна атмосфера.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ගොඩක් වෙලාවට ඒක හොඳ පසුබිම් සංගීතයක් විතරයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 49f2ee3078178e843a28507a4e2e9399, type: 2}
+  voiceClip: {fileID: 8300000, guid: 2a28538484c0d2e42ad69afcaba5c19f, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

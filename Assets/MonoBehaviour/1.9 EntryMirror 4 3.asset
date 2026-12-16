@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 EntryMirror 4 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: but this one doesn't?
+  localizedText:
+  - languageCode: ru
+    text: а в этом нет?
+    voiceClip: {fileID: 8300000, guid: 5f720d4aa720e1242b37ae9a85766e6e, type: 3}
+  - languageCode: pt-PT
+    text: mas este não tem?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿pero este no?
+    voiceClip: {fileID: 8300000, guid: 7be1a5b829ef6cb41a03bb40889291ee, type: 3}
+  - languageCode: es-MX
+    text: ¿Pero este no lo tiene?
+    voiceClip: {fileID: 8300000, guid: 05bfeb01f86d4e142952ad88c454d127, type: 3}
+  - languageCode: zh-CN
+    text: 但这面镜子却没有？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais celui-ci n’en a pas ?
+    voiceClip: {fileID: 8300000, guid: e6fafd331a3905e48a8bb80e84becdc6, type: 3}
+  - languageCode: pl
+    text: a w tym nie?
+    voiceClip: {fileID: 8300000, guid: 0ecf7c91a1d15d34c868490d59e25eb9, type: 3}
+  - languageCode: vi
+    text: còn cái này thì không à?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: dar asta nu are?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: tapi yang ini kok nggak ada?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: pero ito wala?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama bu aynanın yok?
+    voiceClip: {fileID: 8300000, guid: 025368d4bdafc684f9b4b5093be5d912, type: 3}
+  - languageCode: it
+    text: ma questo no?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: ale v tomto nie?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: aber dieses hier nicht?
+    voiceClip: {fileID: 8300000, guid: af53a1343adaa0f41ac1ee9ecf0170a5, type: 3}
+  - languageCode: pt-BR
+    text: mas este aqui não?
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: maar in deze niet?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: この鏡にはないのか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: а в цьому немає?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒත් මේකේ පේන්නේ නැද්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 3b9a168388df00d46b41d90015efd2da, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3d1f6d313fdceed4eb30583b85486a71, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

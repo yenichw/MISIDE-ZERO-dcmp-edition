@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 25
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Compared to how MY world looks?
+  localizedText:
+  - languageCode: ru
+    text: По сравнению с тем, как выглядит МОЙ мир?
+    voiceClip: {fileID: 8300000, guid: 3d27e40bfd74ea14685a29b01b877b00, type: 3}
+  - languageCode: pt-PT
+    text: Comparando às do MEU mundo?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Comparado con cómo es MI mundo...
+    voiceClip: {fileID: 8300000, guid: 764a8cccbc1b72940a3151812dcd9fe9, type: 3}
+  - languageCode: es-MX
+    text: ¿Comparada con MI mundo?
+    voiceClip: {fileID: 8300000, guid: ea255d727150d444ebf245d48ba5645d, type: 3}
+  - languageCode: zh-CN
+    text: 和我所在的那个世界相比呢？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Comparé à ce à quoi ressemble MON monde ?
+    voiceClip: {fileID: 8300000, guid: 54d3996abbb9130489ff721697e36219, type: 3}
+  - languageCode: pl
+    text: W porównaniu do tego jak wygląda MÓJ świat?
+    voiceClip: {fileID: 8300000, guid: ca599740c5752624aba2864f94dd6af9, type: 3}
+  - languageCode: vi
+    text: So với thế giới của TÔI trông như thế nào?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Comparat cu cum arată lumea MEA?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Dibandingin sama duniaku?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kung ikukumpara sa hitsura ng MUNDO ko?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ENİM dünyamın nasıl göründüğüyle karşılaştırınca mı?
+    voiceClip: {fileID: 8300000, guid: 6e8effd4a9caa434a960467ebb166a39, type: 3}
+  - languageCode: it
+    text: In confronto al MIO di mondo?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: V porovnaní s tým, ako vyzerá MÔJ svet?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Verglichen damit, wie MEINE Welt aussieht?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Comparado com o MEU mundo?
+    voiceClip: {fileID: 8300000, guid: c6636219f6c0d92458bc791388bec2e7, type: 3}
+  - languageCode: nl
+    text: Vergeleken met hoe MÍJN wereld eruitziet?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 俺の世界と比べて、ここは悪くないかな？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Порівняно з тим, який МІЙ світ на вигляд?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මගේ ලෝකේ පෙනුමත් එක්ක සසඳලා බැලුවොත්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 54903b14d6d8e5d4d95d5a40087021bc, type: 2}
+  voiceClip: {fileID: 8300000, guid: f3792fddecb57ed46836a6f110d758f5, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

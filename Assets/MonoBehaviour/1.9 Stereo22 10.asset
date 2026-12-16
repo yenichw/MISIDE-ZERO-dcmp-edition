@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stereo22 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It's okay, I forgive you.
+  localizedText:
+  - languageCode: ru
+    text: Все в порядке, я прощаю тебя.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Tá tudo bem, eu desculpo-te.
+    voiceClip: {fileID: 8300000, guid: ae025b231319aef4ab8257d5920f8a1f, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No pasa nada, te perdono.
+    voiceClip: {fileID: 8300000, guid: ff5d4be513a0b1a46853904b673dceef, type: 3}
+  - languageCode: es-MX
+    text: No te preocupes, te perdono.
+    voiceClip: {fileID: 8300000, guid: b940f4759dce7294a8fab502780bbff1, type: 3}
+  - languageCode: zh-CN
+    text: 没关系，我原谅你了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ce n’est rien, ne t’en fais pas.
+    voiceClip: {fileID: 8300000, guid: dea420a25122f7d44be07b4807d20f0f, type: 3}
+  - languageCode: pl
+    text: W porządku. Wybaczam ci.
+    voiceClip: {fileID: 8300000, guid: 1fb752e57c6d80c41ad0de1399dbad29, type: 3}
+  - languageCode: vi
+    text: Không sao đâu, tôi tha thứ cho bạn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: E în regulă, te iert.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nggak apa-apa, aku maafkan kok.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Okay lang, pinapatawad na kita.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sorun değil, affediyorum seni.
+    voiceClip: {fileID: 8300000, guid: 74d43805e1e763a46957b53eec6e6e47, type: 3}
+  - languageCode: it
+    text: Tranquillo, ti perdono.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To je v poriadku, odpúšťam ti.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Schon gut, ich vergebe dir.
+    voiceClip: {fileID: 8300000, guid: 4634c0872132d7645bda79455a7cde4f, type: 3}
+  - languageCode: pt-BR
+    text: Tudo bem, eu te perdoo.
+    voiceClip: {fileID: 8300000, guid: d6bbed6b4c9d55b4abf075e46675e502, type: 3}
+  - languageCode: nl
+    text: Het is oke, ik vergeef je.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 大丈夫ですよ、許します
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Нічого, я тебе прощаю.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: කමක් නෑ, මම සමාව දෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 0}
+  voiceClip: {fileID: 8300000, guid: 2d743ab6313f54840be4c0c5d6ed19b1, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life2 4 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Feeling tired at all, Zero?
+  localizedText:
+  - languageCode: ru
+    text: Не устал, Зеро?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Sentes-te cansado, Zero?
+    voiceClip: {fileID: 8300000, guid: 6e6e3da2781ba6245ab90b2e4da74b61, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Te sientes cansado, Zero?
+    voiceClip: {fileID: 8300000, guid: 35bac106e8adfc14d812a207f264c436, type: 3}
+  - languageCode: es-MX
+    text: ¿Ya te sientes cansado, Zero?
+    voiceClip: {fileID: 8300000, guid: bb56818a57420dc48a8dd0d9e12ff47a, type: 3}
+  - languageCode: zh-CN
+    text: Zero，你开始觉得累了吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu commences à fatiguer, Zéro ?
+    voiceClip: {fileID: 8300000, guid: 8905d9117a425444b9cb112e0f751931, type: 3}
+  - languageCode: pl
+    text: Czujesz się zmęczony, Zero?
+    voiceClip: {fileID: 8300000, guid: e4b2faad301e9f344973d68949046e07, type: 3}
+  - languageCode: vi
+    text: Cậu thấy mệt chưa, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Te simți obosit, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ngerasa capek nggak, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Inaantok ka na ba, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yorgun falan hissetmiyor musun Zero?
+    voiceClip: {fileID: 8300000, guid: e6a53581a15788a49bde45d7125f321d, type: 3}
+  - languageCode: it
+    text: Cominci a sentirti stanco, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Cítiš sa unavený, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wirst du langsam müde, Zero?
+    voiceClip: {fileID: 8300000, guid: 4a8498ed19891354f882e270f5b9dc73, type: 3}
+  - languageCode: pt-BR
+    text: Está se sentindo cansado?
+    voiceClip: {fileID: 8300000, guid: 66ad175c5cc0da346ab2ff34ddd87d79, type: 3}
+  - languageCode: nl
+    text: Ben je al een beetje moe, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: Zeroさん、疲れてませんか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Не втомився, Зеро?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මහන්සි දැනෙනවද, සීරෝ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 241b9c6e6881310439bba5d0013b9f10, type: 2}
+  voiceClip: {fileID: 8300000, guid: e11764372b6529546bb909dcc37baa03, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

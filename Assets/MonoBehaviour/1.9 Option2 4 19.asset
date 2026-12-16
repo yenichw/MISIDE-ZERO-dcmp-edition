@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 19
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Self aware, huh?
+  localizedText:
+  - languageCode: ru
+    text: Самосознание, ага?
+    voiceClip: {fileID: 8300000, guid: cf12a70045dc0a1468a26a5068e9ba99, type: 3}
+  - languageCode: pt-PT
+    text: És muito auto-consciente, huh?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Osea que eres autoconsciente.
+    voiceClip: {fileID: 8300000, guid: 7e71e189aebb2de48a6a6efa20acf81a, type: 3}
+  - languageCode: es-MX
+    text: Autoconsciente, ¿no?
+    voiceClip: {fileID: 8300000, guid: f04050e0699704542940977e44feab0a, type: 3}
+  - languageCode: zh-CN
+    text: 你还挺有自我意识的嘛？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ouais, je vois. Consciente de sa propre condition, alors ?
+    voiceClip: {fileID: 8300000, guid: 0a2ecf5277b1dcc448e09f9c3512070c, type: 3}
+  - languageCode: pl
+    text: Samoświadomość, co?
+    voiceClip: {fileID: 8300000, guid: 13f8057004812e04aba7effee8dd66b7, type: 3}
+  - languageCode: vi
+    text: Tự nhận thức hả?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Conștientă de sine, hm?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kesadaran diri, ya?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Alam mo pala kung ano ka, ’no?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Kendinin farkındasın yani? Hm?
+    voiceClip: {fileID: 8300000, guid: 59c16cbe81a74664c9969f67a253b7a6, type: 3}
+  - languageCode: it
+    text: Autoconsapevolezza, eh?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Takže vieš, čím si, hej?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Selbstbewusst, hm?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Autoconsciente, hein?
+    voiceClip: {fileID: 8300000, guid: 17d8b1b8e57025b4081eb6419a5a53fe, type: 3}
+  - languageCode: nl
+    text: Dus je weet wat je bent, hè?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 自覚はしてるってことなんだね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Самосвідомість, га?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒ කියන්නේ ඔයා කවුද කියලා ඔයාටම තේරෙනවා නේද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: bfc1ed25f4b310f41ac73be85a0eaefd, type: 2}
+  voiceClip: {fileID: 8300000, guid: 299a2c989ea478145a5f26d7ed2b4354, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

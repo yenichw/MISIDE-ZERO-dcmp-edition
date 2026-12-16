@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 30
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You don't have to stop eating salt all together.
+  localizedText:
+  - languageCode: ru
+    text: Тебе необязательно полностью отказываться от соли.
+    voiceClip: {fileID: 8300000, guid: 8426bebb8abf31c4fbcd124714de34a5, type: 3}
+  - languageCode: pt-PT
+    text: Não tens que parar de comer sal de todo.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No tienes que prohibir la sal de tu vida.
+    voiceClip: {fileID: 8300000, guid: 2ff3ea514a7a8174380a9739f58bda44, type: 3}
+  - languageCode: es-MX
+    text: No tienes que dejar de comer sal.
+    voiceClip: {fileID: 8300000, guid: 93d5acfbbb40f984188a906b9b596ac1, type: 3}
+  - languageCode: zh-CN
+    text: 你倒也不必从此完全不吃盐。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu n’es pas obligée d’arrêter complètement, tu sais.
+    voiceClip: {fileID: 8300000, guid: a09feb20cfd41da4ab4c2c8c096d281f, type: 3}
+  - languageCode: pl
+    text: Nie musisz całkowicie rezygnować z soli.
+    voiceClip: {fileID: 8300000, guid: 9ffc13183f9e8d540bad7ab3c148d19d, type: 3}
+  - languageCode: vi
+    text: Bạn không cần phải ngừng ăn muối cùng nhau.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu trebuie să te lași de sare de tot.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu nggak harus berhenti makan garam sama sekali.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi mo naman kailangang tumigil sa pagkain ng asin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tuzu tamamen bırak demiyorum.
+    voiceClip: {fileID: 8300000, guid: 2475b92249beffd4dafd092bc64899e2, type: 3}
+  - languageCode: it
+    text: Non devi smettere di mangiare sale così all'improvviso.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nemusíš soľ úplne prestať jesť.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du musst nicht komplett auf Salz verzichten.
+    voiceClip: {fileID: 8300000, guid: f3c8f72978307a74f9cf4a802604279e, type: 3}
+  - languageCode: pt-BR
+    text: Você não precisa parar de comer sal completamente.
+    voiceClip: {fileID: 8300000, guid: 515d8a59ffd54f04aba0212c9271af29, type: 3}
+  - languageCode: nl
+    text: Je hoeft echt niet helemaal te stoppen met zout.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 塩を全く食べるなってわけじゃない。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тобі не обов'язково повністю відмовлятися від солі.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ලුණු කන එක සම්පූර්ණයෙන්ම නවත්තන්න ඕනෙ නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: dfa1a37daa5c49140882e60a430b53f1, type: 2}
+  voiceClip: {fileID: 8300000, guid: cb2b1b51cfa247b4d83e6fe7171b8cd0, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Love
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

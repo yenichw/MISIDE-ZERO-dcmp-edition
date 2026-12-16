@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 2 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Is there really just... nothing outside the house at all?
+  localizedText:
+  - languageCode: ru
+    text: Действительно ли за пределами дома...  ничего нет?
+    voiceClip: {fileID: 8300000, guid: 13d51fa652517ec4b8d54b11ecd3250e, type: 3}
+  - languageCode: pt-PT
+    text: Não há mesmo... Mais nada por fora da casa?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Realmente... no hay nada fuera de esta casa?
+    voiceClip: {fileID: 8300000, guid: 2084199680f7226479321ccc35b89bb0, type: 3}
+  - languageCode: es-MX
+    text: ¿Realmente... no hay nada afuera de esta casa?
+    voiceClip: {fileID: 8300000, guid: 276ac6870c556654b9b9b963faf6db6c, type: 3}
+  - languageCode: zh-CN
+    text: 房子外面真的什么都没有吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Il n’y a vraiment... rien du tout en dehors de la maison ?
+    voiceClip: {fileID: 8300000, guid: c996524ec3adb1543891f6ac52e19ccd, type: 3}
+  - languageCode: pl
+    text: Czy tam serio nie ma... nic?
+    voiceClip: {fileID: 8300000, guid: 2f9dda18d7d19974a9b88266d56888fb, type: 3}
+  - languageCode: vi
+    text: Có thực sự là... chẳng có gì bên ngoài ngôi nhà cả?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Chiar nu e nimic deloc în afara casei?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apa benar-benar nggak ada apa-apa di luar rumah?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Wala ba talagang... laman sa labas ng bahay mo?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Dışarısı gerçekten sadece beyaz bir boşluk mu?
+    voiceClip: {fileID: 8300000, guid: 6cb24114b5b1e044b8960ca5c219a23e, type: 3}
+  - languageCode: it
+    text: Non c'è davvero... nulla fuori questa casa?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Naozaj nie je mimo domu vôbec nič?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Gibt es wirklich... gar nichts außerhalb des Hauses?
+    voiceClip: {fileID: 8300000, guid: 8dfb026d050d1fa4db8ca49a52ff521b, type: 3}
+  - languageCode: pt-BR
+    text: Realmente não tem... absolutamente nada?
+    voiceClip: {fileID: 8300000, guid: 961ab0a039384c946a2f78c9a1646d6e, type: 3}
+  - languageCode: nl
+    text: Is er echt gewoon… helemaal niks buiten het huis?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 本当に…この家の外には何もないの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Невже за межами будинку... справді нічого немає?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ගෙදරෙන් එළියේ ඇත්තටම… කිසි දෙයක් නැද්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d3201dc8bdcae404ba44f70c082c5da9, type: 2}
+  voiceClip: {fileID: 8300000, guid: 8382aff697de39b469aed917997fcffa, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

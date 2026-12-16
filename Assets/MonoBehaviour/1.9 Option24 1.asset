@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option24 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It seems like it's getting a bit late...
+  localizedText:
+  - languageCode: ru
+    text: Кажется, уже поздновато...
+    voiceClip: {fileID: 8300000, guid: 10d262d95bcfc0e44bb3a021ccd8d636, type: 3}
+  - languageCode: pt-PT
+    text: Está a ficar um pouco tarde…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Parece que se está haciendo un poco tarde...
+    voiceClip: {fileID: 8300000, guid: 5a15d36aa93634a41a94a6a07ced369a, type: 3}
+  - languageCode: es-MX
+    text: Parece que ya se nos hizo tarde...
+    voiceClip: {fileID: 8300000, guid: df860b4b1af479c42a69f4e354e3842b, type: 3}
+  - languageCode: zh-CN
+    text: 好像已经有点晚了……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: On dirait qu'il commence à se faire tard...
+    voiceClip: {fileID: 8300000, guid: d267bd80449f34145980726bcb1dddc5, type: 3}
+  - languageCode: pl
+    text: Chyba robi się trochę późno…
+    voiceClip: {fileID: 8300000, guid: 1d687afef9a28e148968648690886c06, type: 3}
+  - languageCode: vi
+    text: Hình như cũng muộn rồi…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Se pare că se face cam târziu...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kayaknya sudah makin malam ya...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Parang medyo hating-gabi na...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sanki biraz geç oldu...
+    voiceClip: {fileID: 8300000, guid: 317be9f3d67b5a14bb52489a925cbffe, type: 3}
+  - languageCode: it
+    text: Mi sa che si sta facendo tardi…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Zdá sa, že už je trochu neskoro…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Es scheint langsam ziemlich spät zu werden...
+    voiceClip: {fileID: 8300000, guid: a888e20a09c6eae4ea85358824214bfb, type: 3}
+  - languageCode: pt-BR
+    text: Parece que está ficando meio tarde...
+    voiceClip: {fileID: 8300000, guid: 354f9ae3ea4fd4141a7b962b1217a8ba, type: 3}
+  - languageCode: nl
+    text: Het begint volgens mij al wat laat te worden…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: なんか、結構遅くなってきたな…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Схоже, вже стає пізно...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: දැන් ටිකක් පරක්කුයි වගේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 54e61b2cce6020040846f16569521dae, type: 2}
+  voiceClip: {fileID: 8300000, guid: b682005efcb83f24aa9f6d0501bfba51, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

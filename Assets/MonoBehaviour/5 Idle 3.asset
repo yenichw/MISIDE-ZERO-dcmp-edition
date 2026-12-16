@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 5 Idle 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: HEY! Pay attention!
+  localizedText:
+  - languageCode: ru
+    text: ЭЙ! Будь внимателен!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: EI! Presta atenção!
+    voiceClip: {fileID: 8300000, guid: 9456a21b43c89f74a98bfbe248a5148d, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡EH! ¡Presta atención!
+    voiceClip: {fileID: 0}
+  - languageCode: es-MX
+    text: ¡OYE! ¡Presta atención!
+    voiceClip: {fileID: 8300000, guid: eec95b84e877d694caa6e8140a14c47c, type: 3}
+  - languageCode: zh-CN
+    text: 喂！看着我！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: HÉ ! Fais attention !
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: EJ! Skup się!
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: NÀY! Tập trung đi!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: HEI! Fii atent!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: WOI! Fokus!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: HOY! Makinig ka nga!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: HEY! Baksana!
+    voiceClip: {fileID: 8300000, guid: ba8b7cddf68c8ad4da46ce64c7d383bf, type: 3}
+  - languageCode: it
+    text: EHI! Fa’ attenzione!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: HEJ! Dávaj pozor!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: HEY! Pass auf!
+    voiceClip: {fileID: 8300000, guid: d2aa2a9a088da154d803e35298e74a8a, type: 3}
+  - languageCode: pt-BR
+    text: EI! Presta atenção!
+    voiceClip: {fileID: 8300000, guid: 87b34e70220a10f4a8dde14fb2dbb756, type: 3}
+  - languageCode: nl
+    text: HÉ! Let eens op!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ちょっと！ちゃんと聞いて！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ГЕЙ! Будь уважним!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒයි! අවධානයෙන් ඉන්න!
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 65913b11de314f241adb0bea86f9866a, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Angry
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

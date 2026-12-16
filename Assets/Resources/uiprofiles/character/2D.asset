@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e10192b5f2cb592ffc62303c55409cc, type: 3}
+  m_Name: 2D
+  m_EditorClassIdentifier:
+  characterName: 2D
+  mainColor: {r: 0.96981126, g: 0.29094326, b: 0.8453346, a: 1}
+  mainColorAlpha: {r: 0.96862745, g: 0.2901961, b: 0.84705883, a: 0.60784316}
+  secondaryColor: {r: 1, g: 0.19433957, b: 0.6860787, a: 1}
+  secondaryColorAlpha: {r: 1, g: 0.19607843, b: 0.6862745, a: 0.60784316}
+  tertiaryColor: {r: 0.3433962, g: 0.022677058, b: 0.27609944, a: 0.60784316}
+  textColor: {r: 1, g: 0.5566037, b: 0.962191, a: 1}
+  highlight: {r: 0, g: 0, b: 0, a: 0}
+  highlight2: {r: 0, g: 0, b: 0, a: 0}
+  primaryGradientColor: {r: 1, g: 0.3679244, b: 0.91171986, a: 1}
+  secondaryGradientColor: {r: 1, g: 0.9610188, b: 0, a: 1}
+  tertiaryGradientColor: {r: 1, g: 0.36862746, b: 0.9098039, a: 1}
+  quaterniaryGradientColor: {r: 1, g: 0.9607843, b: 0, a: 1}
+  backingColor: {r: 1, g: 1, b: 1, a: 1}
+  backingColor2: {r: 1, g: 1, b: 1, a: 0.29411766}
+  tmpGradient: {fileID: 0}
+  material: {fileID: 0}

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 2 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I mean... I get roaches if I leave food out...
+  localizedText:
+  - languageCode: ru
+    text: Ну... Если я оставлю еду на видном месте... То будут тараканы.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Eu... Fico com baratas quando deixo a comida...
+    voiceClip: {fileID: 8300000, guid: 000124448f530a345804b68abbe9253d, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: A ver... a veces aparecen bichos cuando dejo la comida tirada.
+    voiceClip: {fileID: 8300000, guid: ac8fe24812a95ec418323bbfa43178d5, type: 3}
+  - languageCode: es-MX
+    text: Bueno… a veces me equivoco al cocinar y se me quema la comida…
+    voiceClip: {fileID: 8300000, guid: 052c88b9e0e734a479542cca8b9b3f6d, type: 3}
+  - languageCode: zh-CN
+    text: 如果我把食物放在外面不收起来，倒是会招来蟑螂……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C'est vrai qu'il y as des petites bêtes qui apparaissent si je laisse traîner de la nourriture trop longtemps...
+    voiceClip: {fileID: 8300000, guid: 3a9f97ebde4b80d41b72e591d9ee8ba9, type: 3}
+  - languageCode: pl
+    text: Znaczy... czasem pojawiają się karaluchy, jak zostawie jedzenie...
+    voiceClip: {fileID: 8300000, guid: 10a72ba02dc4027469ea1b5da3d5b77c, type: 3}
+  - languageCode: vi
+    text: Ý tôi là... tôi sẽ bị gián nếu tôi bỏ thức ăn ra ngoài...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Adică... mai apar gândaci dacă las mâncare afară...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Maksudku... aku bakal kedatangan kecoa kalau aku biarin makanan terbuka...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: I mean... may mga ipis kapag iniwan ko lang yung pagkain sa labas...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani... dışarıda yemek bıraktığım zaman böcekler geliyor...
+    voiceClip: {fileID: 8300000, guid: 24b3531e5fe69614bbd111edac794767, type: 3}
+  - languageCode: it
+    text: Beh... se lascio del cibo in giro, arrivano gli scarafaggi...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Mám na mysli šváby, ak vynechám jedlo...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Also... ich bekomme Kakerlaken, wenn ich Essen liegen lasse...
+    voiceClip: {fileID: 8300000, guid: 4fb93289dd4d9d248ac332063f475f06, type: 3}
+  - languageCode: pt-BR
+    text: Quer dizer... se eu deixar comida largada por aí, junta barata...
+    voiceClip: {fileID: 8300000, guid: 970735132405f9447810634df120409c, type: 3}
+  - languageCode: nl
+    text: Nou… ik krijg kakkerlakken als ik eten laat staan…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えっと…食べ物を置きっぱなしにするとゴキブリが出ることはありますけど…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну... таргани з'являються, якщо залишити їжу на видноті...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අහ්… කෑම එළියේ තිබ්බොත් නම් කැරපොත්තෝ එනවා…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 733f772a2c85f0f44bf36b0183b26540, type: 2}
+  voiceClip: {fileID: 8300000, guid: 9498ea5b3af097b40bcd8c18428d0f98, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

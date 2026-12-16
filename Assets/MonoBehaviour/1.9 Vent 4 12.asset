@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Vent 4 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Doubt it'd happen in your world either...
+  localizedText:
+  - languageCode: ru
+    text: Сомневаюсь, что это могло бы произойти в твоём мире тоже...
+    voiceClip: {fileID: 8300000, guid: 81d1cf5cf239f3b4e8462d42ce9ccb9a, type: 3}
+  - languageCode: pt-PT
+    text: Duvido que aconteça no teu mundo também…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Dudo que pase en tu mundo tampoco...
+    voiceClip: {fileID: 8300000, guid: 4742e593fc3090249b238afcfa004fad, type: 3}
+  - languageCode: es-MX
+    text: Ni creo que eso pase en tu mundo...
+    voiceClip: {fileID: 8300000, guid: 4bddabec79071a8479a262ef1e2cda19, type: 3}
+  - languageCode: zh-CN
+    text: 我觉得在你的世界里应该也不会发生……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et entre nous, ça m'étonnerait que ça puisse arriver dans ton monde.
+    voiceClip: {fileID: 8300000, guid: 8882cbf6622c2f146885e84b2e37da6f, type: 3}
+  - languageCode: pl
+    text: I w twoim świecie też raczej nie…
+    voiceClip: {fileID: 8300000, guid: 5637042028ba18a45b321ac00a001516, type: 3}
+  - languageCode: vi
+    text: Chắc thế giới của cậu cũng không có đâu…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu cred că s-ar întâmpla nici în lumea ta...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kayaknya di duniamu juga nggak bakal ada deh...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Malamang 'di rin mangyayari sa mundo mo...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Senin dünyanda da işlerin öyle yürüdüğünü sanmıyorum...
+    voiceClip: {fileID: 8300000, guid: de5a08c8769fb7745a161fd183e1373d, type: 3}
+  - languageCode: it
+    text: Dubito che succeda anche nel tuo mondo…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: A pochybujem, že sa to stáva aj v tvojom svete…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: In deiner Welt wohl auch nicht...
+    voiceClip: {fileID: 8300000, guid: cd04d26fd5fd5f74090aace37cbee4f1, type: 3}
+  - languageCode: pt-BR
+    text: Duvido que acontecesse no seu mundo também...
+    voiceClip: {fileID: 8300000, guid: bee22b86de41bed47b60c21c16878523, type: 3}
+  - languageCode: nl
+    text: En in jouw wereld vast ook niet…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 君の世界でもたぶん無いと思う。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Сумніваюся, що у твоєму світі таке теж може статися...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාගේ ලෝකෙත් එහෙම වෙයි කියලා මට හිතෙන්නේ නෑ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: fef896d04c11bc244ab1a740977b2fe3, type: 2}
+  voiceClip: {fileID: 8300000, guid: 495eb8253fe7cb64f96d1502bec0fc04, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Sad
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

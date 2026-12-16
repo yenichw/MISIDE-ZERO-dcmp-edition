@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Pictures 4 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Jokes aside, they came with my house.
+  localizedText:
+  - languageCode: ru
+    text: А если серьёзно, они шли вместе с домом.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Piadas à parte, vieram com a casa.
+    voiceClip: {fileID: 8300000, guid: 22f2fd4a9a69fe3418ffcf47ec94a40b, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ahora en serio, vinieron con la casa.
+    voiceClip: {fileID: 8300000, guid: 8a3b6d73d5358b14d90a79c48e304432, type: 3}
+  - languageCode: es-MX
+    text: ¡Bromita!, en realidad ya estaban en la casa.
+    voiceClip: {fileID: 8300000, guid: 00107830a4c51284a85be273c2f5cb75, type: 3}
+  - languageCode: zh-CN
+    text: 玩笑归玩笑，这些画是房子自带的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Plus sérieusement, elles étaient déjà là quand j’ai "emménagé".
+    voiceClip: {fileID: 8300000, guid: f164464a0f6129b4a96c879aca12f434, type: 3}
+  - languageCode: pl
+    text: A tak na serio, były tu od początku.
+    voiceClip: {fileID: 8300000, guid: 7ae5459ea92603c4596bd02a9d7b6c26, type: 3}
+  - languageCode: vi
+    text: Đùa thôi, mấy bức đó có sẵn trong nhà rồi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Lăsând gluma la o parte, au venit odată cu casa.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Bercanda ding, itu sudah ada pas aku dapet rumah ini.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Biro lang, pero kasama na sila ng bahay ko.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Şaka bi yana, bunlar bu ev ile birlikte geldi.
+    voiceClip: {fileID: 8300000, guid: 65e6e630c83317b48aec0e3fe8652587, type: 3}
+  - languageCode: it
+    text: A parte gli scherzi, erano già in casa.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale vážne, boli tu od začiatku.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Aber Spaß beiseite, die waren schon in meinem Haus.
+    voiceClip: {fileID: 8300000, guid: 1f6fb84a538e5a44bb50b327c685cbc2, type: 3}
+  - languageCode: pt-BR
+    text: Sobre as pinturas, elas já vieram com a minha casa.
+    voiceClip: {fileID: 8300000, guid: 0f450a9a3d17df247a284b703008c7cd, type: 3}
+  - languageCode: nl
+    text: Maar serieus, die zaten al bij het huis.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 冗談はさておき、これはこの家に最初からあったものなんです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: А якщо серйозно, вони вже були в будинку.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: විහිළු නෙවෙයි, ඒවා ගේත් එක්කම ආපු ඒවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: bbb93f95986e57a4a990fe61cf9b2418, type: 2}
+  voiceClip: {fileID: 8300000, guid: 448c605dba3304b42ad4e26aae323c84, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

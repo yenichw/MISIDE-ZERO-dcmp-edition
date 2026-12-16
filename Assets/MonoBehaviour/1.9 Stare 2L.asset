@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stare 2L
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Where do you think you're looking?!
+  localizedText:
+  - languageCode: ru
+    text: Ты куда это смотришь?!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Para onde é que estás a olhar?!
+    voiceClip: {fileID: 8300000, guid: 40c59ae6e9db7f94fb72293a0f430bf5, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡¿A dónde crees que estás mirando?!
+    voiceClip: {fileID: 8300000, guid: d8158472a422c8648b94925cb3f359df, type: 3}
+  - languageCode: es-MX
+    text: ¡¿Qué crees que estás mirando?!
+    voiceClip: {fileID: 8300000, guid: 2e34d5dec48952b4483b2cc8105d1dd1, type: 3}
+  - languageCode: zh-CN
+    text: 你往哪儿看呢？！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais… où est-ce que tu regardes, là ?!
+    voiceClip: {fileID: 8300000, guid: 15ef24ce161fa854f8f9b512717f4db8, type: 3}
+  - languageCode: pl
+    text: I na co się gapisz?!
+    voiceClip: {fileID: 8300000, guid: ccc4cec4009f71d4da474dbea8cc6203, type: 3}
+  - languageCode: vi
+    text: Bạn nghĩ bạn đang nhìn ở đâu?!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Unde crezi că te uiți?!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu lagi ngelihatin apa sih?!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Anong tinitingin tingin mo?!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Nereye baktığını düşünüyorsun?
+    voiceClip: {fileID: 8300000, guid: 74ecdcf52838eab468f934da0c8014c1, type: 3}
+  - languageCode: it
+    text: Che cosa stai fissando?!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Kde si myslíš, že hľadáš?!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wo schaust du eigentlich hin?!
+    voiceClip: {fileID: 8300000, guid: 056964216b3b7cf4abea43bf27d389e2, type: 3}
+  - languageCode: pt-BR
+    text: Para onde pensa que está olhando?!
+    voiceClip: {fileID: 8300000, guid: 9ba6ec38c1193514eb4dae01fcfa7077, type: 3}
+  - languageCode: nl
+    text: Waar denk jij naar te kijken?!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: どこ見てるんですか？！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти куди це дивишся?!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා කොහෙද ඔය බලන්නේ?!
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 87b8f924761f2774db0f6a35c3ab8202, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Angry
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

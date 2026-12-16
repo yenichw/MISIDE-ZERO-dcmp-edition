@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 BathMirror 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Another point for your world!
+  localizedText:
+  - languageCode: ru
+    text: Ещё один плюс в пользу твоего мира!
+    voiceClip: {fileID: 8300000, guid: 8167131b93c6391468f5fb9e042774d6, type: 3}
+  - languageCode: pt-PT
+    text: Outro ponto para o teu mundo!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Otro punto para tu mundo!
+    voiceClip: {fileID: 8300000, guid: ad7becc0ff4115347ab8c66fee729b84, type: 3}
+  - languageCode: es-MX
+    text: ¡Otro punto para este mundo!
+    voiceClip: {fileID: 8300000, guid: 735e13d8aff2b3b42b002fe0ada84ea5, type: 3}
+  - languageCode: zh-CN
+    text: 看来你的世界又加一分！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Un point de plus pour ce monde-ci.
+    voiceClip: {fileID: 8300000, guid: 91b3c3685a525d946ae06bfe84d17538, type: 3}
+  - languageCode: pl
+    text: Kolejny punkt dla twojego świata.
+    voiceClip: {fileID: 8300000, guid: 908c82512ea8f52478b69291aee1ee36, type: 3}
+  - languageCode: vi
+    text: Thêm một điểm cộng cho thế giới của cô!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Încă un punct pentru lumea ta!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Satu poin tambahan buat duniamu!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Isa pang puntos para sa mundo mo!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Senin dünyan için bir puan daha!
+    voiceClip: {fileID: 8300000, guid: f6b4fd153daeb5746a29078fd5c21430, type: 3}
+  - languageCode: it
+    text: Il tuo mondo mi piace sempre di più!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ďalší bod pre váš svet!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Noch ein Pluspunkt für deine Welt!
+    voiceClip: {fileID: 8300000, guid: e72827e61ad2b36488ef1004efc12f85, type: 3}
+  - languageCode: pt-BR
+    text: Mais um ponto para o seu mundo!
+    voiceClip: {fileID: 8300000, guid: cb7470e574019ca4d9527b8468b9fdec, type: 3}
+  - languageCode: nl
+    text: +1 punten voor jouw wereld!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 君の世界の評価が俺の中で上がったよ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ще один плюс на користь твого світу!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාගේ ලෝකෙට තව ලකුණක්!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 35ea0290b37e9a0488d9e1f5c44a7c0a, type: 2}
+  voiceClip: {fileID: 8300000, guid: 5e1734a9fb897b14eb13d245cb6cd0c7, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

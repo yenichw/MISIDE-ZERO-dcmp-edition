@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 27
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...and mine too.
+  localizedText:
+  - languageCode: ru
+    text: ...и об моём тоже.
+    voiceClip: {fileID: 8300000, guid: 1e3cc5064b34c434ba18aad2aceea59c, type: 3}
+  - languageCode: pt-PT
+    text: … Sobre o meu também.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...y del mío también, por desgracia.
+    voiceClip: {fileID: 8300000, guid: 81df30f6c867d40418b5f60a71d76e41, type: 3}
+  - languageCode: es-MX
+    text: ...y del mío.
+    voiceClip: {fileID: 8300000, guid: 9014b3efe6c0df94d93a661544645b86, type: 3}
+  - languageCode: zh-CN
+    text: ……也挺能说明我的世界的问题。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...Et sur le mien aussi.
+    voiceClip: {fileID: 8300000, guid: 4739c5d8ab82a404a86bc4fb9de12949, type: 3}
+  - languageCode: pl
+    text: …i o moim też.
+    voiceClip: {fileID: 8300000, guid: 63e69fb5265ff29499f2892501ab4c2d, type: 3}
+  - languageCode: vi
+    text: …và cả thế giới mình nữa.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...și despre a mea.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...dan duniaku juga.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...at sa mundo ko rin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ...benimki hakkında da.
+    voiceClip: {fileID: 8300000, guid: 1ff1b6623dc2a4043b10e93508cfacb7, type: 3}
+  - languageCode: it
+    text: …e anche sul mio.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …a o mojom tiež.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...und über meine auch.
+    voiceClip: {fileID: 8300000, guid: 0b47e02529437ed49bd1108f49f592a8, type: 3}
+  - languageCode: pt-BR
+    text: ...e sobre o meu também.
+    voiceClip: {fileID: 8300000, guid: c55b67476ab99734091f73e305c2a07a, type: 3}
+  - languageCode: nl
+    text: …en over die van mij ook.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ……俺の世界もだけどな。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...і про мій теж.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …මගේ එක ගැනත්.
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 03d52df9671411242b5f3b71b1762639, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

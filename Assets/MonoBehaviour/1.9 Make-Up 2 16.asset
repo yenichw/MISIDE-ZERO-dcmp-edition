@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Make-Up 2 16
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Interesting...
+  localizedText:
+  - languageCode: ru
+    text: Интересно...
+    voiceClip: {fileID: 8300000, guid: 9bd17dc757396794092dd5909816eabb, type: 3}
+  - languageCode: pt-PT
+    text: Interessante...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Interesante...
+    voiceClip: {fileID: 8300000, guid: 6064066b66130b44da2574d467e890fd, type: 3}
+  - languageCode: es-MX
+    text: Interesante...
+    voiceClip: {fileID: 8300000, guid: 83958eb7f5429fa46a18e1391e168e52, type: 3}
+  - languageCode: zh-CN
+    text: 有意思……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Intéressant...
+    voiceClip: {fileID: 8300000, guid: 157f221d8ce616e4b9d7a85dd3f17fc7, type: 3}
+  - languageCode: pl
+    text: Ciekawe...
+    voiceClip: {fileID: 8300000, guid: 3364b4086155c5c4cb0e69efaafb400b, type: 3}
+  - languageCode: vi
+    text: Ấn tượng...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Interesant...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Menarik juga...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Interesting...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: İlginç...
+    voiceClip: {fileID: 8300000, guid: 8c725fa7016c35441b867b2c19be6726, type: 3}
+  - languageCode: it
+    text: Interessante...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: zaujímavé...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Interessant...
+    voiceClip: {fileID: 8300000, guid: 9fd618e854a4e0a48b5819a6a28698f0, type: 3}
+  - languageCode: pt-BR
+    text: Interessante...
+    voiceClip: {fileID: 8300000, guid: 7847d889a31298f4e9c1602066e3ee5f, type: 3}
+  - languageCode: nl
+    text: Interessant...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: なるほど…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Цікаво...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක රසවත්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: cef753a528295e64fb84c0fbddbe9501, type: 2}
+  voiceClip: {fileID: 8300000, guid: d3eb14719090caa428e6c4fbb509ed99, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

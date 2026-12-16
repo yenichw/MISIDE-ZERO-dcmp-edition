@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 17
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Nah, I'm just wondering more or less if your house has like, an electrical grid or not.
+  localizedText:
+  - languageCode: ru
+    text: Не, мне просто стало интересно, есть ли у твоего дома какая-то электросеть или нет.
+    voiceClip: {fileID: 8300000, guid: 7d5abcfb0703c9b4c89ca3b8e0b0d35e, type: 3}
+  - languageCode: pt-PT
+    text: Nah, só a perguntar-me se a tua casa tem, tipo, rede elétrica.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No, solo me preguntaba más o menos si tu casa tiene realmente una red eléctrica o no.
+    voiceClip: {fileID: 8300000, guid: d56d159a8fa68064c868366a8619c513, type: 3}
+  - languageCode: es-MX
+    text: Nah, solo estaba tratando de deducir si la casa tiene red eléctrica.
+    voiceClip: {fileID: 8300000, guid: 586d86be1bcc8004580c46c8fb1f214f, type: 3}
+  - languageCode: zh-CN
+    text: 没什么，我只是想知道，你家是不是有类似电网的供电系统。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oh, nulle part. Je me demandais juste si ta maison était reliée à un vrai réseau électrique.
+    voiceClip: {fileID: 8300000, guid: 39c8df17ad258404bac9d01ddc372eb6, type: 3}
+  - languageCode: pl
+    text: Nie, po prostu zastanawiam się, czy w twoim domu jest normalna instalacja elektryczna.
+    voiceClip: {fileID: 8300000, guid: 7ea3cc9839bd0b143a9b7b26017e2c42, type: 3}
+  - languageCode: vi
+    text: Không, mình chỉ thắc mắc nhà cậu có mạng điện thật không ấy mà.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu, doar mă întreb dacă casa ta are, gen, o rețea electrică sau nu.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nggak, aku cuma penasaran kira-kira rumahmu ini punya jaringan listrik atau nggak.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi, nagtataka lang ako kung ang bahay mo ba ay may electrical grid o wala.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yok, sadece evinde elektrik şebekesi falan var mı diye merak ediyorum.
+    voiceClip: {fileID: 8300000, guid: 13a42a89408515740a344befe063207e, type: 3}
+  - languageCode: it
+    text: No, mi chiedevo solo se in casa tua c’è un vero impianto elettrico.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nie, len ma zaujímalo, či má tvoj dom normálne elektrické rozvody.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nee, ich frage mich einfach, ob dein Haus so etwas wie ein Stromnetz hat.
+    voiceClip: {fileID: 8300000, guid: ce7a2ffe1786c8043add893cd2475b30, type: 3}
+  - languageCode: pt-BR
+    text: Não, é só que eu queria saber se a sua casa tem, tipo, uma rede elétrica ou algo assim.
+    voiceClip: {fileID: 8300000, guid: e7e10d8f2be17b34ab3faa7bd621082a, type: 3}
+  - languageCode: nl
+    text: Nee, ik vroeg me alleen af of je huis eigenlijk een echt stroomnet heeft.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: つまりさ、この家って電力網とかあるのか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Та ні, мені просто цікаво, чи є в твоєму будинку електромережа.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: නෑ, ඔයාගේ ගෙදරට ඇත්තටම විදුලි පද්ධතියක් තියෙනවද කියලා හිතුණා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2db9a3cb5a4e48c4694a2bf933a091b9, type: 2}
+  voiceClip: {fileID: 8300000, guid: 651aa05986631354191f5989efceeff6, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...but I am curious, how is your reality compared to mine?
+  localizedText:
+  - languageCode: ru
+    text: ...но мне интересно, каков твой мир в сравнении с моим?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: … Mas continuo curiosa, como é a tua realidade comparada com a minha?
+    voiceClip: {fileID: 8300000, guid: 4c24327a094231b439ea535591b9b83b, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: '...pero tengo curiosidad: ¿cómo es tu realidad comparada con la mía?'
+    voiceClip: {fileID: 8300000, guid: add5dcf2d4c85a549a024944113b10b1, type: 3}
+  - languageCode: es-MX
+    text: '...pero quiero saber: ¿cómo es tu realidad comparada con la mía?'
+    voiceClip: {fileID: 8300000, guid: 5fcab109454c306419a8f2b3be7b5204, type: 3}
+  - languageCode: zh-CN
+    text: ……不过，我也很好奇，你的现实世界和我的世界相比是什么样的？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...mais je suis curieuse, à quoi ressemble ton monde par rapport au mien ?
+    voiceClip: {fileID: 8300000, guid: f8aa2b0ddb1e86e438d7af95235f46fa, type: 3}
+  - languageCode: pl
+    text: ...ale tak z ciekawości, jaki jest twój świat w porównaniu do mojego?
+    voiceClip: {fileID: 8300000, guid: c9956f0bdadf2924b9757311e1f59a98, type: 3}
+  - languageCode: vi
+    text: ...nhưng tôi tò mò, thực tế của bạn so với thực tế của tôi như thế nào?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...dar sunt curioasă, cum e realitatea ta comparativ cu a mea?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...tapi aku penasaran, gimana duniaku dibandingin sama duniamu?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...pero curious pa rin ako, ano'ng pagkakaiba ng realidad mo sa realidad ko?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ...ama merak ediyorum, senin gerçekliğin benimkiyle kıyaslandığında nasıl ki?
+    voiceClip: {fileID: 8300000, guid: 3be5c35257437e94783356a89af4e735, type: 3}
+  - languageCode: it
+    text: '…ma sono curiosa: com’è il tuo mondo rispetto al mio?'
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …ale zaujíma ma, aká je tvoja realita oproti tej mojej.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: '...aber ich bin neugierig: Wie ist deine Realität im Vergleich zu meiner?'
+    voiceClip: {fileID: 8300000, guid: 796101bfa9f940446ba3f2900c103ca1, type: 3}
+  - languageCode: pt-BR
+    text: '...mas estou curiosa: como é a sua realidade comparada à minha?'
+    voiceClip: {fileID: 8300000, guid: 3c018a710fd087648b5af8604039e2a9, type: 3}
+  - languageCode: nl
+    text: …maar hoe is jouw wereld eigenlijk vergeleken met de mijne?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …あなたの世界は私の世界と比べてどうですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...але мені цікаво, який твій світ порівняно з моїм?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …ඒත් දැනගන්න ආසයි, මගේ ලෝකෙත් එක්ක සසඳද්දි ඔයාගේ එක කොයි වගේද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 85bc25bfa412b5a4ebf21f23ff49a873, type: 2}
+  voiceClip: {fileID: 8300000, guid: e1cac0cd4eec9b24582e21d44a3b3482, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

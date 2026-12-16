@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 EntryMirror 4 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Thinking about it, it's actually a little uncanny.
+  localizedText:
+  - languageCode: ru
+    text: Если подумать, это действительно немного странно.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Falando nisso, é realmente estranho.
+    voiceClip: {fileID: 8300000, guid: 6a018fc11983d684ba120a9d7e55dd81, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ahora que lo pienso, da un poco de mal rollo.
+    voiceClip: {fileID: 8300000, guid: b67e5fd944b02ba44b2a63e1aeec5b99, type: 3}
+  - languageCode: es-MX
+    text: Ahora que lo pienso, es un poco inquietante.
+    voiceClip: {fileID: 8300000, guid: 262e1d398dfad03459bd4bc9fc1f6a55, type: 3}
+  - languageCode: zh-CN
+    text: 仔细想想，这确实有点诡异。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: En y réfléchissant, c'est vrai que c'est un peu dérangeant.
+    voiceClip: {fileID: 8300000, guid: e5c9dd8c85688fa44b7b74535b51b6a7, type: 3}
+  - languageCode: pl
+    text: Jak się nad tym zastanowić, to trochę nieswojo.
+    voiceClip: {fileID: 8300000, guid: b98e79dddc659b44b9bde210953be476, type: 3}
+  - languageCode: vi
+    text: Nghĩ kỹ thì cũng hơi rờn rợn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dacă stau să mă gândesc, e cam neliniștitor.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kalau dipikir-pikir, agak aneh juga sih.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kung iisipin, nakakatakot din pala ng bahagya.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Biraz ürkütücü.
+    voiceClip: {fileID: 8300000, guid: 3bc3e3a149f83c04fa63299d1e3421e4, type: 3}
+  - languageCode: it
+    text: A pensarci, è un po’ inquietante.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Keď nad tým rozmýšľam, je to až trochu znepokojivé.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wenn ich darüber nachdenke, ist das tatsächlich ein bisschen unheimlich.
+    voiceClip: {fileID: 8300000, guid: 3799dde13aaa9534e95addc57a0268ea, type: 3}
+  - languageCode: pt-BR
+    text: Pensando bem, é até um pouco estranho.
+    voiceClip: {fileID: 8300000, guid: 0f6600d313b5b874394dae3c88cffd13, type: 3}
+  - languageCode: nl
+    text: Als je erover nadenkt, is het best een beetje eng.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でもそう言われてみると、ちょっと不思議ですね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Якщо подумати, це навіть трохи моторошно.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හිතලා බලද්දි ඒක ටිකක් අමුතුයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 34f6b3454a8178845bfc318bc9bfdcda, type: 2}
+  voiceClip: {fileID: 8300000, guid: c5c658575f95f9f4d80de55f9abd31c1, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

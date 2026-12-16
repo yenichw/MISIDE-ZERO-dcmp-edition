@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 MealFinish 3 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I mean, if you want to, feel free...
+  localizedText:
+  - languageCode: ru
+    text: Ну, если хочешь, конечно…
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: Bem, se quiseres, estás à vontade…
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bueno, si quieres irte, claro…
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: Bueno, si te quieres ir, está bien…
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Enfin, si tu veux partir, je t’en prie…
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: No, jeśli chcesz, to jasne…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Adică, dacă vrei, sigur că poți...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Maksudku, kalau kamu mau pulang, silakan…
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kung gusto mo nang umalis, ayos lang…
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani, istersen tabii ki gidebilirsin…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Na ja, wenn du möchtest, klar …
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: Quer dizer, se você quiser ir, tudo bem…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: まあ、帰りたいなら止めないけど…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну, якщо хочеш, звісно…
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 嗯，你想走的话当然可以……
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Ý mình là, cậu muốn về thì cứ về…
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Beh, se vuoi andare, fai pure…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: No, ak chceš ísť, pokojne…
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Ik bedoel, als je wilt gaan, dan mag dat natuurlijk…
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඉතින් ඔයාට යන්න ඕනෙ නම්, ගියාට කමක් නෑ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: bacafd2349c735c4c9f4bfc7b4ac591f, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kind
+  delay: 0.75
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

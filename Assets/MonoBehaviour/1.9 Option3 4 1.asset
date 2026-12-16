@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Okay, I might sound crazy to you...
+  localizedText:
+  - languageCode: ru
+    text: Ладно, возможно, я покажусь тебе сумасшедшим...
+    voiceClip: {fileID: 8300000, guid: 211f051a777542749bb3d8789aed08bf, type: 3}
+  - languageCode: pt-PT
+    text: Okay, isto pode soar estranho para ti...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Vale, puede que ahora suene como si estuviera loco...
+    voiceClip: {fileID: 8300000, guid: eebee4003102a9944b963bfed88f71ec, type: 3}
+  - languageCode: es-MX
+    text: Okey, podría sonar como un loco por esto, pero...
+    voiceClip: {fileID: 8300000, guid: 97bd86b6bd1792e448f8190f823f54f1, type: 3}
+  - languageCode: zh-CN
+    text: 好吧，我接下来可能要说一件听起来很疯狂的事……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ok, je vais peut-être te paraître dingue...
+    voiceClip: {fileID: 8300000, guid: c7552ce1875abb548b541bac8e95f932, type: 3}
+  - languageCode: pl
+    text: Dobra, może zabrzmię jak wariat...
+    voiceClip: {fileID: 8300000, guid: ad18691b70e0047489ba9676a293f101, type: 3}
+  - languageCode: vi
+    text: Được rồi, tôi có thể nghe có vẻ điên rồ với bạn...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ok, poate o să ți se pară că sunt nebun...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Oke, aku mungkin terdengar gila...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Okay, magmumukha akong baliw sa paningin mo...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tamam, belki deli olduğumu düşünebilirsin.
+    voiceClip: {fileID: 8300000, guid: cd92365517717d64ca07ae8c8ac1c773, type: 3}
+  - languageCode: it
+    text: Okay, potrò sembrarti pazzo...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Dobre, asi ti budem znieť ako blázon…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Okay, ich klinge vielleicht verückt für dich...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Ok, posso parecer louco para você...
+    voiceClip: {fileID: 8300000, guid: 6ed532e31731baa408c506808aa5597f, type: 3}
+  - languageCode: nl
+    text: Oké, dit klinkt misschien alsof ik gek ben…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ちょっと変に聞こえるかもしれないけどさ…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Гаразд, можливо, я здамся тобі божевільним...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි, මේක ඇහුවම මට පිස්සු කියලා හිතෙයි…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f84a31bdd53c6d449bf7484f7a455b99, type: 2}
+  voiceClip: {fileID: 8300000, guid: 8c93f02a080cc0d468df9500f3f71cb4, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

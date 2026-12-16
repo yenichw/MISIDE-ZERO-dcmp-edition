@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 26
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It scares me when it goes dead silent at random...
+  localizedText:
+  - languageCode: ru
+    text: Меня пугает, когда внезапно наступает полная тишина...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Mete-me medo quando fica silenciosa aleatoriamente...
+    voiceClip: {fileID: 8300000, guid: 835a67a6f6f3a6646b673f84ab38092e, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Me asusto cuando de repente se queda en silencio absoluto...
+    voiceClip: {fileID: 8300000, guid: 29c5c082d06b0cd47b856c6bc3720c4e, type: 3}
+  - languageCode: es-MX
+    text: Me da miedo cuando de repente se queda en silencio absoluto...
+    voiceClip: {fileID: 8300000, guid: 2c2e705ab53971a40ae6240e3c0e6a55, type: 3}
+  - languageCode: zh-CN
+    text: 有时它突然变得一片寂静，真的会让我害怕……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ça me fait peur quand tout devient silencieux sans prévenir...
+    voiceClip: {fileID: 8300000, guid: b35facb9bab50734ebc8b619ee4187a7, type: 3}
+  - languageCode: pl
+    text: Przeraża mnie, kiedy nagle robi się zupełnie cicho...
+    voiceClip: {fileID: 8300000, guid: e3198f9d2ce8b4041b0662e7eea65736, type: 3}
+  - languageCode: vi
+    text: Nó làm tôi sợ khi nó ngẫu nhiên im lặng...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mă sperie când, din senin, devine liniște totală...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku takut kalau tiba-tiba jadi sunyi senyap...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nakakatakot pag bigla na lang siyang tumatahimik out of nowhere…
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Rastgele bir anda her şeyin sessizliğe bürünmesi beni ürpertiyor.
+    voiceClip: {fileID: 8300000, guid: 6cdadc97660518b4db7887c5ef9d1802, type: 3}
+  - languageCode: it
+    text: Mi spaventa quando cala quel silenzio tombale all'improvviso...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Desí ma, keď z ničoho nič nastane úplné ticho…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Es macht mir Angst, wenn es plötzlich vollkommen still wird...
+    voiceClip: {fileID: 8300000, guid: febd206a0af6ad6438371b5400da32f5, type: 3}
+  - languageCode: pt-BR
+    text: Me assusta quando fica tudo em silêncio.
+    voiceClip: {fileID: 8300000, guid: 9a92e3c53089f9a40a170a8eee356372, type: 3}
+  - languageCode: nl
+    text: Ik schrik ervan als het uit het niets doodstil wordt…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 急に何も聞こえなくなると…少し怖くて
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Мене лякає, коли раптом западає мертва тиша...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එකපාරටම මළ නිහඬ වෙනකොට මට බය හිතෙනවා…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: a4e05c75323a99b40be3b7446ff6fb17, type: 2}
+  voiceClip: {fileID: 8300000, guid: 666d2f64b80cf8848b34bca10326ae58, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

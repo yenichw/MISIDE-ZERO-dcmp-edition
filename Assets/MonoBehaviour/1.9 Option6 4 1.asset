@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option6 4 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Say, I've been asking you plenty of questions...
+  localizedText:
+  - languageCode: ru
+    text: Слушай, я тут назадавал уже кучу вопросов...
+    voiceClip: {fileID: 8300000, guid: ad636c0c5d61f8c48bddbf0bc1091e97, type: 3}
+  - languageCode: pt-PT
+    text: Então, eu tenho estado a fazer-te muitas perguntas…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Oye, llevo todo el rato haciendote preguntas...
+    voiceClip: {fileID: 8300000, guid: f06ca68bef52bd745aab5a7f9ba30a0a, type: 3}
+  - languageCode: es-MX
+    text: Sabes, te he estado haciendo muchas preguntas y...
+    voiceClip: {fileID: 8300000, guid: 268fe65a05fe247439536946df85c348, type: 3}
+  - languageCode: zh-CN
+    text: 对了，我已经问了你不少问题……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Dis, je fais que t'harceler de questions depuis tout à l'heure...
+    voiceClip: {fileID: 8300000, guid: e9a755813c115ad4d9d40b09c9420891, type: 3}
+  - languageCode: pl
+    text: Wiesz, zadałem ci tyle pytań...
+    voiceClip: {fileID: 8300000, guid: 7fe6f71c72539344b85c10364d34ea4c, type: 3}
+  - languageCode: vi
+    text: Này, tôi đã hỏi bạn rất nhiều câu hỏi...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Spune, eu ți-am pus o grămadă de întrebări...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku sudah bertanya beberapa pertanyaan kepadamu...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Uy, ang dami ko nang tanong sa'yo...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Şey, sana bir sürü soru sordum...
+    voiceClip: {fileID: 8300000, guid: 5a0f462643c34b6438191cc1ca2b8de2, type: 3}
+  - languageCode: it
+    text: A proposito, ti ho fatto un sacco di domande...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Vieš, už som sa ťa dosť napýtal…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Sag mal, ich habe dir jede Menge Fragen gestellt...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Olha, eu já te fiz um monte de perguntas...
+    voiceClip: {fileID: 8300000, guid: 581ccb7d2eab8ed498dd7d68b2866445, type: 3}
+  - languageCode: nl
+    text: Zeg, ik heb jou al heel wat gevraagd…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そういえば、俺ばっかり色々聞いてるよね…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Слухай, я вже наставив тобі купу питань...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේ, මම ඔයාගෙන් ප්‍රශ්න ගොඩක් ඇහුවනේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 24eb3cb692cd2bf4796a4b28deca71bc, type: 2}
+  voiceClip: {fileID: 8300000, guid: 1158ad20dd12aeb45b9900a21c74d988, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

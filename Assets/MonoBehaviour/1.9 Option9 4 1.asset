@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I may have already asked you this...
+  localizedText:
+  - languageCode: ru
+    text: Возможно, я уже спрашивала тебя об этом...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Posso já te ter perguntado isto…
+    voiceClip: {fileID: 8300000, guid: d53a9a32a0088d649b9c7c873c7f7a12, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Puede que ya te lo haya preguntado antes...
+    voiceClip: {fileID: 8300000, guid: fcf3207470fa77c44931fa603bf96c3f, type: 3}
+  - languageCode: es-MX
+    text: Creo que ya te pregunté esto antes...
+    voiceClip: {fileID: 8300000, guid: bfd71c337c49fe64b9e418a3fed93c0b, type: 3}
+  - languageCode: zh-CN
+    text: 我可能已经问过你这个问题了……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je t'ai peut-être déjà posé la question…
+    voiceClip: {fileID: 8300000, guid: d02a361fce3a8e94e982c512a55f0a6d, type: 3}
+  - languageCode: pl
+    text: Może się trochę powtórzę...
+    voiceClip: {fileID: 8300000, guid: 2fee064f336edf54686712721dcca96a, type: 3}
+  - languageCode: vi
+    text: Có lẽ tôi đã hỏi bạn điều này rồi...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Poate te-am mai întrebat asta...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Mungkin aku sudah pernah tanya ini...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Baka natanong ko na 'to dati...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bunu sana daha önce sormuş olabilirim...
+    voiceClip: {fileID: 8300000, guid: e815bc39e90999b4391b4eacb239c72e, type: 3}
+  - languageCode: it
+    text: Potrei avertelo già chiesto...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Možno som sa ťa na to už pýtala…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich habe dich das vielleicht schon einmal gefragt...
+    voiceClip: {fileID: 8300000, guid: c7b570d5c984d74469fce91b4606fdca, type: 3}
+  - languageCode: pt-BR
+    text: Talvez eu já tenha te perguntado isso...
+    voiceClip: {fileID: 8300000, guid: 247aa34654832a747aaf69b4a10bdd96, type: 3}
+  - languageCode: nl
+    text: Misschien heb ik het al gevraagd…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: もしかしたら、前にも聞いたかもしれませんが…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Можливо, я вже питала тебе про це...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම මේක කලින් අහලා ඇති…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: a43c4178a3dc69941b9ebf2c3d810f0c, type: 2}
+  voiceClip: {fileID: 8300000, guid: b26909344b45fe04183a487d8fad3745, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

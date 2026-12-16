@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 ExitDoor 2 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Pretty much, yes.
+  localizedText:
+  - languageCode: ru
+    text: В целом, да.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: É tipo isso, sim.
+    voiceClip: {fileID: 8300000, guid: 09e7216a7921050428f25520a0764224, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Si, eso me temo.
+    voiceClip: {fileID: 8300000, guid: 1ad82268ea647264dab9613a271b9ed4, type: 3}
+  - languageCode: es-MX
+    text: Si, eso me temo.
+    voiceClip: {fileID: 8300000, guid: 41a9fe26c0d3d5b4ca049701f4876123, type: 3}
+  - languageCode: zh-CN
+    text: 差不多就是这样。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: On peut dire ça, oui.
+    voiceClip: {fileID: 8300000, guid: c4dd707945d8749458f90fea14e8d1a5, type: 3}
+  - languageCode: pl
+    text: W zasadzie, to tak.
+    voiceClip: {fileID: 8300000, guid: 2823bac0cd1288e4680df1427d83e28c, type: 3}
+  - languageCode: vi
+    text: Cơ bản là, đúng vậy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Cam așa, da.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kira-kira begitu, iya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Panigurado, oo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Az çok öyle.
+    voiceClip: {fileID: 8300000, guid: fb085cfdb6d6944439595d9bd3453188, type: 3}
+  - languageCode: it
+    text: A grandi linee, sì.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: V podstate áno.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Im Grunde ja.
+    voiceClip: {fileID: 8300000, guid: b5124783334ab714384103c3efe24aa1, type: 3}
+  - languageCode: pt-BR
+    text: Eu diria que sim.
+    voiceClip: {fileID: 8300000, guid: 9806b52f64de1b14aa1da5f24b189190, type: 3}
+  - languageCode: nl
+    text: Ja, zo ongeveer wel.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えぇ、そんな感じです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Загалом, так.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්, ඒ වගේ තමයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f2024eee28ee39349b3904700044aa01, type: 2}
+  - {fileID: 11400000, guid: f2024eee28ee39349b3904700044aa01, type: 2}
+  voiceClip: {fileID: 8300000, guid: 6ea06b2f38bae77419257908c5c27096, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

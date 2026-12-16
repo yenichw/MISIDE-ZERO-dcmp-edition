@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Writing lab reports also sucks...
+  localizedText:
+  - languageCode: ru
+    text: Писать лабораторные отчёты это отстой...
+    voiceClip: {fileID: 8300000, guid: d7b70d81886abc74196ebd0827fafb0b, type: 3}
+  - languageCode: pt-PT
+    text: Escrever relatórios laboratoriais também é péssimo…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Escribir informes de laboratorio también es un coñazo...
+    voiceClip: {fileID: 8300000, guid: b53594ef54e93764282437ef12777c36, type: 3}
+  - languageCode: es-MX
+    text: Escribir los reportes de laboratorio es una mierda...
+    voiceClip: {fileID: 8300000, guid: c27a88dadb90b5f48adb7eaac9c638d7, type: 3}
+  - languageCode: zh-CN
+    text: 写实验报告也烦得要命……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et rédiger des comptes-rendus de TP, c’est une vraie galère.
+    voiceClip: {fileID: 8300000, guid: f1f562b57f231bc4b9ed9e0abc30583a, type: 3}
+  - languageCode: pl
+    text: Pisanie sprawozdań z laboratorium też jest do bani…
+    voiceClip: {fileID: 8300000, guid: 543370b897ee884439d47f8cf9e34edf, type: 3}
+  - languageCode: vi
+    text: Viết báo cáo thí nghiệm cũng tệ lắm...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Și rapoartele de laborator sunt groaznice...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nulis laporan praktikum juga menyebalkan...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Patì pagsulat ng lab reports, nakakasuka...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Laboratuvar raporları yazmak da berbat...
+    voiceClip: {fileID: 8300000, guid: 2085ec041813dd44c9ad4d6ffd89ea13, type: 3}
+  - languageCode: it
+    text: E scrivere tutte quelle relazioni di laboratorio è una rottura…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: A písať protokoly z labákov je tiež otrava…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Laborberichte zu schreiben ist auch ziemlich nervig...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: E sem contar os relatórios que são um saco de fazer...
+    voiceClip: {fileID: 8300000, guid: dccd9f951d72ff94dbf69cb8dada95bb, type: 3}
+  - languageCode: nl
+    text: En die labverslagen schrijven is ook echt niks…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 実験レポートを書くのも、ちょっと大変でさ…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Писати звіти до лабораторних теж відстій...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: විද්‍යාගාර වාර්තා ලියන එකත් එපා වෙන වැඩක්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d15ac7832014cb5479b355d63d952b62, type: 2}
+  voiceClip: {fileID: 8300000, guid: cdc4bce726e54b04f9242a47a05f50cc, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Angry
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 29
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: That's kinda why I like it here.
+  localizedText:
+  - languageCode: ru
+    text: Вот почему мне здесь нравится.
+    voiceClip: {fileID: 8300000, guid: 27c26f96802d2b141bd84b9f107c1ed0, type: 3}
+  - languageCode: pt-PT
+    text: É por isso que gosto daqui.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Por eso me gusta tanto estar aquí.
+    voiceClip: {fileID: 8300000, guid: c270cccf6bfd00445a82f242b9fbccf2, type: 3}
+  - languageCode: es-MX
+    text: Es por eso que me gusta tanto estar aquí.
+    voiceClip: {fileID: 8300000, guid: edadc6a3870c28845a6f4c05cafeb068, type: 3}
+  - languageCode: zh-CN
+    text: 所以我才会喜欢这里。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C’est sans doute pour ça que je me sens si bien ici.
+    voiceClip: {fileID: 8300000, guid: e93efb68f093344459290fc969456a63, type: 3}
+  - languageCode: pl
+    text: Właśnie dlatego tu jestem.
+    voiceClip: {fileID: 8300000, guid: 15ce7f6430a79134caae87a655f11f7d, type: 3}
+  - languageCode: vi
+    text: Đó là lý do tại sao tôi thích ở đây.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: De asta îmi place aici.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Itulah kenapa aku suka di sini.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kaya siguro gusto ko rito.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Zaten burayı sevmemin sebeplerinden biri de bu.
+    voiceClip: {fileID: 8300000, guid: 69eebd1b19004b14f9996d56c44ad1b8, type: 3}
+  - languageCode: it
+    text: È anche per questo che mi piace stare qui.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Aj preto sa mi tu tak páči.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Deshalb mag ich es hier irgendwie.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: É meio que por isso que gosto daqui.
+    voiceClip: {fileID: 8300000, guid: fec6382e3dced1d4f977dfada0aa90ba, type: 3}
+  - languageCode: nl
+    text: Dat is ook waarom ik het hier zo fijn vind.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: だからこそ、ここが好きなんだ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Саме тому мені тут і подобається.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම මෙහෙට ආස ඒක හින්දත් තමයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 0653d11952915044d923e690b86440b3, type: 2}
+  voiceClip: {fileID: 8300000, guid: 902681d42870ade4ca1ef2c6b9776447, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

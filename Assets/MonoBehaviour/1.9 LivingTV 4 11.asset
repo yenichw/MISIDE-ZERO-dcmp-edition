@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 LivingTV 4 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'I don''t exactly have many channels... '
+  localizedText:
+  - languageCode: ru
+    text: Правда, каналов у меня не так уж много...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Não tem muitos canais…
+    voiceClip: {fileID: 8300000, guid: bc673bf2c6bea4c4784747e635532ce6, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No tengo muchos canales...
+    voiceClip: {fileID: 8300000, guid: 868a72ef73d45f8499bdd977f7635de3, type: 3}
+  - languageCode: es-MX
+    text: La verdad es que no tengo tantos canales...
+    voiceClip: {fileID: 8300000, guid: 652b84e3b14b7ad4598c80b543139b85, type: 3}
+  - languageCode: zh-CN
+    text: 虽然能看的频道不多……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bon... Je n'ai pas énormément de chaînes disponibles...
+    voiceClip: {fileID: 8300000, guid: df08439936222604cbb2a615e56910ce, type: 3}
+  - languageCode: pl
+    text: Nie mam zbyt wielu kanałów…
+    voiceClip: {fileID: 8300000, guid: 2a3bdc46214785c48a5497418c87e2ea, type: 3}
+  - languageCode: vi
+    text: Có điều không có nhiều kênh lắm…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu am chiar multe canale...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku nggak punya banyak saluran sih...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Wala naman akong maraming channels...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Çok fazla kanalım yok tabii...
+    voiceClip: {fileID: 8300000, guid: 02559db90a4812b4ba0a45694096b451, type: 3}
+  - languageCode: it
+    text: Non ho poi così tanti canali…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nemám síce veľa staníc…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich habe zwar nicht gerade viele Sender...
+    voiceClip: {fileID: 8300000, guid: 13ce2f1db8f77224f994ea4fe2732c0e, type: 3}
+  - languageCode: pt-BR
+    text: Não tem muitos canais...
+    voiceClip: {fileID: 8300000, guid: fecee585c619b434c8e385b52fbf0b50, type: 3}
+  - languageCode: nl
+    text: Ik heb alleen niet zo veel zenders…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: チャンネルはあまりないですけど…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Щоправда, каналів у мене не так багато...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හැබැයි චැනල් නම් වැඩිය නෑ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 02cb66139be6a54488d4990a7b0beee4, type: 2}
+  voiceClip: {fileID: 8300000, guid: a0114b16b289140488985f03c59019b8, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

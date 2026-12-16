@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloMita 15
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Well then, Zero, if it wasn't already apparent...
+  localizedText:
+  - languageCode: ru
+    text: Ну что ж, Зеро, если это еще не было очевидно...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Bem, Zero, se não estava óbvio ainda...
+    voiceClip: {fileID: 8300000, guid: 9b3fedc11596ef644ae79eddbdfea135, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bueno entonces, Zero, por si acaso llevas siglos bajo tierra...
+    voiceClip: {fileID: 8300000, guid: c6004574c0f732c439a8776bd31d3331, type: 3}
+  - languageCode: es-MX
+    text: Bueno, Zero, por si no era obvio todavía...
+    voiceClip: {fileID: 8300000, guid: ff3fd1f5264e80648951665b98fa1d6d, type: 3}
+  - languageCode: zh-CN
+    text: 那么，Zero，想必你已经知道了……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Alors Zéro, au cas où ce ne serait pas déjà évident...
+    voiceClip: {fileID: 8300000, guid: 2e47dfd90ea59514ca3523552ed55ece, type: 3}
+  - languageCode: pl
+    text: Cóż, Zero, jeśli to nie było wystarczająco oczywiste...
+    voiceClip: {fileID: 8300000, guid: baf6862f2893d204bbe98fb94ecd6c63, type: 3}
+  - languageCode: vi
+    text: Nếu vậy thì, Zero, như anh đã biết thì...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ei bine atunci, Zero, dacă nu era deja evident...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kalau begitu, Zero, kalau memang belum jelas...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kung ganoon, Zero, kung hindi pa malinaw sa'yo...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Madem öyle Zero, eğer yeterince belli değilse ...
+    voiceClip: {fileID: 8300000, guid: de0864e702e477f4987f740ded4fd919, type: 3}
+  - languageCode: it
+    text: Bene Zero, se non ti è ancora chiaro...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nuž, nula, ak to už nebolo zrejmé...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nun gut, Zero, falls es noch nicht offensichlich war...
+    voiceClip: {fileID: 8300000, guid: e934f890a88fb1d4a89ef922cd97572a, type: 3}
+  - languageCode: pt-BR
+    text: Pois bem, Zero, caso não esteja óbvio...
+    voiceClip: {fileID: 8300000, guid: 5e625c27aa60cb540aaea0859884b67e, type: 3}
+  - languageCode: nl
+    text: Nou dan Zero, als het niet al duidelijk was...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: では、Zeroさんすでにお気づきかもしれませんが…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну що ж, Зеро, якщо це ще не було очевидно...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි එහෙනම්, සීරෝ, ඔයා දැනටමත් අනුමාන කරලා ඇති…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7c921691db0b6b040a9a1d1ac6918241, type: 2}
+  voiceClip: {fileID: 8300000, guid: 777a935d72ed3e447915c79fefaf9840, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

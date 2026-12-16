@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 17
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I kinda switched to visual stuff...
+  localizedText:
+  - languageCode: ru
+    text: Я как бы переключился на визуальные вещи...
+    voiceClip: {fileID: 8300000, guid: 8ac566882ea44a84e8f643003a4f9c80, type: 3}
+  - languageCode: pt-PT
+    text: Passei para coisas mais visuais...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Acabé prefiriendo las cosas visuales...
+    voiceClip: {fileID: 8300000, guid: 5490af10523ede643b0732b0566ee2f8, type: 3}
+  - languageCode: es-MX
+    text: Acabé prefiriendo cosas más visuales...
+    voiceClip: {fileID: 8300000, guid: b38953aef7aedb64cb078879c490ed19, type: 3}
+  - languageCode: zh-CN
+    text: 我渐渐转向视觉类的内容了……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je me suis plutôt tourné vers des mangas.
+    voiceClip: {fileID: 8300000, guid: 159b47d1a8c29bd4fa9e89450ce04f6d, type: 3}
+  - languageCode: pl
+    text: Tak trochę przerzuciłem się na bardziej wizualne rzeczy.
+    voiceClip: {fileID: 8300000, guid: 8beaa660666a75642bf007c0f3ec4534, type: 3}
+  - languageCode: vi
+    text: Tôi phần nào đã chuyển sang
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Am trecut mai mult la lucruri vizuale...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku agak beralih ke hal-hal visual...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nagswitch ako sa visual stuff...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Daha görsel şeylere geçtim...
+    voiceClip: {fileID: 8300000, guid: 4977f37bb995b2940bebb6d67f906dd7, type: 3}
+  - languageCode: it
+    text: Sono passato a roba più visiva...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Trochu som prešiel na vizuálne veci...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: bin ich eher zu visuellen Sachen gewechselt...
+    voiceClip: {fileID: 8300000, guid: 32dfeacf708f19348a670477f88638ff, type: 3}
+  - languageCode: pt-BR
+    text: Acabei preferindo mais conteúdo visual...
+    voiceClip: {fileID: 8300000, guid: 7e47718e76cd1284689b7a48c5dde1d6, type: 3}
+  - languageCode: nl
+    text: Ben ik meer op een scherm blijven hangen...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: その…映像を楽しむようになっちゃったんだ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я якось перейшов на щось візуальне...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම ටික ටික පින්තූර තියෙන දේවල්වලට හැරුණා…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 31bdf9a37b7df99458e40e2b9add4f25, type: 2}
+  voiceClip: {fileID: 8300000, guid: 5e4fd23f0be81274986b3ad1c67ddbc0, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 4
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

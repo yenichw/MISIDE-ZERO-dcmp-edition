@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Vent 4 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: In horror games that happens. That doesn't happen in real life!
+  localizedText:
+  - languageCode: ru
+    text: Только в хоррор играх. В реальной жизни такого не бывает!
+    voiceClip: {fileID: 8300000, guid: 10782845c4380d24291e4292d25170de, type: 3}
+  - languageCode: pt-PT
+    text: Em jogos de terror é que isso acontece. Não na vida real!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Eso pasa en los juegos de terror. ¡En la vida real no ocurre!
+    voiceClip: {fileID: 8300000, guid: 4aad89539b2d0cf449d673ebdaca89d0, type: 3}
+  - languageCode: es-MX
+    text: Eso solo pasa en juegos de terror. ¡En la vida real no pasa nada!
+    voiceClip: {fileID: 8300000, guid: d15edb17cf1b0494eaa01eb316b5706c, type: 3}
+  - languageCode: zh-CN
+    text: 那种事只会发生在恐怖游戏里。现实生活中可不会这样！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ça n'arrive que dans les jeux d'horreur, pas dans la vraie vie !
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: W horrorach tak. W prawdziwym życiu nic takiego się nie dzieje!
+    voiceClip: {fileID: 8300000, guid: a739ee6959f5a1c448cb375752f5802e, type: 3}
+  - languageCode: vi
+    text: Trong game kinh dị thôi. Ngoài đời làm gì có chuyện đó!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: În jocurile horror se întâmplă asta. În realitate nu se întâmplă!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Itu cuma di game horor. Di dunia nyata nggak ada yang kayak gitu!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sa horror games lang yun nangyayari. Hindi yun nangyayari sa totoong buhay!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani korku oyunlarınde evet ama, gerçek hayatta işler pek öyle yürümüyor..
+    voiceClip: {fileID: 8300000, guid: 690d13bb58b24c944bca3a3b8cff328e, type: 3}
+  - languageCode: it
+    text: Succede nei giochi horror. Nella vita vera no!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To sa deje v hororoch. V skutočnosti sa to nestáva!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: In Horrorspielen passiert sowas. Im echten Leben passiert das nicht!
+    voiceClip: {fileID: 8300000, guid: b9a8e77ec3c0e23429e736de9c19675e, type: 3}
+  - languageCode: pt-BR
+    text: Isso acontece em jogos de terror. Não acontece na vida real!
+    voiceClip: {fileID: 8300000, guid: d8197914a8fa92946a53b18d436a0906, type: 3}
+  - languageCode: nl
+    text: In horrorgames gebeurt dat. In het echt niet!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ホラーゲームの話だって！現実じゃそんなこと起きない！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: У хорор-іграх таке буває. У реальному житті такого не станеться!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඕවා වෙන්නේ හොරර් ගේම්වල. ඇත්ත ජීවිතේ එහෙම වෙන්නේ නෑ!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 1437cb73155ba9b40931355fbb13f9f7, type: 2}
+  voiceClip: {fileID: 8300000, guid: ee8fb1b8711ff84498cf8ea72525310e, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Sad
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

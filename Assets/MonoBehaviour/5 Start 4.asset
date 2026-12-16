@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 5 Start 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Wh-Why is it so dark out?
+  localizedText:
+  - languageCode: de
+    text: W-Warum ist es draußen so dunkel?
+    voiceClip: {fileID: 8300000, guid: f86b56effc49e8b4cb64182c2586a4d4, type: 3}
+  - languageCode: pt-br
+    text: P-Por que tá tão escuro lá fora?
+    voiceClip: {fileID: 8300000, guid: 5e71c16d136539c40a38d9668c911bf5, type: 3}
+  - languageCode: pt-pt
+    text: P-Porque é que está tão escuro lá fora?
+    voiceClip: {fileID: 8300000, guid: ebcdabf55a4d10b4d8688eed3df85ef8, type: 3}
+  - languageCode: tr
+    text: D-Dışarısı neden bu kadar karanlık?
+    voiceClip: {fileID: 8300000, guid: 7219a81685040294eb2a0d354dac36f0, type: 3}
+  - languageCode: es-mx
+    text: ¿P-Por qué está tan oscuro afuera?
+    voiceClip: {fileID: 8300000, guid: 1d83f9fa8d61225488412e6714a40703, type: 3}
+  - languageCode: ru
+    text: П-Почему на улице так темно?
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿P-Por qué está tan oscuro fuera?
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 为、为什么外面这么黑……？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: P-Pourquoi il fait si sombre dehors ?
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: C-Czemu na dworze jest tak ciemno?
+    voiceClip: {fileID: 8300000, guid: f91d24d7ac48f6e4ca01b26b2ab09ea9, type: 3}
+  - languageCode: vi
+    text: S-Sao bên ngoài tối thế?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: D-De ce-i așa de întuneric afară?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: K-Kok di luar gelap banget?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: B-Bakit ang dilim sa labas?
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: P-Perché fuori è così buio?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: P-Prečo je vonku taká tma?
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: W-Waarom is het zo donker buiten?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: な、なんで外がこんなに暗いの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ч-Чому надворі так темно?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඇ-ඇයි එළියේ මෙච්චර කළුවර?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b6714cecd4179ee4eb6c49c3cea8b4fb, type: 2}
+  voiceClip: {fileID: 8300000, guid: f06173c2cb32b9c439746eb84b76d088, type: 3}
+  speakerName: Kind
+  delay: 1.5
+  expression: Scared
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

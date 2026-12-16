@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Doesn't hearing the soundtrack on loop get annoying?
+  localizedText:
+  - languageCode: ru
+    text: Разве тебе не надоедает слушать его на повторе?
+    voiceClip: {fileID: 8300000, guid: 4e4412afc52a2d646bee9eeedd28af10, type: 3}
+  - languageCode: pt-PT
+    text: Ouvir a trilha sonora vez e outra não se torna irritante?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿No es aburrido tener la misma música en bucle?
+    voiceClip: {fileID: 8300000, guid: d69f6ebdacec6aa4b8c4c6dcd0a944cd, type: 3}
+  - languageCode: es-MX
+    text: ¿No te vuelve loca escuchar el mismo soundtrack en bucle?
+    voiceClip: {fileID: 8300000, guid: 49454cf38b0be6f42b36890c1765080f, type: 3}
+  - languageCode: zh-CN
+    text: 一直循环播放背景音乐，不会让你觉得烦吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C'est pas un peu saoulant d'entendre cette musique en boucle ?
+    voiceClip: {fileID: 8300000, guid: 16d947058977e024e8192d9f2ed2628f, type: 3}
+  - languageCode: pl
+    text: Czy słuchanie tego w pętli nie jest denerwujące?
+    voiceClip: {fileID: 8300000, guid: 9a9573e5c8ab1ac49a37e83bbb275fcf, type: 3}
+  - languageCode: vi
+    text: Việc nghe nhạc nền trong vòng lặp có gây khó chịu không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu devine enervant să auzi coloana sonoră în buclă?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apa dengar musiknya terus-menerus nggak bikin bosan?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi ka ba nababanas kakarinig ng soundtrack mo nang paulit-ulit?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Aslında pek öyle değil, açıklaması biraz zor.
+    voiceClip: {fileID: 8300000, guid: b8ada9f88bef7c84294efd8c085353a0, type: 3}
+  - languageCode: it
+    text: Non ti da fastidio ascoltarla in ripetizione?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Neotravuje ťa počúvať tú istú hudbu stále dookola?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wird es nicht nervig, den Soundtack ständig in einer Endlosschleife yu hören?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Não é irritante ouvir isso o tempo todo?
+    voiceClip: {fileID: 8300000, guid: 6d43d5e49e1a063499b80862d9f8da8a, type: 3}
+  - languageCode: nl
+    text: Word je niet gek van steeds hetzelfde muziekje?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 同じ曲がずっとループしてたら、うんざりしたりしないの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хіба тобі не набридає слухати його по колу?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එකම සංගීතේ දිගටම ඇහෙද්දි එපා වෙන්නේ නැද්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 3d26ed1f624821f42b5f30d5870da3b3, type: 2}
+  voiceClip: {fileID: 8300000, guid: 39dccc443ee131b4182a493f4271e48d, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

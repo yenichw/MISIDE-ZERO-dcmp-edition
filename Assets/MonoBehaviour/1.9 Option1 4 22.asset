@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 22
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I mean... I get migraines, especially when I don't drink enough water.
+  localizedText:
+  - languageCode: ru
+    text: Ну... у меня бывают мигрени, особенно когда я пью мало воды.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Bem... Às vezes tenho enxaquecas, especialmente quando não bebo água o suficiente.
+    voiceClip: {fileID: 8300000, guid: 395563f79407ad14cb50adf3ec3d857a, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bueno... me dan migrañas, sobre todo cuando no bebo suficiente agua.
+    voiceClip: {fileID: 8300000, guid: 71665cd1763fc1d409ddfb4456dba8fd, type: 3}
+  - languageCode: es-MX
+    text: Mmm… algunas veces, sí. Tengo migrañas… sobre todo cuando no tomo suficiente agua.
+    voiceClip: {fileID: 8300000, guid: a964bb583121ed4499a60e7bc14b8670, type: 3}
+  - languageCode: zh-CN
+    text: 嗯……如果喝水不够，我确实会偏头痛。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Eh bien... il m'arrive d'avoir des migraines, surtout quand je ne bois pas assez d'eau.
+    voiceClip: {fileID: 8300000, guid: b9c4f7104cab1de49aefebdabf3574bf, type: 3}
+  - languageCode: pl
+    text: Czasami mam migrenę, zwłaszcza kiedy nie piję wystarczająco dużo wody.
+    voiceClip: {fileID: 8300000, guid: f83aacef905a3d3489acb824e43488f0, type: 3}
+  - languageCode: vi
+    text: Ý tôi là... tôi bị đau nửa đầu, đặc biệt là khi tôi không uống đủ nước.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Adică... am migrene, mai ales când nu beau destulă apă.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Maksudku... aku sering migrain, apalagi kalau kurang minum.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ibig kong sabihin... sumasakit ulo ko, lalo na kapag hindi ako uminom ng sapat na tubig.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani... bazen migrenim tutuyor, özellikle yeterli su içmediğimde.
+    voiceClip: {fileID: 8300000, guid: e98f579427111254e8abcaf0f973b5ad, type: 3}
+  - languageCode: it
+    text: In realtà... può venirmi l'emicrania, soprattutto quando non bevo acqua.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: No… mávam migrény, najmä keď nepijem dosť vody.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Also... ich bekomme Migräne, besonders wenn ich nicht genug Wasser trinke.
+    voiceClip: {fileID: 8300000, guid: 3ebf6ae1775b10c4d93641d55ab56b52, type: 3}
+  - languageCode: pt-BR
+    text: Agora que você falou... eu sinto bastante dor de cabeça, principalmente quando não bebo água.
+    voiceClip: {fileID: 8300000, guid: c35d28d2991327e49baab4c449651b10, type: 3}
+  - languageCode: nl
+    text: Nou… ik heb wel migraine, vooral als ik te weinig water drink.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 水分をあまり摂らないと偏頭痛が起きやすくない？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну... у мене бувають мігрені, особливо коли я п'ю мало води.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඉතින්… මට ඉරුවාරදය එනවා, විශේෂයෙන්ම වතුර මදි වුණාම.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4ad71b22dde344746b5aa37275171abf, type: 2}
+  voiceClip: {fileID: 8300000, guid: 7a956c7aaad505d48b876598d0eb35d5, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

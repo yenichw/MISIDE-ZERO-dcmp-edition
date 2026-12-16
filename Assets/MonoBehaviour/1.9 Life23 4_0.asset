@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Uhh... how does what feel?
+  localizedText:
+  - languageCode: ru
+    text: А-а-а... Каково что?
+    voiceClip: {fileID: 8300000, guid: a28cf46679677f6459a32725fd1c7bba, type: 3}
+  - languageCode: pt-PT
+    text: Uhh… Qual é a sensação?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Uhh... ¿cómo se siente qué?
+    voiceClip: {fileID: 8300000, guid: 8bf3ebd9d9b39994caf82b16b77223a1, type: 3}
+  - languageCode: es-MX
+    text: Uhh... ¿qué se siente el qué?
+    voiceClip: {fileID: 8300000, guid: b8d5eada3c37ae544b73e0fff5a77767, type: 3}
+  - languageCode: zh-CN
+    text: 呃……什么感觉？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Euh... Qu’est-ce qui fait quoi ?
+    voiceClip: {fileID: 8300000, guid: 1d6f49c758788a14c81f0c3223db045d, type: 3}
+  - languageCode: pl
+    text: Emm... jakie uczucie?
+    voiceClip: {fileID: 8300000, guid: bf32b5d1aac334c49ab1eb5550702ee8, type: 3}
+  - languageCode: vi
+    text: Uh... cảm giác thế nào?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ăă... cum se simte ce?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Uhh... rasa apanya?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Uhh... ano'ng pakiramdam ng ano?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Uhh.. ne nasıl bir his?
+    voiceClip: {fileID: 8300000, guid: 39c31257c2679ff4295f0bd153ec9955, type: 3}
+  - languageCode: it
+    text: Ehm… che effetto fa cosa?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ehm… aký pocit z čoho?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ähm... wie fühlt sich was an?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Hã... sensação de quê?
+    voiceClip: {fileID: 8300000, guid: e5daaecc9cf4d024e814224cd008477e, type: 3}
+  - languageCode: nl
+    text: Eh… hoe voelt wat?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えっと…どんな感じって、何のこと？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: А-а-а... Яке що відчуття?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අහ්… මොකක් ගැනද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4cb4772e61aa59e4b9b482eb9e26edb4, type: 2}
+  voiceClip: {fileID: 8300000, guid: c6a8e3d824dad6147a4dfccba82a6629, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

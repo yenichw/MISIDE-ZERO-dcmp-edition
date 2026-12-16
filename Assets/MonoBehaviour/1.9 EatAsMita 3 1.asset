@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 EatAsMita 3 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Well, I'm sure our food has cooled off by now.
+  localizedText:
+  - languageCode: ru
+    text: Ну, я уверена, что наша еда к этому времени уже остыла.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Bem, acho que a comida já deve ter arrefecido.
+    voiceClip: {fileID: 8300000, guid: 90112ceaf7e15274194491558b9f3fa3, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bueno, seguro que la comida ya se ha enfriado un poco.
+    voiceClip: {fileID: 8300000, guid: 7dd0a86ededd75640a9f689bc938a04d, type: 3}
+  - languageCode: es-MX
+    text: Bueno, seguro que la comida ya se ha enfriado lo suficiente.
+    voiceClip: {fileID: 8300000, guid: 8b425efbdaf4d444b98162720be06ba1, type: 3}
+  - languageCode: zh-CN
+    text: 嗯，我想我们的饭菜现在应该已经凉得差不多了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bon, je parie que c’est froid, maintenant.
+    voiceClip: {fileID: 8300000, guid: 63d80e2c8b2926743b92acbd56ddf84f, type: 3}
+  - languageCode: pl
+    text: No cóż, jestem pewna, że jedzonko już przestygło.
+    voiceClip: {fileID: 8300000, guid: c576c691d9eb66f40a08d67a1eb300ff, type: 3}
+  - languageCode: vi
+    text: Chà, tôi chắc là đồ ăn của chúng ta đã nguội rồi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ei bine, sunt sigură că mâncarea noastră s-a răcit deja.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Yah, aku yakin makanan kita sudah agak dingin sekarang.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hmm, malamig na yung pagkain natin siguro ngayon.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Neyse, eminim yemeğimiz şimdiye kadar soğumuştur.
+    voiceClip: {fileID: 8300000, guid: c69200230e38e1a4680e0486a1d68162, type: 3}
+  - languageCode: it
+    text: Beh, a quest’ora il cibo si sarà raffreddato.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: No, jedlo už medzitým určite vychladlo.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nun, unser Essen dürfte inzwischen wohl abgekühlt sein.
+    voiceClip: {fileID: 8300000, guid: 9073bd2c655a3dc42b26fd87e570b036, type: 3}
+  - languageCode: pt-BR
+    text: Bom, eu acho que a comida já esfriou.
+    voiceClip: {fileID: 8300000, guid: e930cd7230056ef4f956aff336d47991, type: 3}
+  - languageCode: nl
+    text: Nou, ons eten is nu vast afgekoeld.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: もう、料理も冷めてきてるかもしれませんね。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну, я певна, що наша їжа вже охолола.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හ්ම්, දැන් නම් අපේ කෑම නිවිලා ඇති.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: ce85ad4b2a2f358478a78e6b9e53984b, type: 2}
+  voiceClip: {fileID: 8300000, guid: 60a66f5936ff05f49a60448daee44419, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

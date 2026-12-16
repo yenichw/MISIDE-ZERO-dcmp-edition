@@ -1,0 +1,44 @@
+// Settings Menu and associated functions. (1)
+
+// Main Settings (3)
+SETTINGS
+DISPLAY
+GRAPHICS
+AUDIO
+CONTROLS
+
+// Display Settings (10)
+DISPLAY
+FULLSCREEN
+VSYNC
+RESOLUTION
+FPS
+BRIGHTNESS
+FOV
+
+// Graphics Settings (19)
+GRAPHICS
+AMBIENT OCCLUSION
+BLOOM
+MOTION BLUR
+DEPTH OF FIELD
+WORLD QUALITY
+SHADOW QUALITY
+ANTI-ALIASING
+
+// AUDIO (29)
+AUDIO
+MASTER
+MUSIC
+AMBIENCE
+VOCALS
+SFX
+
+// CONTROLS (37)
+CONTROLS
+SENSITIVITY
+CINEMATIC MODE
+
+// LANGUAGE (42)
+LANGUAGE
+// Languages are in their native language, no need to translate those! :D

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 21
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Phew... finally...
+  localizedText:
+  - languageCode: ru
+    text: Фух... наконец-то...
+    voiceClip: {fileID: 8300000, guid: 9041cf2e4e254bd4588774c5871cfdac, type: 3}
+  - languageCode: pt-PT
+    text: Fiu... Finalmente...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ufff... por fin...
+    voiceClip: {fileID: 8300000, guid: 2dd685fc66a42af41955bd9eb149d5f3, type: 3}
+  - languageCode: es-MX
+    text: Ufff... al fin...
+    voiceClip: {fileID: 8300000, guid: 4c961994100e33e46bddbde7d47a3587, type: 3}
+  - languageCode: zh-CN
+    text: 呼……终于……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ouf... super...
+    voiceClip: {fileID: 8300000, guid: ac5b8144ab44e8f4b8bdec5536f16a19, type: 3}
+  - languageCode: pl
+    text: Uff... w końcu...
+    voiceClip: {fileID: 8300000, guid: 24b5b944609635445ac86252c3a3fcbf, type: 3}
+  - languageCode: vi
+    text: Phù... cuối cùng thì...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Uf... în sfârșit...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Fiuuh... akhirnya...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Phew... sawakas...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Vay be... sonunda...
+    voiceClip: {fileID: 8300000, guid: 25cfa6c8bf9ac5549898995a749342f4, type: 3}
+  - languageCode: it
+    text: Phew... menomale...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Fíha... konečne...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Puh... endlich...
+    voiceClip: {fileID: 8300000, guid: d4b187e2b5c97fa4b85598d5fb781b77, type: 3}
+  - languageCode: pt-BR
+    text: Ufa... finalmente...
+    voiceClip: {fileID: 8300000, guid: 164346440d31a8d43bafccd157e39988, type: 3}
+  - languageCode: nl
+    text: '*zucht*... eindelijk...'
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ふぅ…助かった…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Уф... нарешті...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අම්මෝ… ඇති යන්තම්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 0}
+  voiceClip: {fileID: 8300000, guid: 6dbbc8fccd8ed804d8491474b449c663, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 4
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

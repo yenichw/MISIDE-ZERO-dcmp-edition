@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Your topic does seem quite interesting.
+  localizedText:
+  - languageCode: ru
+    text: Звучит довольно интересно.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Mas a tua área até parece interessante.
+    voiceClip: {fileID: 8300000, guid: 9f459347bac58ac4f8e837e4769a2ba8, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Tu campo parece bastante interesante.
+    voiceClip: {fileID: 8300000, guid: aa465f7c74a68fe47bfc858135e2ffda, type: 3}
+  - languageCode: es-MX
+    text: Lo que dices se escucha muy interesante.
+    voiceClip: {fileID: 8300000, guid: 86f83f70894c0a641a0e1c4f236ddb90, type: 3}
+  - languageCode: zh-CN
+    text: 你的专业听起来确实很有意思。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C’est un sujet qui a l’air passionnant.
+    voiceClip: {fileID: 8300000, guid: 1645a050b9e7a3a43a73cd2ccef7515a, type: 3}
+  - languageCode: pl
+    text: Twój kierunek wydaje się być ciekawy.
+    voiceClip: {fileID: 8300000, guid: 70cbf1ad04517fd4c90cede1155b3ed4, type: 3}
+  - languageCode: vi
+    text: Chủ đề của bạn có vẻ khá thú vị.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Domeniul tău pare foarte interesant.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Bidangmu sepertinya menarik sekali.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Mukhang interesting naman yung kurso mo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Okuduğun bölüm ilgi çekici duruyor.
+    voiceClip: {fileID: 8300000, guid: 51e05c822b025734c930a7c6f5aad0c2, type: 3}
+  - languageCode: it
+    text: Comunque sembra una materia interessante.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale znie to ako celkom zaujímavý odbor.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Dein Fachgebiet klingt tatsächlich ziemlich interessant.
+    voiceClip: {fileID: 8300000, guid: ce1ca68fb56f5974089b5b2642017509, type: 3}
+  - languageCode: pt-BR
+    text: Parece bem interessante.
+    voiceClip: {fileID: 8300000, guid: f24187ee1cdb13b449c013c5fe4a0edf, type: 3}
+  - languageCode: nl
+    text: Het klinkt wel als een interessant vak.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あなたの実験レポート、とっても興味深いです…！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Звучить доволі цікаво.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හැබැයි ඔයා ඉගෙනගන්න දේවල් හරි රසවත් වගේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 1feef9cf6908b4a4bacfbec4cca0dd98, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3fdaf0277e7dae64bbf04e9a24addd36, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

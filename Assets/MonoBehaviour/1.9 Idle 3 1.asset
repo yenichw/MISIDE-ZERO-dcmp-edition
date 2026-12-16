@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Idle 3 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: If you want to eat, just say so!
+  localizedText:
+  - languageCode: ru
+    text: Если хочешь есть, так и скажи!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: Se queres comer, é só dizeres!
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Si quieres comer, solo tienes que decirlo!
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: ¡Si quieres comer, nomás dime!
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Si tu veux manger, t’as qu’à le dire !
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Jeśli chcesz jeść, to powiedz!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dacă vrei să mănânci, zi-mi!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kalau mau makan, bilang aja!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kung gusto mong kumain, sabihin mo lang!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yemek istiyorsan söyle yeter!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wenn du was essen willst, sag’s einfach!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: Se quiser comer, é só falar!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 食べたいなら、そう言ってくれればいいのに！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Якщо хочеш їсти, просто скажи!
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 想吃就说嘛！
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Muốn ăn thì cứ nói nhé!
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Se vuoi mangiare, basta dirlo!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ak chceš jesť, stačí povedať!
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Als je wilt eten, hoef je het maar te zeggen!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: කන්න ඕනෙ නම් කියන්නකෝ!
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 0}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

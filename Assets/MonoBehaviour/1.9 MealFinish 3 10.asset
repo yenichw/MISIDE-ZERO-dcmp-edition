@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 MealFinish 3 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Do you have any ideas?
+  localizedText:
+  - languageCode: ru
+    text: А у тебя есть идеи?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: Tens alguma ideia?
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿A ti se te ocurre algo?
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: ¿A ti se te ocurre algo?
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: T’as une idée, toi ?
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: A ty masz jakiś pomysł?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Tu ai vreo idee?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu ada ide?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ikaw, may naisip ka ba?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Senin bir fikrin var mı?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hast du ’ne Idee?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: Você tem alguma ideia?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ミタは何かある？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: А в тебе є ідеї?
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 你有什么主意吗？
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Cậu có ý gì không?
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Tu hai qualche idea?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Napadá ti niečo?
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Heb jij een idee?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාට මොනවහරි හිතෙනවද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 137c1bf3c6761c743b6b5e5ac2b336f5, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

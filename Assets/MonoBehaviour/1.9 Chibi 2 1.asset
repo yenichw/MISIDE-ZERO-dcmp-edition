@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Chibi 2 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Okay, I'm gonna sound like a total dork for this...
+  localizedText:
+  - languageCode: ru
+    text: Ладно, я буду звучать как полный придурок...
+    voiceClip: {fileID: 8300000, guid: ad3490868c2dd4344918dd68a1474cf3, type: 3}
+  - languageCode: pt-PT
+    text: Okay, vou soar um cromo por isto...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bueno, voy a sonar súper friki...
+    voiceClip: {fileID: 8300000, guid: 34f162777b57d8a498df3826240297ea, type: 3}
+  - languageCode: es-MX
+    text: Okey, quizás esto suena atrevido...
+    voiceClip: {fileID: 8300000, guid: 8680e80eaef97b842bc4a809255a70a0, type: 3}
+  - languageCode: zh-CN
+    text: 接下来这话听起来可能有点宅……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bon, je vais passer pour un vrai ringard en disant ça...
+    voiceClip: {fileID: 8300000, guid: 19553828d8bd7644a9918f12e4baabf1, type: 3}
+  - languageCode: pl
+    text: Dobra, to zabrzmi trochę głupio, ale...
+    voiceClip: {fileID: 8300000, guid: 3d086bf776847cf439c4b2c7af5eac11, type: 3}
+  - languageCode: vi
+    text: Okay, có vẻ như tôi sẽ là một thằng ngốc khi thốt ra câu này...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: O să par un tocilar total spunând asta...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Oke, aku bakal terdengar kayak orang aneh ngomong begini...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Okay, siguro mukha akong tanga para dito...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tamam, bunu söylediğim için tam bir aptal gibi görüneceğim...
+    voiceClip: {fileID: 8300000, guid: c2efd522743089245bc4dab9402f5856, type: 3}
+  - languageCode: it
+    text: Okay, potrò anche sembrare idiota, ma...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Dobre, za toto budem znieť ako úplný blbec...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Okay, das klingt jetzt warscheinlich total nerdig...
+    voiceClip: {fileID: 8300000, guid: 48a0e6b18bd25fb4e8a61c20d63f98de, type: 3}
+  - languageCode: pt-BR
+    text: Ok, vou parecer meio bobo falando isso...
+    voiceClip: {fileID: 8300000, guid: a1a480003948121469aeea3d5a23719d, type: 3}
+  - languageCode: nl
+    text: Oke dit gaat echt heel knullig klinken...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ちょっとオタクっぽく聞こえるかもしれないけどさ…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Гаразд, зараз я прозвучу як повний дивак...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි, මේක කිව්වම මම ටිකක් මෝඩයෙක් වගේ පෙනෙයි…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: bbcf0f5d2e6b3184bbcf00999b5705b7, type: 2}
+  voiceClip: {fileID: 8300000, guid: fd386a301135a0146ab40cf5cca38d7a, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

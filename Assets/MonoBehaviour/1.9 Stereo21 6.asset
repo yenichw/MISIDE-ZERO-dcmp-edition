@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stereo21 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Quite frankly, I'd rather not find out.
+  localizedText:
+  - languageCode: ru
+    text: Честно говоря, я бы предпочла не узнавать.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: E sinceramente, prefiro não descobrir.
+    voiceClip: {fileID: 8300000, guid: 2675f1f50ea547a4aa463453899e65b4, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Y la verdad, no quiero descubrirlo.
+    voiceClip: {fileID: 8300000, guid: 21308c6f44a80a54e97474c06227d722, type: 3}
+  - languageCode: es-MX
+    text: Y siendo sincera, no quiero descubrirlo.
+    voiceClip: {fileID: 8300000, guid: 02adde57050721045b078206971c46d1, type: 3}
+  - languageCode: zh-CN
+    text: 说真的，我可不想亲自确认。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et honnêtement, je n'ai pas très envie de le découvrir, haha.
+    voiceClip: {fileID: 8300000, guid: 408d8f01b73bb704fa62a3e67a4b3c0e, type: 3}
+  - languageCode: pl
+    text: I... chyba wolałbym tego nie wiedzieć.
+    voiceClip: {fileID: 8300000, guid: a34da5ca0dc43294eb560f2affd875a5, type: 3}
+  - languageCode: vi
+    text: Thành thật mà nói, tôi không muốn tìm hiểu.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sincer, prefer să nu aflu.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Sejujurnya, aku lebih milih buat nggak cari tahu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero sa totoo lang, ayaw ko narin alamin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Öğrenmek de istemiyorum açıkçası.
+    voiceClip: {fileID: 8300000, guid: 168a86d5fc2debe4d8c1aa093103e632, type: 3}
+  - languageCode: it
+    text: Francamente, non vorrei scoprirlo.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Úprimne povedané, radšej to nebudem zisťovať.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ganz ehrlich, ich möchte das liebergar nicht herausfinden.
+    voiceClip: {fileID: 8300000, guid: 470544daa8ed861489e8e5328f4f75da, type: 3}
+  - languageCode: pt-BR
+    text: Sinceramente, prefiro não descobrir.
+    voiceClip: {fileID: 8300000, guid: 14247533db9057940b50bf118e581b29, type: 3}
+  - languageCode: nl
+    text: En daar zou ik liever niet achterkomen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 正直なところ、あまり確かめたくはないですね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Якщо чесно, краще б мені цього не з'ясовувати.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඇත්තටම කිව්වොත්, දැනගන්නත් ඕනෙ නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 8d81ea9d770a6fd4e9f49e7ebc04c14c, type: 2}
+  voiceClip: {fileID: 8300000, guid: a6fe8199d8ee96247a88f3bbfb29a9b8, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

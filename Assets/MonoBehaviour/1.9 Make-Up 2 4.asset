@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Make-Up 2 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: That, and this world already removed most of the imperfections I had.
+  localizedText:
+  - languageCode: ru
+    text: Это, и то, что этот мир уже устранил большинство моих недостатков.
+    voiceClip: {fileID: 8300000, guid: b35e13599da62534a9cc72bd6c4b1124, type: 3}
+  - languageCode: pt-PT
+    text: Tendo em conta isso e que este mundo já remove as imperfeições que tinha.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Teniendo eso en cuenta, y que este mundo ya hace que muchas imperfecciones sean cosas del pasado...
+    voiceClip: {fileID: 8300000, guid: a80a5e93a3184214faf47c50be6eeb54, type: 3}
+  - languageCode: es-MX
+    text: Y sabiendo eso, este mundo ya se esforzó eliminando todas sus imperfecciones.
+    voiceClip: {fileID: 8300000, guid: 90cef4e4a31edb04cbedee024c26f438, type: 3}
+  - languageCode: zh-CN
+    text: 再加上，这个世界已经消除了我身上大部分的小瑕疵。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ce monde a déjà gommé la plupart de mes imperfections.
+    voiceClip: {fileID: 8300000, guid: e223802beb0f05640b58d67f60276545, type: 3}
+  - languageCode: pl
+    text: Ten świat usunął już większość niedoskonałości.
+    voiceClip: {fileID: 8300000, guid: 9fd7fbcb7e4ceb74fa229c68c4ba3306, type: 3}
+  - languageCode: vi
+    text: Với cả, thế giới này đã loại bỏ hầu hết những thứ không hoàn hảo mà tôi đã có rồi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Și, în plus, lumea asta mi-a eliminat deja majoritatea imperfecțiunilor.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Benar, apalagi dunia ini sudah menghilangkan hampir semua kekuranganku.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ganoon, at sa mundong ito tinanggal lahat ng imperfection na meron ako.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani bu dünya benim kusurlarımı hemen kaldırdı.
+    voiceClip: {fileID: 8300000, guid: 116dfbe427020c64dbb47b5ff0637bec, type: 3}
+  - languageCode: it
+    text: E questo mondo ha già eliminato le mie imperfezioni.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To a tento svet už odstránil väčšinu nedokonalostí, ktoré som mal.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Außerdem hat diese Welt die meisten meiner Makel bereits entfernt.
+    voiceClip: {fileID: 8300000, guid: 1dff2f91dc4d9f245a5e7dfd54014c5b, type: 3}
+  - languageCode: pt-BR
+    text: E além disso esse mundo tirou tudo que tinha de errado comigo.
+    voiceClip: {fileID: 8300000, guid: 2028581d5b9e13346b5ba0422071d7fd, type: 3}
+  - languageCode: nl
+    text: Dat, en deze wereld heeft ook al mijn imperfecties weggehaald.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それに、この世界って俺の欠点もだいぶ消えてるみたいだし。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Так, і до того ж цей світ уже прибрав більшість моїх недоліків.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අනික, මේ ලෝකේ මගේ පෙනුමේ තිබුණු ගොඩක් අඩුපාඩු අයින් කරලා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 56906ec674d897a43aa27b8dc1a2fa9e, type: 2}
+  voiceClip: {fileID: 8300000, guid: 6ea7373f238399845b55d15e59deb372, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

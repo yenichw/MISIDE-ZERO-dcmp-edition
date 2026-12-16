@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 BathMirror 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Hehe... nothing...
+  localizedText:
+  - languageCode: ru
+    text: Хе-хе... Да так...
+    voiceClip: {fileID: 8300000, guid: 44c3b6ef80b1ed64588479b3b02f6b9f, type: 3}
+  - languageCode: pt-PT
+    text: Hehe... Nada...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Jeje... nada...
+    voiceClip: {fileID: 8300000, guid: e85fd1c5a5bca7245ada85ed1c91263b, type: 3}
+  - languageCode: es-MX
+    text: Jeje... nada...
+    voiceClip: {fileID: 8300000, guid: 2ec963879d3f6e1468ce57a7e90258ce, type: 3}
+  - languageCode: zh-CN
+    text: 嘿嘿……没什么……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Haha... rien...
+    voiceClip: {fileID: 8300000, guid: e7074ba2443ac34479af08fb0c575b74, type: 3}
+  - languageCode: pl
+    text: Hehe... nieważne...
+    voiceClip: {fileID: 8300000, guid: 13850baa8eb76944a84b63183cac28b2, type: 3}
+  - languageCode: vi
+    text: Hehe... không có gì...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Hehe... nimic...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Hehe... nggak ada apa-apa kok...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hehe... wala...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hehe... hiç~
+    voiceClip: {fileID: 8300000, guid: 4e48063da18076c48a3f7dcd81735a55, type: 3}
+  - languageCode: it
+    text: Hehe... Niente~
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Hehe... nič...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hehe... nichts...
+    voiceClip: {fileID: 8300000, guid: 2bc078b460198454eab7f2b672674f09, type: 3}
+  - languageCode: pt-BR
+    text: Hehe... nada não...
+    voiceClip: {fileID: 8300000, guid: 257808e1227f9d3458622b74beb2e0ea, type: 3}
+  - languageCode: nl
+    text: welke blik?..
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: へへ…いや、なんでもない…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хе-хе... Нічого...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හෙහෙ… මුකුත් නෑ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 0}
+  voiceClip: {fileID: 8300000, guid: 9d0771a1e0daa4047865c771ddafc76c, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Love
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

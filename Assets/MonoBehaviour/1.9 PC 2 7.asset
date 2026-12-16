@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 PC 2 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Do you play games on this thing?
+  localizedText:
+  - languageCode: ru
+    text: А ты в игры на этом играешь?
+    voiceClip: {fileID: 8300000, guid: d444544eeae00644faefe8310893122e, type: 3}
+  - languageCode: pt-PT
+    text: Jogas coisas nisto?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Juegas en este ordenador?
+    voiceClip: {fileID: 8300000, guid: 32e9fd0da51c86f48a7d874da7924501, type: 3}
+  - languageCode: es-MX
+    text: ¿Juegas videojuegos en esta cosa?
+    voiceClip: {fileID: 8300000, guid: 6622c283bb9069d429de9282e8128422, type: 3}
+  - languageCode: zh-CN
+    text: 你会用这台电脑玩游戏吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu joues à des jeux sur cette petite bête ?
+    voiceClip: {fileID: 8300000, guid: 05142ccba0a43d74da3e3bbdfbc5e631, type: 3}
+  - languageCode: pl
+    text: Grasz na tym w coś?
+    voiceClip: {fileID: 8300000, guid: 6298cb2332c4f904f8e0fb8ca85a14be, type: 3}
+  - languageCode: vi
+    text: Cậu có chơi game trên máy này không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Te joci pe chestia asta?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu main game nggak di benda ini?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Naglalaro ka ba sa PC na 'to?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu bilgisayarda oyunlar oynuyor musun?
+    voiceClip: {fileID: 8300000, guid: 6d23b29da5763f246b196d9a9b436648, type: 3}
+  - languageCode: it
+    text: Ci giochi ai videogiochi, con questo?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Hráš na tom hry?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Spielst du damit auch Spiele?
+    voiceClip: {fileID: 8300000, guid: 7cacb3b2db8ce5540a2b7a888f25bcb1, type: 3}
+  - languageCode: pt-BR
+    text: Você joga nesse PC?
+    voiceClip: {fileID: 8300000, guid: 5d865be13b837b5468e43617b4409dfb, type: 3}
+  - languageCode: nl
+    text: Speel je hier games op?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: このPCでゲームやってる？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти на цьому граєш?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා මේකෙන් ගේම් ගහනවද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7525a73cbc1be724ab514621a68f8448, type: 2}
+  voiceClip: {fileID: 8300000, guid: 978ce8c9fba387e4cb6fb28c7355aa60, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

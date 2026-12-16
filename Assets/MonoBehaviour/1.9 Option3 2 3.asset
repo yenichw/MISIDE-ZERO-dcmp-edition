@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 2 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Bugs...?
+  localizedText:
+  - languageCode: ru
+    text: Жуки...?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Bugs...? Tipo insetos em inglês?
+    voiceClip: {fileID: 8300000, guid: b72c89e1553707141a94dad045d587df, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Errores...?
+    voiceClip: {fileID: 8300000, guid: 4a961a790f9f4e949aa77c0a4ef15088, type: 3}
+  - languageCode: es-MX
+    text: ¿Errores...?
+    voiceClip: {fileID: 8300000, guid: 17b7acc9104b12f4d985d8bc949fc8c6, type: 3}
+  - languageCode: zh-CN
+    text: 故障……？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Des parasites... ?
+    voiceClip: {fileID: 8300000, guid: 656058eb1bcd41645bcd430052d0ea26, type: 3}
+  - languageCode: pl
+    text: Robactwo...?
+    voiceClip: {fileID: 8300000, guid: cb71a149bb5715f41921717002119db6, type: 3}
+  - languageCode: vi
+    text: Lỗi...?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Buguri...?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Bug...?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Bugs...?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bug...?
+    voiceClip: {fileID: 8300000, guid: b3cf2fe17b99d2c4a8b0a0b4a778e3a8, type: 3}
+  - languageCode: it
+    text: Bug...?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Chyby...?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Bugs...?
+    voiceClip: {fileID: 8300000, guid: 4a4f9710efa5c7947af87d17ce64da62, type: 3}
+  - languageCode: pt-BR
+    text: Insetos...?
+    voiceClip: {fileID: 8300000, guid: 805b200faea300e4eb13a66c27dcefdb, type: 3}
+  - languageCode: nl
+    text: Bugs...?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: バグ…ですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Баги...?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: බග් කිව්වේ… කෘමියෝද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 81825a2ace496c2489f01868272f9a39, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3582c5daa10939c428e3ffe9fce5540c, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

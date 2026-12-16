@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 End1 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Do you wish to stay longer?
+  localizedText:
+  - languageCode: ru
+    text: Хочешь задержаться?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Querias ficar mais tempo?
+    voiceClip: {fileID: 8300000, guid: 78ea8021c586f2244a614da71c7284ce, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Quieres quedarte un rato más?
+    voiceClip: {fileID: 8300000, guid: f90609fc1a516b14b9233bc1802f0235, type: 3}
+  - languageCode: es-MX
+    text: ¿Quieres quedarte un rato más?
+    voiceClip: {fileID: 8300000, guid: b8f65639415d9b142bf689cbdcf515f9, type: 3}
+  - languageCode: zh-CN
+    text: 你还想再多待一会儿吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu aimerais rester encore un peu plus ?
+    voiceClip: {fileID: 8300000, guid: 9c05c5fc25bd038429ace5ca6f6eabc8, type: 3}
+  - languageCode: pl
+    text: Chcesz zostać dłużej?
+    voiceClip: {fileID: 8300000, guid: 0e555e4dbbab68b4a891abf43b78698e, type: 3}
+  - languageCode: vi
+    text: Cậu muốn ở lại lâu hơn không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Vrei să mai stai?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu mau tinggal lebih lama?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Gusto mo pang mag-stay?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Biraz daha kalmak ister misin?
+    voiceClip: {fileID: 8300000, guid: a8a7dd12d6055564aba4510ddb735f9a, type: 3}
+  - languageCode: it
+    text: Ti va di restare ancora un po’?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Chceš zostať dlhšie?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Möchstest du noch länger bleiben?
+    voiceClip: {fileID: 8300000, guid: 34004f2a646ba8647a8359ef9c0790f7, type: 3}
+  - languageCode: pt-BR
+    text: Você quer ficar mais tempo?
+    voiceClip: {fileID: 8300000, guid: c3c2977cdebf8bc44b96d706faf0dc7e, type: 3}
+  - languageCode: nl
+    text: Wil je nog wat langer blijven?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それなら。もう少しここに居る？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хочеш залишитися ще?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාට තව ටිකක් ඉන්න ඕනෙද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: a5803cf0c20fcab459294bc8507e4a23, type: 2}
+  voiceClip: {fileID: 8300000, guid: 34ffcae74a00bbb4daff6ba28d3910f0, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smug
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

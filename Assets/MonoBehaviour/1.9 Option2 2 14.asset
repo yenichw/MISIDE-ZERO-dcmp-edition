@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 2 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Dark... matter?
+  localizedText:
+  - languageCode: ru
+    text: Темная... материя?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Matéria... Escura?
+    voiceClip: {fileID: 8300000, guid: 13a2ce07afcc52442a5e38e03108b013, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Anti... materia?
+    voiceClip: {fileID: 8300000, guid: 591ec39c98fd5d84bb2c2c102300a19f, type: 3}
+  - languageCode: es-MX
+    text: Anti... materia?
+    voiceClip: {fileID: 8300000, guid: 1d8cb2cb4f7e01a44ad2f6b31eab9aa3, type: 3}
+  - languageCode: zh-CN
+    text: 暗……物质？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: La matière... noire ?
+    voiceClip: {fileID: 8300000, guid: 6d093225ea05ba94db1e50d5591ecc20, type: 3}
+  - languageCode: pl
+    text: Ciemnej... materii?
+    voiceClip: {fileID: 8300000, guid: 7436544913efb1243bc0ddd8b6501efa, type: 3}
+  - languageCode: vi
+    text: Vật chất tối tăm?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Materia... întunecată?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Materi... gelap?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Madilim na… materya?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Karanlık... madde?
+    voiceClip: {fileID: 8300000, guid: 021d4371c56edac47915c060708a0326, type: 3}
+  - languageCode: it
+    text: Materia... oscura?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Temná... hmota?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Dunkle... Materie?
+    voiceClip: {fileID: 8300000, guid: 7180e9f50f46b83418cdaa6df09794a8, type: 3}
+  - languageCode: pt-BR
+    text: Matéria... escura?
+    voiceClip: {fileID: 8300000, guid: 4b581fc6a47c98546913501304c2a45b, type: 3}
+  - languageCode: nl
+    text: Donkere… materie?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ダーク…マター？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Темна... матерія?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අඳුරු… පදාර්ථය?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 5f12cb43b02bf9f4491d3f616b0cf747, type: 2}
+  voiceClip: {fileID: 8300000, guid: 22643ecc3877ce64f94b034e2b40c4ce, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

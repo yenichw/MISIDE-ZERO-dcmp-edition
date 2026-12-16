@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 2 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Just wanted to make sure I didn't like... walk in on you when sad.
+  localizedText:
+  - languageCode: ru
+    text: Просто хотел убедиться, что я не... застал тебя врасплох в печальном настроении.
+    voiceClip: {fileID: 8300000, guid: 30ed89c8e384b2e4e910ef697e2b161f, type: 3}
+  - languageCode: pt-PT
+    text: Só queria garantir que não... Invadia a tua privacidade se estivesses triste.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Solo quería asegurarme de no haberte pillado en un mal momento o algo.
+    voiceClip: {fileID: 8300000, guid: 828ddbbaa9d1aef46a189f6237a38683, type: 3}
+  - languageCode: es-MX
+    text: Me aseguraba de no haber llegado cuando estuvieras triste o algo.
+    voiceClip: {fileID: 8300000, guid: dc882488a0bca184dbd8f254e4bf4aa0, type: 3}
+  - languageCode: zh-CN
+    text: 我只是想确认一下……没在你难过的时候突然闯进来吧。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je voulais juste m’assurer que je ne tombais pas sur toi au mauvais moment.
+    voiceClip: {fileID: 8300000, guid: 64c01880186a92649bb773f0b1c2bc38, type: 3}
+  - languageCode: pl
+    text: Chciałem się tylko upewnić, czy nie przyszedłem nie w porę, jak na przykład jesteś smutna.
+    voiceClip: {fileID: 8300000, guid: c8676602615096c49a1cd52608f68836, type: 3}
+  - languageCode: vi
+    text: Chỉ muốn chắc chắn rằng tôi không thích... bước vào bên bạn khi bạn buồn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Voiam doar să mă asigur că nu am intrat peste tine într-un moment nepotrivit.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Cuma mau mastiin aja aku nggak... masuk pas kamu lagi sedih.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sinisigurado ko lang na ayaw ko... lumapit sa'yo kapag malungkot ka.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Senin moralin bozukken buraya gelmediğimden emin olmak istedim
+    voiceClip: {fileID: 8300000, guid: 9f45e8d9f2c8f724aa32d079a47633fa, type: 3}
+  - languageCode: it
+    text: Volevo solo accettarmi che... andasse tutto bene.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Len som sa chcel uistiť, že sa mi nepáči... vojdem k tebe, keď som smutný.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich wollte nur sichergehen, dass ich dich nicht gerade in einem schlechtem Moment erwischt habe...
+    voiceClip: {fileID: 8300000, guid: b856fbef5c435a34081c0a156046b812, type: 3}
+  - languageCode: pt-BR
+    text: Só queria ter certeza de que não... apareci em um momento ruim.
+    voiceClip: {fileID: 8300000, guid: 48787575043ab1847a3b8082bb9d2220, type: 3}
+  - languageCode: nl
+    text: Ik wilde gewoon zeker weten dat ik je niet overviel op een rotmoment.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ただ…君が落ち込んでるとこに来ちゃったんじゃないかって、ちょっと気になってさ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Просто хотів пересвідчитися, що не... зайшов до тебе, коли ти сумуєш.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මට දැනගන්න ඕනෙ වුණේ… මම ආවේ ඔයා දුකෙන් ඉන්න වෙලාවක නෙවෙයි නේද කියලා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 9772cfe09c3297045aa08097e8371037, type: 2}
+  voiceClip: {fileID: 8300000, guid: 8cf80273d53b1b440976d81ad0d8d1f0, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

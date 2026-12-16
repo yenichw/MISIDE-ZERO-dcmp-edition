@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It is a bit crazy.
+  localizedText:
+  - languageCode: ru
+    text: Это немного безумно.
+    voiceClip: {fileID: 8300000, guid: 571ee5b35a15976498eda7b4dd246e87, type: 3}
+  - languageCode: pt-PT
+    text: É uma loucura.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Es un poco de locos.
+    voiceClip: {fileID: 8300000, guid: ad28c9828de684e44a0e5bcedc9b4d06, type: 3}
+  - languageCode: es-MX
+    text: Es una cosa de locos.
+    voiceClip: {fileID: 8300000, guid: 760f7d65171950240a73a9d67f43ed42, type: 3}
+  - languageCode: zh-CN
+    text: 确实有点不可思议。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C’est vrai que c’est dingue.
+    voiceClip: {fileID: 8300000, guid: 4bf3b9bb74506ee48bd4940b7e2ff431, type: 3}
+  - languageCode: pl
+    text: To trochę szalone.
+    voiceClip: {fileID: 8300000, guid: aeed8f50a6b60a047b88b72322d71180, type: 3}
+  - languageCode: vi
+    text: Nó hơi điên rồ một chút.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: E cam nebunesc.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Memang agak gila sih.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Medyo nakakaloka nga.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Gerçekten biraz garip geliyor.
+    voiceClip: {fileID: 8300000, guid: 01e8bfb9e9a6aeb4a86610ac30a4bfd8, type: 3}
+  - languageCode: it
+    text: È una cosa un po’ folle.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Je to trochu šialené.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Es ist tatsächlich ein bisschen verrückt.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: É muita doideira.
+    voiceClip: {fileID: 8300000, guid: c971588c09d9aee49ac9b7e811229014, type: 3}
+  - languageCode: nl
+    text: Het is eigenlijk best bizar.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 少し変な感じだな
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Це трохи шалено.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක ටිකක් පිස්සු වගේ තමයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: bfbddbb03fa538d4a9d556d8a43c6c94, type: 2}
+  voiceClip: {fileID: 8300000, guid: 683df951cd70f5b469d6f07e72f410dd, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Cooking 3 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: '...and that''s it! '
+  localizedText:
+  - languageCode: ru
+    text: ...и готово!
+    voiceClip: {fileID: 8300000, guid: 7b05733054ebc6b468ded3358cd6f7a4, type: 3}
+  - languageCode: pt-PT
+    text: ... E está feito!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...¡y listo!
+    voiceClip: {fileID: 8300000, guid: d619c124c13c5d44083ff9e514c7e092, type: 3}
+  - languageCode: es-MX
+    text: ...y... ¡Listo!
+    voiceClip: {fileID: 8300000, guid: 93906d875f0a4714fbab182b086adbac, type: 3}
+  - languageCode: zh-CN
+    text: ……这样就好了！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...et voilà !
+    voiceClip: {fileID: 8300000, guid: 6a31fdbbb8063264d8fd612d591e43f4, type: 3}
+  - languageCode: pl
+    text: ...i to tyle!
+    voiceClip: {fileID: 8300000, guid: 0a6fe6511ef43954cad72367bc4876ea, type: 3}
+  - languageCode: vi
+    text: ...và thế là xong!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...și gata!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...dan selesai!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...at ayun!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ...ve bitti!
+    voiceClip: {fileID: 8300000, guid: 009d8de711e20cf40adbebb58503f19d, type: 3}
+  - languageCode: it
+    text: ...Ed ecco fatto!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …a je to!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...und das war's!
+    voiceClip: {fileID: 8300000, guid: 56abbbb9186247b4a9cd8caf412ca60a, type: 3}
+  - languageCode: pt-BR
+    text: ...e é isso!
+    voiceClip: {fileID: 8300000, guid: e05548dfd04e7924ebdac24d3bcec9e7, type: 3}
+  - languageCode: nl
+    text: …en klaar!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …で、これで終わり！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...і готово!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …හරි, ඉවරයි!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f3a82908efecbf042b2cd04686a554c8, type: 2}
+  voiceClip: {fileID: 8300000, guid: 9a93262724765884a8c4e843ddd73206, type: 3}
+  speakerName: Kiri
+  delay: 1.5
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

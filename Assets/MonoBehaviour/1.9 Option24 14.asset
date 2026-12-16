@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option24 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...but I am not opposed to you staying longer.
+  localizedText:
+  - languageCode: ru
+    text: ...но я совершенно не против, если ты останешься здесь на подольше.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: … Mas não me oponho a que fiques mais tempo.
+    voiceClip: {fileID: 8300000, guid: 48ac0eec2c298f649a3001576b3c966b, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...pero yo no tengo ningún problema en que te quedes más tiempo.
+    voiceClip: {fileID: 8300000, guid: 9cae318e8601d04438c96fb6311e3f5b, type: 3}
+  - languageCode: es-MX
+    text: ...pero no me molestaría que te quedaras un rato más, si quieres.
+    voiceClip: {fileID: 0}
+  - languageCode: zh-CN
+    text: ……不过，我并不介意你继续留下来。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: En tout cas, ça ne me déplairait pas que tu restes encore un peu.
+    voiceClip: {fileID: 8300000, guid: e380dc7cbf20e7144abf2b2e1cc7f251, type: 3}
+  - languageCode: pl
+    text: …ale ja nie mam nic przeciwko temu, żebyś został dłużej.
+    voiceClip: {fileID: 8300000, guid: 6237a49cf42249847a8ef32d87343a00, type: 3}
+  - languageCode: vi
+    text: …nhưng cậu ở thêm thì mình không phiền.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...dar eu nu sunt împotrivă să mai stai.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...tapi aku nggak keberatan kok kalau kamu tinggal lebih lama.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...pero wala akong tutol kung mags-stay ka pa.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama biraz daha kalmana itirazım yok.
+    voiceClip: {fileID: 8300000, guid: 777d08d1d10b4c047b36ae98d30fc27c, type: 3}
+  - languageCode: it
+    text: …ma a me non dispiace se resti ancora un po’.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …ale ja nie som proti tomu, aby si zostal dlhšie.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...aber ich habe nichts dagegen, wenn du noch länger bleibst.
+    voiceClip: {fileID: 8300000, guid: 19078804ee87e8547ab20b7a3ff4d7cc, type: 3}
+  - languageCode: pt-BR
+    text: ...mas não me oponho a que você fique mais tempo.
+    voiceClip: {fileID: 8300000, guid: 9d89f4cc493b9054693076baa3c0dfd4, type: 3}
+  - languageCode: nl
+    text: …maar ik vind het prima als je nog even blijft.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ゼロがもう少し居ても全然困らない。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...але я зовсім не проти, якщо ти залишишся ще.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …හැබැයි තව ටිකක් හිටියාට මට කමක් නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 305e24883ee88f44285327b5d6ebfe54, type: 2}
+  voiceClip: {fileID: 8300000, guid: 2ddf5eb3ecb5bcb40ab814b2a19dde77, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

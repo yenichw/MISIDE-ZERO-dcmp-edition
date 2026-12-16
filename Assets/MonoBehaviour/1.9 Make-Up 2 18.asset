@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Make-Up 2 18
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I wouldn't be able to customize my appearance at all?
+  localizedText:
+  - languageCode: ru
+    text: Я не смогу никак настроить свой внешний вид?
+    voiceClip: {fileID: 8300000, guid: b78300bed36ec5b4faa5d30a772039b8, type: 3}
+  - languageCode: pt-PT
+    text: Não conseguiria mudar a minha aparência?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿No podré personalizar mi apariencia en lo más mínimo?
+    voiceClip: {fileID: 8300000, guid: aa4070096f8725b4294b0dc711c5f5e5, type: 3}
+  - languageCode: es-MX
+    text: ¿No seré capaz de customizar mi apariencia?
+    voiceClip: {fileID: 8300000, guid: 482257b346e61544185d9335bf713708, type: 3}
+  - languageCode: zh-CN
+    text: 我也没办法自定义自己的外貌吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ça veut dire que je ne pourrais pas du tout personnaliser mon apparence ?
+    voiceClip: {fileID: 8300000, guid: 27d345b0939f89e46b62ce11f42bab65, type: 3}
+  - languageCode: pl
+    text: To w ogóle nie byłbym w stanie zmienić swojego wyglądu?
+    voiceClip: {fileID: 8300000, guid: 9f1c7306e30b9a44e9542698346b3429, type: 3}
+  - languageCode: vi
+    text: Tôi sẽ không thể tùy chỉnh ngoại hình của mình chút nào?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu mi-aș putea personaliza deloc înfățișarea?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku nggak bakal bisa kustomisasi penampilanku sama sekali?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi ko talaga mababago itsura ko?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Görünüşümü değiştirmiş olmaz mıyım?
+    voiceClip: {fileID: 8300000, guid: bf5fa4a14ec08824893561883a7accdf, type: 3}
+  - languageCode: it
+    text: Non sarei in grado di cambiare il mio aspetto?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nevedel by som si vôbec prispôsobiť svoj vzhľad?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Könnte ich mein Aussehen gar nicht verändern?
+    voiceClip: {fileID: 8300000, guid: ce28bc6e28a39ee43ba8da9b35c54813, type: 3}
+  - languageCode: pt-BR
+    text: Eu não conseguiria mudar meu visual de jeito nenhum?
+    voiceClip: {fileID: 8300000, guid: 44005e90d1b6075409a4f2043a24e3d8, type: 3}
+  - languageCode: nl
+    text: Dan zou ik niks aan mijn uiterlijk kunnen veranderen?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 男の見た目をカスタマイズできたりするの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я б узагалі не зміг налаштувати свою зовнішність?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ගේම් එකක වගේ මගේ පෙනුම වෙනස් කරගන්න බැරිද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 59acf8a13dd693a478d3cb8c9a53615a, type: 2}
+  voiceClip: {fileID: 8300000, guid: adfe2c0713fdd4f439f1c9892f7fb07e, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

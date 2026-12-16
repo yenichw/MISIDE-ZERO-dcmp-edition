@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I was worried that being in a new place may have had you stressed.
+  localizedText:
+  - languageCode: ru
+    text: Я беспокоилась, что пребывание в новом месте могло вызвать у тебя стресс.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Estava preocupada que estar num lugar novo te fosse causar stress.
+    voiceClip: {fileID: 8300000, guid: 9d535be3ab56cf648b54cfede80d6a83, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Estaba preocupada de que estar en un nuevo lugar te estuviera estresando.
+    voiceClip: {fileID: 8300000, guid: acf564683e2b6de4a9f441b98f6db3fd, type: 3}
+  - languageCode: es-MX
+    text: Me preocupaba que estar en un nuevo mundo te estuviera estresando.
+    voiceClip: {fileID: 8300000, guid: 18c0259b1c8a0544694f05596a07ae56, type: 3}
+  - languageCode: zh-CN
+    text: 我还担心来到陌生的地方会让你感到紧张呢。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je me disais qu’être dans un nouvel endroit pourrait peut-être te stresser un peu.
+    voiceClip: {fileID: 8300000, guid: 4019ba9b35d4c6349a7b86cdaa2e0031, type: 3}
+  - languageCode: pl
+    text: Bałam się, że będziesz stresował się nowym miejsce.
+    voiceClip: {fileID: 8300000, guid: 1b69a327ec2336f48861145de6248077, type: 3}
+  - languageCode: vi
+    text: Tôi lo lắng rằng việc ở một nơi mới có thể khiến bạn căng thẳng.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mă gândeam că poate faptul că ești într-un loc nou te-ar fi stresat.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku khawatir berada di tempat baru bakal bikin kamu stres.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nagaalala lang ako kasi baka nastress ka na sa bagong lugar na'to.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yeni bir yerde olduğun için stresli olabileceğini düşündüm.
+    voiceClip: {fileID: 8300000, guid: 5386287f54720fd459abed5a5aed882e, type: 3}
+  - languageCode: it
+    text: Ero preoccupata che stare in una nuova casa avesse potuto stressarti.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Obával som sa, že pobyt na novom mieste vás mohol stresovať.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich hatte Sorge, dass dich dieser neue Ort vielleicht stresst.
+    voiceClip: {fileID: 8300000, guid: 136ab80738007f345a188dd1fb6f6e46, type: 3}
+  - languageCode: pt-BR
+    text: Eu estava preocupada
+    voiceClip: {fileID: 8300000, guid: a74be0e3a7cfb8b4dbe7c08991f6c40d, type: 3}
+  - languageCode: nl
+    text: Ik was bang dat je gespannen was omdat alles hier nieuw voor je is.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 新しい場所にいることで、少しでもストレスになっていないか心配だったんです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я хвилювалася, що перебування в новому місці могло тебе стресувати.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අලුත් තැනකට ආවම ඔයා කලබල වෙලා ඇති කියලා බය වුණා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2e2f92ed545eea84eb215559dde7af65, type: 2}
+  voiceClip: {fileID: 8300000, guid: 0ab18df146bd3ca4890da4a62e3272ab, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

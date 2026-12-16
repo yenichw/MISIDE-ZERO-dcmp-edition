@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Vent 4 9.1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...or have something crawl out of.
+  localizedText:
+  - languageCode: ru
+    text: ...или из которой выползает что-либо...
+    voiceClip: {fileID: 8300000, guid: 730226f8da0f0b14ebf14167150d9864, type: 3}
+  - languageCode: pt-PT
+    text: … Ou alguma coisa saí cá para fora.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ......o por los que sale algo arrastrándose.
+    voiceClip: {fileID: 8300000, guid: ac373bd096edc9a419fa1ed20e62efdb, type: 3}
+  - languageCode: es-MX
+    text: ...o de donde podría salir algo para asustarte.
+    voiceClip: {fileID: 8300000, guid: 584c9f9d27eda69468a6c625ee7b0aa6, type: 3}
+  - languageCode: zh-CN
+    text: ……或者会有什么东西从里面爬出来。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...et d'où un truc pourrait surgir en rampant à tout moment.
+    voiceClip: {fileID: 8300000, guid: 30a32bdb76b9e494281551cdf49a8db5, type: 3}
+  - languageCode: pl
+    text: …albo z których coś może się wyczołgać.
+    voiceClip: {fileID: 8300000, guid: e052eb5e852c1094e813311dceef2a6b, type: 3}
+  - languageCode: vi
+    text: …hoặc có thứ gì đó bò ra.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...sau din care iese ceva târâș.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...atau ada sesuatu yang merangkak keluar dari situ.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...o may lalabas mula roon na kung ano.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ...ya da içinden bir şeylerin sürünerek çıkabileceği türden.
+    voiceClip: {fileID: 8300000, guid: 01d1b90425fae234e881ea540d5a92a9, type: 3}
+  - languageCode: it
+    text: …o da cui potrebbe strisciare fuori qualcosa.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …alebo z ktorých môže niečo vyliezť.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...oder aus der etwas herausgekrochen kommt.
+    voiceClip: {fileID: 8300000, guid: fbdbbf140400dab48b9761c01e5ee2bf, type: 3}
+  - languageCode: pt-BR
+    text: ...ou de onde algo sai rastejando.
+    voiceClip: {fileID: 8300000, guid: 2e37839a76b62ef47a50f4316c4fdef4, type: 3}
+  - languageCode: nl
+    text: …of waar iets uit kan kruipen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 中から何かが出てきたり。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...або звідти може щось виповзти.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …නැත්නම් මොනවහරි ඒකෙන් එළියට රිංගන්නත් පුළුවන්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b461a4c4ce33d9446b12190dc63f1007, type: 2}
+  voiceClip: {fileID: 8300000, guid: 7509f89d774b5444282744e1aa48aba0, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

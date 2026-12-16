@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Windows1 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Is the space outside the house just a white void?
+  localizedText:
+  - languageCode: ru
+    text: Пространство снаружи дома это просто белая пустота?
+    voiceClip: {fileID: 8300000, guid: f2206be47a280004788d47733dbd9b69, type: 3}
+  - languageCode: pt-PT
+    text: O exterior é só um vazio branco?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿El espacio fuera de la casa es solo un vacío blanco?
+    voiceClip: {fileID: 8300000, guid: 5c78d665153538f4eb4eb6b7214a6de5, type: 3}
+  - languageCode: es-MX
+    text: ¿El espacio afuera de la casa es solo un vacío blanco?
+    voiceClip: {fileID: 8300000, guid: d87026541104ad94597a23896163e642, type: 3}
+  - languageCode: zh-CN
+    text: 房子外面难道只有一片白茫茫的虚空？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Est-ce que l’espace à l’extérieur de la maison n'est rempli que d'un vide blanc ?
+    voiceClip: {fileID: 8300000, guid: 47620c049c9e32643996a7c4a0d58077, type: 3}
+  - languageCode: pl
+    text: Czy przestrzeń przed domem to tylko biała pustka?
+    voiceClip: {fileID: 8300000, guid: db9cdf194dce5ea49a6c48d53fc3d4dc, type: 3}
+  - languageCode: vi
+    text: Khu vực bên ngoài căn nhà chỉ là khoảng không thôi đúng chứ?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Spațiul din afara casei e doar un vid alb?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apa area di luar rumah ini cuma ruang kosong putih doang?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: White void at nasa labas ng bahay ang outer space?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Dışarısı sadece beyaz bir boşluk mu?
+    voiceClip: {fileID: 8300000, guid: 6042ec70605633d42b4127fb0cb52215, type: 3}
+  - languageCode: it
+    text: Questa casa è circondata da un immenso vuoto cosmico?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Je priestor pred domom len biela prázdnota?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ist der Raum außerhalb des Hauses einfach nur eine weiße Leere?
+    voiceClip: {fileID: 8300000, guid: 513b7d13dc2e9c245bf72cbbb8f558df, type: 3}
+  - languageCode: pt-BR
+    text: O lado de fora da casa é só um vazio branco?
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Is alles buiten het huis gewoon witte niks?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 家の外は、真っ白な空間だけみたいだ…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: А за межами будинку просто біла порожнеча?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ගේ වටේටම තියෙන්නේ හිස් සුදු අවකාශයක් විතරද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7a9439ab6e1438e43b1017a08e5b45c9, type: 2}
+  voiceClip: {fileID: 8300000, guid: 52d5e3e0e8aade6438f6a621ac7363ab, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

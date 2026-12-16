@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 28
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: When I do find the time though, I usually just lay down.
+  localizedText:
+  - languageCode: ru
+    text: А когда у меня всё-таки появляется свободное время, то я обычно просто падаю в кровать.
+    voiceClip: {fileID: 8300000, guid: f1b3357adac350645bfe15bfc3c6620e, type: 3}
+  - languageCode: pt-PT
+    text: E quando arranjo tempo, normalmente só fico deitado.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Cuando sí encuentro tiempo, normalmente me tumbo a descansar...
+    voiceClip: {fileID: 8300000, guid: 4202a74c2421e4447a96cfc64457f8ce, type: 3}
+  - languageCode: es-MX
+    text: Y cuando al fin tengo tiempo, me echo en el sofa y ya.
+    voiceClip: {fileID: 8300000, guid: 8143f68bdf766f741920483ac82e8165, type: 3}
+  - languageCode: zh-CN
+    text: 不过，真有空的时候，我通常就躺着休息。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Quand j’ai un moment, en général, je me contente de m'allonger.
+    voiceClip: {fileID: 8300000, guid: 63e71cfef84a71c4694fcfe9944f9689, type: 3}
+  - languageCode: pl
+    text: A jeśli już jakimś cudem znajdę wolną chwilę, to zazwyczaj kładę się i odpoczywam.
+    voiceClip: {fileID: 8300000, guid: aeb6f18ca41d17a4299c080aea77973c, type: 3}
+  - languageCode: vi
+    text: Tuy nhiên, khi tôi tìm thấy thời gian, tôi thường chỉ nằm xuống.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Când găsesc timp, de obicei doar mă întind.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi kalau ada waktu, biasanya aku cuma rebahan aja.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pag may oras ako, madalas nakahiga lang ako.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama genelde fırsatını bulduğumda camış gibi yatıyorum.
+    voiceClip: {fileID: 8300000, guid: 5039b20a1a7852c4d9364dd95b94977d, type: 3}
+  - languageCode: it
+    text: Quando trovo un attimo, di solito mi butto sul letto.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Keď si nájdem chvíľku, väčšinou si len ľahnem.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wenn ich allerdings Zeit finde, liege ich normalerweise einfach herum.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Mas, quando encontro um tempo, eu fico de boa.
+    voiceClip: {fileID: 8300000, guid: ac7328d6dbacbb34c996cd6204b8aa2b, type: 3}
+  - languageCode: nl
+    text: Als ik even tijd heb, ga ik meestal gewoon liggen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でも、時間ができたときは、ゴロゴロしてるよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: А коли час таки з'являється, я зазвичай просто лягаю.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: වෙලාවක් හම්බුණොත් මම සාමාන්‍යයෙන් නිකං ඇලවෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 043e11289f2284c439277084de5592c2, type: 2}
+  voiceClip: {fileID: 8300000, guid: ad718b796f856ce4a801d2668fc41642, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

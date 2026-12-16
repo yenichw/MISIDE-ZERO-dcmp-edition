@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Sodium...?
+  localizedText:
+  - languageCode: ru
+    text: Натрия...?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Sódio...?
+    voiceClip: {fileID: 8300000, guid: c25479e72f2a7e847b7a2a443ad3a307, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Sodio...?
+    voiceClip: {fileID: 8300000, guid: 85ac3311f8cabf44b9ca0c5a95cb3236, type: 3}
+  - languageCode: es-MX
+    text: Sodio...?
+    voiceClip: {fileID: 8300000, guid: 8576a6acb378d354e94468fa0886318d, type: 3}
+  - languageCode: zh-CN
+    text: 钠……？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: De sodium ?
+    voiceClip: {fileID: 8300000, guid: 0c710db9a357945468576783d987828e, type: 3}
+  - languageCode: pl
+    text: Sodu?
+    voiceClip: {fileID: 8300000, guid: 84be12c2a7470c0429e8839894ac0626, type: 3}
+  - languageCode: vi
+    text: Natri...?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sodiu...?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Natrium...?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sodium...?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sodyum mu? O ne?
+    voiceClip: {fileID: 8300000, guid: b935d407adbbdd14489cd8e06b3e205f, type: 3}
+  - languageCode: it
+    text: Sodio...?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Sodíka…?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Natrium...?
+    voiceClip: {fileID: 8300000, guid: ac2bb3fa03984294b928538326f1952c, type: 3}
+  - languageCode: pt-BR
+    text: Sódio...?
+    voiceClip: {fileID: 8300000, guid: d1b02f98fd61e2341a1c838ee103864b, type: 3}
+  - languageCode: nl
+    text: Natrium…?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 塩分…ですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Натрію...?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: සෝඩියම්…?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: bcbd529e47b07f8448bd325c44e47036, type: 2}
+  voiceClip: {fileID: 8300000, guid: e2f52f97218c2974fa3ee46abef8a874, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

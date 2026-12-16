@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Fridge 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I can make it for us, nice and quick!
+  localizedText:
+  - languageCode: ru
+    text: Я могу приготовить для нас, быстро и вкусно!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Posso fazer para nós, é bom e rápido!
+    voiceClip: {fileID: 8300000, guid: a61006544ef06774d9c086ff92c8145d, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Puedo hacerlo para ambos en un abrir y cerrar de ojos!
+    voiceClip: {fileID: 8300000, guid: bb433b56f8303164d8bacad48a5092c7, type: 3}
+  - languageCode: es-MX
+    text: ¡Puedo hacerlo para los dos, rápido y rico!
+    voiceClip: {fileID: 8300000, guid: 7229a2b4be262314f8dc987a9a3abc71, type: 3}
+  - languageCode: zh-CN
+    text: 我来做吧，很快就能做好！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je peux nous préparer ça en deux secondes !
+    voiceClip: {fileID: 8300000, guid: 0fdd318c6404cc148bf28a8ff412ead5, type: 3}
+  - languageCode: pl
+    text: Przygotuję to dla nas szybko szybko i smacznie!
+    voiceClip: {fileID: 8300000, guid: a5a72c824f349b54397da28f5ae80972, type: 3}
+  - languageCode: vi
+    text: Tôi có thể làm nó cho chúng ta, tốt đẹp và nhanh chóng!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: O pot face rapid pentru noi!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku bisa masakin buat kita, cepat dan enak!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Puwede kong gawin para sa atin, maganda at mabilis!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hızlı bir şekilde pişirebilirim.
+    voiceClip: {fileID: 8300000, guid: 163e490972cc2794abc2a3fafcf33e1a, type: 3}
+  - languageCode: it
+    text: Posso pensarci io. Facile e veloce!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Môžem to urobiť pre nás, pekne a rýchlo!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ich kann das schnell für uns machen!
+    voiceClip: {fileID: 8300000, guid: 230fc24d933be51429cbd5db87923169, type: 3}
+  - languageCode: pt-BR
+    text: Eu posso preparar para a nós, bem rapidinho!
+    voiceClip: {fileID: 8300000, guid: f68436085da9536409a0f82eb5f06137, type: 3}
+  - languageCode: nl
+    text: Ik maak het wel even voor ons klaar!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: すぐ作れますよ！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я можу приготувати нам її - смачно й швидко!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම අපි දෙන්නට හදන්නම්. වැඩි වෙලාවක් යන්නේ නෑ!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 701acfa923e56fc42823b21a836c357d, type: 2}
+  voiceClip: {fileID: 8300000, guid: 5ccc563ac7b13224b97785e873607924, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

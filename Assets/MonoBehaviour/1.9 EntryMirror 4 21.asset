@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 EntryMirror 4 21
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I wouldn't be a good host if I performed experiments with a guest around, would I?
+  localizedText:
+  - languageCode: ru
+    text: Я бы не была хорошей хозяйкой, если бы проводила эксперименты в присутствии гостя, не так ли?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Não seria uma boa anfitriã se fizesse experiências com um convidado aqui, não é?
+    voiceClip: {fileID: 8300000, guid: 887a390c2f67bf747bb18afe19707105, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No sería buena anfitriona si hiciera experimentos con un invitado delante, ¿a que no?
+    voiceClip: {fileID: 8300000, guid: a8b900cb32180be40a30727d748a9c0f, type: 3}
+  - languageCode: es-MX
+    text: No sería una buena anfitriona si hiciera experimentos con un invitado presente, ¿verdad?
+    voiceClip: {fileID: 8300000, guid: 8614a82a21ce1ea4595231e5dc1b6b6c, type: 3}
+  - languageCode: zh-CN
+    text: 如果有客人在，我还做这种实验，那可算不上称职的主人，对吧？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je serais une bien piètre hôte si je faisais des expériences en présence d'un invité, n'est-ce pas ?
+    voiceClip: {fileID: 8300000, guid: 22aaa72c6901e3445abf3595d182c307, type: 3}
+  - languageCode: pl
+    text: Co ze mnie za gospodyni, gdybym eksperymentowała przy gościu?
+    voiceClip: {fileID: 8300000, guid: 6691d3fc48db7be4a906e5d5936e21db, type: 3}
+  - languageCode: vi
+    text: Khách còn ở đây mà đã đem nhà ra thí nghiệm thì đâu có ra dáng chủ nhà, đúng không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: N-aș fi o gazdă bună dacă aș face experimente cu un oaspete prin preajmă, nu?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku bukan tuan rumah yang baik kalau aku ngelakuin eksperimen pas ada tamu, kan?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi ako magiging mabuting host kung mag-eeksperimento ako habang may bisita, diba?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evimde bir misafir varken deneyler yapmak çok misafirperver olmazdı.
+    voiceClip: {fileID: 8300000, guid: 2d1d72ded13eeb348bdeb5fe3a45a462, type: 3}
+  - languageCode: it
+    text: Che padrona di casa sarei se facessi esperimenti con un ospite in giro?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Čo by som to bola za hostiteľku, keby som robila pokusy pred hosťom?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich wäre ja keine gute Gastgeberin, wenn ich in Anwesenheit eines Gastes irgendwelche Experimente durchführen würde, oder?
+    voiceClip: {fileID: 8300000, guid: cc628b31e13bb55438550f0bd30271ef, type: 3}
+  - languageCode: pt-BR
+    text: Afinal, eu não seria uma ótima anfitriã se realizasse experimentos com um convidado por perto.
+    voiceClip: {fileID: 8300000, guid: f4957a02fa34e0c499f20934a0ce6fa2, type: 3}
+  - languageCode: nl
+    text: Wat voor gastvrouw zou ik zijn als ik ging experimenteren terwijl ik bezoek had?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: お客さんがいるのに実験するほど非常識じゃないですよ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я була б не дуже гостинною, якби проводила експерименти в присутності гостя, правда?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අමුත්තෙක් ඉන්න වෙලාවේ අත්හදා බැලීම් කරන එක හොඳ සත්කාරයක් නෙවෙයිනේ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7cb57c2d7bce96940bdf9157cbbc2062, type: 2}
+  voiceClip: {fileID: 8300000, guid: 84b1edcd1693355458b6a79a6247a193, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smug
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

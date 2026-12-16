@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option4 4 17
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Heh, yeah, I get it. People can be annoying.
+  localizedText:
+  - languageCode: ru
+    text: Хех, да, понимаю. Люди бывают надоедливыми.
+    voiceClip: {fileID: 8300000, guid: f3aedfe5114b79446a7f0b4329e65267, type: 3}
+  - languageCode: pt-PT
+    text: Heh, sim, entendo. Pessoas podem ser irritantes.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sí, lo entiendo. Hay gente que puede llegar a ser un coñazo.
+    voiceClip: {fileID: 8300000, guid: 754739e278980564e968be70ad7ae811, type: 3}
+  - languageCode: es-MX
+    text: Jajaja, sí, te entiendo. Algunas personas pueden ser un dolor de cabeza.
+    voiceClip: {fileID: 8300000, guid: 9bfc270a095b9e742bd4722736ee9b74, type: 3}
+  - languageCode: zh-CN
+    text: 嘿，是啊，我懂。人有时候确实挺烦人的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mouais, je vois le genre... L'humanité peut s'avérer être une vraie plaie par moments.
+    voiceClip: {fileID: 8300000, guid: 5f4c8383fbdb7b342b62c913b06a00cb, type: 3}
+  - languageCode: pl
+    text: Heh, czaję. Ludzie czasem potrafią zaleźć za skórę.
+    voiceClip: {fileID: 8300000, guid: 7de5ad0dea3fca3478c8d2721a046536, type: 3}
+  - languageCode: vi
+    text: Heh, vâng, tôi hiểu rồi. Mọi người có thể khó chịu.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Heh, da, te înțeleg. Oamenii pot fi enervanți.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Heh, iya aku paham. Orang-orang memang bisa menyebalkan.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Heh, oo, gets kita. Minsan nakakairita din mga tao.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Heh, evet, anlıyorum. İnsanlar sinir bozucu olabiliyor.
+    voiceClip: {fileID: 8300000, guid: db94bde65c0363e40ab2d72cac96c670, type: 3}
+  - languageCode: it
+    text: Eh, sì, capisco. Le persone sanno essere fastidiose.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Heh, to poznám. Ľudia vedia liezť na nervy.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Heh, ja, ich verstehe. Menschen können nervig sein.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Heh, é, eu entendo. As pessoas podem ser irritantes.
+    voiceClip: {fileID: 8300000, guid: 419efc5b5edd77643acede694caf3635, type: 3}
+  - languageCode: nl
+    text: Heh, ik snap het. Mensen kunnen irritant zijn.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ふふ、そうだよね。人って時々面倒なこともあるし
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хех, так, розумію. Люди бувають набридливими.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හෙහ්, තේරෙනවා. සමහර අය හරි කරදරයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 0f40043c30dec5e45b14b9c62b887a47, type: 2}
+  voiceClip: {fileID: 8300000, guid: cebe6d432b87dde4ba7bd6cdec814ced, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0.04, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.4
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

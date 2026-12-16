@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option4 4 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'm... kind of stuck in purgatory until a player shows up...
+  localizedText:
+  - languageCode: ru
+    text: Я... как будто застряла в чистилище, пока не появится игрок...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Estou… Presa numa espécie de purgatório até um jogador aparecer.
+    voiceClip: {fileID: 8300000, guid: 5bf2297045c4ead428ac943cd94fb948, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Se podría decir... que estoy atrapada en un limbo hasta que un jugador aparezca...
+    voiceClip: {fileID: 8300000, guid: e16e9a42dcc4e2d44abd58b3df415e5f, type: 3}
+  - languageCode: es-MX
+    text: Básicamente... estoy atrapada en este purgatorio hasta que llegue algún jugador...
+    voiceClip: {fileID: 8300000, guid: 48802a800605ba643951222a9bd7f18a, type: 3}
+  - languageCode: zh-CN
+    text: 在玩家出现之前……我就像是被困在炼狱里一样……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je suis... un peu coincée dans ce purgatoire en attendant qu'un joueur apparaisse...
+    voiceClip: {fileID: 8300000, guid: 44c71b9dd95130648ac227f6fe6a178f, type: 3}
+  - languageCode: pl
+    text: Ja… tak jakby tkwię w czyśćcu, dopóki nie pojawi się jakiś gracz…
+    voiceClip: {fileID: 8300000, guid: ff8603bc44ad2fa47bedfd335a77b153, type: 3}
+  - languageCode: vi
+    text: Tôi... gần như bị mắc kẹt trong luyện ngục cho đến khi có người chơi xuất hiện...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sunt... cam blocată într-un fel de purgatoriu până apare un jucător...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku... kayak terjebak di ruang tunggu sampai ada pemain yang datang...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Para akong... nakulong sa purgatoryo hanggang sa may dumating na player...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ben... bir oyuncu ortaya çıkana kadar bir nevi arafta sıkışıp kalıyorum...
+    voiceClip: {fileID: 8300000, guid: 9eff5e00cdfb20a4f9158baa434642ca, type: 3}
+  - languageCode: it
+    text: Sono... un po’ bloccata in una sorta di purgatorio finché non arriva un giocatore...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Kým nepríde nejaký hráč, som tu… tak trochu zaseknutá medzi svetmi…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich... sitze hier irgendwie im Fegefeuer fest, bis ein Spieler auftaucht...
+    voiceClip: {fileID: 8300000, guid: 4fab79c4e592f2f4299ed2c00e91a799, type: 3}
+  - languageCode: pt-BR
+    text: Eu... meio que estou presa num purgatório até aparecer um jogador...
+    voiceClip: {fileID: 8300000, guid: 70a97a0cde21a3d4ea4ee5407080b287, type: 3}
+  - languageCode: nl
+    text: Tot er een speler langskomt, zit ik hier… een beetje vast in het luchtledige…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …プレイヤーが来るまでは、なんだか取り残されているような気分で…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я... ніби застрягла в чистилищі, доки не з'явиться гравець...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ක්‍රීඩකයෙක් එනකම් මම මෙහෙ… හිර වෙලා වගේ ඉන්නවා…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: fbc1aa991c4f0d44c8c598f55d1177da, type: 2}
+  voiceClip: {fileID: 8300000, guid: e5c04873a6449094497b181d8f55c145, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0.04, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.4
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

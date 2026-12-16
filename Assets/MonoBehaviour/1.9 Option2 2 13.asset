@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 2 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: If I were to compare it to my reality, I'd say it's akin to matter vs dark matter.
+  localizedText:
+  - languageCode: ru
+    text: Если бы я сравнил это с моей реальностью, я бы сказал, что это похоже на материю и темную материю.
+    voiceClip: {fileID: 8300000, guid: b299e65f74ab99045bbe1114e38964d5, type: 3}
+  - languageCode: pt-PT
+    text: Se tivesse que comparar com a minha realidade, diria que é parecido com matéria vs matéria escura.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Si lo comparara con mi realidad, sería como comparar la matería con la anti-materia.
+    voiceClip: {fileID: 8300000, guid: 932e3b78d157fe9478bef5c8d1c7ac9e, type: 3}
+  - languageCode: es-MX
+    text: Si tuviera que ejemplificarlo, diría que es parecido a la materia y la antimateria.
+    voiceClip: {fileID: 8300000, guid: c2f9d8cd2a5522744ac7b1deab6b58f1, type: 3}
+  - languageCode: zh-CN
+    text: 如果要拿我的现实来比较，我觉得这有点像普通物质和暗物质的区别。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Si je devais comparer ça à mon monde, c’est un peu comme la matière face à la matière noire.
+    voiceClip: {fileID: 8300000, guid: af87f105a5e46ab46b8984fe99db1867, type: 3}
+  - languageCode: pl
+    text: Gdybym miał to porównać do mojej rzeczywistości, powiedziałbym że to podobne do materii kontra ciemnej materii.
+    voiceClip: {fileID: 8300000, guid: f5978bbb78c0f1c43ab65ac835921bc9, type: 3}
+  - languageCode: vi
+    text: Nếu tôi so sánh nó với thực tế của mình, tôi sẽ nói nó giống như vật chất và vật chất tối.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dacă ar fi să compar cu realitatea mea, aș spune că e ca materia și materia întunecată.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kalau aku bandingin sama duniaku, ini kayak materi lawan materi gelap (dark matter).
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kung ikukumpara ko sa realidad, masasabi ko lang na maihahalintulad ito sa matter vs dark matter.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bunu benim varlığım ile karşılaştıracak olsam, bunu bir madde ve karanlık bir madde ile karşılaştırırım.
+    voiceClip: {fileID: 8300000, guid: ca72bdaa896549340b211414e4b69fbf, type: 3}
+  - languageCode: it
+    text: Se dovessi compararlo al mio mondo, direi che sembra quasi materia contro materia oscura.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ak by som to mal porovnať s mojou realitou, povedal by som, že je to podobné ako hmota vs tmavá hmota.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wenn ich es mit meiner Realität vergleichen müsste, würde ich sagen, es ist wie Materie und dunkle Materie.
+    voiceClip: {fileID: 8300000, guid: c519652972ac4424c89c5a237d173750, type: 3}
+  - languageCode: pt-BR
+    text: Se eu fosse comparar com a minha realidade, diria que é como matéria vs matéria escura.
+    voiceClip: {fileID: 8300000, guid: a4a4df397781d7e46ae381272c08abe7, type: 3}
+  - languageCode: nl
+    text: Vergeleken met mijn wereld lijkt het een beetje op materie en donkere materie.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 俺の世界で例えるなら、物質とダークマターみたいな感じかな。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Якби я порівняв це з моєю реальністю, то сказав би, що це схоже на матерію й темну матерію.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මගේ ලෝකෙට සසඳලා බැලුවොත්, සාමාන්‍ය පදාර්ථයයි අඳුරු පදාර්ථයයි අතර වෙනස වගේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: ee8dd163002a91f46a8635223a52cf4f, type: 2}
+  voiceClip: {fileID: 8300000, guid: 7e8b02bb7ce345b468070110e88d2546, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

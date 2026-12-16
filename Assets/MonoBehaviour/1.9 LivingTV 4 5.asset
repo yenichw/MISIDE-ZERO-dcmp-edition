@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 LivingTV 4 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Well, we're in a virtual world and all...
+  localizedText:
+  - languageCode: ru
+    text: Ну, мы вообще-то в виртуальном мире и всё такое...
+    voiceClip: {fileID: 8300000, guid: 91754cc3c690dde46b0cb10b25284551, type: 3}
+  - languageCode: pt-PT
+    text: Bem, estamos num mundo virtual,e tal…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bueno, estamos en un mundo virtual y tal...
+    voiceClip: {fileID: 8300000, guid: 46ac3cf922d9694408b428a59f026b48, type: 3}
+  - languageCode: es-MX
+    text: Pues, es que estamos en un mundo virtual y eso...
+    voiceClip: {fileID: 8300000, guid: d988d7699b3883f41a204a6bc5b80743, type: 3}
+  - languageCode: zh-CN
+    text: 毕竟我们现在可是在虚拟世界里……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bah... On est dans un monde virtuel après tout, donc bon...
+    voiceClip: {fileID: 8300000, guid: a824cefb0977f954a8ba58b7529074b1, type: 3}
+  - languageCode: pl
+    text: No bo to jednak wirtualny świat…
+    voiceClip: {fileID: 8300000, guid: 43347e4756c5a7e429d1bfcf77b083cd, type: 3}
+  - languageCode: vi
+    text: Thì tụi mình đang ở trong thế giới ảo mà…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Păi, suntem într-o lume virtuală și toate...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Yah, kan kita di dunia virtual...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Eh, nasa virtual world tayo at lahat eh...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Şey, sonuçta sanal bir dünyadayız ya...
+    voiceClip: {fileID: 8300000, guid: b5c6783d5299f6e4e8cbc1fae5dbd9d2, type: 3}
+  - languageCode: it
+    text: Be’, siamo in un mondo virtuale e tutto il resto…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: No, sme predsa vo virtuálnom svete…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Naja... wir sind immerhin in einer virtuellen Welt...
+    voiceClip: {fileID: 8300000, guid: 56e9220c3ee57ce46a49a93aec10df06, type: 3}
+  - languageCode: pt-BR
+    text: Bom, é um mundo virtual...
+    voiceClip: {fileID: 8300000, guid: 17e95cd02fbdd504cae34daa63764f7d, type: 3}
+  - languageCode: nl
+    text: Nou, we zitten toch in een virtuele wereld…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: だってここ仮想世界だろ？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну, ми все-таки у віртуальному світі...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඉතින්, අපි ඉන්නේ අතථ්‍ය ලෝකෙකනේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 95d59f823ccfdd543ac274c5bdd32f22, type: 2}
+  voiceClip: {fileID: 8300000, guid: cccdc8db97e62d2488028c83986d3137, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

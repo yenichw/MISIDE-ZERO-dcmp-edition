@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 PC 2 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I mean you got the big ol' keyboard, a solid mouse, nice headphones...
+  localizedText:
+  - languageCode: ru
+    text: Ну то есть, мощная клава, годная мышка, хорошие уши...
+    voiceClip: {fileID: 8300000, guid: 3bd67850cfe4de14eb6dae105d0a51b6, type: 3}
+  - languageCode: pt-PT
+    text: Quer dizer, tens um grande teclado, um rato fixe, fones bons…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Me refiero a que tienes un teclado grande, un ratón decente, unos buenos auriculares...
+    voiceClip: {fileID: 8300000, guid: ce0e459a9a5492c4da866319d309d9b8, type: 3}
+  - languageCode: es-MX
+    text: Quiero decir, tienes el teclado mecánico, un buen mouse, buenos audífonos…
+    voiceClip: {fileID: 8300000, guid: 1bb0f6ab4a6b28243a0d5191e8ecd888, type: 3}
+  - languageCode: zh-CN
+    text: 我是说，你有这么大一把键盘、不错的鼠标，还有很棒的耳机……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je veux dire... le gros clavier qui va bien, une bonne souris, un casque sympa...
+    voiceClip: {fileID: 8300000, guid: 48713af82f603f94f82a92cd52386bef, type: 3}
+  - languageCode: pl
+    text: Wielka klawiatura, niezła myszka, fajne słuchawki…
+    voiceClip: {fileID: 8300000, guid: 1be0c6b2d63bed740aaa76c77c8771d0, type: 3}
+  - languageCode: vi
+    text: Bàn phím to này, chuột xịn, tai nghe đẹp…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Adică ai tastatura aia mare, un mouse solid, căști faine...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Maksudku, kamu punya keyboard gede, mouse oke, headphone bagus...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ibig kong sabihin, may malaki kang keyboard, magandang mouse, ang ganda ng headphones...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani burda kocaman bi' klavyen, güzel bir mouse ve iyi bir kulaklığa sahipsin.
+    voiceClip: {fileID: 8300000, guid: 5af826567b85cf241a98c5afc15f2c45, type: 3}
+  - languageCode: it
+    text: Un bel tastierone, un buon mouse, delle belle cuffie…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Veľká klávesnica, slušná myš, pekné slúchadlá…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich meine, du hast eine riesige Tastatur, eine vernünftige Maus, schöne Kopfhörer...
+    voiceClip: {fileID: 8300000, guid: 4ca1e8932c49c15449d4170d4da9491b, type: 3}
+  - languageCode: pt-BR
+    text: Quero dizer, você tem aquele teclado grandão, um mouse de qualidade, um fone legal...
+    voiceClip: {fileID: 8300000, guid: dcea7b7e7c78ebb41b59d97a54322934, type: 3}
+  - languageCode: nl
+    text: Zo’n groot toetsenbord, een goede muis, een mooie koptelefoon…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でっかいキーボードに、ちゃんとしたマウス、いいヘッドホン…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тобто, Велика клавіатура, добротна мишка, хороші навушники...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ලොකු කීබෝඩ් එකක්, හොඳ මවුස් එකක්, ලස්සන හෙඩ්ෆෝන් දෙකක්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d83080e7a46a24749afe7dfa0aa09134, type: 2}
+  voiceClip: {fileID: 8300000, guid: c1157fa18ee699e4d988241e300a3840, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

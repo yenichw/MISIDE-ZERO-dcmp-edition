@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 2 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You know, errors?
+  localizedText:
+  - languageCode: ru
+    text: Ну, ошибки, знаешь?
+    voiceClip: {fileID: 8300000, guid: 26a587dc85863904480ba1b40a1a33c2, type: 3}
+  - languageCode: pt-PT
+    text: Sabes, erros?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Sabes? En plan, errores.
+    voiceClip: {fileID: 8300000, guid: 3da6e8fae65505742ac90be24bcd099e, type: 3}
+  - languageCode: es-MX
+    text: Ya sabes, bugs
+    voiceClip: {fileID: 8300000, guid: 60c84680d15add94fa7a7266289309e2, type: 3}
+  - languageCode: zh-CN
+    text: 你懂的，就是错误之类的？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu sais, des erreurs système ?
+    voiceClip: {fileID: 8300000, guid: 14a6749a9dacf194083142cc2403f5ad, type: 3}
+  - languageCode: pl
+    text: No wiesz, błędy.
+    voiceClip: {fileID: 8300000, guid: c1eede651750a3d4393d08e9424876a6, type: 3}
+  - languageCode: vi
+    text: Bạn biết đấy, lỗi?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Știi tu, probleme?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tahu kan, kaya error?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Alam mo na, errors?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hatalar olur ya, birşey olması gerektiği gibi olmaz.
+    voiceClip: {fileID: 8300000, guid: 427e405b007a12f45aafe59732dc1965, type: 3}
+  - languageCode: it
+    text: Lo sai, errori?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Vieš, chyby?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Also Fehler.
+    voiceClip: {fileID: 8300000, guid: cd603f06645720f4ab5f1849a1268d73, type: 3}
+  - languageCode: pt-BR
+    text: Sabe, erros?
+    voiceClip: {fileID: 8300000, guid: 2def20c969d33774ea8e3ff58b4d4c7b, type: 3}
+  - languageCode: nl
+    text: Weet je wel, foutjes in de code?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: つまり、エラーみたいなもの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну, помилки, розумієш?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: දන්නවනේ, කෝඩ් එකේ දෝෂ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 1a37ff5f98c1bfc4f94c43e007fc562a, type: 2}
+  voiceClip: {fileID: 8300000, guid: f32a8bc000a950b4da75e4b946f74646, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

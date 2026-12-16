@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 38
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Yeah... but you kinda generated more...
+  localizedText:
+  - languageCode: ru
+    text: Да... но ты как бы наплодил ещё больше...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Sim… Mas só geraste mais…
+    voiceClip: {fileID: 8300000, guid: b56f5dac5241a604780a6811fbd35f15, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sí... aunque me has generado más...
+    voiceClip: {fileID: 8300000, guid: 0084d5a0c03d7964b8b5405875b2e07b, type: 3}
+  - languageCode: es-MX
+    text: Sí... aunque me has generado más...
+    voiceClip: {fileID: 8300000, guid: ffee66b9b0208094aad0b995af814674, type: 3}
+  - languageCode: zh-CN
+    text: 嗯……是回答了，不过好像又让我冒出了更多问题……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oui... mais tu en as créé de nouvelles...
+    voiceClip: {fileID: 8300000, guid: 776467544f978df44a8cb2bb7661114f, type: 3}
+  - languageCode: pl
+    text: Tak... ale pojawiły się inne...
+    voiceClip: {fileID: 8300000, guid: a2a6513715a81414ea3657f7eca0004f, type: 3}
+  - languageCode: vi
+    text: Đúng... nhưng bạn đã tạo ra nhiều hơn...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Da... dar parcă ai creat și mai multe...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Iya... tapi malah bikin aku makin penasaran...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo... pero parang dumami tuloy lalo...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evet... ama şimdi aklımda daha fazla soru oluştu...
+    voiceClip: {fileID: 8300000, guid: 8d974de4e2fa1b644a897069e02f1d12, type: 3}
+  - languageCode: it
+    text: Sì… ma me ne hai fatte venire altre…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Hej… len mi napadli ďalšie…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ja... aber irgendwie hast du noch mehr Fragen aufgeworfen...
+    voiceClip: {fileID: 8300000, guid: d012bc7b5cf4d0a48b0b2fb37dc2b74b, type: 3}
+  - languageCode: pt-BR
+    text: É... mas você acabou gerando outras...
+    voiceClip: {fileID: 8300000, guid: 7df6c2bd800b0d34b807c15bd8aba59c, type: 3}
+  - languageCode: nl
+    text: Ja… maar ik heb er nu eigenlijk nog meer…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ええ…でも、また少し質問が増えちゃったみたいです…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Так... але ти ніби породив ще більше...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්… ඒත් තව ප්‍රශ්න ටිකක් මතක් වුණා…
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 99edfd37a0774b04fb6033a015f2a839, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

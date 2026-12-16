@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...but I'm just curious about some specifics regarding electronics here.
+  localizedText:
+  - languageCode: ru
+    text: ...но мне просто интересны определённые детали насчёт техники здесь.
+    voiceClip: {fileID: 8300000, guid: c60bfcefc30765c4e9bbc9b306ecfc09, type: 3}
+  - languageCode: pt-PT
+    text: … Mas queria saber como funcionam algumas coisas aqui.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...pero tengo curiosidad por algunos detalles concretos sobre la electrónica aquí.
+    voiceClip: {fileID: 8300000, guid: 0b8a0c246d26f1540a44280fdf99b1c8, type: 3}
+  - languageCode: es-MX
+    text: ...pero tengo curiosidad sobre cosas específicas de los electrónicos.
+    voiceClip: {fileID: 8300000, guid: 77ccd0b712d4f044d8063a7c7180909d, type: 3}
+  - languageCode: zh-CN
+    text: ……但我只是对这里的电子设备有些具体的问题想弄明白。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...mais je suis curieux de savoir comment ça fonctionne ici.
+    voiceClip: {fileID: 8300000, guid: 46a9cd53356e6fb43a5500e43cd03e43, type: 3}
+  - languageCode: pl
+    text: …ale ciekawi mnie parę rzeczy w tym, jak działa tu elektronika.
+    voiceClip: {fileID: 8300000, guid: 342ff46b60215564bac148487a51b23f, type: 3}
+  - languageCode: vi
+    text: …nhưng mình tò mò mấy thứ đó ở đây hoạt động thế nào.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...dar sunt curios de niște detalii despre electronicele de aici.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...tapi aku cuma penasaran soal beberapa detail barang elektronik di sini.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...pero curious lang ako sa specifics tungkol sa electronics dito.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ...ama buradaki elektroniklerle ilgili bazı ayrıntıları merak ediyorum.
+    voiceClip: {fileID: 8300000, guid: d3198518f64839c4e9c73e51a1392f25, type: 3}
+  - languageCode: it
+    text: …ma mi incuriosisce capire come funzionano qui certe cose.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …ale zaujíma ma pár vecí o tom, ako tu elektronika funguje.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...aber ich bin einfach neugierig auf ein paar bestimmte Dinge bezüglich der Elektronik hier.
+    voiceClip: {fileID: 8300000, guid: dd82d2f7fd30d16409ac686b7834b6c6, type: 3}
+  - languageCode: pt-BR
+    text: ...mas estou curioso com os detalhes dos eletrônicos daqui.
+    voiceClip: {fileID: 8300000, guid: faef12a226b98cf4eb6bb4a7ae518bf8, type: 3}
+  - languageCode: nl
+    text: …maar ik vraag me af hoe bepaalde apparaten hier werken.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ミタの世界では普通なんだろうけど、ちょっと仕組みが気になって。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...але мені просто цікаво, як тут усе працює з електронікою.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …ඒත් මෙහෙ ඉලෙක්ට්‍රොනික බඩු වැඩ කරන විදිහ ගැන දැනගන්න ආසයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 51286f7db3888e84b932ee5a345ae124, type: 2}
+  voiceClip: {fileID: 8300000, guid: 45440ba41d02f494282ffac14b9e752e, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life2 4 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Moving past your comment...
+  localizedText:
+  - languageCode: ru
+    text: Если проигнорировать твой комментарий...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Ignorando o teu comentário…
+    voiceClip: {fileID: 8300000, guid: 7169e22ac4c03ae438e8a36b2b0f8714, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sin tener en cuenta tu comentario...
+    voiceClip: {fileID: 8300000, guid: 1381d1d71fb095f4c8b33eae9d10748b, type: 3}
+  - languageCode: es-MX
+    text: Dejando eso de lado…
+    voiceClip: {fileID: 8300000, guid: 4a02cfd16489ea947a4e4b4adb2bf44a, type: 3}
+  - languageCode: zh-CN
+    text: 先不提你刚才那句话……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je préfèrerais ignorer ce commentaire...
+    voiceClip: {fileID: 8300000, guid: f4901663cf8135b4993250c73202ad74, type: 3}
+  - languageCode: pl
+    text: Pomijając tę uwagę…
+    voiceClip: {fileID: 8300000, guid: e460e4756d16c434d89667432361e451, type: 3}
+  - languageCode: vi
+    text: Bỏ qua câu đó nhé…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Trecând peste comentariul tău...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Abaikan komentar kamu tadi...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Tabi muna yang comment mo...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Son dediğin şeyi duymamazlık gelicem.
+    voiceClip: {fileID: 8300000, guid: cca6c3c8c9ebffd4dbaedf85e5b353cf, type: 3}
+  - languageCode: it
+    text: Sorvolando su questa battuta…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tú poznámku radšej preskočím…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Kommen wir über deinen Kommentar hinweg...
+    voiceClip: {fileID: 8300000, guid: 9d7a82e1762027b4c86ff8632626b5ce, type: 3}
+  - languageCode: pt-BR
+    text: Deixando seu comentário de lado...
+    voiceClip: {fileID: 8300000, guid: 04f6b5c3f4a109f46b03d08fc1a52fab, type: 3}
+  - languageCode: nl
+    text: Die opmerking laat ik even voor wat die is…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ……その話は置いておきましょう。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Якщо не зважати на твій коментар...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒ කතාව පැත්තකින් තියමුකෝ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d49a7fd3e1cfef64db874d768a404126, type: 2}
+  voiceClip: {fileID: 8300000, guid: a715ed3955ceec943847b0f91b81eb8f, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 1
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.75
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

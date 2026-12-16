@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 32
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'm glad I can offer some comfort...
+  localizedText:
+  - languageCode: ru
+    text: Я рада, что могу тебя немного утешить...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Ainda bem que te consigo oferecer algum conforto…
+    voiceClip: {fileID: 8300000, guid: 678a5262c86003e4482b351370ef6124, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Me alegro de poder ofrecerte algo de consuelo...
+    voiceClip: {fileID: 8300000, guid: 65c66cf6816d1ff4bb611cbff7db763d, type: 3}
+  - languageCode: es-MX
+    text: Me alegra poder darte un poco de confort...
+    voiceClip: {fileID: 8300000, guid: 1b12b73f41b053c46a007ea72733e382, type: 3}
+  - languageCode: zh-CN
+    text: 我很高兴这里能给你带来一些慰藉……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je suis heureuse de pouvoir t’apporter un peu de réconfort...
+    voiceClip: {fileID: 8300000, guid: d783028ce060ffd42b3008c33704280b, type: 3}
+  - languageCode: pl
+    text: Cieszę się, że mogę ci zapownić chociaż odrobinę wytchnienia...
+    voiceClip: {fileID: 8300000, guid: 3e73052a5f736be4cb87ac8956756da5, type: 3}
+  - languageCode: vi
+    text: Tôi rất vui vì có thể mang đến sự an ủi...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mă bucur că pot să-ți ofer puțin confort...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku senang kalau bisa kasih kenyamanan buat kamu...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Natutuwa ako na kahit papaano, nakakapagbigay ako ng konting ginhawa...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sana biraz olsun huzur verebildiğime sevindim...
+    voiceClip: {fileID: 8300000, guid: 7222504db48dbd9459808993bf840ab0, type: 3}
+  - languageCode: it
+    text: Sono contenta di poterti dare un po’ di sollievo…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Som rada, že ti tu je aspoň trochu ľahšie…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich bin froh, dass ich dir etwas Trost bieten kann...
+    voiceClip: {fileID: 8300000, guid: a761180184193d248974db78d49341df, type: 3}
+  - languageCode: pt-BR
+    text: Fico feliz que possa ajudar...
+    voiceClip: {fileID: 8300000, guid: b3f900ae9fda4b947b8ed65bc2baaffa, type: 3}
+  - languageCode: nl
+    text: Ik ben blij dat ik je een beetje rust kan geven…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 少しでもお役に立てて、嬉しく思います…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я рада, що можу трохи тебе втішити...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාට පොඩි සහනයක් හරි දෙන්න පුළුවන් එක ගැන සතුටුයි…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: a4fa5698d6287ca439c5116dbd45e309, type: 2}
+  voiceClip: {fileID: 8300000, guid: f4ac2d4c1decd994fb92fb5e5585ccf0, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Love
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 25
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I know I'm in a game, I know I'm in a virtual space,
+  localizedText:
+  - languageCode: ru
+    text: Я знаю, что я в игре, я знаю, что нахожусь в виртуальном пространстве.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Eu sei que estou num jogo, num espaço virtual,
+    voiceClip: {fileID: 8300000, guid: 875bca5911b0465449ec13fde6137d12, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sé que estoy en un juego, sé que estoy en un espacio virtual,
+    voiceClip: {fileID: 8300000, guid: 0d03ef0952e874c49addb63fce5084fc, type: 3}
+  - languageCode: es-MX
+    text: Sé que estoy dentro de una videojuego, dentro de un espacio virtual.
+    voiceClip: {fileID: 8300000, guid: 63e2ab52cee08a04db5991649c16d64f, type: 3}
+  - languageCode: zh-CN
+    text: 我知道自己身处游戏之中，也知道这里是一个虚拟空间，
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je sais très bien que je suis dans un jeu vidéo, dans un bête espace virtuel,
+    voiceClip: {fileID: 8300000, guid: 2133b763ce084df49933530d2886aa36, type: 3}
+  - languageCode: pl
+    text: Wiem, że jestem w grze, wiem że jestem w wirtualnym środowisku,
+    voiceClip: {fileID: 8300000, guid: aacffda482e38b74e877e6103bd3e479, type: 3}
+  - languageCode: vi
+    text: Tôi biết tôi đang ở trong một trò chơi, tôi biết tôi đang ở trong một không gian ảo,
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Știu că sunt într-un joc, știu că sunt într-un spațiu virtual,
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku tahu aku di dalam game, aku tahu aku di ruang virtual,
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Alam ko na nasa laro ako, alam ko na nasa virtual space ako,
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bir oyunun içinde olduğumu biliyorum, sanal bir ortamda olduğumu da.
+    voiceClip: {fileID: 8300000, guid: c6ae1eec1be8d4e4ba661e097a3a55be, type: 3}
+  - languageCode: it
+    text: So di essere in un gioco e so di vivere in uno spazio virtuale,
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Viem, že som v hre, viem, že som vo virtuálnom priestore,
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich weiß, dass ich in einem Spiel bin, ich weiß, dass ich mich in einem virtuellen Raum befinde,
+    voiceClip: {fileID: 8300000, guid: 4966509f419d6f1449f7d4b7013c0772, type: 3}
+  - languageCode: pt-BR
+    text: Eu sei que estou em um jogo, sei que estou em um espaço virtual,
+    voiceClip: {fileID: 8300000, guid: b3e51a6c048215e43a3c7a475ed4ffaa, type: 3}
+  - languageCode: nl
+    text: Ik weet dat ik in een game zit, ik weet dat dit een virtuele wereld is,
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 私は自分がゲームの中にいることも、ここが仮想空間であることも知っています。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я знаю, що я в грі, я знаю, що я у віртуальному просторі,
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම ගේම් එකක් ඇතුළේ ඉන්නවා කියලා දන්නවා. මේක අතථ්‍ය අවකාශයක් කියලත් දන්නවා,
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b882e186bf3a5464dad519287066ff2b, type: 2}
+  voiceClip: {fileID: 8300000, guid: a218575396520da439b50df58899ecea, type: 3}
+  speakerName: Kind
+  delay: 0.5
+  expression: Neutral
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

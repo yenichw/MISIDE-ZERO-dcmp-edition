@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 StartMeal 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Though, I should also thank you. For your help and all.
+  localizedText:
+  - languageCode: ru
+    text: Впрочем, ещё я должна сказать тебе спасибо за помощь и такое.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Mas, também devia agradecer-te. Pela ajuda e tal.
+    voiceClip: {fileID: 8300000, guid: f71ece792e3ff5d4eb1cddb1601ad788, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aunque también te tengo que dar las gracias a ti. Por tu ayuda y tal.
+    voiceClip: {fileID: 8300000, guid: cb4d984879198f34c8e8feb198437753, type: 3}
+  - languageCode: es-MX
+    text: También debería agradecerte por tu ayuda y eso.
+    voiceClip: {fileID: 0}
+  - languageCode: zh-CN
+    text: 不过，我也应该谢谢你才对。谢谢你帮忙。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais c'est plutôt moi qui devrais te remercier, pour ton aide et tout le reste.
+    voiceClip: {fileID: 8300000, guid: 6278f773bc08b0849a4fc0ab2918e10b, type: 3}
+  - languageCode: pl
+    text: Ale powinnam podziękować i tobie. Za pomoc i ogólnie za wszystko.
+    voiceClip: {fileID: 8300000, guid: 6601bbf0bbccddf47b69902c16a95c2b, type: 3}
+  - languageCode: vi
+    text: Dù vậy, tôi cũng nên cảm ơn bạn. Vì sự giúp đỡ của bạn và tất cả.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Deși, ar trebui să-ți mulțumesc și eu. Pentru ajutor și pentru toate.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi, aku juga harus berterima kasih sama kamu. Buat bantuannya dan semuanya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nagpapasalamat din ako. Sa tulong mo at sa lahat.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sana da teşekkür etmem lazım, yemeği hazılamamda yardım ettin
+    voiceClip: {fileID: 8300000, guid: 304ad39e44743f54493a12011042357b, type: 3}
+  - languageCode: it
+    text: Anche se, anch'io ti ringrazio. Per l'aiuto e per tutto il resto.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale aj ja by som ti mala poďakovať. Za pomoc a tak.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Eigentlich sollte ich mich auch bei dir bedanken. Für deine Hilfe und alles andere.
+    voiceClip: {fileID: 8300000, guid: 3f143dbd089d6f1409a43e6844c714ee, type: 3}
+  - languageCode: pt-BR
+    text: Mas eu também deveria te agradecer. Pela sua ajuda e outras coisas.
+    voiceClip: {fileID: 8300000, guid: baf5af3265a923947bba48c735379d2a, type: 3}
+  - languageCode: nl
+    text: Maar ik moet jou ook bedanken. Voor je hulp en zo.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 私もお礼を言わなきゃですね。手伝ってくれてありがとうございます。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хоча це я маю тобі дякувати. За допомогу й таке інше.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හැබැයි මමත් ඔයාට ස්තූති කරන්න ඕනේ. උදව් කළාටයි, හැමදේටමයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 6d300ad531e09c94d898ce9630e7c1a9, type: 2}
+  voiceClip: {fileID: 8300000, guid: 486ecd64ab88b784fb5ddfbf8c00b7f7, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

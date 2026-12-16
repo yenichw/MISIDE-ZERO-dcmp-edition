@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Hey, Zero...
+  localizedText:
+  - languageCode: ru
+    text: Эй, Зеро...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Ei, Zero...
+    voiceClip: {fileID: 8300000, guid: c74f52aec99617a46b57abd64bb1d996, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Oye, Zero...
+    voiceClip: {fileID: 8300000, guid: db23289e324d0bf43ad18139e7c4bc55, type: 3}
+  - languageCode: es-MX
+    text: Oye, Zero...
+    voiceClip: {fileID: 8300000, guid: dc8bcc3df0f1c7d4c98ad13e5f9b69b5, type: 3}
+  - languageCode: zh-CN
+    text: 嘿，Zero……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Dis, Zéro...
+    voiceClip: {fileID: 8300000, guid: a9975b2a7d5bdee4782b8d70fe590669, type: 3}
+  - languageCode: pl
+    text: Hej, Zero...
+    voiceClip: {fileID: 8300000, guid: f95d75f36e1e62742955a52ca82196eb, type: 3}
+  - languageCode: vi
+    text: Này, Zero...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Hei, Zero...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Hei, Zero...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hoy, Zero...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hey, Zero.
+    voiceClip: {fileID: 8300000, guid: 6e2afdc363e8eb241ae3addcb785067f, type: 3}
+  - languageCode: it
+    text: Ehi, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Hej, nula...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hey, Zero...
+    voiceClip: {fileID: 8300000, guid: d69b92e8c12dba94e9122a4189e958cf, type: 3}
+  - languageCode: pt-BR
+    text: Ei, Zero...
+    voiceClip: {fileID: 8300000, guid: 82ea02bf2c1131847aa513a656114770, type: 3}
+  - languageCode: nl
+    text: Hé, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あの、Zeroさん…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Гей, Зеро...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේ, සීරෝ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 0aac9528b35854f4ea335cd4c8a7dcd4, type: 2}
+  voiceClip: {fileID: 8300000, guid: 7f1fddba4c37d4147bdc2213fb64f592, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 1
+    bodyWeight: 0
+    headWeight: 0.124
+    eyeWeight: 1
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

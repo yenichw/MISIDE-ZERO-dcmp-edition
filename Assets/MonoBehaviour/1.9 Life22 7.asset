@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life22 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Wow, that's really generous of you, Mita.
+  localizedText:
+  - languageCode: ru
+    text: Ух ты, это действительно великодушно с твоей стороны, Мита.
+    voiceClip: {fileID: 8300000, guid: ca4bdcc29b307284f8ec8e2afcd7bb13, type: 3}
+  - languageCode: pt-PT
+    text: Uau, isso é mesmo generoso da tua parte, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Wow, eres muy generosa, Mita.
+    voiceClip: {fileID: 8300000, guid: 28ea89c8241d6a544a63f8529875ab6d, type: 3}
+  - languageCode: es-MX
+    text: Wow, que generosa eres, Mita.
+    voiceClip: {fileID: 8300000, guid: e4374a592affe0a4a91c45414c922515, type: 3}
+  - languageCode: zh-CN
+    text: 哇，你也太热情了吧，米塔。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oh wow, c'est vraiment sympa de ta part, Mita. Merci.
+    voiceClip: {fileID: 8300000, guid: 7e7dd697a047bb448b373b5c83758549, type: 3}
+  - languageCode: pl
+    text: Jesteś bardzo chojna, Mita.
+    voiceClip: {fileID: 8300000, guid: ca01b6eddc76ffe4fbbed3020af59e3a, type: 3}
+  - languageCode: vi
+    text: Wow, bạn thật là hào phóng, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Wow, e foarte generos din partea ta, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Wah, baik banget kamu, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Wow, napakabait mo naman, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Vay, gerçekten çok naziksin, Mita.
+    voiceClip: {fileID: 8300000, guid: 6a46ead38076aee459ae1b34cb2c0eee, type: 3}
+  - languageCode: it
+    text: È davvero generoso da parte tua, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Páni, to je od teba naozaj veľkorysé, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wow, das ist wirklich großzügig von dir, Mita.
+    voiceClip: {fileID: 8300000, guid: 34c5901193b35214d82a1656358e3442, type: 3}
+  - languageCode: pt-BR
+    text: Uau, que gentileza a sua, Mita.
+    voiceClip: {fileID: 8300000, guid: 60a41a693ff6639499dd02ccfed811c9, type: 3}
+  - languageCode: nl
+    text: Wauw, dat is echt lief van je, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ミタって本当に優しいんだね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ого, це справді щедро з твого боку, Міто.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ෂා, ඔයා හරිම කරුණාවන්තයිනේ, මීටා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: a4e292078cd66254f9e6e8f18a410ca0, type: 2}
+  voiceClip: {fileID: 8300000, guid: eec0ee30469a0c84dba31b34e1a4fd59, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

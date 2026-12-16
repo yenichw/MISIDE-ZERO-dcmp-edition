@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 16
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'Yep. '
+  localizedText:
+  - languageCode: ru
+    text: Ага.
+    voiceClip: {fileID: 8300000, guid: e903a224ba871fb478ec9e4a5460eb80, type: 3}
+  - languageCode: pt-PT
+    text: Yep.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sí.
+    voiceClip: {fileID: 8300000, guid: 186e01bfb9dcebf4a87ab3df119469d8, type: 3}
+  - languageCode: es-MX
+    text: Sip.
+    voiceClip: {fileID: 8300000, guid: cff32c9e795e75741bc55650a015ae11, type: 3}
+  - languageCode: zh-CN
+    text: 当然。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bien sûr !
+    voiceClip: {fileID: 8300000, guid: 597471c469cb1fb4f866e0bf5f08d515, type: 3}
+  - languageCode: pl
+    text: Nom.
+    voiceClip: {fileID: 8300000, guid: e9b3cad1770f8be4e8aed535b97442ec, type: 3}
+  - languageCode: vi
+    text: Chuẩn rồi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Da.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Iya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evet
+    voiceClip: {fileID: 8300000, guid: ea2ebf2d212f3e1479f85cf1116ee6ca, type: 3}
+  - languageCode: it
+    text: Sì.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Hej.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ja.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Sim.
+    voiceClip: {fileID: 8300000, guid: efb32923aef40ee42b4826b6d2e1b179, type: 3}
+  - languageCode: nl
+    text: Jazeker.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: うん。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ага.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f212de0629dd5cc4a8745b3ee89fa204, type: 2}
+  voiceClip: {fileID: 8300000, guid: f73d80de904a13f4e977be12635dd44e, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

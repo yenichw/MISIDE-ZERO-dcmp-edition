@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: That sounds quite infuriating...
+  localizedText:
+  - languageCode: ru
+    text: Это звучит довольно возмутительно...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Parece-me um pouco chato...
+    voiceClip: {fileID: 8300000, guid: 9d69e168ade40de4b81776370a391a36, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Eso no tiene buena pinta...
+    voiceClip: {fileID: 8300000, guid: 08187ccc3a4ca8642b73fff77e40a117, type: 3}
+  - languageCode: es-MX
+    text: Eso suena triste...
+    voiceClip: {fileID: 8300000, guid: cad677271ac739f46bfc5e200f9c6c3a, type: 3}
+  - languageCode: zh-CN
+    text: 听起来确实挺让人恼火的……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ça a l'air vraiment usant...
+    voiceClip: {fileID: 8300000, guid: a083778f9ab02f6459bf9d3372cd3d12, type: 3}
+  - languageCode: pl
+    text: Brzmi to dość irytująco...
+    voiceClip: {fileID: 8300000, guid: b7c7eb72ca0001b448b3bf863e4659aa, type: 3}
+  - languageCode: vi
+    text: Nghe như bị chọc tức vậy...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sună destul de enervant...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kedengarannya menyebalkan sekali...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nakakainis naman pakinggan iyan...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu çok sıkıcı olmalı.
+    voiceClip: {fileID: 8300000, guid: 4e17a1c5aa36d0641b89e869412a058d, type: 3}
+  - languageCode: it
+    text: Sembra frustrante...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To znie dosť zúrivo...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das klingt ziemlich frustrierend...
+    voiceClip: {fileID: 8300000, guid: 5dcd55d1cf5d18e498e71be501949022, type: 3}
+  - languageCode: pt-BR
+    text: Isso parece bem estressante...
+    voiceClip: {fileID: 8300000, guid: b939836cc7d058c44a9d805d9d295ea2, type: 3}
+  - languageCode: nl
+    text: Dat klinkt erg frustrerend...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それは…かなり腹が立ちますね。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Звучить дуже прикро...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක නම් හරිම එපා වෙන වැඩක් වගේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c504d17eeab1be2468e6fb92322ff6ce, type: 2}
+  voiceClip: {fileID: 8300000, guid: de56ead683296f44099fa3d3ee1b2a7f, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 4
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

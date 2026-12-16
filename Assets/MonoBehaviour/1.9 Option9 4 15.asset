@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 15
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You really think so?
+  localizedText:
+  - languageCode: ru
+    text: Ты действительно так думаешь?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Achas mesmo?
+    voiceClip: {fileID: 8300000, guid: a6fb30fe4b9acc744bd3b0d5361936ce, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿De verdad lo crees?
+    voiceClip: {fileID: 8300000, guid: f0fb26d29c1be594897063ddaf9fd413, type: 3}
+  - languageCode: es-MX
+    text: ¿En serio lo crees?
+    voiceClip: {fileID: 8300000, guid: 6826a12e1775b354abbb7f77d79ae42b, type: 3}
+  - languageCode: zh-CN
+    text: 你真的这么觉得吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu le penses vraiment ?
+    voiceClip: {fileID: 8300000, guid: fb8e9fdd0638aff438d49e3fc6ef5934, type: 3}
+  - languageCode: pl
+    text: Naprawdę tak myślisz?
+    voiceClip: {fileID: 8300000, guid: d3d25baf98978684395afe32b1469629, type: 3}
+  - languageCode: vi
+    text: Bạn thực sự nghĩ vậy à?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Chiar crezi?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu benar-benar berpikir gitu?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Seryoso? Ganun ba talaga?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Cidden böyle mi düşünüyorsun??
+    voiceClip: {fileID: 8300000, guid: c7b15fa1c468a7f4c86376010774537d, type: 3}
+  - languageCode: it
+    text: Lo pensi davvero?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Naozaj si to myslíš?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das findest du wirklich?
+    voiceClip: {fileID: 8300000, guid: bc92c88fc880e4d498603d181aba2d24, type: 3}
+  - languageCode: pt-BR
+    text: Você acha mesmo?
+    voiceClip: {fileID: 8300000, guid: c9450e5a9c1b28043a60b4db8e2d74b0, type: 3}
+  - languageCode: nl
+    text: Vind je dat echt?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 本当にそう思いますか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти справді так думаєш?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඇත්තටම එහෙම හිතනවද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 1970a8c8ac8ef38458bc9102483aa0d6, type: 2}
+  voiceClip: {fileID: 8300000, guid: 847beaba5b1cbd64dabe64588869a2ce, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option4 4 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It's not all bad, though.
+  localizedText:
+  - languageCode: ru
+    text: Однако не всё так плохо.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Mas nem tudo é mau.
+    voiceClip: {fileID: 8300000, guid: d4ba4a8972e204d4aa63a1e624d34e04, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aunque no todo es malo.
+    voiceClip: {fileID: 8300000, guid: a91c03fb93a94f343a5353c20e97faff, type: 3}
+  - languageCode: es-MX
+    text: Aunque... no todo es malo...
+    voiceClip: {fileID: 8300000, guid: 776760ed653286a4e95c247430fdf1b4, type: 3}
+  - languageCode: zh-CN
+    text: 不过，也不全是坏事。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais bon, il n'y a pas que du mauvais.
+    voiceClip: {fileID: 8300000, guid: ba1a26729d9d6754b9a9c2430bd25812, type: 3}
+  - languageCode: pl
+    text: Ale nie jest aż tak źle.
+    voiceClip: {fileID: 8300000, guid: cb4f3fb0a9a99c248bccb53732d84320, type: 3}
+  - languageCode: vi
+    text: Tuy nhiên, nó không phải là tất cả xấu.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dar nu e chiar atât de rău.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi nggak buruk-buruk banget kok.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero 'di naman lahat masama.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama o kadar da kötü değil.
+    voiceClip: {fileID: 8300000, guid: 78ad9454445ae5145a00583dd5497e8b, type: 3}
+  - languageCode: it
+    text: Non è poi così male, però.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale nie je to len zlé.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Aber es ist nicht alles schlecht.
+    voiceClip: {fileID: 8300000, guid: 0a57baad9c80e3046b9be1ce7fcb65a7, type: 3}
+  - languageCode: pt-BR
+    text: Mas nem tudo é ruim.
+    voiceClip: {fileID: 8300000, guid: db90d7258d2cf0343a28edf9d894f3a0, type: 3}
+  - languageCode: nl
+    text: Al is het niet alleen maar vervelend.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でも、悪いことばかりじゃないんですよ！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Проте не все так погано.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හැබැයි හැමදේම නරක නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 71ca2b8ede9980b43b297291c8660dd7, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3baee27785138f2449c76fea4fa29f94, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Love
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0.04, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.4
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

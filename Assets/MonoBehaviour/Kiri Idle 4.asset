@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: Kiri Idle 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: What are ya up to?
+  localizedText:
+  - languageCode: ru
+    text: Что задумал?
+    voiceClip: {fileID: 8300000, guid: 90f80847c72bd4240be5c9b9d678044a, type: 3}
+  - languageCode: pt-PT
+    text: O que andas a fazer?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Qué haces?
+    voiceClip: {fileID: 8300000, guid: 404ebd001f402cf4d97d60986121a52b, type: 3}
+  - languageCode: es-MX
+    text: ¿Qué planeas?
+    voiceClip: {fileID: 8300000, guid: 5c9d2e21bb5dc0a44882b70b921cac59, type: 3}
+  - languageCode: zh-CN
+    text: 你在忙什么呢？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Qu’est-ce que tu fabriques ?
+    voiceClip: {fileID: 8300000, guid: eecc5cb65fa916a498cf60bb8adf9e61, type: 3}
+  - languageCode: pl
+    text: Co tam porabiasz?
+    voiceClip: {fileID: 8300000, guid: 49dd1ead105f2db46b2ac63ff36d571b, type: 3}
+  - languageCode: vi
+    text: Anh định làm gì vậy?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ce pui la cale?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Lagi ngapain sih kamu?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Anong ginagawa mo?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ne yapıyorsun?
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: A che stai pensando?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Čo máš na mysli?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Was machst du gerade?
+    voiceClip: {fileID: 8300000, guid: 7a78cc8835282e144abe5ebd1c9f1c3c, type: 3}
+  - languageCode: pt-BR
+    text: O que você tá fazendo?
+    voiceClip: {fileID: 8300000, guid: 65a9bdadc84ee3847bffe2b06b02604e, type: 3}
+  - languageCode: nl
+    text: Waar ben je mee bezig?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 今、何をやってるの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Що ти задумав?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා මොනවද කරන්නේ?
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: ee945abf234d7fb4f9a9f546ccec5b24, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

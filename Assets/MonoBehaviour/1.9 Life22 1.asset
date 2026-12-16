@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life22 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Say, Zero...
+  localizedText:
+  - languageCode: ru
+    text: Слушай, Зеро...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Então, Zero...
+    voiceClip: {fileID: 8300000, guid: dfc9d09f8a977dc4cbcab0c905098af3, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Mmm, Zero...
+    voiceClip: {fileID: 8300000, guid: 8d249426e6a5e984fbdc3b5566714365, type: 3}
+  - languageCode: es-MX
+    text: Dime, Zero...
+    voiceClip: {fileID: 8300000, guid: 36a5b9f459dd03c44a9a710bf4eef2cd, type: 3}
+  - languageCode: zh-CN
+    text: 对了，Zero……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Dis-moi, Zéro...
+    voiceClip: {fileID: 8300000, guid: 199de075509bb014d8028149b4e17a48, type: 3}
+  - languageCode: pl
+    text: Powiedz, Zero...
+    voiceClip: {fileID: 8300000, guid: 3b06cfa6b07d5c749b1d10e27b09e055, type: 3}
+  - languageCode: vi
+    text: Nói đi, Zero...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Spune-mi, Zero...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ngomong-ngomong, Zero...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Matanong kita, Zero...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Söyle, Zero...
+    voiceClip: {fileID: 8300000, guid: 39ff4ac7b6851014c9ae4fa88c4a3648, type: 3}
+  - languageCode: it
+    text: Comunque, Zero...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Povedz, nula...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Sag mal, Zero...
+    voiceClip: {fileID: 8300000, guid: e226150d6c8906546bcb3f998e481f39, type: 3}
+  - languageCode: pt-BR
+    text: Ah, Zero...
+    voiceClip: {fileID: 8300000, guid: d01fa89c074191448beabc5be18664d3, type: 3}
+  - languageCode: nl
+    text: Zeg, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あの、Zeroさん…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Слухай, Зеро...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේ, සීරෝ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7169ae5f9f3d8574e914d8dc02603061, type: 2}
+  voiceClip: {fileID: 8300000, guid: 57b339a879a78bb4a91bb4603f4ae513, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

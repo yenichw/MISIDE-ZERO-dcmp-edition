@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 PC 2 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I-I have no clue what you mean.
+  localizedText:
+  - languageCode: ru
+    text: Я... я вообще не понимаю, на что ты намекаешь
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: E-Eu não sei do que falas.
+    voiceClip: {fileID: 8300000, guid: 8ec4063d11579ab46aaccfcf1dfd8e46, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: N-no sé de qué hablas.
+    voiceClip: {fileID: 8300000, guid: 8b4e76da2d732ff47b1d003388ebd2fc, type: 3}
+  - languageCode: es-MX
+    text: Y-yo no tengo idea de qué hablas.
+    voiceClip: {fileID: 8300000, guid: b06e7e742ae386448a55c9e80bcf431b, type: 3}
+  - languageCode: zh-CN
+    text: 我、我完全不知道你在说什么。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: J-je ne vois pas du tout de quoi tu parles.
+    voiceClip: {fileID: 8300000, guid: e75ecbfabe99e054097de6a94c380709, type: 3}
+  - languageCode: pl
+    text: N-Nie mam pojęcia, o czym mówisz.
+    voiceClip: {fileID: 8300000, guid: a3b67b98eb7d95d4d8463e2b0d138b13, type: 3}
+  - languageCode: vi
+    text: M-Mình chẳng hiểu cậu đang nói gì cả.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: E-Eu nu știu despre ce vorbești.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: A-Aku nggak paham maksudmu apa.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: W-wala akong alam sa sinasabi mo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: B-bana ne demeye çalıştığını hiç anlamıyorum.
+    voiceClip: {fileID: 8300000, guid: 40982c188679fee4ab52931709b819c6, type: 3}
+  - languageCode: it
+    text: N-Non ho idea di cosa tu stia parlando.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: N-Netuším, o čom hovoríš.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: I-ich habe keine Ahnung, wovon du redest.
+    voiceClip: {fileID: 8300000, guid: efafcce4e119a2740b54d22224df70db, type: 3}
+  - languageCode: pt-BR
+    text: E-eu não sei do que você está falando.
+    voiceClip: {fileID: 8300000, guid: 74e1754bdd596a842a1f297d230f2d74, type: 3}
+  - languageCode: nl
+    text: I-Ik heb geen idee waar je het over hebt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: な、何のことか全然分からないです
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я-я взагалі не розумію, про що ти.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ම-මට නම් තේරෙන්නේ නෑ ඔයා කියන්නේ මොකක්ද කියලා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 370343df859046448b6248ed4e4289a3, type: 2}
+  voiceClip: {fileID: 8300000, guid: 8d64dc7f211a2d7449db5e50a5621b60, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Blushing
+  lookBehavior:
+    id: LookAway
+    emotion:
+    duration: 4
+    useOffset: 1
+    offset: {x: -4, y: 0, z: 0}
+    useWeights: 1
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.8
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

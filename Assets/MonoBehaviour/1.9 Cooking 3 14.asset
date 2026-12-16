@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Cooking 3 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Could you grab it for me, please?
+  localizedText:
+  - languageCode: ru
+    text: Можешь захватить её для меня, пожалуйста?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Podes ir buscá-lo por mim, por favor?
+    voiceClip: {fileID: 8300000, guid: dfc69f313c52bc14897625374821ebcd, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Podrías ir a por él, por favor?
+    voiceClip: {fileID: 8300000, guid: 4d3282e770b70c0479dc3ac3c653b0a9, type: 3}
+  - languageCode: es-MX
+    text: ¿Puedes ir por ella, porfavorcito?
+    voiceClip: {fileID: 8300000, guid: 284b4e5fc23854a4995432c239f216a9, type: 3}
+  - languageCode: zh-CN
+    text: 可以麻烦你帮我拿一下吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Est-ce que tu pourrais aller me la chercher, s'il te plaît ?
+    voiceClip: {fileID: 8300000, guid: 4f4cab3478988a944a81e40d06e41def, type: 3}
+  - languageCode: pl
+    text: Czy mógłbyś mi ją przynieść?
+    voiceClip: {fileID: 8300000, guid: 7cfc366fff118ac44b1ebae0e4a46f7f, type: 3}
+  - languageCode: vi
+    text: Bạn có thể lấy nó cho tôi được không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Poți să mi-o aduci, te rog?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Bisa tolong ambilkan buatku?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pakikuha naman para sa akin, puwede?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Gidip alabilir misin?
+    voiceClip: {fileID: 8300000, guid: 3ac53a13c59e4ad45ac5ce457eb5d572, type: 3}
+  - languageCode: it
+    text: Potresti andare a prenderlo, per favore?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Mohol by si mi ju, prosím, priniesť?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Könntest du ihn bitte für mich holen?
+    voiceClip: {fileID: 8300000, guid: 2c24100e26c217d40ad8ab5cbb859eb7, type: 3}
+  - languageCode: pt-BR
+    text: Poderia pegar para mim, por favor?
+    voiceClip: {fileID: 8300000, guid: a3b87aba61c58be40989689aa2053301, type: 3}
+  - languageCode: nl
+    text: Zou je die even voor me willen pakken?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: お願いします取ってきてくれませんか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Можеш принести її мені, будь ласка?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක මට ගෙනත් දෙන්න පුළුවන්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 9b31d649c5450dc4da718c0a88c04400, type: 2}
+  voiceClip: {fileID: 8300000, guid: 4161224d625a4104ebc83a8d8affc270, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

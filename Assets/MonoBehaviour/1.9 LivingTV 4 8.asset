@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 LivingTV 4 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You are, but I can't blame the way you think.
+  localizedText:
+  - languageCode: ru
+    text: Да, но я не могу винить тебя за такие мысли.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Estás, mas não te julgo por teres pensado aquilo.
+    voiceClip: {fileID: 8300000, guid: 5d48b379a70a53d408c16b1927b85fab, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Te equivocas, pero no te culpo por pensarlo.
+    voiceClip: {fileID: 8300000, guid: fa75abbd459cb984b9366546e0b806b3, type: 3}
+  - languageCode: es-MX
+    text: Sí lo estás, pero no puedo culparte por pensar así.
+    voiceClip: {fileID: 8300000, guid: d6725e0c852dab34386aeef1e6575bb3, type: 3}
+  - languageCode: zh-CN
+    text: 确实，不过我也不怪你会这么想。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: En effet. Mais je comprends pourquoi tu te poses la question.
+    voiceClip: {fileID: 8300000, guid: 3f436863e45d2974492bac8b49ec9325, type: 3}
+  - languageCode: pl
+    text: Mylisz się, ale rozumiem, czemu tak pomyślałeś.
+    voiceClip: {fileID: 8300000, guid: fc02901b3d361f54bb8a5707340cb927, type: 3}
+  - languageCode: vi
+    text: Sai rồi, nhưng mình hiểu sao cậu lại nghĩ thế.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Greșești, dar nu te pot învinovăți cum gândești.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Iya kamu salah, tapi aku nggak nyalahin cara pikirmu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Mali ka, pero 'di kita masisisi sa iniisip mo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: anılıyorsun, ama böyle düşünmeni de anlayabiliyorum.
+    voiceClip: {fileID: 8300000, guid: 7e4f417099595c94c8d8a758504cdd14, type: 3}
+  - languageCode: it
+    text: Ti sbagli, ma capisco perché l’hai pensato.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Mýliš sa, ale chápem, prečo ti to napadlo.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das tust du, aber ich kann nachvollziehen, warum du so denkst.
+    voiceClip: {fileID: 8300000, guid: e47dce768e967ec46a11058c417575cb, type: 3}
+  - languageCode: pt-BR
+    text: Sim, mas não dá para te culpar por pensar assim.
+    voiceClip: {fileID: 8300000, guid: a61beb256a940dd4b98bc4553603da25, type: 3}
+  - languageCode: nl
+    text: Ja, maar ik snap wel waarom je dat dacht.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そうですね。でも、そう感じるのも無理はないですよ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Так, але я не можу тебе за це звинувачувати.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්, වැරදියි. ඒත් ඔයාට එහෙම හිතුණේ ඇයි කියලා තේරෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7e482dc61f4b42c4b98faac33b5cef9a, type: 2}
+  voiceClip: {fileID: 8300000, guid: 61cf6d7252a11e24d92db99ed4545846, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

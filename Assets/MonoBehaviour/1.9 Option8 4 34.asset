@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 34
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Ah, look at me being a killjoy. Sorry about that.
+  localizedText:
+  - languageCode: ru
+    text: А... Вот взял и убил всё настроение. Извини.
+    voiceClip: {fileID: 8300000, guid: 7e7800262c3b7fc45acb5c682aee2e9d, type: 3}
+  - languageCode: pt-PT
+    text: Ah, olha para mim, a pesar o clima.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ay, mírame. Estoy siendo un aguafiestas. Perdona.
+    voiceClip: {fileID: 8300000, guid: 8773475db22c1af4f9bd49c0afc7638d, type: 3}
+  - languageCode: es-MX
+    text: Ay, mírame. Estoy siendo un aguafiestas. Disculpa.
+    voiceClip: {fileID: 8300000, guid: eddf6bf90f7a9d445ac7b1e12aa1aa72, type: 3}
+  - languageCode: zh-CN
+    text: 啊，瞧我这张嘴，真会破坏气氛。抱歉。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ah, me voilà en train de plomber l’ambiance. Je suis vraiment désolé.
+    voiceClip: {fileID: 8300000, guid: df3b785c9a53f7d4a935e9403fbe3974, type: 3}
+  - languageCode: pl
+    text: Przepraszam, zepsułem atmosferę.
+    voiceClip: {fileID: 8300000, guid: 5b0d8899a5bed644abe5c0dbfe8bec5a, type: 3}
+  - languageCode: vi
+    text: Ah, hãy nhìn tôi là một kẻ giết người. Xin lỗi về điều đó.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ah, uite-mă cum stric cheful. Scuze.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ah, lihat deh aku malah ngerusak suasana. Maaf ya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ay, tingnan mo 'to, naging sadboi na naman. Pasensya na.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ah.. Yine ortamın içine sıçtım. Kusura bakma..
+    voiceClip: {fileID: 8300000, guid: 7459b95da91edda488616f56f5fbfc23, type: 3}
+  - languageCode: it
+    text: Ah, guarda come ho rovinato l’atmosfera. Scusa.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ach, úplne som pokazil náladu. Prepáč.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ah, da bin ich wohl ein Stimmungskiller. Tut mir leid.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Ah, foi mal... Eu acabei pesando o clima.
+    voiceClip: {fileID: 8300000, guid: 037d2b3a7ab590f448121ff5df84dca9, type: 3}
+  - languageCode: nl
+    text: Ah, daar gaat de sfeer. Sorry.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あぁ、雰囲気悪くしちゃったね…ごめん。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: А... Ось я й зіпсував усім настрій. Вибач.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ආ, බලන්නකෝ මම කතාව කොහෙටද ගෙනාවේ කියලා. සමාවෙන්න.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2331a9ecb4362534cb242d6f84f958a5, type: 2}
+  voiceClip: {fileID: 8300000, guid: c5c8f0e823f1db14eabce7a2333a20a0, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: HollowSmile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

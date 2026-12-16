@@ -1,0 +1,207 @@
+﻿EN,RU,RU (Old),PT-PT,ES (SPA),ES (MX),CN,FR,PL,VN,RO,ID,PH,TR,ITA,SK,GER,PT-BR,NL,JP,UA,SIN
+// For the Voidway screen,// For the Voidway screen,// For the Voidway screen,// For the Voidway screen,// For the Voidway screen,// For the Voidway screen,// For the Voidway screen,// For the Voidway screen,// For the Voidway screen,// For the Voidway screen,// For the Voidway screen,// For the Voidway screen,// For the Voidway screen,// For the Voidway screen,// For the Voidway screen,// For the Voidway screen,// For the Voidway screen,// For the Voidway screen,// For the Voidway screen,// For the Voidway screen,// For the Voidway screen,// For the Voidway screen
+WARNING,ВНИМАНИЕ,ВНИМАНІЕ,AVISO,ADVERTENCIA,AVISO,警告,ATTENTION,OSTRZEŻENIE,CẢNH BÁO,AVERTISMENT,PERINGATAN,BABALA,UYARI,ATTENZIONE,UPOZORNENIE,WARNUNG,AVISO,WAARSCHUWING,警告,УВАГА!,අවවාදයයි!
+"The following game is an early Alpha demo of MiSide Zero: A fan-made project by Voidway, and not affiliated with Aihasto or the base game: MiSide.
+This Alpha does not resemble the final product of MiSide Zero and is prone to bugs, errors, crashes, and other conflicts an early staging branch of a game may encounter during development. 
+By clicking agree, you acknowledge that MiSide Zero is a fangame not affiliated with the original game, and that it is an early access Alpha with glitches and bugs to be expected.","Данная игра - является ранней Альфой демоверсии MiSide Zero: фанатского проекта от Voidway, не связанного с Aihasto или базовой игрой: MiSide.
+Альфа не является финальным продуктом MiSide Zero и подвержена багам, ошибкам и другим проблемам, с которыми можно столкнуться на ранних этапах разработки.
+Нажимая «Согласен», вы подтверждаете, что MiSide Zero - это фанатская игра, не связанная с оригинальной, и что это альфа-версия с ранним доступом, в которой ожидаются ошибки и баги.","Сіе твореніе - ранній прообразъ демо-версіи MiSide Zero: вольнаго сочиненія отъ Voidway, не имѣющаго отношенія къ Aihasto или къ подлинной игрѣ MiSide.
+Сія Альфа не знаменуетъ собою окончательный вѣнецъ MiSide Zero и преисполнена погрѣшностей, сбоевъ и иныхъ преткновеній, кои встрѣчаются на начальныхъ этапахъ разработки.
+Тыкая «Согласіе», вы подѣтверждаете, что MiSide Zero - забава, созданная почитателями, съ подлинникомъ не связанная, и что сіе есть лишь первоначальный доступъ къ труду, въ коемъ чаемы ошибки и разнаго рода неисправности.","O jogo a seguir é uma demonstração em fase Alpha inicial de ""MiSide Zero"": um projeto feito por fãs (criado pela Voidway) e não afiliado à Aihasto nem ao jogo original, ""MiSide"".
+Esta versão Alpha não reflete o produto final de ""MiSide Zero"" e está sujeita a bugs, erros, travamentos e outros problemas comuns em estágios iniciais de desenvolvimento de jogos.
+Ao clicar em ""Concordo"", está a reconhecer que ""MiSide Zero"" é um ""fangame"" não afiliado ao jogo original e que se trata de uma versão Alpha de acesso antecipado, na qual a presença de erros e bugs é esperada.","Este juego es una Alpha temprana de MiSide: Zero (Un proyecto fan-made creado por Voidway), y no está afiliado con Aihasto o el juego original: MiSide.
+Esta Alpha no representa el producto final de MiSide: Zero y es posible experimentar bugs, crasheos, y otros problemas que se encuentran normalmente en un juego en una etapa temprana de su desarrollo. 
+Haciendo click en Aceptar, aceptas que MiSide: Zero es un juego fan-made y que no está afiliado con el juego original, además de aceptar que es una Alpha en etapa temprana de desarrollo, esperando encontrar bugs y errores.","Este juego es una Demo Alpha de MiSide: Zero (Un proyecto fan-made creado por Voidway), y no está afiliado con Aihasto o el juego original: MiSide.
+Esta Alpha no representa el producto final de MiSide: Zero y es posible experimentar bugs, crasheos, y otros problemas que se encuentran normalmente en un juego en una etapa temprana en su desarrollo. 
+Haciendo click en Aceptar, aceptas que MiSide: Zero es un juego fan-made y que no está afiliado con el juego original, además de aceptar que es una Alpha en etapa temprana de desarrollo, esperando encontrar bugs y glitches.","本游戏为《MiSide Zero》早期 Alpha 测试版，是由 Voidway 制作的非官方同人作品，与 Aihasto 及原版《MiSide》无任何关联。
+本版本非最终游戏成品，测试期间可能存在漏洞、报错、崩溃等问题。
+点击「同意」即表示你已充分知晓：本作为非官方同人游戏，且处于早期测试阶段，存在已知 BUG。","Le jeu suivant est une démo Alpha initiale de MiSide Zero : un projet créé par des fans (Voidway), sans affiliation avec Aihasto ou le jeu original MiSide.
+Cette Alpha ne représente pas le produit final de MiSide Zero et est sujette aux bugs, erreurs, plantages ainsi qu’à d'autres conflits techniques propres à une version de développement préliminaire.
+En cliquant sur ""Accepter"", vous reconnaissez que MiSide Zero est un fangame non affilié au jeu original, et qu'il s'agit d'une version Alpha en accès anticipé où la présence de dysfonctionnements et de bugs est à prévoir.","Poniższa gra jest wczesną wersją demonstracyjną MiSide Zero: projektu stworzonego przez fanów Voidway, niezwiązanego z Aihasto ani podstawową grą MiSide.
+Ta wersja alfa nie przypomina ostatecznego produktu MiSide Zero oraz może zawierać błędy, bugi i inne problemy, które mogą wystąpić we wczesnej fazie rozwoju gry. 
+Klikając „Zgadzam się”, potwierdzasz, że MiSide Zero jest grą stworzoną przez fanów, niezwiązaną z oryginalną grą, oraz że jest to wczesna wersja alfa, w której mogą wystąpić błędy i bugi.","Trò chơi sau đây là phiên bản thử nghiệm Alpha sớm của MiSide Zero: Một dự án fan-made bởi Voidway, và không liên kết với AiHasto hoặc trò chơi gốc: MiSide. Phiên bản Alpha này không giống với sản phẩm cuối cùng của MiSide Zero và rất dễ gặp lỗi, sự cố, văng, và các vấn đề khác mà nhánh staging mới của chúng tôi có thể gặp phải trong quá trình phát triển. Sau khi chọn đồng ý , bạn hiểu rằng MiSide Zero là một fangame không liên kết với tựa game gốc, và cũng là bản Alpha truy cập sớm với glitch và lỗi là điều có thể dự đoán được.","Următorul joc este o versiune Alpha timpurie a MiSide Zero: un proiect fan-made realizat de Voidway și nu este afiliat cu Aihasto sau cu jocul original: MiSide. Această versiune Alpha nu reflectă în niciun fel produsul final al MiSide Zero și este predispusă la buguri, erori, crash-uri și alte conflicte pe care o versiune aflată într-un stadiu incipient de dezvoltare le poate întâmpina. Prin apăsarea butonului «acceptă», confirmați că MiSide Zero este un fangame neafiliat jocului original și că este o versiune Alpha early access, în care sunt de așteptat glitch-uri și buguri.","Game ini adalah demo Alpha awal dari MiSide Zero: Sebuah proyek fan-made oleh Voidway, dan tidak berafiliasi dengan Aihasto atau game aslinya: MiSide.
+Versi Alpha ini tidak mencerminkan hasil akhir dari MiSide Zero dan rentan terhadap bug, error, crash, serta masalah lainnya yang mungkin terjadi pada tahap awal pengembangan game.
+Dengan mengklik setuju, kamu mengakui bahwa MiSide Zero adalah fangame yang tidak berafiliasi dengan game aslinya, dan memahami bahwa versi Early Access Alpha ini mungkin akan memiliki glitch dan bug.","Ang sumusunod sa larong ito ay early Alpha demo ng MiSide Zero: Fan-made game na ginawa ng Voidway, at hindi affiliated sa Aihasto o ang orihinal na laro tulad ng MiSide.
+Ang Alpha na ito ay hindi sumasalamin sa final na bersyon ng MiSide Zero at prone pa siya sa bugs, errors, crashes, at iba pang mga conflict sa early stage ng game na mararanasan mo habang nasa develop ng laro.
+Sa pag-click ng agree, kinikilala mo na ang MiSide Zero ay isang fangame at hindi kabilang sa orihinal na laro, at nasa early access Alpha pa, asahan mo na may mga glitches at bugs na darating sa iyo.","Bu oyun MiSide Zero: oyununun erken Alpha Sürümüdür, Voidway tarafından geliştirilen bir Fan oyunu.
+Bu sürüm oyunun final sürümü değildir ve hatalar, oyun çökmesi ve benzeri hatalar içerebilir.
+''Kabul et'' tuşuna basarak bu oyunun bir fan oyunu olduğunu, Orijinal oyun ile bağlantılı olmadığını, bir Erken Alpha sürümü olduğunu ve hatalar içerebileceğini kabul etmiş olursunuz.","Il gioco seguente è una demo Alpha di MiSide Zero: un progetto creato dai fan non correllato ad Aihasto o al gioco base: MiSide.
+Questa versione non rappresenta la versione definitiva di MiSide Zero ed è soggetta a vari bug, errori, arresti anomali o altri conflitti dovuti dalle prime fasi di sviluppo.
+Aderendo, riconosci che MiSide Zero non è affiliato al gioco originale e che si tratta di un'Alpha in accesso anticipato con presunti bug e glitch.","Nasledujúca hra - MiSide Zero je ešte v prvotnej Alfa verzií: Fanúšikovský projekt vytvoril Voidway a nie je nijak spojený s Aihasto alebo základnou hrou MiSide.
+Táto Alpha nereprezentuje konečný produkt MiSide Zero a môže padať alebo obsahovať závady, chyby a ďalšie veci, s ktorými sa môžete stretnúť v prvotných štádiách vývoja.
+Kliknutím na tlačidlo súhlasím berieš na vedomie, že MiSide Zero je fanúšikovská hra, ktorá nie je prepojená s pôvodnou hrou a že ide o alfa verziu v predbežnom prístupe s očakávanými chybami a závadmi.","Das folgende Spiel ist eine frühe Alpha-Demo von MiSide Zero: ein von Voidway entwickeltes Fanprojekt.
+Es steht in keiner Verbindung zu Aihasto oder dem Originalspiel MiSide.
+Diese Alpha-Version stellt nicht das finale Produkt von MiSide Zero dar und kann Bugs, Fehler, Abstürze sowie andere Probleme enthalten, wie sie in einer frühen Entwicklungsphase üblich sind.
+Mit dem Klick auf „Zustimmen“ bestätigen Sie, dass MiSide Zero ein Fanprojekt ist, das nicht mit dem Originalspiel verbunden ist, und dass es sich um eine Early-Access-Alpha-Version handelt, bei der Fehler und Bugs zu erwarten sind.","O jogo a seguir é uma demonstração em fase Alpha inicial de ""MiSide Zero"": um projeto feito por fãs (criado pela Voidway) e não afiliado à Aihasto nem ao jogo original, ""MiSide"".
+Esta versão Alpha não reflete o produto final de ""MiSide Zero"" e está sujeita a bugs, erros, travamentos e outros problemas comuns em estágios iniciais de desenvolvimento de jogos.
+Ao clicar em ""Concordo"", você reconhece que ""MiSide Zero"" é um ""fangame"" não afiliado ao jogo original e que se trata de uma versão Alpha de acesso antecipado, na qual a presença de erros e bugs é esperada.","Het volgende spel is een vroege Alpha demo van MiSide Zero: Een fanproject van Voidway. Wij zijn niet verbonden aan Aihasto of met het originele spel: MiSide.
+Deze Alpha is geen weergave van het uiteindelijke spel. De Alpha is gevoelig voor bugs, fouten, crashes, en andere problemen die bij een spel in ontwikkeling verwacht kunnen worden.
+Door op ""Oke"" te klikken bevestig je dat MiSide Zero een fangame is die geen affiliatie heeft met het originele spel, en dat het een early-acces Alpha is waarin glitches en bugs verwacht kunnen worden.","以下のゲームは、Voidwayによるファンメイド作品『MiSide Zero』の初期アルファデモ版です。
+Aihastoおよび原作ゲーム『MiSide』とは一切関係ありません。
+
+このアルファ版は『MiSide Zero』の最終完成形を反映したものではありません。
+開発初期段階のビルドであるため、バグ、エラー、クラッシュ、その他さまざまな不具合が発生する可能性があります。
+
+「同意する」をクリックすることで、『MiSide Zero』がファンゲームであることを認識したものとみなされます。","Наступна гра - це рання альфа-демоверсія MiSide Zero: фанатського проєкту від Voidway, який не пов’язаний з Aihasto або оригінальною грою MiSide.
+
+Ця альфа-версія не відображає фінальний вигляд MiSide Zero і може містити баги, помилки, вильоти та інші проблеми, які можуть виникати на ранніх етапах розробки гри.
+
+Натискаючи «Погоджуюсь», ви підтверджуєте, що MiSide Zero є фанатською грою, не пов’язаною з оригінальною грою, а також що це рання альфа-версія з можливими збоями та багами.","මේ තියෙන්නෙ  MiSide Zero එකේ මුලික Alpha demo එකක්.මෙය Voidway විසින් නිර්මාණය කල fan-made project එකක් වන අතර, Aihasto හෝ මුල්  MiSide ගේම් එක සමඟ කිසිම අනුබද්දයක් නැත.
+මෙම Alpha එක MiSide Zero එකේ අවසාන නිමැවුමට සමාන නොවන අතර, ගේම් එකක් සංවර්ධනය කරන මුල් කාලයේදී සාමාන්‍යයෙන් දැකිය හැකි bugs, errors, ගේම් එක crash වීම් සහ වෙනත් තාක්ෂණික ගැටළු මෙහි තිබිය හැක.
+Agree ක්ලික් කිරිමෙන් MiSide Zero යනු මුල් ගේම් එකට අනුබද්දයක් නැති fangame එකක් බවත්, මෙය glitches සහ bugs බලාපොරොත්තු විය හැකි early access Alpha සංස්කරණයක් බවත් ඔබ පිළිගන්නවා ඇත."
+CLICK ANYWHERE TO PROCEED,"НАЖМИТЕ ЛЮБУЮ КЛАВИШУ, ЧТОБЫ ПРОДОЛЖИТЬ","ТЫКНИТЕ ЛЮБУЮ КЛАВИШУ, ДАБЫ ДѢЙСТВО ВОЗОБНОВИТЬ",CLIQUE EM QUALQUER LUGAR PARA PROSSEGUIR,HAZ CLICK PARA PROCEDER,HAZ CLICK PARA PROCEDER,点击任意位置继续,CLIQUEZ POUR CONTINUER,KLIKNIJ W DOWOLNYM MIEJSCU BY KONTYNUOWAĆ,NHẤN VÀO CHỖ BẤT KỲ ĐỂ BẮT ĐẦU,APASĂ ORIUNDE PENTRU A CONTINUA,KLIK DI MANA SAJA UNTUK MELANJUTKAN,I-CLICK ANG KAHIT SAAN PARA MAGPATULOY,DEVAM ETMEK İÇİN HERHANGİBİR TUŞA BAS,CLICCA UN PUNTO QUALSIASI PER CONTINUARE,KLIKNI KDEKOĽVEK PRE POKRAČOVANIE,"KLICKEN SIE IRGENDWO, UM FORTZUFAHREN",CLIQUE EM QUALQUER LUGAR PARA PROSSEGUIR,Klik om door te gaan,クリックして続行,"НАТИСНІТЬ БУДЬ-ЯКУ КЛАВІШУ, ЩОБ ПРОДОВЖИТИ",ඉදිරියට යාමට ඕනෑම තැනක් ක්ලික් කරන්න
+// Loading Screen,// Loading Screen,// Loading Screen,// Loading Screen,// Loading Screen,// Loading Screen,// Loading Screen,// Loading screen,// Loading screen,// Loading screen,// Loading screen,// Loading screen,// Loading Screen,// Loading Screen,// Loading Screen,// Loading Screen,// Loading Screen,// Loading Screen,// Loading Screen,// Loading Screen,// Loading Screen,// Loading Screen
+LOADING...,ЗАГРУЗКА...,ЗАПОЛНЕНІЕ...,CARREGANDO...,CARGANDO...,CARGANDO...,载入中...,CHARGEMENT...,WCZYTYWANIE...,ĐANG TẢI...,SE ÎNCARCĂ...,MEMUAT...,NAGLO-LOAD...,YÜKLENİYOR,CARICAMENTO...,NAČÍTAVANIE...,LÄDT...,CARREGANDO...,LADEN...,読み込み中…,ЗАВАНТАЖЕННЯ...,පූරණය වෙමින්…
+Does anyone even read these?,Кто-нибудь вообще читает эти плашки?,Читаетъ ли кто изъ смертныхъ дощечки сіи?,Será que alguém realmente lê isto?,¿Alguien siquiera lee esto?,¿De verdad alguien lee esto?,真的会有人看这些吗？,Est-ce que quelqu'un lit vraiment ces messages ?,Czy ktokolwiek w ogóle to czyta?,Có ai đọc cái này không?,Chiar citește cineva aceste mesaje?,Emangnya ada yang baca tulisan ini?,May nagbabasa pa ba talaga nito?,Bunu okuyan birisi var mı?,C'è davvero qualcuno che legge qui sotto?,Číta ich vôbec niekto?,Liest das überhaupt jemand?,Será que alguém realmente lê isso?,Leest iemand dit überhaupt?,これ、誰かちゃんと読んでるの？,Хтось узагалі читає ці написи?,කවුරු හරි මේවා කියවනවද?
+It usually doesn't take this long...,Обычно это не занимает столько времени...,Обычно дѣло сіе не длится столь долго...,Normalmente não demora assim tanto…,No suele tardar tanto...,Normalmente es más rápido...,这通常不会用太长时间...,"D’habitude, ça ne prend pas autant de temps...",Zazwyczaj to tyle nie zajmuje...,Thường thì chằng lâu đến vậy...,De obicei nu durează atât de mult...,Biasanya nggak selama ini sih...,Hindi naman ito tumatagal kadalasan...,Bu normalde bu kadar uzun sürmezdi.,Di solito non ci mette così tanto...,Zvyčajne to netrvá takto dlho...,Normalerweise dauert das nicht so lange...,Normalmente não demora tanto assim...,Normaal duurt dit niet zo lang...,いつもはこんなに時間かからないんだけどな…,Зазвичай це не займає так багато часу...,සාමාන්‍යයෙන් මේකට මෙච්චර වෙලා යන්නේ නෑ
+Sorry to keep you waiting!,"Извини, что заставляю тебя ждать!","Прости, что томлю тебя жданіемъ!",Desculpe pela espera!,¡Siento hacerte esperar!,¡Disculpa la demora!,抱歉让你久等了！,Désolé de vous faire attendre !,Wybacz za zwłokę!,Xin lỗi vì đã để bạn chờ!,Scuze că te-am făcut să aștepți!,Maaf ya sudah membuatmu menunggu!,Pasensiya na kung nag-antay ka pa!,Seni beklettiğim için özür dilerim.,Scusa per l'attesa!,"Prepáč, že sme ťa nechali čakať!","Tut mir leid, dass ich dich warten lasse!",Desculpe pela espera!,Excuses voor het wachten!,待たせちゃってごめんね！,"Вибач, що змушую тебе чекати!",බලන් ඉන්න වුණාට සමාවෙන්න!
+I hope you've done your homework...,Надеюсь ты сделал свою домашнюю работу...,"Уповаю, что ты прилежно исполнилъ уроки домашніе свои",Espero que tenhas feito os TPCs…,Espero que hayas hecho los deberes...,Vigila que no tengas tareas pendientes...,我希望你事先已经做好准备了...,J'espère que vous avez fait vos devoirs...,"Mam nadzieję, że odrobiłeś zadanie domowe...",Tôi mong là bạn đã làm xong bài tập...,Sper că ți-ai făcut temele..,Aku harap kamu sudah mengerjakan tugasmu...,Sana naman ginawa mo na assignment mo...,Ödevlerini yapmışsındır umarım...,Spero che tu abbia fatto i compiti...,"Dúfam, že si si urobil domáce úlohy...","Ich hoffe, du hast deine Hausaufgaben schon erledigt...",Espero que você tenha feito a lição de casa...,Ik hoop dat je huiswerk af is...,宿題はちゃんとやった？,"Сподіваюся, ти зробив свою домашню роботу...",මම හිතනවා ඔයා ඉස්කෝලෙ ගෙදර වැඩ කරලා ඉවරයි වෙන්න ඇති කියලා...
+Have you gone outside today?,Ты сегодня выходил гулять?,Выходилъ ли ты сегодня во внѣшній міръ?,Já foste lá fora hoje?,¿Ya has salido hoy de casa?,¿Planeas tocar pasto hoy?,你今天出门了吗？,Êtes-vous sorti dehors aujourd'hui ?,Wyszedłeś dzisiaj na dwór?,Hôm nay bạn đã chạm cỏ chưa?,Ai ieșit afară astăzi?,Sudah main ke luar rumah hari ini?,Lumabas ka ba ng bahay ngayon?,Bugün dışarı çıktın mı?,Sei già uscito di casa oggi?,Bol si dnes vonku?,Warst du heute schon draußen?,Você saiu de casa hoje?,Ben je vandaag al buiten geweest?,今日はちゃんと外に出た？,Ти сьогодні виходив гуляти? -_ -,ඔයා අද එලියෙ ඇවිදින්න එහෙම ගියාද?
+// Ending Screen,// Ending Screen,// Ending Screen,// Ending Screen,// Ending Screen,// Ending Screen,// Ending Screen,// Ending Screen,// Ending screen,// Ending screen,// Ending screen,// Ending screen,// Ending Screen,// Ending Screen,// Ending Screen,// Ending Screen,// Ending Screen,// Ending Screen,// Ending Screen,// Ending Screen,// Ending Screen,// Ending Screen
+Thank you for playing!,"Спасибо, что сыграли!","Покорно благодарю за то, что почтили сію забаву своимъ вниманіемъ!",Obrigado por jogar!,¡Gracias por jugar!,¡Gracias por jugar!,感谢您的游玩！,Merci d'avoir joué au jeu !,Dziękujemy za grę!,Cảm ơn vì đã chơi!,Mulțumim că ai jucat!,Terima kasih sudah bermain!,Maraming salamat sa paglalaro!,Oynadığın için Teşekkürler!,Grazie per aver giocato!,Ďakujeme ti za hranie!,"Danke, dass du gespielt hast!",Obrigado por jogar!,Dankjewel voor het spelen!,プレイしてくれてありがとう！,Дякуємо за гру! <3,ගේම් එක play කරනවට ස්තූතියි!
+"Thank you for playing our Alpha!
+
+As previously mentioned, this build does not represent the final game in any way. This is merely a ""proof of concept"" meant to showcase capabilities with Unity (the game's engine).
+
+This Alpha, as a proof of concept, also functioned as a ""testing ground"", allowing us to learn and improve before working on something which would require more experience, polish, and finalization.
+
+Our server is open for bug reports, Q&A, or just general interaction:
+ https://discord.gg/misidezero
+
+We hope you enjoyed this vertical slice! See you in the real game :)","Спасибо за то, что сыграли в нашу Альфу!
+Как мы уже упоминали, эта версия никоим образом не отражает финальный результат. Мы создали этот прототип, чтобы показать возможности Unity (движок, который мы используем для игры).
+
+Эта Альфа, как прототип, также послужила ""испытательным полигоном"", позволяя нам учиться и совершенствоваться, прежде чем приступить к работе над чем-то, что потребует больше опыта, полировки и окончательной доработки.
+
+Наш сервер открыт для сообщений об ошибках, вопросов и ответов, а также просто для общения:
+https://discord.gg/misidezero
+
+Надеемся, вам понравился этот вертикальный срез! Увидимся в реальной игре :)","Покорно благодаримъ за то, что почтили сію Альфу своимъ вниманіемъ!
+Какъ было сказано прежде, настоящая версія ни въ коей мѣрѣ не являетъ собою окончательный вѣнецъ труда. Сія краткая забава сотворена лишь для того, дабы явить малѣйшія способности Unity (техническаго основанія, на коемъ зиждется наша забава).
+
+​Тѣмъ​ не менѣе, мы не престанемъ трудиться надъ великими прибавленіями для сего творенія, дабы вы имѣли случай испробовать новое, доколѣ мы созидаемъ цѣльный плодъ нашихъ стараній!
+Посему для насъ весьма важно исправить всякія погрѣшности, о коихъ вы вольны повѣдать въ нашемъ собраніи Discord: https://discord.gg/misidezero
+
+Благодарствуемъ за ваше вниманіе! <3","Obrigado por jogar a nossa versão Alpha!
+Como mencionámos anteriormente, esta versão não representa o jogo final de forma alguma. Criámos este jogo mais curto para mostrar a todos o que conseguimos fazer com a Unity (a engine que estamos a utilizar).
+
+No entanto, continuaremos a trabalhar em grandes atualizações para esta Alpha, para que tenham algo para experimentar enquanto desenvolvemos o produto final!
+Isso significa que é extremamente importante corrigirmos todos os bugs possíveis; podem relatá-los em nosso servidor no Discord: https://discord.gg/misidezero
+
+Obrigado pelo apoio! <3","¡Muchas gracias por jugar la Alpha!
+Como ya hemos mencionado, está versión no representa de ninguna manera el juego final. Hemos creado este corto juego para mostrar a todo el mundo lo mínimo que podemos hacer con Unity (el motor que usamos para crear el juego).
+
+Sin embargo, aún estamos trabajando en futuras e importantes actualizaciones para esta Alpha, ¡por lo que tendrás nuevas cosas que hacer mientras desarrollamos el producto final!, lo que significa que es muy importante para nosotros arreglar todos los bugs que podamos, los cuales puedes reportar en nuestro servidor de Discord: https://discord.gg/misidezero
+
+¡Gracias por tu apoyo! <3","¡Muchas gracias por jugar a la Alpha!
+Como ya hemos dicho, está versión no representa de ninguna manera el juego final. Hemos creado este corto juego para mostrar a todo el mundo lo mínimo que podemos hacer con Unity (el motor que usamos para crear el juego).
+
+Pero no os preocupéis, aún estamos trabajando en futuras e importantes actualizaciones para esta Alpha, ¡por lo que tendrás nuevas cosas que hacer mientras desarrollamos el producto final!, lo que significa que es muy importante para nosotros arreglar todos los bugs que podamos, los cuales puedes reportar en nuestro servidor de Discord: https://discord.gg/misidezero
+
+¡Gracias por tu apoyo! <3","感谢参与本次 Alpha 测试！
+如之前所述，当前版本不代表游戏最终品质。我们制作这个简短版本，仅用于展示 Unity 引擎（本作开发引擎）所能实现的基础效果。
+我们仍会对 Alpha 版本进行重大更新，让大家在正式版开发期间也能持续体验新内容。
+
+因此，反馈 Bug 对我们至关重要，你可以在我们的 Discord 服务器中进行提交： https://discord.gg/misidezero
+
+感谢你的支持！<3","Merci d’avoir joué à notre Alpha !
+
+Comme nous l’avons mentionné précédemment, cette version ne représente en aucun cas le jeu final. Ceci n'est qu'une ""preuve de concept"" faite pour mettre en avant les possibilités avec Unity  (le moteur que nous utilisons pour le jeu).
+
+Cette Alpha, en tant que preuve de concept, sert aussi en tant que ""terrain d'essai"", nous permettant d'apprendre et de nous améliorer avant de travailler sur quelque chose qui necessite bien plus d'experience, de finitions et finalisations.
+
+C’est pourquoi il est extrêmement important pour nous de corriger autant de bugs que possible. Vous pouvez nous les signaler sur notre serveur Discord : https://discord.gg/misidezero
+
+Merci pour votre soutien ! <3","Dziękujemy za grę w wersję Alpha!
+Tak jak wspominaliśmy, ta wersja nie przedstawia finalnego stanu gry. Stworzyliśmy ją, by pokazać wszystkim minimum naszych umiejętności z Unity. (silnikiem, który używamy w tej grze).
+
+Będziemy pracować nad większymi aktualizacjami dla wersji alpha, abyście mieli jakiś wgląd, podczas gdy my tworzymy wersję finalną!
+Oznacza to, że niezwykle ważne jest dla nas naprawienie wszystkich błędów, które możemy, a które możecie zgłaszać na naszym serwerze Discord: https://discord.gg/misidezero
+
+Dziękujemy za wsparcie! <3","Cảm ơn vì đã chơi bản Alpha của chúng tôi!
+Như chúng tôi đã đề cập trước đó, bản này không đại diện cho trò chơi hoàn chỉnh theo bất kỳ cách nào. Chúng tôi tạo ra trò chơi ngắn này để cho mọi người thấy mức tối thiểu mà chúng tôi có thể làm được với Unity (Phương tiện mà chúng tôi sử dụng để phát triển trò chơi).
+
+Tuy nhiên, chúng tôi vẫn sẽ cập nhật cho bản Alpha này, nên bạn sẽ có thứ gì đó để trải nghiệm trong lúc chúng tôi đang hoàn thiện sản phẩm cuối cùng này!
+Điều đó có nghĩa việc vá hết các lỗi chúng tôi có thể là cực kỳ quan trọng đối với chúng tôi, vậy nên bạn có thể báo lỗi tại máy chủ Discord của chúng tôi: https://discord.gg/misidezero
+
+Cảm ơn vì sự ủng hộ của bạn! <3","Îți mulțumim că ai jucat versiunea noastră Alpha!
+Așa cum am menționat anterior, această versiune nu reprezintă în niciun fel jocul final. Am creat acest joc scurt pentru a arăta tuturor minimumul pe care îl putem face folosind Unity (motorul pe care îl folosim pentru joc).
+Totuși, vom continua să lucrăm la actualizări majore pentru această versiune Alpha, astfel încât să ai în continuare ceva de experimentat în timp ce dezvoltăm produsul final!
+Asta înseamnă că este extrem de important pentru noi să rezolvăm toate bugurile posibile, pe care le poți raporta pe serverul nostru de Discord: https://discord.gg/misidezero. Mulțumim pentru susținere! <3","Terima kasih ya sudah memainkan versi Alpha kami! Seperti yang kami sampaikan sebelumnya, build ini sama sekali tidak mewakili hasil akhir gamenya nanti. Kami membuat game pendek ini untuk menunjukkan kemampuan minimal yang bisa kami lakukan dengan Unity (engine yang kami gunakan untuk game ini). 
+Meski begitu, kami akan tetap mengerjakan update besar untuk versi Alpha ini, jadi kamu punya sesuatu untuk dimainkan selagi kami menggarap produk finalnya! 
+Itulah kenapa sangat penting bagi kami untuk memperbaiki semua bug yang ada. Kamu bisa melaporkannya di server Discord kami: https://discord.gg/misidezero 
+Terima kasih atas dukungannya! <3","Maraming salamat sa paglaro ng Alpha!
+Katulad ng binanggit namin kanina, itong build ay hindi nagprepresent sa final game kahit sa anong paraan. Ginawa namin ang short game na ito para mapakita namin sa lahat ang maliit na bagay na ginawa namin gamit ang Unity (Yun ang engine na ginagamit namin para sa laro).
+
+Gayunpaman, magtratrabaho kami sa major updates para sa Alpha na ito, kaya kung may bagay kang mararanasan habang ginagawa namin ang final na produkto!
+Ang ibig sabihin lang niyan ay napaka importante nito para sa amin na maayos lahat ng bugs sa abot ng makakaya namin, pwede mong I-report yan sa Discord server namin:  https://discord.gg/misidezero
+
+Maraming Salamat sa iyong supporta <3","Oyunumuzun Alpha sürümünü denediğin için çok teşekkür ederim.
+Önceden dediğimiz gibi, bu oyun oyunun final sürümü değildir. Bu kısa oyunu size Unity (oyunu yapmak için kullanılan sistem) ile ne yapılabileceğini göstermek için yaptık.
+
+Şu an hala bu Alpha sürümünü geliştiriyoruz, bu sürümü, biz Ana oyunu hazırlarken oyunu denemeniz için çıkardık.
+Bu yüzden oyundaki hataları kaldırmak bizim için çok önemli.
+Oyuna bulduğunuz hataları Discord Sunucumuza bildirebilirsiniz:
+https://discord.gg/misidezero
+
+Desteğiniz için çok teşekkür ediyoruz! <3","Ti ringraziamo per aver giocato quest'Alpha!
+Come già specificato, questa versione non rappresenta in alcun modo la versione definitiva del gioco. Abbiamo creato questa breve esperienza per mostrarvi il minimo di ciò che siamo in grado di realizzare con Unity (Il motore usato per lo sviluppo del gioco).
+
+Tuttavia, lavoreremo ancora su futuri aggiornamenti per questa versione, così avrete qualcosa da provare mentre creiamo il prodotto finale!
+Questo significa che per noi è di vitale importanza sistemare più bug possibili, che potete segnalarci nel nostro server Discord: https://discord.gg/misidezero
+
+Grazie per il vostro supporto! <3","Ďakujeme za zahranie si našej Alfy!
+Ako sme už spomenuli, táto časť hry v žiadnom prípade nepredstavuje finálnu verziu hry. Túto krátku časť hry sme vytvorili, aby sme všetkým ukázali minimum, ktoré dokážeme dosiahnuť s Unity (enginom, ktorý používame pre hru).
+
+Stále pracujeme na hlavných aktualizáciách pre túto alfa verziu, takže budeš mať čo zažiť, kým vytvoríme finálny produkt!
+Je pre nás nesmierne dôležité opraviť všetky chyby, ktoré dokážeme, a tie môžete nahlásiť na našom Discord serveri: https://discord.gg/misidezero
+
+Ďakujeme za tvoju podporu! <3","Vielen Dank, dass du unsere Alpha ausprobiert hast!
+Wie bereits erwähnt, stellt diese Version in keiner Weise das finale Spiel dar. Wir haben dieses kurze Spiel erstellt, um euch zu zeigen, was mit Unity (der Engine, die wir für das Spiel verwenden) derzeit möglich ist.
+
+Wir arbeiten jedoch weiterhin an größeren Updates für diese Alpha-Version, sodass ihr bereits etwas ausprobieren könnt, während wir das finale Produkt entwickeln!
+Daher ist es für uns extrem wichtig, alle Fehler zu beheben. 
+Ihr könnt Bugs und Probleme auf unserem Discord-Server melden: https://discord.gg/misidezero
+
+Vielen Dank für eure Unterstützung! <3","Obrigado por jogar nossa versão Alpha!
+Como mencionamos anteriormente, esta versão não representa o jogo final de forma alguma. Criamos este jogo curto para mostrar a todos o mínimo que conseguimos fazer com a Unity (a engine que estamos utilizando).
+
+No entanto, continuaremos trabalhando em grandes atualizações para esta Alpha, para que vocês tenham algo para experimentar enquanto desenvolvemos o produto final!
+Isso significa que é extremamente importante corrigirmos todos os bugs possíveis; vocês podem relatá-los em nosso servidor no Discord: https://discord.gg/misidezero
+
+Obrigado pelo apoio! <3","Dankjewel dat je onze Alpha gespeeld hebt!
+Zoals eerder benoemd is deze versie geen weergave van hoe het uiteindelijke spel eruit komt te zien. We hebben dit korte spel gemaakt om iedereen te laten zien wat het minimale is dat wij met Unity kunnen bereiken (De engine waarop we ons spel maken).
+
+We zullen deze Alpha blijven updaten zodat jullie allemaal iets te spelen hebben terwijl wij het uiteindelijke spel afmaken!
+Daarom is het voor ons ook super belangrijk dat we alle bugs die we kunnen oplossen. Heb je een bug ervaren? Report deze dan in onze Discord server: https://discord.gg/misidezero
+
+We waarderen jullie voortdurende steun enorm <3","アルファ版をプレイしてくれてありがとう！
+
+先ほどもお伝えした通り、このビルドは最終的なゲーム内容を一切反映していません。
+この短いゲームは、私たちが使用しているエンジン「Unity」で最低限どんなことができるかを皆さんにお見せするために制作しました。
+
+とはいえ、このアルファ版にも大規模なアップデートを行っていく予定です。
+最終製品を制作している間も、皆さんに体験してもらえるものを用意していきます！
+
+そのため、できる限り多くのバグを修正することが私たちにとって非常に重要です。
+バグ報告は私たちのDiscordサーバーでお願いします：
+https://discord.gg/misidezero
+
+ご支援ありがとうございます！","Дякуємо за те, що зіграли в нашу Альфу!
+
+Як ми вже згадували раніше, ця версія жодним чином не відображає фінальний вигляд гри. Це лише «proof of concept» - демонстрація наших можливостей у Unity (рушії, на якому створюється гра).
+
+Ця Альфа, будучи «proof of concept», також стала для нас своєрідним «полігоном для тестування», що дозволив нам навчатися та вдосконалюватися перед роботою над чимось, що потребуватиме більшого досвіду, доопрацювання та фінального полірування.
+
+Наш сервер відкритий для повідомлень про помилки, запитань і відповідей або просто спілкування:
+https://discord.gg/misidezero
+
+Сподіваємося, вам сподобався цей вертикальний зріз гри! Дякуємо за вашу підтримку! <3","""Alpha ගේම් එක play කරනවට ස්තූතියි!
+මම කලින් කිව්වත් වගේ, මෙම සංස්කරණය කිසිදු ආකාරයකින් අවසන් ක්‍රීඩාවට සම්බන්ද නැත. අපි මේ පොඩි ක්‍රීඩාව නිර්මානය කලේ යූනිටි (Unity - ක්‍රීඩාව සඳහා අප භාවිතා කරන එන්ජිම) හරහා අපට කළ හැකි අවම දේ සියලු දෙනාට පෙන්වීමටයි.
+
+කොහොමහරි, අප අවසන් ගේම් එක නිර්මානය කරන අතරතුර ඔබට ගේම් එක පිලිබද Experience කිරිමට ලබා දීම සදහා මෙම Alpha එක ලබා දි ඇත, නමුත් Alpha සංස්කරණයේ ප්‍රධාන යාවත්කාලීන කිරීම් වෙනුවෙන් අප තවදුරටත් කටයුතු කරනවා!
+
+ඒ නිසා, එහි ඇති දෝෂ (bugs) හැකි උපරිමයෙන් නිවැරදි කිරීම අපට ඉතා වැදගත් වන අතර, ඔබට ඒවා අපගේ ඩිස්කෝඩ් (Discord) සවර් හරහා වාර්තා කළ හැකියි: https://discord.gg/misidezero
+
+ඔබගේ සහයෝගයට ස්තූතියි! <3"""
+CLICK ANYWHERE TO RETURN TO THE MENU,"НАЖМИТЕ ЛЮБУЮ КЛАВИШУ, ЧТОБЫ ВЕРНУТЬСЯ В МЕНЮ","ТЫКНИТЕ ЛЮБУЮ КЛАВИШУ, ДАБЫ ВЪ МЕНЮ ВОРОТИТЬСЯ",CLIQUE EM QUALQUER LUGAR PARA VOLTAR AO MENU PRINCIPAL,HAZ CLICK PARA VOLVER AL MENÚ,HAZ CLICK PARA VOLVER AL MENÚ,点击任意位置返回菜单,CLIQUEZ N'IMPORTE OÙ POUR REVENIR AU MENU,KLIKNIJ W DOWOLNYM MIEJSCU BY WRÓCIĆ DO MENU GŁÓWNEGO,NHẤN VÀO CHỖ BẤT KỲ ĐỂ QUAY LẠI MENU,APASĂ ORIUNDE PENTRU A REVENI LA MENIU,KLIK DI MANA SAJA UNTUK KEMBALI KE MENU,I-CLICK ANG KAHIT SAAN PARA BUMALIK SA MENU,MENÜYE DÖNMEK İÇİN HERHANGİBİR YERE TIKLA,CLICCA UN PUNTO QUALSIASI PER TORNARE AL MENÙ PRINCIPALE,KLIKNITE KDEKOĽVEK PRE NÁVRAT DO MENU,"KLICKEN SIE IRGENDWO, UM ZUM MENÜ ZURÜCKZUKEHREN",CLIQUE EM QUALQUER LUGAR PARA VOLTAR AO MENU PRINCIPAL,KlIK OM TERUG TE GAAN NAAR HET STARTMENU,クリックしてメニューに戻る,"НАТИСНІТЬ БУДЬ-ЯКУ КЛАВІШУ, ЩОБ ПОВЕРНУТИСЯ В МЕНЮ",මෙනුවට ආපසු යාමට ඕනෑම තැනක් ක්ලික් කරන්න

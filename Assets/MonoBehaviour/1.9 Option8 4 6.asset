@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Well, I'm a student in the real world. I go to school, if you know what that is.
+  localizedText:
+  - languageCode: ru
+    text: Ну, в реальной жизни я студент. Хожу в колледж, если ты знаешь, что это такое.
+    voiceClip: {fileID: 8300000, guid: 2fad963b38a5efd49b3c4fc348722d5d, type: 3}
+  - languageCode: pt-PT
+    text: Bem, eu sou um estudante no mundo real. Vou à escola, se souberes o que isso é.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bueno, en el mundo real soy estudiante. Voy a la universidad, si sabes lo que es.
+    voiceClip: {fileID: 8300000, guid: 559bcc81bcaac84409b6171be013d486, type: 3}
+  - languageCode: es-MX
+    text: Soy estudiante en el mundo real, sí. Voy a la uni, si eso es lo que querías saber.
+    voiceClip: {fileID: 8300000, guid: a3892323da013a14ea942f851f268334, type: 3}
+  - languageCode: zh-CN
+    text: 嗯，我在现实世界里是个学生。就是去学校上学，你知道的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Eh bien, dans la vie réelle, je suis étudiant. Je vais à la fac, entre autres, si tu vois ce que je veux dire.
+    voiceClip: {fileID: 8300000, guid: 589336cfdfcd2064e94f6301148c54a9, type: 3}
+  - languageCode: pl
+    text: Cóż, w prawdziwym świecie jestem studentem. Chodzę do szkoły, o ile wiesz co to.
+    voiceClip: {fileID: 8300000, guid: f25615803a4183c46bdc6d34ca41030d, type: 3}
+  - languageCode: vi
+    text: À, tôi là một sinh viên ở thế giới thực. Tôi đi học, nếu bạn biết đó là gì.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ei bine, în lumea reală sunt student. Merg la școală, dacă știi ce e asta.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Yah, aku seorang mahasiswa di dunia nyata. Aku kuliah, kalau kamu tahu itu apa.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Eh, estudyante ako sa totoong mundo. Pumapasok ako sa eskwelahan, kung alam mo yun.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani gerçek dünyada öğrenciyim gerçi okulun ne olduğunu biliyor musun bilmiyorum ama..
+    voiceClip: {fileID: 8300000, guid: fa7d32d66ac09e84d90e2d109178647a, type: 3}
+  - languageCode: it
+    text: Be’, nel mondo reale sono uno studente. Vado all’università, non so se sai cos’è.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: No, v skutočnom svete som študent. Chodím na vysokú, ak vieš, čo to je.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nun, ich bin in der echten Welt Student. Ich gehe zur Schule, falls du weißt, was das ist.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Bom, eu sou estudante no mundo real. Eu frequento a escola — se é que você sabe o que é isso.
+    voiceClip: {fileID: 8300000, guid: 756d3edff447b2c428761d164c7de117, type: 3}
+  - languageCode: nl
+    text: Nou, in de echte wereld ben ik student. Ik ga naar de universiteit, als je weet wat dat is.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: まあ、俺は現実世界じゃ学生だよ。学校ってわかるだろ？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну, у реальному житті я студент. Ходжу до коледжу, якщо ти знаєш, що це таке.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඉතින්, ඇත්ත ලෝකෙදි මම ශිෂ්‍යයෙක්. මම විශ්වවිද්‍යාලෙට යනවා. ඔයා ඒක දන්නවද මන්දා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 3a9e691f23ea54341b24e135c3bd9213, type: 2}
+  voiceClip: {fileID: 8300000, guid: b0ba4c1cb875c0047847a89404739edc, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

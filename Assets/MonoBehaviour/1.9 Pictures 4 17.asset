@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Pictures 4 17
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You flatter me, Zero...
+  localizedText:
+  - languageCode: ru
+    text: Ты мне льстишь, Зеро...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Lisonjeias-me, Zero…
+    voiceClip: {fileID: 8300000, guid: 98145b8ff518ac644bff8c3227e17b8a, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Me halagas, Zero...
+    voiceClip: {fileID: 8300000, guid: a5db421c3f41acc419413d70dc8be9f4, type: 3}
+  - languageCode: es-MX
+    text: Me vas a sonrojar, Zero...
+    voiceClip: {fileID: 8300000, guid: a5e1b6773a45bdd43a1b246b12048965, type: 3}
+  - languageCode: zh-CN
+    text: 你可真会夸人，Zero……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C’est gentil, Zéro...
+    voiceClip: {fileID: 8300000, guid: 9b80adddf7d56f54e830df196e124b26, type: 3}
+  - languageCode: pl
+    text: Schlebiasz mi, Zero…
+    voiceClip: {fileID: 8300000, guid: ea1bb90e1490fb74e8ccfb04d3c5d1da, type: 3}
+  - languageCode: vi
+    text: Cậu khéo khen quá, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mă măgulești, Zero...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu bisa aja deh, Zero...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ang landi mo, Zero...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Beni utandırıyorsun, Zero...
+    voiceClip: {fileID: 8300000, guid: e6a63065766eccd47b904c8bd831f041, type: 3}
+  - languageCode: it
+    text: Mi lusinghi, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Lichotíš mi, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du schmeichelst mir, Zero...
+    voiceClip: {fileID: 8300000, guid: 4207bfe039a2fdc4bbe59754b2514ea6, type: 3}
+  - languageCode: pt-BR
+    text: Você me deixa lisonjeada, Zero...
+    voiceClip: {fileID: 8300000, guid: f7944bec36a09be4c9c418a29adcf813, type: 3}
+  - languageCode: nl
+    text: Je vleit me, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ふふ…お上手ですね、Zeroさん。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти мені лестиш, Зеро...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා මාව ඔච්චර වර්ණනා කරනවනේ, සීරෝ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7301beb11031c76408a4b993058ee92d, type: 2}
+  voiceClip: {fileID: 8300000, guid: 9ba7d13e5b2ec1145aa4d6d1abe742b8, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Love
+  lookBehavior:
+    id:
+    emotion:
+    duration: 3
+    useOffset: 0
+    offset: {x: -0.4, y: -0.4, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

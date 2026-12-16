@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 2 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Things you can touch, interact with, etcetera.
+  localizedText:
+  - languageCode: ru
+    text: Вещи, которые можно трогать, с которыми можно взаимодействовать и т. д.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Coisas que consegues tocar, interagir, por aí vai.
+    voiceClip: {fileID: 8300000, guid: 2ca883c9cd5d27140b486f6d67ea1060, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Cosas que puedes tocar, con las que puedes interactuar, etcétera.
+    voiceClip: {fileID: 8300000, guid: 7e233281992d0c54aafc744075b30c00, type: 3}
+  - languageCode: es-MX
+    text: Cosas que puedes tocar, interactuar, etcétera.
+    voiceClip: {fileID: 8300000, guid: 32df9c2d73584134a9c0f7165768d4c9, type: 3}
+  - languageCode: zh-CN
+    text: 也就是那些你能触摸、能互动之类的东西。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Des choses que tu peux toucher, avec lesquelles tu peux interagir, etc...
+    voiceClip: {fileID: 8300000, guid: ff60d0e83589a1c49a54db96bca1b3e9, type: 3}
+  - languageCode: pl
+    text: Przedmioty, które możesz dotknąć, wejść w interakcję, i tak dalej...
+    voiceClip: {fileID: 8300000, guid: c5631608da056e94e97af662670adb53, type: 3}
+  - languageCode: vi
+    text: Những thứ bạn có thể chạm vào, tương tác, vân vân.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Lucruri pe care le poți atinge, cu care poți interacționa etc.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Benda yang bisa kamu sentuh, berinteraksi, dan lain-lain.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Bagay na nahahawakan mo, naiinteract mo, etcetera.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Dokunup kullanabileceğin eşyalar.
+    voiceClip: {fileID: 8300000, guid: afb027e6e54681842be52ee3037c71a6, type: 3}
+  - languageCode: it
+    text: Cose che puoi toccare, interagirci, ecc.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Veci, ktorých sa môžete dotknúť, interagovať s nimi atď.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Dinge, die du anfassen kannst, mit denen du interagieren kannst und so weiter.
+    voiceClip: {fileID: 8300000, guid: 0b1ddae18a0a61e4db24092741be4cc9, type: 3}
+  - languageCode: pt-BR
+    text: Coisas que você pode tocar e interagir, etc.
+    voiceClip: {fileID: 8300000, guid: 07f51c6c431555945ae4614641af4f19, type: 3}
+  - languageCode: nl
+    text: Dingen die je kunt aanraken en gebruiken, enzovoort.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 触ったり、操作したりできるもの…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Речей, яких можна торкатися, з якими можна взаємодіяти тощо.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අල්ලන්න පුළුවන්, පාවිච්චි කරන්න පුළුවන්, ඒ වගේ දේවල්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 42b4a608918c78748b694b467e67b33d, type: 2}
+  voiceClip: {fileID: 8300000, guid: b04a6b40830c46c43a2685ddaec18247, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

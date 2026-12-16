@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Pictures 4 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Besides, I'm not hard to impress.
+  localizedText:
+  - languageCode: ru
+    text: К тому же, меня не так уж трудно впечатлить.
+    voiceClip: {fileID: 8300000, guid: 816870cf0a28cd34985a0bb21000b0e6, type: 3}
+  - languageCode: pt-PT
+    text: Para além disso, não sou difícil de impressionar.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Además, no soy difícil de impresionar.
+    voiceClip: {fileID: 8300000, guid: 4434bcca027dc8d42b8fe18309ecc4ac, type: 3}
+  - languageCode: es-MX
+    text: Además, soy fácil de sorprender.
+    voiceClip: {fileID: 8300000, guid: cb71b2b167575624a83cc500b910cf36, type: 3}
+  - languageCode: zh-CN
+    text: 再说，我也没那么挑剔。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et puis tu sais, il ne m'en faut pas beaucoup pour m'impressionner.
+    voiceClip: {fileID: 8300000, guid: 27b443f6905bbfd4e8308daccacd7895, type: 3}
+  - languageCode: pl
+    text: Zresztą łatwo mi zaimponować.
+    voiceClip: {fileID: 8300000, guid: 1ca2776d791dc3e4aa76290a9c65b25e, type: 3}
+  - languageCode: vi
+    text: Với lại mình đâu có khó tính.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: În plus, nu sunt greu de impresionat.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Lagipula, aku orangnya gampang terpukau.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Tsaka, hindi naman ako mahirap pasayahin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hem, beni etkilemek pek zor değil.
+    voiceClip: {fileID: 8300000, guid: e01656e2c9146e743b0116b2996dc253, type: 3}
+  - languageCode: it
+    text: E poi non ci vuole molto per impressionarmi.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Okrem toho na mňa nie je ťažké zapôsobiť.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Außerdem bin ich nicht schwer zu beeindrucken.
+    voiceClip: {fileID: 8300000, guid: 21eac0b561959bb4192a6b75b2b54fc7, type: 3}
+  - languageCode: pt-BR
+    text: Além disso, não é difícil me impressionar.
+    voiceClip: {fileID: 8300000, guid: 52792bc097d6a064ba22cd5320949d92, type: 3}
+  - languageCode: nl
+    text: Bovendien ben ik al snel onder de indruk.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それに、俺そんなに厳しい方じゃないからさ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: До того ж мене неважко вразити.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අනික මාව පුදුම කරන්න එච්චර අමාරුත් නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 19e73e6d78a960941bffc09ea91a6e70, type: 2}
+  voiceClip: {fileID: 8300000, guid: f1c3bcfc41de368488b3cf9b691e29fb, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 3
+    useOffset: 0
+    offset: {x: -0.4, y: -0.4, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

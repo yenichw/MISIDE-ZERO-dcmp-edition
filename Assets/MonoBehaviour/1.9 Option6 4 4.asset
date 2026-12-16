@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option6 4 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Now that you mention it...
+  localizedText:
+  - languageCode: ru
+    text: Раз уж ты говоришь об этом...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Agora que falas nisso…
+    voiceClip: {fileID: 8300000, guid: 82695b2508b0b044cbdabc1633df20bf, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ahora que lo mencionas...
+    voiceClip: {fileID: 8300000, guid: dc8911ed9c367c044a1e7b616078faef, type: 3}
+  - languageCode: es-MX
+    text: Ahora que lo dices...
+    voiceClip: {fileID: 8300000, guid: 43029d4bd6232654788f6a48104ab4c7, type: 3}
+  - languageCode: zh-CN
+    text: 你这么一说……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Maintenant que tu le dis...
+    voiceClip: {fileID: 8300000, guid: e6bc18fa96fbbf44db3acaebcb5537e4, type: 3}
+  - languageCode: pl
+    text: W sumie, jak już o tym wspomniałeś...
+    voiceClip: {fileID: 8300000, guid: 05df550f1dbc91943bd2502bb8fedc60, type: 3}
+  - languageCode: vi
+    text: Bây giờ bạn nhắc đến nó...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Acum că spui...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Hmm, karena kamu ngomong begitu...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ngayon na nabanggit mo...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Madem konusu açıldı..
+    voiceClip: {fileID: 8300000, guid: 32f307fc5ce99ae4c85ec6ce1e388ec3, type: 3}
+  - languageCode: it
+    text: Ora che me lo fai notare...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Keď to tak spomínaš…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Jetzt, wo du es erwähnst...
+    voiceClip: {fileID: 8300000, guid: 8b40d53fa961bc347b21cb379aaec2b6, type: 3}
+  - languageCode: pt-BR
+    text: Agora que você falou...
+    voiceClip: {fileID: 8300000, guid: 35a7d66b1f35d154bb5a6afb69e7b5fa, type: 3}
+  - languageCode: nl
+    text: Nu je het zegt…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そうですね、言われてみれば…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Раз ти про це згадав...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා ඒක කිව්වමයි මතක් වුණේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e5aaf273af6423e479859e3d687d84e5, type: 2}
+  voiceClip: {fileID: 8300000, guid: 16bcaa0fe501a6946a325e2a2211cc5b, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

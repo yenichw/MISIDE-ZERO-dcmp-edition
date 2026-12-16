@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: So, it's evening now.
+  localizedText:
+  - languageCode: ru
+    text: Вечер уже значит.
+    voiceClip: {fileID: 8300000, guid: c61f2aa4f414a3a488822cbebc17582a, type: 3}
+  - languageCode: pt-PT
+    text: Então, está de noite agora.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bueno, ya es de noche.
+    voiceClip: {fileID: 8300000, guid: 5764f86722506b948bafc7618e4f019c, type: 3}
+  - languageCode: es-MX
+    text: Ya está anocheciendo...
+    voiceClip: {fileID: 8300000, guid: d5a2cd7436a31bd42ae1e68e1ac723b2, type: 3}
+  - languageCode: zh-CN
+    text: 所以，现在已经是傍晚了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bon, il commence à se faire tard.
+    voiceClip: {fileID: 8300000, guid: b3ed6850971e85747b0fb62e71889479, type: 3}
+  - languageCode: pl
+    text: Czyli zrobił się wieczór.
+    voiceClip: {fileID: 8300000, guid: 8a66bf238c9e90647a7eaaef8dfe3370, type: 3}
+  - languageCode: vi
+    text: Vậy là tối rồi nhỉ.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Deci, acum e seară.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Jadi, sekarang sudah malam ya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: So, gabi na ngayon.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Demek artık akşam oldu.
+    voiceClip: {fileID: 8300000, guid: 9d1920ebfc3aa194481d71aa33601a30, type: 3}
+  - languageCode: it
+    text: Quindi si è fatta sera.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Takže už je večer.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Also, es ist jetzt Abend.
+    voiceClip: {fileID: 8300000, guid: f23270e6722fc4d4194cb27715ce4e0c, type: 3}
+  - languageCode: pt-BR
+    text: Então, já é noite.
+    voiceClip: {fileID: 8300000, guid: 456b5ed0506245449aad57392b87f19e, type: 3}
+  - languageCode: nl
+    text: Het is dus al avond.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: もう夕方か。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Отже, вже вечір.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: දැන් හවස් වෙලා නේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e586996328feab446a438d4ed48c31fe, type: 2}
+  voiceClip: {fileID: 8300000, guid: 4db3c6c0c6e868c43a8cf41ddbb11c6c, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

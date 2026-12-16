@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stereo21 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Neither am I...
+  localizedText:
+  - languageCode: ru
+    text: И я...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Nem a mim...
+    voiceClip: {fileID: 8300000, guid: 353f5f622b981e84084d5b7b9685d5ae, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Yo tampoco...
+    voiceClip: {fileID: 8300000, guid: b606612e2e751c44f889a7ad5e10110d, type: 3}
+  - languageCode: es-MX
+    text: A mi tampoco
+    voiceClip: {fileID: 8300000, guid: a8d092579e7017b43b79e74de37c2a1f, type: 3}
+  - languageCode: zh-CN
+    text: 我也不想……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Moi non plus...
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Ani ja...
+    voiceClip: {fileID: 8300000, guid: 1373516310b38bd4d9a517a4f497daaa, type: 3}
+  - languageCode: vi
+    text: Tôi cũng không...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nici eu...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku pun begitu...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ganun din ako...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bende istemiyorum.
+    voiceClip: {fileID: 8300000, guid: 09f8a83e05eba85429580e13243a9bf6, type: 3}
+  - languageCode: it
+    text: Già, neanche io...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ani ja nie...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich auch nicht...
+    voiceClip: {fileID: 8300000, guid: 4cd1347c8d689b0429d6c2a532280e32, type: 3}
+  - languageCode: pt-BR
+    text: Também não estou muito a fim...
+    voiceClip: {fileID: 8300000, guid: 96129d824ce581647a7bc18dbdc8dca2, type: 3}
+  - languageCode: nl
+    text: Ik liever ook...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 私もです…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Мені теж....
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මටත් ඕනෙ නෑ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 0}
+  voiceClip: {fileID: 8300000, guid: 75fe4ec69c853eb45aa04447532d600c, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

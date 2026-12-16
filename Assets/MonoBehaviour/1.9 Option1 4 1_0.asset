@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Putting extra salt... onto stir fry?
+  localizedText:
+  - languageCode: ru
+    text: Досыпать соль в... жаркое?
+    voiceClip: {fileID: 8300000, guid: 30775cfa123407f48b7592ae903b6cc0, type: 3}
+  - languageCode: pt-PT
+    text: A pôr sal extra... Num salteado?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿A qué viene lo de echarle más sal a un salteado?
+    voiceClip: {fileID: 8300000, guid: e412f1de66e572344bb01da7e6d36716, type: 3}
+  - languageCode: es-MX
+    text: ¿Echarle más sal... a un SALteado?
+    voiceClip: {fileID: 8300000, guid: ad333675b718b094fa8edc2400a32386, type: 3}
+  - languageCode: zh-CN
+    text: 炒菜里……还要额外加盐？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu ajoutes du sel... dans le sauté ?
+    voiceClip: {fileID: 8300000, guid: 669349af99e0d5f44aea8ed73e629503, type: 3}
+  - languageCode: pl
+    text: Tak dużo soli, na smażone z patelni?
+    voiceClip: {fileID: 8300000, guid: 6313d5ac9ae8641408d9bfd9456c099e, type: 3}
+  - languageCode: vi
+    text: Cho thêm muối... vào món xào?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Pui sare în plus... peste mâncarea la tigaie?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nambahin garam lagi... ke tumisan?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Dinadagdagan mo pa ng asin... yung stir fry?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Kızartmanın üzerine ekstra tuz?
+    voiceClip: {fileID: 8300000, guid: 527a7cc81d091f346bdc55a0cd4342d6, type: 3}
+  - languageCode: it
+    text: Aggiungi altro sale... al soffritto?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ty do tej zmesi na panvici… ešte pridávaš soľ?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Noch mehr Salz... auf das Pfannengericht?
+    voiceClip: {fileID: 8300000, guid: 0b105e1c5c2d85a49805e50473a8eaf7, type: 3}
+  - languageCode: pt-BR
+    text: Colocando sal extra... no refogado?
+    voiceClip: {fileID: 8300000, guid: d812659711985ab449c87bb7fbf9c0ee, type: 3}
+  - languageCode: nl
+    text: Doe je nou nog extra zout… in dat roerbakgerecht?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 炒め物にさらに塩…かけるの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Досипати солі... до смаженини?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේ තෙල් දාපු කෑමට… තව ලුණුත් දානවද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e2e5585367c9de2479cbea30b5e2ed56, type: 2}
+  voiceClip: {fileID: 8300000, guid: 24ba1dd28f0a73840a45f075d07bf8cc, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

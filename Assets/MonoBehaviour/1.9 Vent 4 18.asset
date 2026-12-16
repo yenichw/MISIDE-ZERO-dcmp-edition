@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Vent 4 18
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...I have no idea.
+  localizedText:
+  - languageCode: ru
+    text: ...без малейшего понятия.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: … Não faço a mínima ideia.
+    voiceClip: {fileID: 8300000, guid: 1668a8229134da4418475cff0e255a5c, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...ni idea.
+    voiceClip: {fileID: 8300000, guid: 8692e45f4ae62454d816c347a4bc07fe, type: 3}
+  - languageCode: es-MX
+    text: ...ni idea.
+    voiceClip: {fileID: 0}
+  - languageCode: zh-CN
+    text: ……我也不知道。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...je n'en ai aucune idée
+    voiceClip: {fileID: 8300000, guid: 75620f28da623b14ebd1144ddc0db181, type: 3}
+  - languageCode: pl
+    text: …nie mam pojęcia.
+    voiceClip: {fileID: 8300000, guid: f2bfbc8efab95ab48aa32b0a16309c76, type: 3}
+  - languageCode: vi
+    text: …mình cũng chịu.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...nu am idee.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...aku nggak tahu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...wala akong idea.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ...hiçbir fikrim yok.
+    voiceClip: {fileID: 8300000, guid: 65afd4068291858469a561a4206a65a3, type: 3}
+  - languageCode: it
+    text: …non ne ho idea.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …netuším.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...keine Ahnung.
+    voiceClip: {fileID: 8300000, guid: b7f0faa65952c92469ba489989590542, type: 3}
+  - languageCode: pt-BR
+    text: ...eu não faço ideia.
+    voiceClip: {fileID: 8300000, guid: 4a65ed845d6a85f4abd40d118f19e4ca, type: 3}
+  - languageCode: nl
+    text: …geen idee.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …わかりません。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...поняття не маю.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …මට කිසි අදහසක් නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 737609682a53fe148b53c8355e75f233, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

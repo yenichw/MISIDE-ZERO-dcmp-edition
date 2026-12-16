@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Make-Up 2 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Is something the matter with my desk?
+  localizedText:
+  - languageCode: ru
+    text: Что-то не так с моим столом?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Há alguma coisa de interessante na minha secretária?
+    voiceClip: {fileID: 8300000, guid: 2405d21e0bb0cbb4e9a76f2b588477b8, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Pasa algo con mi escritorio?
+    voiceClip: {fileID: 8300000, guid: 0b8460d965a6b764291282386923202d, type: 3}
+  - languageCode: es-MX
+    text: ¿Ocurre algo con mi tocador?
+    voiceClip: {fileID: 8300000, guid: 803282fea97b42f4cba7253cfd780485, type: 3}
+  - languageCode: zh-CN
+    text: 我的桌子有什么问题吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Il y a un problème avec ma coiffeuse ?
+    voiceClip: {fileID: 8300000, guid: 3f45afaf7a9fea04bb93ade4409b4f51, type: 3}
+  - languageCode: pl
+    text: Coś nie tak z moim biurkiem?
+    voiceClip: {fileID: 8300000, guid: 941e909a9b6032f47a58c4975633b829, type: 3}
+  - languageCode: vi
+    text: Có vấn đề gì với chiếc bàn của em sao?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: E ceva în neregulă cu biroul meu?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ada masalah dengan mejaku?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: May problema ba sa desk ko?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Masam ile ilgili bir sorun mu var?
+    voiceClip: {fileID: 8300000, guid: bc373414f93ff454ea19dcc38d49e0d6, type: 3}
+  - languageCode: it
+    text: C'è qualcosa che non va con la mia scrivania?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Je niečo s mojím stolom?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ist etwas mit meinem Tisch?
+    voiceClip: {fileID: 8300000, guid: bce96ccaec3cad84fb63a6dcb477e51d, type: 3}
+  - languageCode: pt-BR
+    text: Tem algo de errado com a minha penteadeira?
+    voiceClip: {fileID: 8300000, guid: b799aa96357818740b373963c66766e7, type: 3}
+  - languageCode: nl
+    text: Is er iets met mijn bureau?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 私の机、何か気になりますか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Щось не так з моїм столиком?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මගේ මේසේ මොකක්හරි ප්‍රශ්නයක්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 16c8bed4acfd2804f88392b192e24e41, type: 2}
+  voiceClip: {fileID: 8300000, guid: 9a8288e589dc7e54093aab7da8c0a509, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

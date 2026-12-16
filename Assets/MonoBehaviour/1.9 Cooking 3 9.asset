@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Cooking 3 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...I think.
+  localizedText:
+  - languageCode: ru
+    text: ...Вроде бы.
+    voiceClip: {fileID: 8300000, guid: 77837058346412346a02a92cc04415b9, type: 3}
+  - languageCode: pt-PT
+    text: ... Acho eu.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...creo.
+    voiceClip: {fileID: 8300000, guid: 97661ba3d45fb094191a669ab7ddcb7d, type: 3}
+  - languageCode: es-MX
+    text: ...creo.
+    voiceClip: {fileID: 8300000, guid: bb43d179b0f17e44a980dacbc0778307, type: 3}
+  - languageCode: zh-CN
+    text: ……大概吧。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...enfin, je crois.
+    voiceClip: {fileID: 8300000, guid: f4f54a5a4720cae4f8708d326398f519, type: 3}
+  - languageCode: pl
+    text: ...chyba.
+    voiceClip: {fileID: 8300000, guid: 4c87a55976a0c614abb260eee277bde0, type: 3}
+  - languageCode: vi
+    text: ...tôi nghĩ vậy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...cred.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...kayaknya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...Siguro.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ...sanırım.
+    voiceClip: {fileID: 8300000, guid: 665ddd14a1d64f24ab9a27cb196d5aed, type: 3}
+  - languageCode: it
+    text: ...Penso.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …aspoň myslím.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...glaube ich.
+    voiceClip: {fileID: 8300000, guid: dd831d87237d81343b9e3bf84f7739e5, type: 3}
+  - languageCode: pt-BR
+    text: ...Acho que sim.
+    voiceClip: {fileID: 8300000, guid: 41aa29efc123734409d0809045a12931, type: 3}
+  - languageCode: nl
+    text: …denk ik.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …たぶんね。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...здається.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …මට හිතෙන විදිහට.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b140af5e191476a44aa931174be9b09d, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3e425834f52fe864496b8c0cbddee775, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

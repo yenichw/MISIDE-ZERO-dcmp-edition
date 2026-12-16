@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option4 4 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I am the only person around this place, and it's not like I have friends on speed dial.
+  localizedText:
+  - languageCode: ru
+    text: Я здесь единственный человек, не то, чтобы у меня были друзья кому тут позвонить.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Sou a única pessoa aqui, não é como se tivesse amigos logo à mão.
+    voiceClip: {fileID: 8300000, guid: c15a8f8dad23f134387937cdd4576898, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Soy la única persona en este sitio, y no es que tenga amigos a los que poder llamar.
+    voiceClip: {fileID: 8300000, guid: 59347a9ef698e3c4b9702ac71210dc68, type: 3}
+  - languageCode: es-MX
+    text: Soy la única persona en este lugar... no tengo amigos, ni nada aquí.
+    voiceClip: {fileID: 8300000, guid: f15effe02405bde4e811f1bb171e1b94, type: 3}
+  - languageCode: zh-CN
+    text: 这里就我一个人，也不可能随时打电话叫朋友过来陪我。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et puis, je suis tout le temps seule dans les parages... Faut dire que je ne croule pas vraiment sous les amis par ici.
+    voiceClip: {fileID: 8300000, guid: 739419d6650e84e46835ff60236869f4, type: 3}
+  - languageCode: pl
+    text: Jestem jedyną osobą w tej okolicy i to nie tak, że mam przyjaciół na zawołanie.
+    voiceClip: {fileID: 8300000, guid: acfacd6f91e17ad448ea22730bb98b04, type: 3}
+  - languageCode: vi
+    text: Tôi là người duy nhất ở nơi này, và tôi cũng không có bạn bè trên mạng quay số nhanh.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sunt singura persoană din locul ăsta și nu e ca și cum am prieteni pe apel rapid.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Cuma ada aku di tempat ini, dan aku nggak punya teman yang bisa dihubungi kapan aja.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ako lang mag-isa dito sa lugar na 'to, 'di naman ako yung tipong may mga kaibigan na pwedeng tawagan agad.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu yerdeki tek kişi benim ve vakit geçirebileceğim arkadaşlarım da yok.
+    voiceClip: {fileID: 8300000, guid: 77eda288fdcbb9f4f8af8d072c7b35d6, type: 3}
+  - languageCode: it
+    text: Sono l’unica persona in questo posto, e non è che abbia degli amici da chiamare con un semplice colpo di telefono.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Som tu úplne sama a nemám kamarátov, ktorým by som len tak zavolala.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich bin die einzige Person an diesem Ort, und es ist ja nicht so, als hätte ich Freunde, die ich jederzeit anrufen könnte.
+    voiceClip: {fileID: 8300000, guid: 779722a443dddcd47a9ead8432f3a9a4, type: 3}
+  - languageCode: pt-BR
+    text: Sou a única pessoa por perto, e não é como se eu tivesse uma agenda cheia de amigos..
+    voiceClip: {fileID: 8300000, guid: d6fa1806cf1c8384abb1250143fdf7f4, type: 3}
+  - languageCode: nl
+    text: Ik ben de enige hier en ik heb geen vrienden die ik zomaar even kan bellen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: この場所には私しかいませんし、すぐに連絡できる友達もいないんです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я тут єдина людина, і не те щоб у мене були друзі, яким можна набрати за швидким набором.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මෙහෙ ඉන්නේ මම විතරයි. කෝල් එකක් දුන්න ගමන් එන යාළුවෝත් නෑනේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: ef46ba3b5f97ef24b9f392a1e507ed63, type: 2}
+  voiceClip: {fileID: 8300000, guid: bd4364ea428414849a6ce651c857f066, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Sad
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0.04, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.4
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

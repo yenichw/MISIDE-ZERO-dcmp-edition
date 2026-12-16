@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 StartMeal 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: The least I can do is help you treat me.
+  localizedText:
+  - languageCode: ru
+    text: Это самое малое, что я могу сделать, чтоб помочь тебе в этом.
+    voiceClip: {fileID: 8300000, guid: a0268957bb3133d40b86eb310e453777, type: 3}
+  - languageCode: pt-PT
+    text: É o mínimo que posso fazer é ajudar.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Lo mínimo que puedo hacer es ayudarte a atenderme.
+    voiceClip: {fileID: 8300000, guid: 8ecd43d1f58046740a649a1374aca513, type: 3}
+  - languageCode: es-MX
+    text: Es lo mínimo que puedo hacer para agradecerte.
+    voiceClip: {fileID: 8300000, guid: 12700601fc7de594f9843086ae7a25e3, type: 3}
+  - languageCode: zh-CN
+    text: 我至少也该帮点忙，不能光让你照顾我。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C’est la moindre des choses de te filer un coup de main en retour.
+    voiceClip: {fileID: 8300000, guid: 73a76ee55922f5c4e8304a8338dfb4df, type: 3}
+  - languageCode: pl
+    text: Najmniej, co mogę zrobić, to pomóc ci mnie ugościć.
+    voiceClip: {fileID: 8300000, guid: 0813412281ee8144598c7ed1b9db53a2, type: 3}
+  - languageCode: vi
+    text: Điều tối thiểu tôi có thể làm là giúp bạn chữa trị cho tôi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: 'Măcar atât pot să fac: să te ajut să mă servești.'
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Setidaknya aku bisa bantu sedikit sebagai balasan.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ang bagay na magagawa ko lang ay tulungan mo ako.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yemeği hazılamanda yardım etmek sana teşekkür etmemin en basit yolu.
+    voiceClip: {fileID: 8300000, guid: a2d3470ce33df0b4b8b658f5540b9bfb, type: 3}
+  - languageCode: it
+    text: Aiutarti è il minimo che possa fare.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Pomôcť ti s tým je to najmenej, čo môžem urobiť.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das Mindeste, was ich tun kann, ist dir zu helfen.
+    voiceClip: {fileID: 8300000, guid: b190cee1c1b11444cabba8bb997864dc, type: 3}
+  - languageCode: pt-BR
+    text: O mínimo que posso fazer é retribuir.
+    voiceClip: {fileID: 8300000, guid: 2ecd821c7d692e646bf8fd47ec13d857, type: 3}
+  - languageCode: nl
+    text: Dan kan ik je op z’n minst een handje helpen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: せめて手伝って、もてなしてもらうくらいは返さないと。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Найменше, що я можу зробити, — допомогти тобі мене пригостити.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාට පොඩි උදව්වක් කරන එක මට කරන්න පුළුවන් අඩුම දේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 386bef87593f9284f84edc10447278ff, type: 2}
+  voiceClip: {fileID: 8300000, guid: 7efbd5697c1741c4a9aa9ebf90d5f102, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

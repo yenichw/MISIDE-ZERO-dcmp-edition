@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Interesting...
+  localizedText:
+  - languageCode: ru
+    text: Интересно...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Interessante...
+    voiceClip: {fileID: 8300000, guid: a7e7e7d7778f8ee42bdc4f406de0969d, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Interesante...
+    voiceClip: {fileID: 8300000, guid: 1844da3ee44dbae41b8c178673f2f82c, type: 3}
+  - languageCode: es-MX
+    text: Interesante...
+    voiceClip: {fileID: 8300000, guid: da0c430c6ddf57f4ba6143f191b279cc, type: 3}
+  - languageCode: zh-CN
+    text: 有趣……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Intéressant...
+    voiceClip: {fileID: 8300000, guid: fdf0d5342d42fe1419f03de58881a5e2, type: 3}
+  - languageCode: pl
+    text: Ciekawe...
+    voiceClip: {fileID: 8300000, guid: fdc72c1fdbf8e5f4cb2a95584f088d80, type: 3}
+  - languageCode: vi
+    text: Ấn tượng...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Interesant...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Menarik juga...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Interesting...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: İlginç...
+    voiceClip: {fileID: 8300000, guid: c9c374d4784194e4ba8238d504bdf8c2, type: 3}
+  - languageCode: it
+    text: Interessante...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: zaujímavé...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Interessant...
+    voiceClip: {fileID: 8300000, guid: 0deb38915e6848940b63f4f89d2a853a, type: 3}
+  - languageCode: pt-BR
+    text: Interessante...
+    voiceClip: {fileID: 8300000, guid: a54add2c5a7fa114195a908a3522e539, type: 3}
+  - languageCode: nl
+    text: Interessant...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: なるほど…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Цікаво...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: රසවත් නෑ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 3030c88d52bcf44419c450ce44398fa2, type: 2}
+  voiceClip: {fileID: 8300000, guid: b1bb915fddea58946bad7bb96a7a35b2, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

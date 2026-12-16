@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 16
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Is there a point you're trying to make or...?
+  localizedText:
+  - languageCode: ru
+    text: Ты клонишь к чему-то конкретному или...?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Tás a tentar dizer alguma coisa, ou…?
+    voiceClip: {fileID: 8300000, guid: ffa9505776f3d0a4d99e948bb932a75a, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Estás intentando llegar a algún punto o...?
+    voiceClip: {fileID: 8300000, guid: 3fd4318f5b9208347878bcd4735439fd, type: 3}
+  - languageCode: es-MX
+    text: Estás tratando de llegar a una conclusión o...?
+    voiceClip: {fileID: 8300000, guid: 4bd3659d7e5465f4f89d393bbfccbafe, type: 3}
+  - languageCode: zh-CN
+    text: 你到底想表达什么吗……？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Où est-ce que tu veux en venir exactement ?
+    voiceClip: {fileID: 8300000, guid: 589421995e3daf84b890f7b2ad8cacad, type: 3}
+  - languageCode: pl
+    text: Zmierzamy do czegoś czy…?
+    voiceClip: {fileID: 8300000, guid: 78d50598e15026848bf4c7e2dc8d0f7a, type: 3}
+  - languageCode: vi
+    text: Cậu đang muốn hỏi gì cụ thể hay là…?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Încerci să demonstrezi ceva sau...?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ada poin yang mau kamu sampaiin atau...?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: May punto ka bang gustong gawin o...?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bir şey mi ima etmek istiyorsun?
+    voiceClip: {fileID: 8300000, guid: c3ea52db63bbc5c44b9c2ad975ee3475, type: 3}
+  - languageCode: it
+    text: Stai cercando di arrivare a qualcosa o…?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Chceš sa tým niekam dostať, alebo…?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Willst du auf etwas Bestimmtes hinaus oder...?
+    voiceClip: {fileID: 8300000, guid: 4270094e585015643920a6e275ed6c1a, type: 3}
+  - languageCode: pt-BR
+    text: Aonde você quer chegar com isso...?
+    voiceClip: {fileID: 8300000, guid: da06d4b0af509204e954e5151c8490c2, type: 3}
+  - languageCode: nl
+    text: Wil je ergens naartoe met die vragen, of…?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …何が言いたいの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти до чогось ведеш чи...?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා මේ අහන දේවල්වලින් කොහෙටද එන්න හදන්නේ…?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c4d7bc39dc41063459641de5f793492c, type: 2}
+  voiceClip: {fileID: 8300000, guid: b6ecb7cb866015140881800b247b6644, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

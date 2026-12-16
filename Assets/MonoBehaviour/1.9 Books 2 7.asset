@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'But they are something to do. '
+  localizedText:
+  - languageCode: ru
+    text: Но это то, чем можно заняться.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Mas são algo para fazer.
+    voiceClip: {fileID: 8300000, guid: 953086755f5955f47ab706063f0f997d, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Pero al menos dan algo que hacer.
+    voiceClip: {fileID: 8300000, guid: 7a07c2f9f527db64f9058e2e59e63e9f, type: 3}
+  - languageCode: es-MX
+    text: Pero al menos puedo entretenerme con ellos...
+    voiceClip: {fileID: 8300000, guid: 75e68a18568bce7459305d7bf2d8bae4, type: 3}
+  - languageCode: zh-CN
+    text: 但至少能打发时间。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais bon, ça occupe.
+    voiceClip: {fileID: 8300000, guid: 8b7576a6918ca7a4082d2eeb0bd590dc, type: 3}
+  - languageCode: pl
+    text: Ale zawsze to jakieś zajęcie.
+    voiceClip: {fileID: 8300000, guid: 830fccb2714c89c47a925cfb06ec4d4e, type: 3}
+  - languageCode: vi
+    text: Nhưng đây cũng là việc đáng để làm.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dar sunt ceva de făcut.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi lumayan buat mengisi waktu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero iyon din ang bagay na kailangang gawin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama zaman geçirmek için iyi bir aktivite.
+    voiceClip: {fileID: 8300000, guid: 98ccbf274f04b4b4d98a89cb9c897e77, type: 3}
+  - languageCode: it
+    text: Ma almeno sono un modo per passare il tempo.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale majú čo robiť.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Aber es beschäftigt mich immerhin.
+    voiceClip: {fileID: 8300000, guid: dda31ba1040d208468d106c644f635ae, type: 3}
+  - languageCode: pt-BR
+    text: Mas servem para passar o tempo.
+    voiceClip: {fileID: 8300000, guid: 7488133960771034a810b7a6c3f6e825, type: 3}
+  - languageCode: nl
+    text: Maar, het houd me bezig.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でも、暇つぶしにはなりますから。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Зате є чим себе зайняти.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හැබැයි කාලේ ගත කරන්න දෙයක්නේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 5fffcb4565657154ab7254bae5829a7c, type: 2}
+  voiceClip: {fileID: 8300000, guid: b4705ed200c09a049a2a8075380942d1, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

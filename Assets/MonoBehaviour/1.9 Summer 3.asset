@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Summer 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...
+  localizedText:
+  - languageCode: ru
+    text: ...
+    voiceClip: {fileID: 8300000, guid: ec551780d55976a4c8a0d2fb1bf1d1be, type: 3}
+  - languageCode: pt-PT
+    text: ...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...
+    voiceClip: {fileID: 8300000, guid: e0e6c750e68531743ac03d4c440139da, type: 3}
+  - languageCode: es-MX
+    text: ...
+    voiceClip: {fileID: 8300000, guid: 0eba23c8c48b85443a8596c0b760c932, type: 3}
+  - languageCode: zh-CN
+    text: ……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...
+    voiceClip: {fileID: 8300000, guid: d528ab28a563bbf48bf04da81cbde8aa, type: 3}
+  - languageCode: pl
+    text: ...
+    voiceClip: {fileID: 8300000, guid: ef00d0a539160d94b88db5bb37179728, type: 3}
+  - languageCode: vi
+    text: ...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ...
+    voiceClip: {fileID: 8300000, guid: 5433d0bc8d77022489c881169c2185bd, type: 3}
+  - languageCode: it
+    text: ...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: ...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...
+    voiceClip: {fileID: 8300000, guid: 3caf7da774aaa044991e3857de9fc497, type: 3}
+  - languageCode: pt-BR
+    text: ...
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: ...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 8b6b20a8f3c528f458ae6a39eccba3c5, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Love
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

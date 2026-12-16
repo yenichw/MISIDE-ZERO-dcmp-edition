@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I... think so?
+  localizedText:
+  - languageCode: ru
+    text: Я... Полагаю?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Eu... Acho que sim?
+    voiceClip: {fileID: 8300000, guid: 47eb2a448e57e5f498f6048cdbea6333, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Supongo... que sí.
+    voiceClip: {fileID: 8300000, guid: a5445979c7c666f469092c943e170c58, type: 3}
+  - languageCode: es-MX
+    text: Eso... ¿Creo?
+    voiceClip: {fileID: 8300000, guid: a48c7d9dd43b41f4ba542d33e8c63874, type: 3}
+  - languageCode: zh-CN
+    text: 我……想我明白了？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je... crois ?
+    voiceClip: {fileID: 8300000, guid: bea6df20ce280ab43ae0d948946a7dfb, type: 3}
+  - languageCode: pl
+    text: Chyba... tak?
+    voiceClip: {fileID: 8300000, guid: 8ed91ff4999402949ac99078034e93d1, type: 3}
+  - languageCode: vi
+    text: Tôi... nghĩ vậy à?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Eu... cred că da?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku... kayaknya paham?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Siguro?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani, sanırım?
+    voiceClip: {fileID: 8300000, guid: 038da02fbb7a3194d9ee7ce54cc9a1cb, type: 3}
+  - languageCode: it
+    text: Penso di...sì?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Asi… áno?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich... glaube schon?
+    voiceClip: {fileID: 8300000, guid: 8743396abf59cdc4a904952fa14e077d, type: 3}
+  - languageCode: pt-BR
+    text: Eu... acho que sim?
+    voiceClip: {fileID: 8300000, guid: c088ca64fc1388d41a10675d7b1c9138, type: 3}
+  - languageCode: nl
+    text: Volgens mij… wel?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えっと…多分？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я... здається, так?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මට… තේරෙනවා වගේ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: fff62c45daa9ff744b3c19b1a21802d6, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3a6042dfcc0f0d345a8450aab9165339, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

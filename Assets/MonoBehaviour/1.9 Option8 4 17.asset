@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 17
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I wanna use the stuff I learn to help animals, the environment, and people.
+  localizedText:
+  - languageCode: ru
+    text: Я хочу использовать полученные знания, чтобы помогать животным, окружающей среде и людям.
+    voiceClip: {fileID: 8300000, guid: 754cdfc2e0a81be4cbce8a0dfd76413f, type: 3}
+  - languageCode: pt-PT
+    text: Quero usar o que aprendo para ajudar os animais, ambiente, e pessoas.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Quiero usar lo que aprendo para ayudar a los animales, al medio ambiente y a la gente.
+    voiceClip: {fileID: 8300000, guid: bd69df4889315f044acf4e1276000842, type: 3}
+  - languageCode: es-MX
+    text: Quiero aprender para algún dia ayudar a los animales, al medio ambiente, y a las personas.
+    voiceClip: {fileID: 8300000, guid: eef51e712b8c1c442b2d93d4d0f1b413, type: 3}
+  - languageCode: zh-CN
+    text: 我想把学到的知识用来帮助动物、保护环境，也帮助人类。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: je veux me servir de ce que j'apprends pour aider les animaux, l'environnement et les gens à construire un monde meilleur.
+    voiceClip: {fileID: 8300000, guid: a0a81dced336fd6489e6c7b736ac8e16, type: 3}
+  - languageCode: pl
+    text: Chcę wykorzystać wiedzę, którą tam zdobywam, żeby pomoc zwierzętom, środowisku i ludziom.
+    voiceClip: {fileID: 8300000, guid: 9e72293aad14d0b42b28243bc2cde7f9, type: 3}
+  - languageCode: vi
+    text: Tôi muốn sử dụng những gì tôi học được để giúp đỡ động vật, môi trường và con người.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Vreau să folosesc ce învăț ca să ajut animalele, mediul și oamenii.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku mau pakai hal yang aku pelajari buat bantu hewan, lingkungan, dan orang-orang.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Gusto kong gamitin yung mga natututunan ko para makatulong sa hayop, sa kalikasan, at sa tao.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Öğrendiklerimi hayvanlara, çevreye ve insanlara yardımcı olmak için kullanmak istiyorum.
+    voiceClip: {fileID: 8300000, guid: 93e259a0721cced42be45042ee84bae0, type: 3}
+  - languageCode: it
+    text: Voglio usare quello che imparo per aiutare gli animali, l’ambiente e le persone.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Chcem využiť to, čo sa naučím, aby som pomohol zvieratám, prírode aj ľuďom.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich möchte das, was ich lerne, nutzen, um Tieren, der Umwelt und den Menschen zu helfen.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Quero usar o que aprendo para ajudar os animais, as pessoas e claro o meio ambiente.
+    voiceClip: {fileID: 8300000, guid: b961172b7f708c3498adb7a9dde192a8, type: 3}
+  - languageCode: nl
+    text: Ik wil gebruiken wat ik leer om dieren, het milieu en mensen te helpen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 学んだことを動物や環境、それに人のために役立てたいんだ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я хочу використати здобуті знання, щоб допомагати тваринам, довкіллю й людям.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම ඉගෙනගන්න දේවල්වලින් සත්තුන්ට, පරිසරයටයි මිනිස්සුන්ටයි උදව් කරන්න ආසයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 84bb73c7b85e2834eb5e03f8cf8e6cf8, type: 2}
+  voiceClip: {fileID: 8300000, guid: 90ced6401bd412e4a9688257b7ee9f56, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

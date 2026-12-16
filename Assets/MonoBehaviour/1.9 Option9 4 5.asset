@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Why do you ask?
+  localizedText:
+  - languageCode: ru
+    text: А с чего этот вопрос?
+    voiceClip: {fileID: 8300000, guid: 6d9e7c338b9e2d64cb47ef6aabf4fe33, type: 3}
+  - languageCode: pt-PT
+    text: Porque é que perguntas?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Por qué lo preguntas?
+    voiceClip: {fileID: 8300000, guid: ccb35ec883a882f48aabdefa8c1ac078, type: 3}
+  - languageCode: es-MX
+    text: ¿A qué viene la pregunta?
+    voiceClip: {fileID: 8300000, guid: 225561c6432f3ff4a86147093268f332, type: 3}
+  - languageCode: zh-CN
+    text: 怎么突然这么问？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Pourquoi tu me demandes ça ?
+    voiceClip: {fileID: 8300000, guid: 8ea8c463993708d408baef7e1e4e233c, type: 3}
+  - languageCode: pl
+    text: Skąd to pytanie?
+    voiceClip: {fileID: 8300000, guid: b7e15187a2f019b458e23cf3ee9aa7a3, type: 3}
+  - languageCode: vi
+    text: Tại sao bạn hỏi?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: De ce întrebi?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kenapa tanya gitu?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Bakit mo natanong?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Neden sordun ki?
+    voiceClip: {fileID: 8300000, guid: 7d7997a721d26f44898cfae437cfde45, type: 3}
+  - languageCode: it
+    text: Perché lo chiedi?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Prečo sa pýtaš?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Warum fragst du?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Por que a pergunta?
+    voiceClip: {fileID: 8300000, guid: 875ca9099732ee445a14d71925a45a8a, type: 3}
+  - languageCode: nl
+    text: Hoezo vraag je dat?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: どうしてそんなこと聞くの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: А чому ти питаєш?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඇයි අහන්නේ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b368b1bc3e8808c4599c3f997e6cd057, type: 2}
+  voiceClip: {fileID: 8300000, guid: a04f9f0cf8d0fe042880b3480e7bba43, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

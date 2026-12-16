@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 2 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...but how are you doing?
+  localizedText:
+  - languageCode: ru
+    text: ...но как у тебя дела?
+    voiceClip: {fileID: 8300000, guid: cd1678a10e85f924b94d92ee3bf8e0b2, type: 3}
+  - languageCode: pt-PT
+    text: Mas como estás?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...pero, ¿qué tal estás?
+    voiceClip: {fileID: 8300000, guid: 9adff04323459cf42a0c3c3a8e830564, type: 3}
+  - languageCode: es-MX
+    text: ...pero, ¿cómo estás?
+    voiceClip: {fileID: 8300000, guid: d007063c27f190142a0550addbcee105, type: 3}
+  - languageCode: zh-CN
+    text: ……不过，你最近怎么样？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...mais, ça va comme tu veux ?
+    voiceClip: {fileID: 8300000, guid: 8967b8a6c7299e940ad492ab9761d15b, type: 3}
+  - languageCode: pl
+    text: ...ale co tam? Co u ciebie?
+    voiceClip: {fileID: 8300000, guid: 49f0beb280592e74a836872b2398f12a, type: 3}
+  - languageCode: vi
+    text: ...nhưng bạn thế nào rồi?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...dar cum te simți?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...tapi apa kabarmu?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...pero kamusta ka na?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ...nasılsın?
+    voiceClip: {fileID: 8300000, guid: a84e620c65853c9499e6e59d5e8a95dd, type: 3}
+  - languageCode: it
+    text: ...ma, come stai?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: ...ale ako sa máš?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...aber wie geht es dir?
+    voiceClip: {fileID: 8300000, guid: 0aa67a96fdc936c42b85e6460f910aca, type: 3}
+  - languageCode: pt-BR
+    text: ...mas como você está?
+    voiceClip: {fileID: 8300000, guid: 8a651777d120f18478347a976e32f814, type: 3}
+  - languageCode: nl
+    text: …maar hoe gaat het met je?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …調子はどう？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...але як ти?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …ඒත් ඔයාට කොහොමද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 8324a9b9967b1d34981df0731c926bca, type: 2}
+  voiceClip: {fileID: 8300000, guid: 52403a151c1c44a4e8611eb93cc2abf0, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

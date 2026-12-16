@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option4 4 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: No... it's fine. I just didn't want to bring the mood down.
+  localizedText:
+  - languageCode: ru
+    text: Нет... всё в порядке. Просто я не хотела портить настроение.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Não… Está tudo bem. Só não queria pesar o clima.
+    voiceClip: {fileID: 8300000, guid: 885f8994b9d390348bbaa3e5689f88e5, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No... está bien. Es solo que no me apetecía deprimir el ambiente.
+    voiceClip: {fileID: 8300000, guid: e39e2cba6ab88b64a806e523b8b2b385, type: 3}
+  - languageCode: es-MX
+    text: No... está bien. Solo que no quería arruinar nuestro bonito ambiente.
+    voiceClip: {fileID: 8300000, guid: 942fb98a92e44f74ea28744df7b05c6e, type: 3}
+  - languageCode: zh-CN
+    text: 不……没事。我只是不想让气氛变得沉重。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Non... ça va. C'est juste que je ne voulais pas plomber l'ambiance.
+    voiceClip: {fileID: 8300000, guid: d10be3e4409baea4c8251224fa5542f6, type: 3}
+  - languageCode: pl
+    text: Nie... w porządku. Po prostu nie chcę psuć atmosfery.
+    voiceClip: {fileID: 8300000, guid: db0cc95852c83b949a3dcdce386c174c, type: 3}
+  - languageCode: vi
+    text: Không... không sao đâu. Tôi chỉ không muốn làm tâm trạng đi xuống.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu... e în regulă. Doar nu voiam să stric atmosfera.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nggak... nggak apa-apa kok. Aku cuma nggak mau ngerusak suasana aja.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi... okay lang. 'Di ko lang talaga gustong sirain ang mood.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hayır... sorun değil. Sadece ortamın havasını bozmak istemedim.
+    voiceClip: {fileID: 8300000, guid: b9aa1da7fdfccc94785e2e0b6f79196a, type: 3}
+  - languageCode: it
+    text: No... è tutto a posto. È solo che non volevo appesantire l’atmosfera..
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nie… v poriadku. Len som nechcela pokaziť náladu.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nein... schon okay. Ich wollte nur nicht die Stimmung verderben.
+    voiceClip: {fileID: 8300000, guid: 917d1e045699bba4b9679a4059bb5aa6, type: 3}
+  - languageCode: pt-BR
+    text: Não... tudo bem. Eu só não queria pesar o clima.
+    voiceClip: {fileID: 8300000, guid: 26e56f4554649254193d6474d9250a78, type: 3}
+  - languageCode: nl
+    text: Nee… het is goed. Ik wilde de sfeer gewoon niet verpesten.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いいえ…大丈夫ですよ。ただ…雰囲気を暗くしたくなかっただけで…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ні... усе гаразд. Просто я не хотіла псувати настрій.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: නෑ… කමක් නෑ. මට මේ කතාවෙන් ඔයාගේ හිත නරක් කරන්න ඕනෙ වුණේ නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 5ed25253e4030894786ae2a81b8a4578, type: 2}
+  voiceClip: {fileID: 8300000, guid: 6bfe47bb491ffba4b8326a6ae95f5b79, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Sad
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: -0.04, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0.4
+    eyeWeight: 0.4
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

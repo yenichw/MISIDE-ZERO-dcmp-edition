@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 23
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I mean... I assume it does.
+  localizedText:
+  - languageCode: ru
+    text: Ну... Я предполагаю, что он работает.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Quer dizer… Acho que funciona.
+    voiceClip: {fileID: 8300000, guid: 5d88de0fe85f65c4f9d5f8c9bb156d48, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: A ver... supongo que sí funciona.
+    voiceClip: {fileID: 8300000, guid: a816034448ddfa24187ff6c7a63669e9, type: 3}
+  - languageCode: es-MX
+    text: Quiero decir... Asumo que lo hace.
+    voiceClip: {fileID: 8300000, guid: 0a949d1885656c2489c8f0df69816c4b, type: 3}
+  - languageCode: zh-CN
+    text: 我是说……我猜它应该是能用的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Enfin... j'imagine qu'il marche bien.
+    voiceClip: {fileID: 8300000, guid: 6d1d676071744594db3a74d9e0a0fff7, type: 3}
+  - languageCode: pl
+    text: No… zakładam, że działają.
+    voiceClip: {fileID: 8300000, guid: 74264665fed900844aa2cc200611c1c1, type: 3}
+  - languageCode: vi
+    text: Thì… mình nghĩ là nó dùng được.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Adică... presupun că funcționează.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Maksudku... aku asumsikan itu berfungsi.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ibig kong sabihin... assume ko lang na gumagana.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani... çalıştığını varsayıyorum.
+    voiceClip: {fileID: 8300000, guid: 99835f13a31be0c4eac5b052ae2ed11a, type: 3}
+  - languageCode: it
+    text: Be’… credo che funzioni.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: No… predpokladám, že fungujú.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich meine... ich gehe davon aus, dass er funktioniert.
+    voiceClip: {fileID: 8300000, guid: 1fc0df1f0062b6941b1255095aadce84, type: 3}
+  - languageCode: pt-BR
+    text: Quer dizer... imagino que funcione.
+    voiceClip: {fileID: 8300000, guid: 31c09294083d03947b9405061e575273, type: 3}
+  - languageCode: nl
+    text: Nou… ik ga ervan uit dat die werkt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ふふ。だってここは…私の世界だもの。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну... думаю, що працює.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඉතින්… මට හිතෙන්නේ ඒක වැඩ කරනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 335d066b5b0ae8644950cb5724db8a7e, type: 2}
+  voiceClip: {fileID: 8300000, guid: bbc854861892dac4cb25ef3a94068d08, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

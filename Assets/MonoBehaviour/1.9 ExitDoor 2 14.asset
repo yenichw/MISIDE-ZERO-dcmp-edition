@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 ExitDoor 2 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Zero, I'm touched, truly.
+  localizedText:
+  - languageCode: ru
+    text: Зеро, я тронута, честно.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Zero, sinto-me lisonjeada, mesmo.
+    voiceClip: {fileID: 8300000, guid: e438aa0cb8b0eee4f869580a4717480f, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Zero, me has conmovido, de verdad.
+    voiceClip: {fileID: 8300000, guid: 506382f2a51ecba4a8287d9437e83b12, type: 3}
+  - languageCode: es-MX
+    text: Zero, me conmueves, de verdad.
+    voiceClip: {fileID: 8300000, guid: a31f334d9dd0ad94989af03187a386e4, type: 3}
+  - languageCode: zh-CN
+    text: Zero，你真让我感动，真的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Merci Zéro, ça me touche, vraiment.
+    voiceClip: {fileID: 8300000, guid: bb41ed6b2cfe30f49b6b5d647135ad02, type: 3}
+  - languageCode: pl
+    text: Zero, schlebiasz mi. Naprawdę.
+    voiceClip: {fileID: 8300000, guid: 4c5f2a138b83898438112962b2b553a6, type: 3}
+  - languageCode: vi
+    text: Zero à, em thấy cảm động lắm, cảm ơn anh.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Zero, m-ai emoționat, sincer.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Zero, aku tersentuh, beneran.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Zero, na touch ako, sa totoo lang.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Zero, beni gerçekten şımartıyorsun.
+    voiceClip: {fileID: 8300000, guid: 4d38b64b1a15c5c45bd80dd45d11004a, type: 3}
+  - languageCode: it
+    text: Zero, ne sono lusingata.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nula, som dojatý, naozaj.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Zero, das rührt mich wirklich.
+    voiceClip: {fileID: 8300000, guid: 2afcf42707b669c48a4440790de13f60, type: 3}
+  - languageCode: pt-BR
+    text: Zero, fiquei comovida, de verdade, mas...
+    voiceClip: {fileID: 8300000, guid: 41c59131f04870b409f6656a7bd9638c, type: 3}
+  - languageCode: nl
+    text: Zero, dat waardeer ik, echt enorm.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: Zeroさん…そう言ってもらえて本当に嬉しいです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Зеро, я зворушена, щиро.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: සීරෝ, ඒ කතාව මගේ හිතට ඇත්තටම දැනුණා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 6b0d70f4f661e6141949e64d78e05871, type: 2}
+  - {fileID: 11400000, guid: 6b0d70f4f661e6141949e64d78e05871, type: 2}
+  voiceClip: {fileID: 8300000, guid: e115acc8fd6531141b1796ced397928e, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Love
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

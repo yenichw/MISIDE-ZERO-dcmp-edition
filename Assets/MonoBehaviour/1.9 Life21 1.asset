@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life21 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Something I noticed is how bright it is in here...
+  localizedText:
+  - languageCode: ru
+    text: Я заметил, как здесь светло...
+    voiceClip: {fileID: 8300000, guid: 8612268c7215fb8498a41db332744981, type: 3}
+  - languageCode: pt-PT
+    text: Algo em que reparei é que é muito claro aqui...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Algo que he notado es que me podría quedar ciego a este paso...
+    voiceClip: {fileID: 8300000, guid: 141ec116ed6d42b4da7582084745bda6, type: 3}
+  - languageCode: es-MX
+    text: Me he dado cuenta de lo brillante que es el mundo...
+    voiceClip: {fileID: 8300000, guid: 9997ba04a54dc4142a254f34409ceee4, type: 3}
+  - languageCode: zh-CN
+    text: 我注意到这里真的很明亮……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Il y a un truc que j'ai remarqué, c'est à quel point c'est lumineux ici...
+    voiceClip: {fileID: 8300000, guid: f8d67b821d43e174aa45c5a7503fcafb, type: 3}
+  - languageCode: pl
+    text: Zauważyłem, że jest tu bardzo jasno...
+    voiceClip: {fileID: 8300000, guid: 127ab8f61a08a934ba77bf61d6b79e8c, type: 3}
+  - languageCode: vi
+    text: Có điều tôi nhận thấy là ở đây sáng quá...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Am observat cât de luminos e aici...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ada satu hal yang aku sadari, di sini terang banget ya...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ang bagay na napansin ko ay yung liwanag na nandito...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Buranın ne kadar aydınlık olduğunu fark ettim...
+    voiceClip: {fileID: 8300000, guid: 84ea96e745aeafe488d04ecb0aa3b560, type: 3}
+  - languageCode: it
+    text: Comunque questo posto è davvero tanto illuminato...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Niečo, čo som si všimol, je to, aké je tu svetlo...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Mir ist aufgefallen, wie hell es hier ist...
+    voiceClip: {fileID: 8300000, guid: 9491748739cbfde4fbe52505fa8314a7, type: 3}
+  - languageCode: pt-BR
+    text: Uma coisa que notei é como está claro aqui...
+    voiceClip: {fileID: 8300000, guid: 0c0ee556df38689489291ea6923f7378, type: 3}
+  - languageCode: nl
+    text: Wat me opviel, is hoe licht het hier is…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ここってさ、すごく明るいよね…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я помітив, як тут світло...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මට පෙනුණා මෙහෙ හරි එළියයි…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 1c4105dec4d2a1644ac8f73c493971c9, type: 2}
+  voiceClip: {fileID: 8300000, guid: 28ee0c0b044bf0443b8b8f831a30c1e2, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

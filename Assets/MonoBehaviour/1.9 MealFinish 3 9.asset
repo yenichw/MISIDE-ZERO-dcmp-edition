@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 MealFinish 3 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Eh, not really.
+  localizedText:
+  - languageCode: ru
+    text: Да нет, особо ничего.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: Eh, nada de especial.
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bah, no se me ocurre nada.
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: Mmm, la verdad no.
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bof, pas vraiment.
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Eee, raczej nie.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ăă, nu prea.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Hmm, nggak juga.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Eh, wala naman.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Pek sayılmaz.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hm, nicht wirklich.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: Ah, nada em mente.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: うーん、特には。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Та ні, нічого такого.
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 呃，没什么特别想做的。
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Ờ, cũng không hẳn.
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Mah, niente di preciso.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Hm, ani nie.
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Eh, niet echt.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ම්… එහෙම විශේෂ දෙයක් නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 94ba0bd8d882ce842a06dc306ff1088f, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 DiningTV 3 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Then why would my TV ellicit such feelings?
+  localizedText:
+  - languageCode: ru
+    text: Тогда почему мой телевизор вызывает у тебя такие чувства?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: E porque é que a minha televisão despertaria esses sentimentos?
+    voiceClip: {fileID: 8300000, guid: 72e7754aaaf34194f8a6174287c072ba, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Entonces, ¿por qué mi tele te provoca eso?
+    voiceClip: {fileID: 8300000, guid: 45c77ee15ed59a44eb74c67b5cf6d152, type: 3}
+  - languageCode: es-MX
+    text: Entonces, ¿por qué mi TV te causa ese sentimiento?
+    voiceClip: {fileID: 8300000, guid: 08aaf8b90c0913249a4ab1b88b6295e6, type: 3}
+  - languageCode: zh-CN
+    text: 那为什么我的电视会让你有这种感觉呢？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Alors pourquoi ma télé te fait cet effet-là ?
+    voiceClip: {fileID: 8300000, guid: d08293d13283ea84998e4b2541e85e84, type: 3}
+  - languageCode: pl
+    text: To dlaczego mój telewizor wzbudził w tobie taki sentyment?
+    voiceClip: {fileID: 8300000, guid: e550ea7c109e6bc43880375a89ac5292, type: 3}
+  - languageCode: vi
+    text: Vậy thì tại sao TV của tôi lại gợi ra những cảm giác như vậy?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Atunci de ce mi-ar trezi televizorul meu astfel de sentimente?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Terus kenapa TV-ku bisa bikin kamu merasa gitu?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Eh bakit pati TV ko nasama diyan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Benim televizyonum sana neden bu hissi veriyor o zaman?
+    voiceClip: {fileID: 8300000, guid: 958b0e9253a33ce4c8be39d2f2f0ce49, type: 3}
+  - languageCode: it
+    text: Allora perché la mia TV ti fa suscitare questo sentimento?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Prečo ti potom také pocity vyvoláva práve môj televízor?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Warum löst dann mein Fernseher solche Gefühle bei dir aus?
+    voiceClip: {fileID: 8300000, guid: 3b84cb0bd450e98449ef4ac764df0b1a, type: 3}
+  - languageCode: pt-BR
+    text: Então, por que minha TV te traria esse sentimento?
+    voiceClip: {fileID: 8300000, guid: ea05ddb273157744ba08b80001c031d4, type: 3}
+  - languageCode: nl
+    text: Maar waarom roept mijn tv dat dan bij je op?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: じゃあ、なぜ私のテレビを見るとそんな気持ちになるんですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тоді чому мій телевізор викликає в тебе такі почуття?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එහෙනම් මගේ ටීවී එකෙන් ඇයි ඔයාට එහෙම දැනෙන්නේ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 869a7bf8f91608945992b079ddd87ed5, type: 2}
+  voiceClip: {fileID: 8300000, guid: ca6862f9d28629345aeddd2b72e13097, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

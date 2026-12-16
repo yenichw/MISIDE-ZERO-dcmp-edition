@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Lots of these books aren't exactly...
+  localizedText:
+  - languageCode: ru
+    text: Многие из этих книг не совсем...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Muitos destes livros não são realmente...
+    voiceClip: {fileID: 8300000, guid: 60a773699c81fae4e8a72b52fb4b1ad5, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Muchos de estos libros no son muy...
+    voiceClip: {fileID: 8300000, guid: 51279d003b1970b48befe80bbf12863c, type: 3}
+  - languageCode: es-MX
+    text: Estos libros no són precisamente...
+    voiceClip: {fileID: 8300000, guid: 113028dc84cc5e2498fd7579efa84c85, type: 3}
+  - languageCode: zh-CN
+    text: 这些书里有不少都算不上……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: La plupart de ces livres ne sont pas vraiment...
+    voiceClip: {fileID: 8300000, guid: 81d828374d88fdb46a09b5e38b723f4d, type: 3}
+  - languageCode: pl
+    text: Większość z tych książek nie jest zbytnio...
+    voiceClip: {fileID: 8300000, guid: 2d20cb05b75d1e04986370e039febad3, type: 3}
+  - languageCode: vi
+    text: Có vài cuốn sách không thực sự...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Multe dintre aceste cărți nu sunt tocmai...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Banyak dari buku ini yang nggak terlalu...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sa dami ng libro dito hindi ako...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu kitapların çoğu...
+    voiceClip: {fileID: 8300000, guid: 7314ca3b5d3237b49b5a20fd31969ee8, type: 3}
+  - languageCode: it
+    text: In realtà un sacco di questi libri non sono proprio così...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Mnohé z týchto kníh nie sú úplne...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Viele dieser Bücher sind nicht gerade...
+    voiceClip: {fileID: 8300000, guid: 96a4433754361cf47b812556d55ceb20, type: 3}
+  - languageCode: pt-BR
+    text: Muitos desses livros não são exatamente...
+    voiceClip: {fileID: 8300000, guid: 7a2e6128f5b6f7d4c94662bb95519630, type: 3}
+  - languageCode: nl
+    text: De meeste van deze boeken zijn niet bepaald.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ここにある本の多くは…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Багато з цих книжок не те щоб...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේ පොත් ගොඩක් එච්චර…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f4a27881ee9ecfa40a82b68d1a2e1ae9, type: 2}
+  voiceClip: {fileID: 8300000, guid: e24ce78af01335140822398a92a8b3a4, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

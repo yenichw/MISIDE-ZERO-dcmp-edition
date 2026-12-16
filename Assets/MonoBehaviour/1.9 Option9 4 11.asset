@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...and maybe I'm a bit worried that you might be uncomfortable here, heh...
+  localizedText:
+  - languageCode: ru
+    text: ...и, может быть, я немного переживаю, что тебе здесь может быть некомфортно, хех...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: … E talvez esteja um pouco preocupada que te sintas desconfortável aqui, heh…
+    voiceClip: {fileID: 8300000, guid: 7a358612cf45efb49a524e14827ac61e, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...y puede que esté un poco preocupada por si te sientes incómodo aquí, je...
+    voiceClip: {fileID: 8300000, guid: e4429fc4072702549a43ad3684871a0b, type: 3}
+  - languageCode: es-MX
+    text: ...y puede que estuviera preocupada de que te sintieras incómodo aquí, jeje...
+    voiceClip: {fileID: 8300000, guid: 2bd65056142f5554fb3bcfce2c19d129, type: 3}
+  - languageCode: zh-CN
+    text: ……也许我还有点担心你会不会不适应这里，嘿嘿……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ... À vrai dire, j'avais un peu peur que tu ne sois pas vraiment à ton aise ici, haha...
+    voiceClip: {fileID: 8300000, guid: 5561593a8e01fef4eada91cebac2b167, type: 3}
+  - languageCode: pl
+    text: ...i moooże tak troszeczę martwię się, że jest ci tu niewygodnie... heh...
+    voiceClip: {fileID: 8300000, guid: fb17601e67a64564da29b7591c9dd390, type: 3}
+  - languageCode: vi
+    text: ...và có lẽ tôi hơi lo lắng rằng bạn có thể không thoải mái khi ở đây, heh...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...și poate sunt puțin îngrijorată că te-ai putea simți incomod aici, heh...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...dan mungkin aku agak khawatir kamu merasa nggak nyaman di sini, hehe...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...at baka medyo nag-aalala lang ako na baka 'di ka komportable dito, heh...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: .. Aslında burf kendini rahatsız hissedebileceğinden biraz endişeleniyorum, hehe...
+    voiceClip: {fileID: 8300000, guid: 8da1094487fcb3346b6c179bc3409733, type: 3}
+  - languageCode: it
+    text: ...e forse sono un po’ preoccupata che tu possa sentirti a disagio qui, eh...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …a možno sa trošku bojím, že sa tu necítiš dobre, hehe…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...und vielleicht mache ich mir ein bisschen Sorgen, dass du dich hier unwohl fühlen könntest, heh...
+    voiceClip: {fileID: 8300000, guid: 50075db0a8c293b429876e85eae2f734, type: 3}
+  - languageCode: pt-BR
+    text: ...e talvez eu esteja um pouco preocupada que você não esteja se sentindo à vontade aqui, heh...
+    voiceClip: {fileID: 8300000, guid: cca6b3fb8d710064f9945204b1abb142, type: 3}
+  - languageCode: nl
+    text: …en misschien ben ik een beetje bang dat je je hier niet op je gemak voelt, hehe…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …それに、ここで居心地が悪くなってないかちょっと心配で…えへへ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...і, можливо, я трохи хвилююся, що тобі тут може бути некомфортно, хех...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …ඔයාට මෙහෙ අපහසුවක් දැනෙනවද කියලා මට පොඩි බයක් තිබුණා, හෙහෙ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: cd5ea049f3905cf4582ae76b1d2cc86f, type: 2}
+  voiceClip: {fileID: 8300000, guid: f3f2665d991237f409f431df389ff6bd, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

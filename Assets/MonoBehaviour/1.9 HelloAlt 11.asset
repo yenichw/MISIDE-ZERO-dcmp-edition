@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloAlt 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Again, sorry for turning your house into an exploration site.
+  localizedText:
+  - languageCode: ru
+    text: Извини ещё раз за то, что превратил твой дом в место исследований.
+    voiceClip: {fileID: 8300000, guid: e518b822f51d77f46b6e728f75983802, type: 3}
+  - languageCode: pt-PT
+    text: De novo, desculpa por escarafunchar a tua casa.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: De nuevo, siento haber convertido tu casa en una excursión.
+    voiceClip: {fileID: 8300000, guid: 603c3a57b32b5014888329f6a421e428, type: 3}
+  - languageCode: es-MX
+    text: Qué vergüenza, parecía que andaba en un museo
+    voiceClip: {fileID: 8300000, guid: 9cb86cde607cffe42862b0d5777f5c1e, type: 3}
+  - languageCode: zh-CN
+    text: 再说一次，抱歉把你家弄成了探索现场。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et encore désolé d'avoir pris ta maison pour un musée.
+    voiceClip: {fileID: 8300000, guid: 5be63fd5d78a9f744854c9283fe40568, type: 3}
+  - languageCode: pl
+    text: Przepraszam raz jeszcze, że zmieniłem twój dom w teren odkryć
+    voiceClip: {fileID: 8300000, guid: 7b6f67b66da0e12438bb7a56fec112e2, type: 3}
+  - languageCode: vi
+    text: Một lần nữa, xin lỗi vì đã biến ngôi nhà của cô thành một nơi thám hiểm.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Din nou, scuze că ți-am transformat casa într-un loc de explorare.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Sekali lagi, maaf sudah bikin rumahmu jadi tempat eksplorasi.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pasensiya na kung ginawa kong exploration site ang bahay mo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tekrar özür dilerim.
+    voiceClip: {fileID: 8300000, guid: 7c6338489638bec429ec8f4542a06565, type: 3}
+  - languageCode: it
+    text: Ti ripeto, scusa per aver scambiato la tua casa per un'area di esplorazione.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ešte raz sa ospravedlňujem za premenu vášho domu na prieskumné miesto.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Und nochmal sorry, dass ich dein Haus wie ein Erkundungsgebiet behandelt habe.
+    voiceClip: {fileID: 8300000, guid: cefb56f3f56a6e7448c3921df8f178dd, type: 3}
+  - languageCode: pt-BR
+    text: Mais uma vez, desculpe por ficar mexendo nas suas coisas.
+    voiceClip: {fileID: 8300000, guid: bab2e42352ad66247b5660152950acf2, type: 3}
+  - languageCode: nl
+    text: Nogmaals, sorry voor het rondneuzen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 改めて、家を勝手に探検しちゃってごめん
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ще раз вибач, що перетворив твій будинок на місце для досліджень.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාගේ ගේ ඇතුළේ ඔහේ ගිහින් හැම දේම හොයලා බැලුවට ආයෙත් සමාවෙන්න.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: a465a668112204f4990a5fcb348b70d5, type: 2}
+  voiceClip: {fileID: 8300000, guid: 694f749d635852445912301cd7871522, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id: Sideye
+    emotion: Annoyed
+    duration: 3
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 1}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.9
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

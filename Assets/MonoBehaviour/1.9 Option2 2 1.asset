@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 2 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: So... just wanted to ask...
+  localizedText:
+  - languageCode: ru
+    text: Это... просто хотел спросить...
+    voiceClip: {fileID: 8300000, guid: 900d9279e9abc9646ae1cb5b5c33789a, type: 3}
+  - languageCode: pt-PT
+    text: Então... Só queria perguntar...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bueno... quería preguntarte...
+    voiceClip: {fileID: 8300000, guid: 4cdb6b2a9cecca3458eff700326499f4, type: 3}
+  - languageCode: es-MX
+    text: Sabes... quería preguntar...
+    voiceClip: {fileID: 8300000, guid: ee044c1db3705714c853c33d42d5a2df, type: 3}
+  - languageCode: zh-CN
+    text: 那个……我就是想问问……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: J'avais une question a te poser...
+    voiceClip: {fileID: 8300000, guid: 2874fb48ec1b4e5439f35dab11b00b29, type: 3}
+  - languageCode: pl
+    text: Więc... chciałem zapytać...
+    voiceClip: {fileID: 8300000, guid: f649f7f02c2b2f94183cbae9bb8af69c, type: 3}
+  - languageCode: vi
+    text: Cho nên... chỉ muốn hỏi...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Deci... voiam să te întreb...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Terus... aku mau tanya...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: So... gusto ko lang magtanong...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Şey... merak ediyordum da...
+    voiceClip: {fileID: 8300000, guid: 045f30e4d2843a34aa2950b8dcf16808, type: 3}
+  - languageCode: it
+    text: Quindi... volevo chiederti...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tak som sa len chcel spýtať...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Also... ich wollte mal fragen...
+    voiceClip: {fileID: 8300000, guid: 479349aee806fa144ba8e61ac0efb227, type: 3}
+  - languageCode: pt-BR
+    text: Então... Tava querendo te perguntar...
+    voiceClip: {fileID: 8300000, guid: 25751531a02e689429cee1ea48ef0178, type: 3}
+  - languageCode: nl
+    text: Dus… ik wilde iets vragen…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それで…ちょっと聞きたかったんだけど…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Слухай... хотів спитати...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේ… පොඩි දෙයක් අහන්න ඕනේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 8f605fb9ff98fbf4394dbe4abaa89712, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3fde95c19517aa944869f03cbe146b1a, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

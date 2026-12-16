@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option4 4 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: That all being said...
+  localizedText:
+  - languageCode: ru
+    text: Тем не менее...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Dito isto…
+    voiceClip: {fileID: 8300000, guid: 386eaca188e0d23429d2ed5a4612817d, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Dicho esto...
+    voiceClip: {fileID: 8300000, guid: fb92f1b6445ec7f4baa8242c6491866c, type: 3}
+  - languageCode: es-MX
+    text: Y... pues...
+    voiceClip: {fileID: 8300000, guid: 738f2e90afddf6a49b8b8fa9af34ea95, type: 3}
+  - languageCode: zh-CN
+    text: 不过话说回来……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ceci dit...
+    voiceClip: {fileID: 8300000, guid: 07f2d45143592124484152f27e758d77, type: 3}
+  - languageCode: pl
+    text: W każdym razie...
+    voiceClip: {fileID: 8300000, guid: dfc626c47c0eced45b13a2daf632538f, type: 3}
+  - languageCode: vi
+    text: Đó là tất cả những gì đang được nói...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Asta fiind spus...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ngomong-ngomong soal itu...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero ayun nga...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tüm bunlara rağmen...
+    voiceClip: {fileID: 8300000, guid: 61438a3133e56ee4d941c8f73173e5a2, type: 3}
+  - languageCode: it
+    text: Detto questo...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale keď už sa pýtaš…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wie dem auch sei...
+    voiceClip: {fileID: 8300000, guid: 2338dee8f8206df43b1c13917b7649a2, type: 3}
+  - languageCode: pt-BR
+    text: Dito isso...
+    voiceClip: {fileID: 8300000, guid: 608081487fb19fb428088165d7258007, type: 3}
+  - languageCode: nl
+    text: Maar nu je het toch vraagt…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: とはいえ…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Але все ж...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හැබැයි ඔයා ඇහුවනේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 157d9ee612bdd71409798e391951530e, type: 2}
+  voiceClip: {fileID: 8300000, guid: 42125c5dcf0a85d48a65c9ee1ec53a30, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Sad
+  lookBehavior:
+    id:
+    emotion:
+    duration: 1
+    useOffset: 1
+    offset: {x: 0.04, y: 0, z: 0}
+    useWeights: 1
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.4
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

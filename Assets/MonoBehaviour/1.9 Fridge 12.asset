@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Fridge 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I really can handle it by myself...
+  localizedText:
+  - languageCode: ru
+    text: Я могу справиться и сама...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Eu consigo fazer isto sozinha, mesmo...
+    voiceClip: {fileID: 8300000, guid: 6bc0c1defc6761f4198e5c1fa24c6783, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Creo que podría hacerlo yo sola...
+    voiceClip: {fileID: 8300000, guid: 91858dcb31120c741bc95f1ab7310cfe, type: 3}
+  - languageCode: es-MX
+    text: Puedo hacerlo yo sola...
+    voiceClip: {fileID: 8300000, guid: dbdeea898c666384db7d2717b5c875a1, type: 3}
+  - languageCode: zh-CN
+    text: 我一个人真的可以搞定……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je peux vraiment m'en occuper toute seule, ne t'en fais pas...
+    voiceClip: {fileID: 8300000, guid: bde6d1c77307fee44b69023b0fc421c6, type: 3}
+  - languageCode: pl
+    text: Serio dam sobię radę sama...
+    voiceClip: {fileID: 8300000, guid: f64b7c1d8ee39444ab105e36d0a16f54, type: 3}
+  - languageCode: vi
+    text: Tôi thực sự có thể tự mình giải quyết được...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Chiar mă descurc și singură...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku benar-benar bisa masak sendiri kok...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kaya ko naman sarili ko...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Kendim yapabilirim.
+    voiceClip: {fileID: 8300000, guid: 4fbb6249f00922c4186210455466ab1b, type: 3}
+  - languageCode: it
+    text: Posso gestirmela da sola...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Naozaj to zvládnem aj sama...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich könnte das auch alleine schaffen...
+    voiceClip: {fileID: 8300000, guid: 791530ced5158c146ad6fc9b918ee60e, type: 3}
+  - languageCode: pt-BR
+    text: Eu consigo fazer sozinha...
+    voiceClip: {fileID: 8300000, guid: 26c8c9a210bd52144acbeaf97f5510e3, type: 3}
+  - languageCode: nl
+    text: Ik kan het echt prima alleen, hoor…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 大丈夫ですよ、私一人で作れますから！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я справді можу впоратися й сама...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මට ඇත්තටම තනියම කරන්න පුළුවන්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 95dbc37a0bd14f44e895e33067dfc936, type: 2}
+  voiceClip: {fileID: 8300000, guid: 94882995e43b96746b9dc936fd7cdab2, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

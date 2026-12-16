@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloAlt 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: '*sigh...*'
+  localizedText:
+  - languageCode: ru
+    text: '*вздох...*'
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: '*suspira…*'
+    voiceClip: {fileID: 8300000, guid: 2596204f892b04a48ab9c5366f7af927, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: '*suspira...*'
+    voiceClip: {fileID: 8300000, guid: 9245aef4819ff0c4f90fc8689343ad9a, type: 3}
+  - languageCode: es-MX
+    text: '*suspiro...*'
+    voiceClip: {fileID: 8300000, guid: 1bad2c8fc48a49142b8629a98cbfe149, type: 3}
+  - languageCode: zh-CN
+    text: '*叹气……*'
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: '*soupir...*'
+    voiceClip: {fileID: 8300000, guid: edaf166134ff06740a4d64749193c157, type: 3}
+  - languageCode: pl
+    text: '*sigh...*'
+    voiceClip: {fileID: 8300000, guid: 3eacf240f8aa36f4bb122c02da5cddaf, type: 3}
+  - languageCode: vi
+    text: '*thở dài...*'
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: '*oftat...*'
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: '*Huft...*'
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: '*sigh...*'
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: '*İç çeker...*'
+    voiceClip: {fileID: 8300000, guid: 6e0c5badc1c63ca40892654742cd21eb, type: 3}
+  - languageCode: it
+    text: '*sigh...*'
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: '*vzdych...*'
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: '*seufz...*'
+    voiceClip: {fileID: 8300000, guid: d8f2cc938b643924b900fc23c004ead9, type: 3}
+  - languageCode: pt-BR
+    text: '*suspiro...*'
+    voiceClip: {fileID: 8300000, guid: 06b8b1384f14c4940b69d83e1c8ea0b9, type: 3}
+  - languageCode: nl
+    text: '*zucht...*'
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: はぁ…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: '*зітхає...*'
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: 'හ්ම්… '
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b8dc6782879cf344596cbced4028a761, type: 2}
+  voiceClip: {fileID: 8300000, guid: 5364542f9a925594ba49654e0e098520, type: 3}
+  speakerName: Kind
+  delay: 2.75
+  expression: Annoyed
+  lookBehavior:
+    id: Sideye
+    emotion: Annoyed
+    duration: 3
+    useOffset: 1
+    offset: {x: 0, y: 0, z: 1}
+    useWeights: 1
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.9
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

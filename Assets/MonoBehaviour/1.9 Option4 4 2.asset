@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option4 4 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...but I do want to know if you ever get lonely around here.
+  localizedText:
+  - languageCode: ru
+    text: ...но мне очень интересно, не бывает ли тебе здесь одиноко.
+    voiceClip: {fileID: 8300000, guid: c15cde3fdb921cf4badcf7b55d7f3d05, type: 3}
+  - languageCode: pt-PT
+    text: … Mas alguma vez ficas a sentir-te solitária por aqui?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...pero quería preguntarte si alguna vez te sientes sola aquí.
+    voiceClip: {fileID: 8300000, guid: b7e58d0ccb19d8743a1a595db30b0741, type: 3}
+  - languageCode: es-MX
+    text: ... pero, me gustaría saber si te sientes sola por aquí.
+    voiceClip: {fileID: 8300000, guid: c8de64c8aad9c334e95009f8c14bb2a5, type: 3}
+  - languageCode: zh-CN
+    text: ……但我还是想知道，你一个人在这里会不会觉得孤独。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: '...mais j''aimerais savoir : est-ce que tu te sens seule parfois ? Dans cet endroit ?'
+    voiceClip: {fileID: 8300000, guid: 4791307407895764b889f6694570d57d, type: 3}
+  - languageCode: pl
+    text: ...ale chciałbym wiedzieć, czy czasem czujesz się tu samotna.
+    voiceClip: {fileID: 8300000, guid: 900ed009e0541e943895ba816f70dbd2, type: 3}
+  - languageCode: vi
+    text: ...nhưng tôi muốn biết liệu bạn có bao giờ cảm thấy cô đơn khi ở đây không.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...dar vreau să știu dacă te simți vreodată singură pe aici.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...tapi aku pengen tahu apa kamu pernah merasa kesepian di sini.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...pero gusto ko lang malaman kung nalulungkot ka ba minsan dito.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ...Ama burda yalnız hissedip hissetmediğini merak ediyorum
+    voiceClip: {fileID: 8300000, guid: 0bf7d5ed927f20740bd0857eae8c4f77, type: 3}
+  - languageCode: it
+    text: ...Ma volevo sapere se ti sentissi mai sola a stare qui.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …ale chcem vedieť, či sa tu niekedy cítiš osamelá.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...aber ich möchte wissen, ob du dich hier manchmal einsam fühlst.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: ...mas eu realmente quero saber se você se sente sozinha por aqui.
+    voiceClip: {fileID: 8300000, guid: a6a9fa4bfa6ca864a83bff1170bb7452, type: 3}
+  - languageCode: nl
+    text: …maar ik wil toch weten of je je hier weleens eenzaam voelt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …ここにいるとき、寂しくなることはある？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...але мені справді цікаво, чи не буває тобі тут самотньо.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …ඒත් මෙහෙදි ඔයාට කවදාවත් තනිකමක් දැනෙනවද කියලා දැනගන්න ඕනේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 589c8baeb13bbf641ab35cc7b48a9bb8, type: 2}
+  voiceClip: {fileID: 8300000, guid: 295ad78b94579bd4e866f05553ac205b, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Sad
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 2 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Well...
+  localizedText:
+  - languageCode: ru
+    text: Ну...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Bem...
+    voiceClip: {fileID: 8300000, guid: 20c1ceb346cc60a4e8eec2ce0cef94b8, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bueno...
+    voiceClip: {fileID: 8300000, guid: 30e9682f45caad745b0394ae86ab5dbd, type: 3}
+  - languageCode: es-MX
+    text: Bueno...
+    voiceClip: {fileID: 8300000, guid: d9015e55f1088e241af2d347059502af, type: 3}
+  - languageCode: zh-CN
+    text: 嗯……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Eh bien...
+    voiceClip: {fileID: 8300000, guid: 2411fcbad14db454f8fe734eb85ebf42, type: 3}
+  - languageCode: pl
+    text: Cóż...
+    voiceClip: {fileID: 8300000, guid: 26e9c74611425c24ab8733c9cdb3c9f4, type: 3}
+  - languageCode: vi
+    text: Tốt...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ei bine...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Yah...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Well...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani...
+    voiceClip: {fileID: 8300000, guid: 320cf4f992c32f442b67769b1a1ad6d3, type: 3}
+  - languageCode: it
+    text: Beh...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: no...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nun...
+    voiceClip: {fileID: 8300000, guid: cf59b69ad70790d4882a0e820dc1b491, type: 3}
+  - languageCode: pt-BR
+    text: Bom...
+    voiceClip: {fileID: 8300000, guid: 9d26ebad7befca24289cf2189800fe5b, type: 3}
+  - languageCode: nl
+    text: Well...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えっと…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හ්ම්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 06ec56110daa05f488dc8ed0b4ad8993, type: 2}
+  voiceClip: {fileID: 8300000, guid: 5b1b6668b784bf24c9148543d90ad4ef, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

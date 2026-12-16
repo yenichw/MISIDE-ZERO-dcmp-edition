@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Okay... what about things like light switches and whatnot?
+  localizedText:
+  - languageCode: ru
+    text: Окей... а как насчёт всяких выключателей света и тому подобного?
+    voiceClip: {fileID: 8300000, guid: 6fbaceb54b890534fa033527bf3dd6fd, type: 3}
+  - languageCode: pt-PT
+    text: Okay… E os interruptores e o resto?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Vale... ¿y cosas como los interruptores y tal?
+    voiceClip: {fileID: 8300000, guid: 66400b2f1e3aa9b47a4342435cbf5830, type: 3}
+  - languageCode: es-MX
+    text: Okey... ¿y que pasa con los interruptores o cosas así?
+    voiceClip: {fileID: 8300000, guid: 927366c3588e93f47a9d011c8e772c7b, type: 3}
+  - languageCode: zh-CN
+    text: 好吧……那像电灯开关之类的东西呢？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ok... et pour les trucs simples, genre les interrupteurs ?
+    voiceClip: {fileID: 8300000, guid: afa00f323e42217428d6cccf4091f5ed, type: 3}
+  - languageCode: pl
+    text: Dobra… A takie rzeczy jak włączniki światła?
+    voiceClip: {fileID: 8300000, guid: 55b3048d8fc8e8a4796f3245e91bd7de, type: 3}
+  - languageCode: vi
+    text: Rồi… còn công tắc đèn với mấy thứ tương tự thì sao?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ok... dar lucruri precum întrerupătoarele și tot așa?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Oke... gimana kalau hal-hal kayak saklar lampu dan semacamnya?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Okay... paano yung mga bagay tulad ng light switches at kung ano-ano?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tamam... peki lambalar falan?
+    voiceClip: {fileID: 8300000, guid: 24ee3ee6587929846b87152507ca1bfe, type: 3}
+  - languageCode: it
+    text: Okay… e gli interruttori della luce e cose del genere?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Dobre… A čo vypínače na svetlo a také veci?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Okay... und was ist mit Dingen wie Lichtschaltern und so?
+    voiceClip: {fileID: 8300000, guid: cf072d622696a4942b678d45c99b41e8, type: 3}
+  - languageCode: pt-BR
+    text: Certo... e coisas como interruptores de luz e tal?
+    voiceClip: {fileID: 8300000, guid: 3dc9e7aa1557b324898f0689073811f3, type: 3}
+  - languageCode: nl
+    text: Oké… en dingen als lichtknopjes?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: じゃあ照明のスイッチとかは？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Гаразд... а як щодо вимикачів світла й усього такого?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි… ලයිට් ස්විච් වගේ ඒවා?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b651adaaf3ba204438f1bd9e877d8d20, type: 2}
+  voiceClip: {fileID: 8300000, guid: 401bf1c10f5901944a2a68a1381362ae, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Wardrobe 4 20
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: But if I start hearing noises or smell a dead body in there,
+  localizedText:
+  - languageCode: ru
+    text: Но если я услышу оттуда странные звуки или почувствую запах трупа,
+    voiceClip: {fileID: 8300000, guid: 99f89e6a70fc68245b066884e04f585d, type: 3}
+  - languageCode: pt-PT
+    text: Mas se eu começar a ouvir barulhos ou a cheirar um cadáver por aqui,
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Pero como empiece a oír ruidos o huela a cadáver ahí dentro,
+    voiceClip: {fileID: 8300000, guid: cab1db8224617d947bcc3ead493ad67c, type: 3}
+  - languageCode: es-MX
+    text: Pero si empiezo a oír ruidos o a oler a un cadáver ahí dentro,
+    voiceClip: {fileID: 8300000, guid: 21b0f7a979a2cba4bbc0be62233ef29e, type: 3}
+  - languageCode: zh-CN
+    text: 不过，要是我开始听见里面有奇怪的声音，或者闻到尸体的味道，
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais si je commence à entendre des bruits ou à sentir une odeur de cadavre...
+    voiceClip: {fileID: 8300000, guid: 503a531b9ec92d84eb017c12dc198b62, type: 3}
+  - languageCode: pl
+    text: Ale jak usłyszę stamtąd jakieś hałasy albo poczuję zapach zwłok,
+    voiceClip: {fileID: 8300000, guid: 373e162427e460d4b8fe1205b11d56ae, type: 3}
+  - languageCode: vi
+    text: Nhưng nếu mình nghe tiếng động hay ngửi thấy mùi xác chết trong đó,
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dar dacă încep să aud zgomote sau să miroasă a cadavru acolo,
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi kalau aku mulai dengar suara aneh atau bau bangkai di situ,
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero kung may marinig akong ingay o may maamoy akong bangkay diyan,
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama oradan sesler duymaya ya da ceset kokusu almaya başlarsam,
+    voiceClip: {fileID: 8300000, guid: 80a3ad6aab2500046b75bff00e4f3484, type: 3}
+  - languageCode: it
+    text: Però, se sento dei rumori o puzza di cadavere lì dentro,
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale ak odtiaľ začujem čudné zvuky alebo zacítim mŕtvolu,
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Aber wenn ich irgendwann Geräusche höre oder eine Leiche darin riehe,
+    voiceClip: {fileID: 8300000, guid: 3b973d300651f5842b37c70a3e7fff54, type: 3}
+  - languageCode: pt-BR
+    text: Mas se eu começar a ouvir barulhos ou sentir cheiro de cadáver lá dentro,
+    voiceClip: {fileID: 8300000, guid: 00bbc5834dc302d47aab2df95f503128, type: 3}
+  - languageCode: nl
+    text: Maar als ik daar geluiden hoor of een lijk ruik,
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でも中から物音したり死体の匂いしたら
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Але якщо я почую звідти якісь звуки або відчую запах трупа,
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හැබැයි ඕක ඇතුළෙන් සද්ද ඇහුණොත් හරි මළ සිරුරක ගඳක් ආවොත් හරි,
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 685da1152f629f44b96ba5beaaab5530, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3701a5f56217b3d4784509a0e4ea307f, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

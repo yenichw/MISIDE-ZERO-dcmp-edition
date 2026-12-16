@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life22 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'Besides, you''re offering to help me. '
+  localizedText:
+  - languageCode: ru
+    text: Кроме того, ты предлагаешь мне помощь.
+    voiceClip: {fileID: 8300000, guid: 9645cdd88b1e11340a64dec33f9c31d9, type: 3}
+  - languageCode: pt-PT
+    text: E tu também te estás a oferecer para ajudar-me.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Además, ya que te estás ofreciendo a ayudarme...
+    voiceClip: {fileID: 8300000, guid: 7a5a676a807cfcb47aff2ad44ac0d62f, type: 3}
+  - languageCode: es-MX
+    text: Tú ya me has ayudado mucho...
+    voiceClip: {fileID: 8300000, guid: 90bc66ff4fe01db4aae7ec743121a110, type: 3}
+  - languageCode: zh-CN
+    text: 再说，你都主动提出要帮我了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu as la gentillesse de me proposer à manger,
+    voiceClip: {fileID: 8300000, guid: 4e33bc2893c4b2041920d6f64c76697b, type: 3}
+  - languageCode: pl
+    text: Zresztą, oferujesz mi swoją pomoc.
+    voiceClip: {fileID: 8300000, guid: a7b8f3a572596d24999e725af9f7ffef, type: 3}
+  - languageCode: vi
+    text: Ngoài ra, bạn đang đề nghị giúp đỡ tôi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: În plus, tu te oferi să mă ajuți.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Lagipula, kamu sudah nawarin bantuan.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Bukod doon, inaanyayahan mo akong tumulong.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bana yardım etmeyi teklif ettin.
+    voiceClip: {fileID: 8300000, guid: f655a0fedf2744849877cb8f409a7946, type: 3}
+  - languageCode: it
+    text: Intotre, ti sei già offerta di aiutarmi.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Okrem toho mi ponúkaš pomoc.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Außerdem bietest du mir ja auch Hilfe an.
+    voiceClip: {fileID: 8300000, guid: d87ba2593079d2c45b54ddc665ef9c08, type: 3}
+  - languageCode: pt-BR
+    text: Além disso, você está se oferecendo para me ajudar.
+    voiceClip: {fileID: 8300000, guid: 6a22b45e6fbfee94f99310aa4b9c36f8, type: 3}
+  - languageCode: nl
+    text: Je biedt tenslotte ook aan om mij te helpen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それに、君が手伝ってくれるんだし
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: До того ж, ти ж пропонуєш допомогу мені.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අනික, ඔයා මට උදව් කරන්න යනවනේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: fe4827ce787bf2546accaadcc79c1785, type: 2}
+  voiceClip: {fileID: 8300000, guid: 1db6a318fa458a3469cb362bf37b08c1, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

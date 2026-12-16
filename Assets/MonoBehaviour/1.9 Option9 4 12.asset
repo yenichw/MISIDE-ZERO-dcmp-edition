@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Why didn't you just lead with that?
+  localizedText:
+  - languageCode: ru
+    text: Почему ты сразу об этом не сказала?
+    voiceClip: {fileID: 8300000, guid: 32137818799735544881582f82ff7c8d, type: 3}
+  - languageCode: pt-PT
+    text: Porque é que não começaste logo por aí?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Por qué no has empezado por ahí?
+    voiceClip: {fileID: 8300000, guid: 3d8c27e492e9cd845b4b9428984c2fdc, type: 3}
+  - languageCode: es-MX
+    text: ¿Por qué no dijiste eso desde el principio?
+    voiceClip: {fileID: 8300000, guid: 8324d049531814e4ba9ce4102dcc8dfc, type: 3}
+  - languageCode: zh-CN
+    text: 你怎么不一开始就直说呢？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais pourquoi tu n'as pas commencé par là ?
+    voiceClip: {fileID: 8300000, guid: 818cfc09b50226146adaf05a3acee62e, type: 3}
+  - languageCode: pl
+    text: Czemu od tego nie zaczęłaś?
+    voiceClip: {fileID: 8300000, guid: 3c5efbb94b2a0be41985c5d0b483354e, type: 3}
+  - languageCode: vi
+    text: Tại sao bạn không dẫn đầu với điều đó?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: De ce nu ai spus asta din prima?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kenapa nggak bilang dari tadi?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Bakit 'di mo na lang sinabi agad yun?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Neden açıkça sormadın ?
+    voiceClip: {fileID: 8300000, guid: 0ca25f269fb28b74891ebd77e736329c, type: 3}
+  - languageCode: it
+    text: Perché non hai iniziato direttamente da quello?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Prečo si to nepovedala rovno?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Warum hast du das nicht gleich gesagt?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Por que não disse isso antes?
+    voiceClip: {fileID: 8300000, guid: 4506636aab4ee814fb2ce6d121e47482, type: 3}
+  - languageCode: nl
+    text: Waarom zei je dat niet meteen?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それを最初に言えばよかったのに。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Чому ти одразу з цього не почала?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඉතින් මුලින්ම ඒක කිව්වේ නැත්තේ ඇයි?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c54b149e283e5584d8e658d7bdb8adaa, type: 2}
+  voiceClip: {fileID: 8300000, guid: 01796096949ca3a4c9e10adf6a388653, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

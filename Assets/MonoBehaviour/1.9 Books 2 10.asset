@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Heh, I getcha.
+  localizedText:
+  - languageCode: ru
+    text: Ага, понял.
+    voiceClip: {fileID: 8300000, guid: 77862d4a82f92a0458efa385caf490da, type: 3}
+  - languageCode: pt-PT
+    text: Heh, entendo-te.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Jeje, te entiendo.
+    voiceClip: {fileID: 8300000, guid: 87ff202731b47d94ba19a1da1285a6a8, type: 3}
+  - languageCode: es-MX
+    text: Jeje, te entiendo.
+    voiceClip: {fileID: 8300000, guid: 97943e1305385ef42982363d66b23b2c, type: 3}
+  - languageCode: zh-CN
+    text: 哈，我懂你意思。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ha ha,  je vois le genre.
+    voiceClip: {fileID: 8300000, guid: 66014704c92faa948a6819594a074e76, type: 3}
+  - languageCode: pl
+    text: Heh, czaję.
+    voiceClip: {fileID: 8300000, guid: fa7a217034260124f9354663819a03a5, type: 3}
+  - languageCode: vi
+    text: Heh, tôi hiểu rồi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Heh, înțeleg.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Heh, aku paham kok.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Heh, gets kita.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Heh, seni anlıyorum.
+    voiceClip: {fileID: 8300000, guid: bbecd6b6cf76b65419ec211fe06d8b52, type: 3}
+  - languageCode: it
+    text: Heh, ti capisco.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Heh, chápem.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Heh, verstehe ich.
+    voiceClip: {fileID: 8300000, guid: fcb48769487b37146970d310665b4a74, type: 3}
+  - languageCode: pt-BR
+    text: Heh, entendo.
+    voiceClip: {fileID: 8300000, guid: 3887d306645ce5942b620c46828f6f66, type: 3}
+  - languageCode: nl
+    text: Ah, die voel ik wel
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: はは、わかるよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хех, розумію.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හෙහ්, මට තේරෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 5471d67caafda314da8ddbf38ca8c3b8, type: 2}
+  voiceClip: {fileID: 8300000, guid: cb47f470b386a184eb85bb7be88a5a94, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 4
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

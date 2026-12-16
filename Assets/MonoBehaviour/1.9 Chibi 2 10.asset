@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Chibi 2 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'Don''t worry though! '
+  localizedText:
+  - languageCode: ru
+    text: Но не волнуйся!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Mas não te preocupes!
+    voiceClip: {fileID: 8300000, guid: 32e86a173637c1543984fb71d6e6af0c, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Pero no te preocupes!
+    voiceClip: {fileID: 8300000, guid: c631df804f690714fb77b2b9eac1ab87, type: 3}
+  - languageCode: es-MX
+    text: ¡Pero no te preocupes!
+    voiceClip: {fileID: 8300000, guid: 933c9ba88720ce248bae0e51eaa98a88, type: 3}
+  - languageCode: zh-CN
+    text: 不过别担心！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais ne t’en fais pas !
+    voiceClip: {fileID: 8300000, guid: 3afd0c9cd6399c242b9e4db694b904b5, type: 3}
+  - languageCode: pl
+    text: Ale nie martw się!
+    voiceClip: {fileID: 8300000, guid: 89acb9bc1d04aea4c81a1b58b225cd3b, type: 3}
+  - languageCode: vi
+    text: Cũng đừng lo lắng!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dar nu-ți face griji!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi jangan khawatir!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Huwag kang magalala!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama önemli değil!
+    voiceClip: {fileID: 8300000, guid: 56bd960590b33664da0cb64cd62d8880, type: 3}
+  - languageCode: it
+    text: Non preoccuparti però!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nebojte sa však!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Aber keine Sorge!
+    voiceClip: {fileID: 8300000, guid: 0d341998319944e438c7ca00d4992b8e, type: 3}
+  - languageCode: pt-BR
+    text: Mas não se preocupe!
+    voiceClip: {fileID: 8300000, guid: eaeb36413c8bc71459bfef1545407694, type: 3}
+  - languageCode: nl
+    text: Maar maak je niet druk!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でも安心してください！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Але не хвилюйся!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒත් දුක් වෙන්න එපා!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7266d6f841b2a6f42a513a7067927ec1, type: 2}
+  voiceClip: {fileID: 8300000, guid: ca04d9ffca78f0941977ed792b2603f9, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

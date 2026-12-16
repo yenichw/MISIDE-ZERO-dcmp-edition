@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 17
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Just... my world isn't as shiny.
+  localizedText:
+  - languageCode: ru
+    text: Просто... мой мир не такой яркий.
+    voiceClip: {fileID: 8300000, guid: 55934306cd4ff794ba184a31df366608, type: 3}
+  - languageCode: pt-PT
+    text: É só que… O meu mundo não é tão reluzente.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Es que... mi mundo no es tan brillante.
+    voiceClip: {fileID: 8300000, guid: 5170ae5456533f5428ca1fb4686defb5, type: 3}
+  - languageCode: es-MX
+    text: Es que... mi mundo no es tan brillante.
+    voiceClip: {fileID: 8300000, guid: f0fe159b71c11624aab26b8709d9e63b, type: 3}
+  - languageCode: zh-CN
+    text: 只是……我的世界没这么光鲜亮丽。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C’est juste que... mon monde n’est pas aussi radieux que celui-ci.
+    voiceClip: {fileID: 8300000, guid: 9baa2823f2e07134f99f05d6a91708f6, type: 3}
+  - languageCode: pl
+    text: Po prostu... mój świat nie jest tak piękny.
+    voiceClip: {fileID: 8300000, guid: 65c0dfdb71f967447a6d64993da48fc2, type: 3}
+  - languageCode: vi
+    text: Chỉ là... thế giới của tôi không hào nhoáng như vậy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Doar că... lumea mea nu e atât de strălucitoare.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Cuma... duniaku nggak seberkilau ini.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kasi... hindi ganun ka-makintab ang mundo ko.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sadece.. benim dünyam burası kadar parlak değil.
+    voiceClip: {fileID: 8300000, guid: d1f51330385ad304f8f6b4cbb5bf0a2b, type: 3}
+  - languageCode: it
+    text: È solo che… il mio mondo non è così luminoso.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Len… môj svet nie je taký žiarivý.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Meine Welt ist einfach nicht so strahlend.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: É só que... meu mundo não é tão brilhante.
+    voiceClip: {fileID: 8300000, guid: 0a3aa0c19d088c749930ac920a85cd99, type: 3}
+  - languageCode: nl
+    text: Het is gewoon… mijn wereld is niet zo stralend.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: うーん…俺の世界はそんなに明るくないかな。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Просто... мій світ не такий яскравий.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේකයි… මගේ ලෝකේ මෙච්චර එළිය නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 11f1cbbc74e5bc84db8e55076cbb2fcb, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3d76bbf77066a924da43228bb495adc5, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Neutral
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

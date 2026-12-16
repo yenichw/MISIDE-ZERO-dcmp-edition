@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option4 4 18
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: That being said, we're still social creatures.
+  localizedText:
+  - languageCode: ru
+    text: Учитывая все вышесказанное, мы по-прежнему остаемся социальными существами.
+    voiceClip: {fileID: 8300000, guid: b53f21a04ebd86f488a46e4b31e52c54, type: 3}
+  - languageCode: pt-PT
+    text: Mas, somos criaturas sociais.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Dicho esto, seguimos siendo seres sociales.
+    voiceClip: {fileID: 8300000, guid: f4318f801e40e8d4fad99c2f4f282a78, type: 3}
+  - languageCode: es-MX
+    text: Pero igual, uno necesita compañía.
+    voiceClip: {fileID: 8300000, guid: b442bc5926822eb408afa08725c02dc9, type: 3}
+  - languageCode: zh-CN
+    text: 不过话又说回来，我们终究是群居生物。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Pourtant, on ne peut pas nier notre nature sociale.
+    voiceClip: {fileID: 8300000, guid: 0dd6ba616edbf7848ab05edd41fc5bdf, type: 3}
+  - languageCode: pl
+    text: Tak czy inaczej, wciąż jesteśmy towarzyskimi stworzeniami.
+    voiceClip: {fileID: 8300000, guid: aaed05ed5428b2e4a84472f57050908f, type: 3}
+  - languageCode: vi
+    text: Nói như vậy, chúng ta vẫn là những sinh vật xã hội.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Totuși, suntem ființe sociale.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi tetap saja, kita ini makhluk sosial.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero ganun pa man, social creatures pa rin tayo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yine de sonuçta sosyal varlıklarız.
+    voiceClip: {fileID: 8300000, guid: 305a4a5fe3cf2e044bbaab732f8d1636, type: 3}
+  - languageCode: it
+    text: Detto questo, siamo pur sempre creature sociali.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale aj tak sme spoločenské tvory.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Trotzdem sind wir soziale Wesen.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Ainda assim, somos seres sociais.
+    voiceClip: {fileID: 8300000, guid: 35c21365b909ea4458af9663ab79cecc, type: 3}
+  - languageCode: nl
+    text: Tegelijkertijd zijn we nou eenmaal sociale wezens.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それでも、俺らはやっぱり誰かと一緒にいたくなる生き物だから
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Утім, ми все одно соціальні істоти.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒ වුණත් අපි එකිනෙකා එක්ක ඉන්න ආස සත්තුනේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 72fce42b2b5560047a0ef53972923f63, type: 2}
+  voiceClip: {fileID: 8300000, guid: e91c96d0fb13b2947b3ef5ac35833674, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0.04, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.4
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

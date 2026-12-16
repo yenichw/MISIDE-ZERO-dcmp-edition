@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 2 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'm doing fine, Zero. Thank you for asking.
+  localizedText:
+  - languageCode: ru
+    text: Я в порядке, Зеро. Спасибо, что спросил.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Estou bem, Zero. Obrigada por perguntares.
+    voiceClip: {fileID: 8300000, guid: 4cadda8727cdf5145b8e87c4343ac2b5, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Estoy bien, Zero. Gracias por preguntar.
+    voiceClip: {fileID: 8300000, guid: b7c323ec5b948fa4d808fd00f9812a9a, type: 3}
+  - languageCode: es-MX
+    text: Estoy bien, Zero. Gracias por preguntar.
+    voiceClip: {fileID: 8300000, guid: f45a15187c06aab45b786498370921c3, type: 3}
+  - languageCode: zh-CN
+    text: 我很好，Zero。谢谢你关心。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oui ça va, Zéro. Merci de t'en inquiéter.
+    voiceClip: {fileID: 8300000, guid: 75cedc5331e4752409bdf895469a980e, type: 3}
+  - languageCode: pl
+    text: Wszystko dobrze, Zero. Dziękuję, że pytasz.
+    voiceClip: {fileID: 8300000, guid: 0bbbd8fb2858ff0439fb1e0e0177fd7e, type: 3}
+  - languageCode: vi
+    text: Tôi ổn, Zero. Cảm ơn bạn đã hỏi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sunt bine, Zero. Mulțumesc că întrebi.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku baik-baik saja, Zero. Terima kasih sudah bertanya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ok lang ako, Zero. Salamat sa pagtatanong.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: İyiyim, Zero. Sorduğun için teşekkürler.
+    voiceClip: {fileID: 8300000, guid: d8a0ba1e5dbb97d44941b8fe98da6560, type: 3}
+  - languageCode: it
+    text: Sto bene. Grazie per avermelo chiesto.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Mám sa dobre, Zero. ďakujem za opýtanie.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Mir geht es gut,Zero. Danke der Nachfrage.
+    voiceClip: {fileID: 8300000, guid: 1ad2f570636cde141874e866214efaaa, type: 3}
+  - languageCode: pt-BR
+    text: Estou ótima. fico feliz que tenha perguntado.
+    voiceClip: {fileID: 8300000, guid: 191d54729c3757d4e8ec836158e582b0, type: 3}
+  - languageCode: nl
+    text: Prima, Zero. Lief dat je het vraagt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 元気ですよ、Zeroさん聞いてくれてありがとうございます
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я в порядку, Зеро. Дякую, що спитав.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම හොඳින්, සීරෝ. ඇහුවට ස්තූතියි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 34878ee28fb4b4448b983e1429dc15aa, type: 2}
+  voiceClip: {fileID: 8300000, guid: 26340855b06d91f4f8311eb837e0e327, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

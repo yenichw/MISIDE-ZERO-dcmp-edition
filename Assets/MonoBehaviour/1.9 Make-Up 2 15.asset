@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Make-Up 2 15
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Most of my look is natural.
+  localizedText:
+  - languageCode: ru
+    text: Большая часть моего образа естественна.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: A maior parte da minha aparência é natural.
+    voiceClip: {fileID: 8300000, guid: 24db85f76721bb94dad1ce6435767824, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: La mayoría de mi apariencia es natural.
+    voiceClip: {fileID: 8300000, guid: f5dc08bba68f264408de17192ccf6889, type: 3}
+  - languageCode: es-MX
+    text: La mayoría de mi apariencia es natural.
+    voiceClip: {fileID: 8300000, guid: b1db8f2228c8b2a40a6c64c1d5e63805, type: 3}
+  - languageCode: zh-CN
+    text: 我的大部分外貌其实都是天生的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Sinon, le reste de mon visage est strictement naturel.
+    voiceClip: {fileID: 8300000, guid: 459b57bc867727b4cab5938ae9ef155e, type: 3}
+  - languageCode: pl
+    text: Zdecydowana większość mojego wyglądu jest naturalna.
+    voiceClip: {fileID: 8300000, guid: 82811d14cd6bbee4fa22675d591c2a2a, type: 3}
+  - languageCode: vi
+    text: Hầu hết vẻ ngoài của tôi là tự nhiên.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Restul aspectului meu este natural.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Sisa penampilanku yang lain sih alami.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Natural naman itsura ko.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Görünüşümün büyük bir kısımı doğal
+    voiceClip: {fileID: 8300000, guid: 2f8672d39070dd24fbe667975b0ccf4e, type: 3}
+  - languageCode: it
+    text: Ma la maggior parte del mio aspetto è al naturale.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Väčšina môjho vzhľadu je prirodzená.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Der Großteil meines Aussehens ist natürlich.
+    voiceClip: {fileID: 8300000, guid: d5a3d9df66c68df4ebef519ee10de690, type: 3}
+  - languageCode: pt-BR
+    text: A maior parte do meu visual é natural.
+    voiceClip: {fileID: 8300000, guid: 753d25e7e7b39214399addabf25c44c4, type: 3}
+  - languageCode: nl
+    text: Mijn uiterlijk is vrijwel puur natuur.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ほとんどは自然な見た目ですけどね。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Більша частина мого образу - натуральна.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අනිත් හැමදේම වගේ මගේ ස්වාභාවික පෙනුම.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c2398e895cb159a4db7e866709b0ce43, type: 2}
+  voiceClip: {fileID: 8300000, guid: e656ab44dd6181b48924f3de1b7a627a, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smug
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I suppose I am, yeah.
+  localizedText:
+  - languageCode: ru
+    text: Полагаю так, ага.
+    voiceClip: {fileID: 8300000, guid: f84e407fce9bd474894d4f694710f12e, type: 3}
+  - languageCode: pt-PT
+    text: Suponho que sim, sim.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Supongo.
+    voiceClip: {fileID: 8300000, guid: 4e341ae707e79984bb1ad531d6a5da42, type: 3}
+  - languageCode: es-MX
+    text: No... Si lo soy...
+    voiceClip: {fileID: 8300000, guid: 558eb14648f5f5742b4df11603d05c8f, type: 3}
+  - languageCode: zh-CN
+    text: 我想是吧。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Si, bien sûr que si.
+    voiceClip: {fileID: 8300000, guid: a95cb878671d8254a9db3a4c3545c174, type: 3}
+  - languageCode: pl
+    text: Wydaję mi się, że tak, jestem.
+    voiceClip: {fileID: 8300000, guid: ac54035d95c277844a7ebe2938f5cc83, type: 3}
+  - languageCode: vi
+    text: Tôi cho là vậy, đúng vậy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Presupun că sunt, da.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Yah, kayaknya sih iya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Siguro nga, oo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sanırım öyleyim, evet...
+    voiceClip: {fileID: 8300000, guid: 33b79803a6042b8409145f7b842aa0cc, type: 3}
+  - languageCode: it
+    text: Suppongo di sì.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Asi hej.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich schätze schon, ja.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Acho que sou.
+    voiceClip: {fileID: 8300000, guid: d1efb6983e7a5944e9b151fc56e5151f, type: 3}
+  - languageCode: nl
+    text: Volgens mij wel, ja.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: まあ…そうなんだけどさ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Мабуть, так, ага.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්, වෙන්න ඇති.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c71f3c3d5358a0c4f9bdaa909940afb8, type: 2}
+  voiceClip: {fileID: 8300000, guid: 9c5a5b1b60cd06d4d8f7db511f3ec1bb, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

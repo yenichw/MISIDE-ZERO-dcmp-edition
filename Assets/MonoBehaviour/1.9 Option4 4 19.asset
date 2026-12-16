@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option4 4 19
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Even the most introverted of us need company from time to time.
+  localizedText:
+  - languageCode: ru
+    text: Даже самым интровертным из нас время от времени нужна компания.
+    voiceClip: {fileID: 8300000, guid: 06399f5eb3f757647883d3849bd134db, type: 3}
+  - languageCode: pt-PT
+    text: Até os mais introvertidos precisam de companhia de tempos em tempos.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Hasta los más introvertidos necesitamos un poco de vida social.
+    voiceClip: {fileID: 8300000, guid: 1a9836fa8c7084d40b7e487a5ab216a6, type: 3}
+  - languageCode: es-MX
+    text: Hasta la persona más introvertida necesita socializar cada tanto.
+    voiceClip: {fileID: 8300000, guid: 02cfb841a239b184b9d755bb879a0d26, type: 3}
+  - languageCode: zh-CN
+    text: 即使是最内向的人，偶尔也需要有人陪伴。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Même les plus solitaires d'entre nous ont besoin d'un peu de compagnie de temps en temps.
+    voiceClip: {fileID: 8300000, guid: 9146ff7315be8bc47958d074e0b2423a, type: 3}
+  - languageCode: pl
+    text: I nawet najwięksi introwertycy od czasu do czasu tego potrzebują.
+    voiceClip: {fileID: 8300000, guid: 2ac873a149f321e4f88d11e31f462ab6, type: 3}
+  - languageCode: vi
+    text: Ngay cả những người hướng nội nhất trong chúng ta cũng thỉnh thoảng cần có bạn đồng hành.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Chiar și cei mai introvertiți dintre noi au nevoie de companie din când în când.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Bahkan orang paling introvert pun butuh teman sesekali.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kahit yung pinakaintrovert sa atin, kailangan din ng kasama paminsan-minsan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: En içe dönük olanlarımızın bile zaman zaman birilerine ihtiyacı oluyor.
+    voiceClip: {fileID: 8300000, guid: 59fecbfe8d970d043b50354d5d2466c6, type: 3}
+  - languageCode: it
+    text: Anche le persone più introverse hanno bisogno di compagnia, di tanto in tanto.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Aj ten najväčší introvert občas potrebuje spoločnosť.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Selbst die introvertiertesten von uns brauchen hin und wieder Gesellschaft.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Mesmo os mais introvertidos precisam de companhia de vez em quando.
+    voiceClip: {fileID: 8300000, guid: 5ad3c188b2d93c640885a2031a502b13, type: 3}
+  - languageCode: nl
+    text: Zelfs de grootste introvert wil af en toe gezelschap.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: どんなに引っ込み思案でも、たまには誰かと一緒にいたくなるからね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Навіть найбільшим інтровертам час від часу потрібна компанія.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: තනියම ඉන්න කොච්චර කැමති කෙනෙක් වුණත් ඉඳලා හිටලා කවුරුහරි ළඟින් ඉන්න ඕනේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 04381662b4d21f745b14d123eca096bc, type: 2}
+  voiceClip: {fileID: 8300000, guid: cf05ad9155d2cd94887e4c05a030d9e7, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Love
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0.04, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.4
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

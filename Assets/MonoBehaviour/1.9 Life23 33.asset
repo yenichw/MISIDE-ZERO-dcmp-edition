@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 33
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You're welcome anytime, Zero.
+  localizedText:
+  - languageCode: ru
+    text: Заходи, когда захочешь, Зеро.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: És bem-vindo sempre que quiseres, Zero.
+    voiceClip: {fileID: 8300000, guid: a8ad0e2e1c4b85443b6f10f991a9cd50, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Eres bienvenido siempre que quieras, Zero.
+    voiceClip: {fileID: 8300000, guid: 4321c997db8f2424190568b65c90d9ce, type: 3}
+  - languageCode: es-MX
+    text: Eres bienvenido siempre que quieras, Zero.
+    voiceClip: {fileID: 8300000, guid: 65963a3e2c9d3ee46860efd01d4e1d78, type: 3}
+  - languageCode: zh-CN
+    text: Zero，你随时都可以来。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu sais que tu es le bienvenu quand tu veux, Zéro.
+    voiceClip: {fileID: 8300000, guid: 57ceb8c2992bcf045af1824a241267ca, type: 3}
+  - languageCode: pl
+    text: Jesteś tu zawsze mile widziany, Zero.
+    voiceClip: {fileID: 8300000, guid: e72d4fd5d36eb5a4eb15f7f77a255116, type: 3}
+  - languageCode: vi
+    text: Bạn luôn được chào đón, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ești binevenit oricând, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu boleh datang kapan saja, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Malugod kang tanggap palagi, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ne zaman istersen gelebilirsin, Zero.
+    voiceClip: {fileID: 8300000, guid: 2f91e339ce244414cb0a4e718731bcb6, type: 3}
+  - languageCode: it
+    text: Qui sei sempre il benvenuto, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: U mňa si kedykoľvek vítaný, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du bist jederzeit willkommen, Zero.
+    voiceClip: {fileID: 8300000, guid: 47ca56cd06a3bb74daa522ea09ab8586, type: 3}
+  - languageCode: pt-BR
+    text: Você sempre será bem vindo aqui, Zero.
+    voiceClip: {fileID: 8300000, guid: ecfbd6900018e11418a07c540ee07c2f, type: 3}
+  - languageCode: nl
+    text: Je bent hier altijd welkom, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いつでも来てくださいね、Zeroさん
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Заходь коли завгодно, Зеро.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: සීරෝ, ඔයාට ඕනෙ වෙලාවක මෙහෙ එන්න පුළුවන්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 02a18e066e567954baf8f8f588177d6c, type: 2}
+  voiceClip: {fileID: 8300000, guid: d75923c7f70543a479c13e1c3e13cca1, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

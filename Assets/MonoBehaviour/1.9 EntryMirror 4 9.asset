@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 EntryMirror 4 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...to take strain off the theoretical CPU?
+  localizedText:
+  - languageCode: ru
+    text: ...чтобы разгрузить теоретический процессор?
+    voiceClip: {fileID: 8300000, guid: 21fbc774abdccaf409c060c579cdd41c, type: 3}
+  - languageCode: pt-PT
+    text: … Para aliviar a CPU hipotética?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...¿para no sobrecargar al supuesto procesador?
+    voiceClip: {fileID: 8300000, guid: 290a3017d849f1b49b8f346efacb637c, type: 3}
+  - languageCode: es-MX
+    text: …¿para no sobrecargar a la CPU hipotética?
+    voiceClip: {fileID: 8300000, guid: 811fa29e591a981478cfe659ec563b4c, type: 3}
+  - languageCode: zh-CN
+    text: ……这样可以减轻理论上那颗 CPU 的负担？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je vois, c'est pour éviter de surcharger le processeur théorique ?
+    voiceClip: {fileID: 8300000, guid: 57dabc63a1ec6a547a1fe2fb4862d30f, type: 3}
+  - languageCode: pl
+    text: …żeby odciążyć ten teoretyczny procesor?
+    voiceClip: {fileID: 8300000, guid: 2221d3ab640d88c43af7211f8c9f7522, type: 3}
+  - languageCode: vi
+    text: …để cái CPU giả định đó đỡ phải gánh thêm việc?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...ca să nu solicite prea tare „CPU-ul” teoretic?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...buat ngurangin beban CPU-nya gitu?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...para bawas sakit sa theoretical CPU?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Merkezi işletme sistemine yük olmasın diye mi?
+    voiceClip: {fileID: 8300000, guid: f2bdf6236bcddaf45bfbadce4b2282a8, type: 3}
+  - languageCode: it
+    text: …per alleggerire il carico di quella CPU ipotetica?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …aby ten hypotetický procesor nemal toľko práce?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...um die theoretische CPU zu entlasten?
+    voiceClip: {fileID: 8300000, guid: 506b05ce3da1b18458db0f48679d4ac9, type: 3}
+  - languageCode: pt-BR
+    text: ...para aliviar a carga da tal CPU teórica?
+    voiceClip: {fileID: 8300000, guid: 33744e75b9b31b647b6c643bfef35f60, type: 3}
+  - languageCode: nl
+    text: …om die denkbeeldige processor te ontlasten?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: つまり、仮想CPUの負荷を減らすためってこと？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...щоб не навантажувати теоретичний процесор?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …ඒ තියෙනවා කියලා හිතන CPU එකේ වැඩ අඩු කරන්නද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 773fe6c9f35f4e94ab01acfbf5dafed6, type: 2}
+  voiceClip: {fileID: 8300000, guid: 273210376dca9664fbaee1a10ecdf8a5, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 End1 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I mean, I could if you-
+  localizedText:
+  - languageCode: ru
+    text: Ну, я мог бы, если ты-
+    voiceClip: {fileID: 8300000, guid: 6b9dffc9c7050f649a3229077367282e, type: 3}
+  - languageCode: pt-PT
+    text: Quer dizer, eu podia se tu-
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: A ver, podría si tú-
+    voiceClip: {fileID: 8300000, guid: 283ef8c4783301541a10b834327a47e2, type: 3}
+  - languageCode: es-MX
+    text: Yo encantantado, si tú-
+    voiceClip: {fileID: 8300000, guid: a319a26db954ff84dad8c906f8d222a8, type: 3}
+  - languageCode: zh-CN
+    text: 我是说，如果你……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bah, je pourrais, si jamais tu-
+    voiceClip: {fileID: 8300000, guid: 5fb30deca56cd6d4d9e9dc1e43dbfe71, type: 3}
+  - languageCode: pl
+    text: Znaczy, mógłbym, jeśli ty…
+    voiceClip: {fileID: 8300000, guid: 93b65aa28cc62384b913449866af7015, type: 3}
+  - languageCode: vi
+    text: Ý mình là, mình có thể ở lại nếu cậu—
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Adică, aș putea dacă tu-
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Maksudku, aku bisa saja kalau kamu-
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ibig kong sabihin, pwede naman ako kung-
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani, sen istersen kalabilirim—
+    voiceClip: {fileID: 8300000, guid: 80ccea0359af4df48b4f765c032d4fb3, type: 3}
+  - languageCode: it
+    text: Cioè, potrei, se tu…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Teda, mohol by som, ak ti to—
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich meine, ich könnte, wenn du-
+    voiceClip: {fileID: 8300000, guid: 0f61a8be85d2ef24f83b9e09660ab19e, type: 3}
+  - languageCode: pt-BR
+    text: Quer dizer, eu poderia, se você...
+    voiceClip: {fileID: 8300000, guid: 53dab193f656e624fb66a05e459da83f, type: 3}
+  - languageCode: nl
+    text: Ik bedoel, dat kan wel als jij—
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ミタがいいならー
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну, я міг би, якщо ти-
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒ කිව්වේ, ඔයා කැමති නම් මට ඉන්න පුළුවන්—
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f604c0e8add5cfe4fbe7a74ab399e603, type: 2}
+  voiceClip: {fileID: 8300000, guid: c5823359be9505f45a2f347ccfd35bb4, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

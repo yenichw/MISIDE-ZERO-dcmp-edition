@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 5 Idle 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Is anybody there?
+  localizedText:
+  - languageCode: ru
+    text: Есть кто-нибудь?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Está aqui alguém?
+    voiceClip: {fileID: 8300000, guid: 4c91b870c7bbc9d46b303928f1f64f72, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Hay alguien ahí?
+    voiceClip: {fileID: 0}
+  - languageCode: es-MX
+    text: ¿Hay alguien ahí?
+    voiceClip: {fileID: 8300000, guid: a0f5ee96c9ba94b4395e75374231798d, type: 3}
+  - languageCode: zh-CN
+    text: 有人在吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Il y a quelqu'un ?
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Jest tam ktoś?
+    voiceClip: {fileID: 8300000, guid: 26088d8b9075d7e4793bea7bb889f897, type: 3}
+  - languageCode: vi
+    text: Có ai ở đó không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: E cineva acolo?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ada orang?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: May tao ba diyan?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Orada biri var mı?
+    voiceClip: {fileID: 8300000, guid: cce803d6fa868bd419e1dbf6c73c33c5, type: 3}
+  - languageCode: it
+    text: C’è qualcuno?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Je tam niekto?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ist da jemand?
+    voiceClip: {fileID: 8300000, guid: e8577a4cf40bf0e48bf26299de48c94f, type: 3}
+  - languageCode: pt-BR
+    text: Tem alguém aí?
+    voiceClip: {fileID: 8300000, guid: 1efe38c2e42f25f4ea068f94c993e55f, type: 3}
+  - languageCode: nl
+    text: Is daar iemand?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 誰かいるの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тут хтось є?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: කවුරු හරි ඉන්නවද?
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 3401d22a40c1e984eaf19c668a89b113, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

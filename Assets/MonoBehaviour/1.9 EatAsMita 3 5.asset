@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 EatAsMita 3 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Absolutely!
+  localizedText:
+  - languageCode: ru
+    text: Абсолютно!
+    voiceClip: {fileID: 8300000, guid: c5355afc148978f42b31a76a9c217248, type: 3}
+  - languageCode: pt-PT
+    text: Claro!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Por supuesto!
+    voiceClip: {fileID: 8300000, guid: 01fea1a7b6aedbb4bae702ee8ce1ee6f, type: 3}
+  - languageCode: es-MX
+    text: ¡Por supuesto!
+    voiceClip: {fileID: 8300000, guid: f7edb480c2cc99b439fbc74966c3a92c, type: 3}
+  - languageCode: zh-CN
+    text: 当然！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Carrément !
+    voiceClip: {fileID: 8300000, guid: 92768cb9841c4154d994eb8d53cf87d9, type: 3}
+  - languageCode: pl
+    text: Pewnie!
+    voiceClip: {fileID: 8300000, guid: 5af12744b025d8d489ceac363268a136, type: 3}
+  - languageCode: vi
+    text: Chắc chắn rồi
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Absolut!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tentu saja!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo naman!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Kesinlikle!
+    voiceClip: {fileID: 8300000, guid: f5bfe0f11c900264a9549e4e392f7e54, type: 3}
+  - languageCode: it
+    text: Absolutely!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Jasné!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Auf jeden Fall!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Com certeza!
+    voiceClip: {fileID: 8300000, guid: 99d4596043ea55f47aecb2e912bad77f, type: 3}
+  - languageCode: nl
+    text: Zeker weten!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: もちろん
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Звісно!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අනිවාර්යයෙන්!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: ae17c614b6d7adf4cbf0d5eb88432e62, type: 2}
+  voiceClip: {fileID: 8300000, guid: 34c627425703a7a40922f0da0ae0b1a0, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

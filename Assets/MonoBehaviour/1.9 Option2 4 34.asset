@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 34
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: That's really sweet. Thanks Mita.
+  localizedText:
+  - languageCode: ru
+    text: Это очень мило. Спасибо, Мита.
+    voiceClip: {fileID: 8300000, guid: 73ca2e6b94a0ba94d9e9bbf498d925e5, type: 3}
+  - languageCode: pt-PT
+    text: Isso é muito querido. Obrigado, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Eso es muy bonito. Gracias, Mita.
+    voiceClip: {fileID: 8300000, guid: 922d1f87f8118d94b8f9a19f1b8c8f52, type: 3}
+  - languageCode: es-MX
+    text: Eso es lo más bonito que me han dicho. Gracias Mita.
+    voiceClip: {fileID: 8300000, guid: 3fa00153b0681484ab4690a929aca51d, type: 3}
+  - languageCode: zh-CN
+    text: 你真贴心。谢谢你，米塔。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C'est vraiment gentil. Merci, Mita.
+    voiceClip: {fileID: 8300000, guid: ed4dd87a30038d74cb4e787fbcf0a603, type: 3}
+  - languageCode: pl
+    text: To bardzo kochane. Dziękuję, Mita.
+    voiceClip: {fileID: 8300000, guid: 180139e2bbeba3843a487886fab8aead, type: 3}
+  - languageCode: vi
+    text: Điều đó thực sự ngọt ngào. Cảm ơn Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Asta e foarte drăguț. Mulțumesc, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Manis banget. Makasih ya Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ang sweet mo naman. Salamat, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu gerçekten çok tatlı. Teşekkürler, Mita.
+    voiceClip: {fileID: 8300000, guid: 47666218e5ce2ea41886a33b0396e2b6, type: 3}
+  - languageCode: it
+    text: Davvero dolce da parte tua. Grazie, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To je od teba milé. Ďakujem, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das ist wirklich süß. Danke, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Isso é muito gentil. Obrigado, Mita.
+    voiceClip: {fileID: 8300000, guid: 522d8949cf596e14e9ee437ca332f73f, type: 3}
+  - languageCode: nl
+    text: Dat is echt lief. Dank je, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それはすごく嬉しいよ…ありがとうミタ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Це дуже мило. Дякую, Міто.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක හරිම ආදරණීයයි. ස්තූතියි, මීටා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 0f7f7189ed10f7d40866a4894038db35, type: 2}
+  voiceClip: {fileID: 8300000, guid: ebf45c7c0cadf86459e097383cf0b322, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Love
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

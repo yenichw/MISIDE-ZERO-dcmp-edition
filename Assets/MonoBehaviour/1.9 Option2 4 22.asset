@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 22
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It's nothing. Just flashbacks to games I used to play is all.
+  localizedText:
+  - languageCode: ru
+    text: Ничего такого. Просто воспоминания об играх, в которые я раньше играл, вот и всё.
+    voiceClip: {fileID: 8300000, guid: 83e366b195034264c9dca153ba588959, type: 3}
+  - languageCode: pt-PT
+    text: Não é nada. Só memórias dos jogos que costumava jogar, só isso.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No es nada. Solo he tenido flashbacks de algunos juegos que solía jugar.
+    voiceClip: {fileID: 8300000, guid: 4da673ee62c171748bd639e0d1613dd1, type: 3}
+  - languageCode: es-MX
+    text: No te preocupes. Solo me acordé de unas tonterías a las que solía jugar.
+    voiceClip: {fileID: 8300000, guid: 4d3cfb7d38949de4a8cf5d87699887fe, type: 3}
+  - languageCode: zh-CN
+    text: 没什么。只是想起以前玩过的一些游戏了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C’est rien. Juste des flashbacks de vieux jeux auxquels je jouais, haha, c’est tout.
+    voiceClip: {fileID: 8300000, guid: fbc85725ddb488b4b82fece7c9714d03, type: 3}
+  - languageCode: pl
+    text: To nic takiego. Przypomniały mi się tylko gry w które kiedyś grałem.
+    voiceClip: {fileID: 8300000, guid: 2ba5bee7680cf8940b43417dfb900149, type: 3}
+  - languageCode: vi
+    text: Không có gì đâu. Chỉ là hồi tưởng lại những game mình từng chơi thôi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu e nimic. Doar mi-am amintit de jocuri pe care le jucam, atât.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nggak apa-apa kok. Cuma teringat game-game yang dulu pernah aku mainin aja.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Wala yun. Naaalala ko lang yung mga nilalaro ko ayun lang.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yok bir şey, sadece eskiden oynadığım oyunlar aklıma geldi.
+    voiceClip: {fileID: 8300000, guid: 7e51ae28a21b0d643bef18a55efeda4a, type: 3}
+  - languageCode: it
+    text: Non è niente. Solo dei flashback di giochi a cui giocavo un po' di tempo fa, tutto qui.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nič to nie je. Len sa mi vybavili hry, čo som kedysi hrával.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Es ist nichts. Nur Erinnerung an Spiele, die ich früher gespielt habe.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Não é nada. Só lembranças de jogos que eu costumava jogar.
+    voiceClip: {fileID: 8300000, guid: b95e78996d0bc4842a2237592e941929, type: 3}
+  - languageCode: nl
+    text: Niks, hoor. Ik moest alleen denken aan wat games die ik vroeger speelde.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: なんでもないよ、昔やってたゲームを思い出しただけなんだ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Нічого. Просто спогади про ігри, у які я колись грав, і все.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මුකුත් නෑ. මම ඉස්සර ගහපු ගේම් ටිකක් මතක් වුණා විතරයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 522060f7ee5f0a042bc7a98109b4fa26, type: 2}
+  voiceClip: {fileID: 8300000, guid: 34ad78c01a3b352439e5a9d8093d4910, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 2 15
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: What is that?
+  localizedText:
+  - languageCode: ru
+    text: Что это?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: O que é isso?
+    voiceClip: {fileID: 8300000, guid: b21fdaa4d02af504bb807d26dfa2a17c, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Qué es eso?
+    voiceClip: {fileID: 8300000, guid: abb745c4aabfdf44589f505841366839, type: 3}
+  - languageCode: es-MX
+    text: ¿Qué es eso?
+    voiceClip: {fileID: 8300000, guid: 82b0187c362579d4098c4a7c9c5985f5, type: 3}
+  - languageCode: zh-CN
+    text: 那是什么？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Qu'est-ce que c'est ?
+    voiceClip: {fileID: 8300000, guid: 93bbdab2fd2146044b2b1494b068377e, type: 3}
+  - languageCode: pl
+    text: Co to jest?
+    voiceClip: {fileID: 8300000, guid: 65d1d31916305c8438470c3ddbd927c2, type: 3}
+  - languageCode: vi
+    text: Đó là cái gì vậy?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ce e asta?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apa itu?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ano 'yan?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: O ne?
+    voiceClip: {fileID: 8300000, guid: 027e6ddd9a0151f46be25cf5eab41bbd, type: 3}
+  - languageCode: it
+    text: Cosa sarebbe?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: čo je to?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Was ist das?
+    voiceClip: {fileID: 8300000, guid: c95b9012818ee694783f2105c2dfd5d1, type: 3}
+  - languageCode: pt-BR
+    text: O que é isso?
+    voiceClip: {fileID: 8300000, guid: 82970a41686877242872d65a221c5662, type: 3}
+  - languageCode: nl
+    text: Wat is dat?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それって何ですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Що це?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒ මොකක්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4f0f90583ac9c2843b7f7c93576aeb03, type: 2}
+  voiceClip: {fileID: 8300000, guid: d1ddb7bef36ea5e4b8e5e9d4f418c897, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

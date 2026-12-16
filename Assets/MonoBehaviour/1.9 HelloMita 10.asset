@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloMita 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: That being said, what can I call you?
+  localizedText:
+  - languageCode: ru
+    text: С учетом сказанного, как я могу тебя звать?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Dito isto, como posso chamar-te?
+    voiceClip: {fileID: 8300000, guid: c06cda6a19cf9304188df9cf6403860a, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Con eso en mente, ¿cómo debería llamarte?
+    voiceClip: {fileID: 8300000, guid: 215f7888cd4f19d42810849876cb22c4, type: 3}
+  - languageCode: es-MX
+    text: Entonces... ¿cómo debería llamarte?
+    voiceClip: {fileID: 8300000, guid: 188938b0fc73cfd43ae4a52f027b4d8c, type: 3}
+  - languageCode: zh-CN
+    text: 话说回来，我该怎么称呼你呢？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Dans ce cas, comment pourrais-je t'appeler ?
+    voiceClip: {fileID: 8300000, guid: 195c8d7ac2e28d245b0c54da5c6cf1d3, type: 3}
+  - languageCode: pl
+    text: W takim razie, jak mogę się do ciebie zwracać?
+    voiceClip: {fileID: 8300000, guid: 4fcce232fa91c6d44ab0de8cd66de888, type: 3}
+  - languageCode: vi
+    text: Như đã nói, em nên gọi anh là gì?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Acestea fiind spuse, cum te pot numi?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ngomong-ngomong, aku bisa panggil kamu siapa?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kung ganoon, ano ang tawag ko sa'yo?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sana nasıl hitap edeyim?
+    voiceClip: {fileID: 8300000, guid: dfb62a6613a3ba744a53b96a73022993, type: 3}
+  - languageCode: it
+    text: Quindi, come dovrei chiamarti?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ako už bolo povedané, ako ťa môžem volať?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Also, wie darf ich dich nennen?
+    voiceClip: {fileID: 8300000, guid: fd81a8d6e9c2ed049873757db0433d46, type: 3}
+  - languageCode: pt-BR
+    text: Dito isso, como posso te chamar?
+    voiceClip: {fileID: 8300000, guid: 61ffd2adab27a1048b173c81d377aadd, type: 3}
+  - languageCode: nl
+    text: Dat gezegd hebbende, wat mag ik je noemen?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それで…あなたのことを何と呼べば…？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тоді як мені тебе називати?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එහෙනම් මම ඔයාට මොන නමින්ද කතා කරන්නෙ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e6882332ae37cb04fa3988dd1c9421d3, type: 2}
+  voiceClip: {fileID: 8300000, guid: 49b627fb8dbe2f744872bd70b57f401a, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

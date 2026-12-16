@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 2 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Phew... You had me worried there.
+  localizedText:
+  - languageCode: ru
+    text: Фух... Ну и заставила же ты меня побеспокоиться.
+    voiceClip: {fileID: 8300000, guid: ea1f64adeeb847248bc426f5da803434, type: 3}
+  - languageCode: pt-PT
+    text: Fiu... Por momentos, preocupaste-me.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Uff... Me tenías preocupado.
+    voiceClip: {fileID: 8300000, guid: 9f6654436cce56641bd0ce36edd9ea7a, type: 3}
+  - languageCode: es-MX
+    text: Uff... Me tenías preocupado.
+    voiceClip: {fileID: 8300000, guid: 9151b62761dfd4a4d9fd949213a87161, type: 3}
+  - languageCode: zh-CN
+    text: 呼……你刚才可吓到我了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ouf... Tu m'as fait peur, sur le coup.
+    voiceClip: {fileID: 8300000, guid: b6b5846d40aa56146aec4416f65f604a, type: 3}
+  - languageCode: pl
+    text: Uff... A już się bałem.
+    voiceClip: {fileID: 8300000, guid: 0ba98781856005a40a33039cf5991016, type: 3}
+  - languageCode: vi
+    text: Phù... Cậu làm tôi lo đấy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Uf... m-ai speriat.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Fiuuh... Kamu bikin aku khawatir aja.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Phew... nagalala ako doon.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ohh... endişem boşaymış.
+    voiceClip: {fileID: 8300000, guid: 09b4d7a71c620774d8cfa5178b80371f, type: 3}
+  - languageCode: it
+    text: Phew... Mi hai fatto preoccupare.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Fíha... Robil si mi starosti.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Puh... du hast mir kurz Sorgen gemacht.
+    voiceClip: {fileID: 8300000, guid: e086ec6dce3776041ae5c04e84cdbcdf, type: 3}
+  - languageCode: pt-BR
+    text: Ufa... Você me deixou preocupado agora.
+    voiceClip: {fileID: 8300000, guid: 7dee1d34dd436dd4db8658534990f95a, type: 3}
+  - languageCode: nl
+    text: Pfoe… ik maakte me even zorgen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ふぅ…心配だったけど、よかった
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Уф... Ну й змусила ж ти мене похвилюватися.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අම්මෝ… මම ටිකක් බයේ හිටියේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 716948e0f5b87b24e9983500923124b9, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3b72337d46e9f45408723879173c4315, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

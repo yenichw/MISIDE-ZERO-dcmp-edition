@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I had to read a ton. Worst part?
+  localizedText:
+  - languageCode: ru
+    text: Мне пришлось вычитать тонну книг. Худшее из этого?
+    voiceClip: {fileID: 8300000, guid: 20671cda512afbb4d9e3522f13cd59d9, type: 3}
+  - languageCode: pt-PT
+    text: Eu já li muito. A pior parte?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Tuve que leer mucho en su momento. ¿Y sabes lo peor?
+    voiceClip: {fileID: 8300000, guid: 934229f8b9e9e3d4da5a2318c468e4e3, type: 3}
+  - languageCode: es-MX
+    text: Tuve que leer mucho hace tiempo. ¿Y sabes qué?
+    voiceClip: {fileID: 8300000, guid: a3b0ce6713f10d64aa0660719fc8fcc1, type: 3}
+  - languageCode: zh-CN
+    text: 我以前可读了不少书。最糟糕的是什么，你知道吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: J'ai dû en lire des tonnes, moi aussi. Et tu sais le pire dans tout ça ?
+    voiceClip: {fileID: 8300000, guid: aadf75e9d3be2f944b7839124a9c33e2, type: 3}
+  - languageCode: pl
+    text: Kiedyś też musiałem dużo czytać. A wiesz co w tym wszystkim najgorsze?
+    voiceClip: {fileID: 8300000, guid: b2f76394369a7f347a4cc74a7fae7e53, type: 3}
+  - languageCode: vi
+    text: Tôi đã phải đọc rất nhiều. Còn điều tệ nhất sao?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: A trebuit să citesc o grămadă. Partea cea mai rea?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Dulu aku harus baca banyak banget. Bagian terburuknya?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kinailangan kong magbasa ng marami. Ang pinakamalalang part?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ben çok fazla kitap okumak zorundaydım. Ve en kötüsü...
+    voiceClip: {fileID: 8300000, guid: 791d2e50830adab4ba3def9342afe37e, type: 3}
+  - languageCode: it
+    text: Ho dovuto leggere un sacco di libri. E sai qual è la parte peggiore?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Musel som prečítať tonu. Najhoršia časť?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich musste früher auch eine Menge lesen. Das Schlimmste?
+    voiceClip: {fileID: 8300000, guid: b64ec3db12b3c724fa1516f18eec0da4, type: 3}
+  - languageCode: pt-BR
+    text: Eu tive que ler um monte de coisa. A pior parte?
+    voiceClip: {fileID: 8300000, guid: 77127390dc4b1574cbb25c17cd1159ca, type: 3}
+  - languageCode: nl
+    text: Ik moest altijd super veel lezen. Wil je het ergste weten?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 読まなきゃいけない本が山ほどあってさ。で、一番ひどかったのは…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Мені доводилося читати купу всього. Найгірше?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මට ඉස්සර කියවන්න ගොඩක් දේවල් තිබුණා. නරකම හරිය මොකක්ද දන්නවද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 945d11850ee71714d810919746bd44d4, type: 2}
+  voiceClip: {fileID: 8300000, guid: 2106aa3e6c9ca2240974752ff86cdeec, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 4
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

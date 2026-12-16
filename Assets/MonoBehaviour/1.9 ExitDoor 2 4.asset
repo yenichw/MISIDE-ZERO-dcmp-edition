@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 ExitDoor 2 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: To be quite honest...
+  localizedText:
+  - languageCode: ru
+    text: Честно говоря...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Mas para ser honesta...
+    voiceClip: {fileID: 8300000, guid: 84fbe69e53e456b4599a469858d96f78, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Siendo honesta...
+    voiceClip: {fileID: 8300000, guid: 9bf94b0124c603e47b72da34fefde506, type: 3}
+  - languageCode: es-MX
+    text: Para serte honesta...
+    voiceClip: {fileID: 8300000, guid: e93a080b3f55e414484c469209427c24, type: 3}
+  - languageCode: zh-CN
+    text: 老实说……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Pour être tout à fait honnête...
+    voiceClip: {fileID: 8300000, guid: 43d8a549763ef114a9c58f6a45a3044a, type: 3}
+  - languageCode: pl
+    text: Jeśli mam być szczera...
+    voiceClip: {fileID: 8300000, guid: 7312e95dfffaf9044a3ac7e72ec0b773, type: 3}
+  - languageCode: vi
+    text: Thành thật mà nói...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sincer...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Sejujurnya...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sa totoo lang...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Dürüst olmam gerekirse...
+    voiceClip: {fileID: 8300000, guid: 3ee2f6287d2bd854794ffc8d26e056c4, type: 3}
+  - languageCode: it
+    text: Ad essere onesti...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Aby som bol celkom úprimný...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Um ehrlich zu sein...
+    voiceClip: {fileID: 8300000, guid: 1156b3b4b53a3354ca076dbe99f78b6e, type: 3}
+  - languageCode: pt-BR
+    text: Para ser bem sincera...
+    voiceClip: {fileID: 8300000, guid: 946cd07269558744b8cedb024ce93888, type: 3}
+  - languageCode: nl
+    text: Om heel eerlijk te zijn...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 正直に言うと…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Якщо чесно...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඇත්තම කිව්වොත්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e2e65722441a5434e9d72f298ac89d74, type: 2}
+  - {fileID: 11400000, guid: e2e65722441a5434e9d72f298ac89d74, type: 2}
+  voiceClip: {fileID: 8300000, guid: 8947b459a8bfd774e9306d286911fe39, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

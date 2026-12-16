@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life2 4 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Shouldn't it be fairly early in the day here, though?
+  localizedText:
+  - languageCode: ru
+    text: Разве не должно быть ещё только начало дня, нет?
+    voiceClip: {fileID: 8300000, guid: b34fda1795c9d4249822d0090d1626f1, type: 3}
+  - languageCode: pt-PT
+    text: Mas não devia ser cedo ainda aqui?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Pero no debería ser bastante temprano aquí?
+    voiceClip: {fileID: 8300000, guid: 66f7398a10055e547b7f3cc9e34cdfc7, type: 3}
+  - languageCode: es-MX
+    text: Aunque, ¿no es todavía temprano por aquí?
+    voiceClip: {fileID: 8300000, guid: 7ccfac499fc3415408a1169bdc3d65c5, type: 3}
+  - languageCode: zh-CN
+    text: 不过，这里现在应该还挺早吧？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Pourtant, il est encore tôt ici, non ?
+    voiceClip: {fileID: 8300000, guid: d6724f06e1d6e6c4e9db7e8f30a9d27f, type: 3}
+  - languageCode: pl
+    text: Ale nie powinno być u ciebie jeszcze dosyć wcześnie?
+    voiceClip: {fileID: 8300000, guid: 7fc85306c98d1c8418ef471b7eb7041f, type: 3}
+  - languageCode: vi
+    text: Nhưng giờ ở đây vẫn còn khá sớm mà, nhỉ?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dar n-ar trebui să fie destul de devreme aici, nu?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi bukannya di sini harusnya masih pagi ya?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Eh 'di ba dapat medyo umaga pa dito?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama burda saat daha erken olması gerekmiyor mu?
+    voiceClip: {fileID: 8300000, guid: e2cc77c96c6ea1c478bdd540528af3c2, type: 3}
+  - languageCode: it
+    text: Però qui non dovrebbe essere ancora piuttosto presto?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nemalo by tu byť ešte pomerne skoro?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Es sollte hier doch eigentlich noch ziemlich früh am Tag sein, oder?
+    voiceClip: {fileID: 8300000, guid: 065d3b36a2b81c044bea0521a172f1e2, type: 3}
+  - languageCode: pt-BR
+    text: Mas não deveria ser bem cedo ainda?
+    voiceClip: {fileID: 8300000, guid: 0ac8d01bd1212694ca8d03395ca97c3d, type: 3}
+  - languageCode: nl
+    text: Maar het zou hier toch nog best vroeg moeten zijn?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でもさ、まだ時間的には早くないか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Але ж тут зараз, здається, ще доволі рано?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒත් මෙහෙ තාම එච්චර පරක්කු නෑ නේද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: bc4383941332aa74da3e23cff940cfe9, type: 2}
+  voiceClip: {fileID: 8300000, guid: 93b605fe9dee08940ae9294ce15f8871, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

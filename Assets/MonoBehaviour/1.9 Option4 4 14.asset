@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option4 4 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Quite frankly, I enjoy spending time by myself, most of the time.
+  localizedText:
+  - languageCode: ru
+    text: Честно говоря, большую часть времени я люблю проводить время в одиночестве.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Honestamente, até gosto de passar tempo sozinha, a maior parte do tempo.
+    voiceClip: {fileID: 8300000, guid: 427edbbda33b3d24683565b858a3f572, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: La verdad es que la mayoría del tiempo disfruto estando sola.
+    voiceClip: {fileID: 8300000, guid: 3390200168d05514c95bd8b569be4a1c, type: 3}
+  - languageCode: es-MX
+    text: Para serte sincera, disfruto estar sola... casi siempre.
+    voiceClip: {fileID: 8300000, guid: 9a3ca67ebb229994e8ab3de6a7f6cd90, type: 3}
+  - languageCode: zh-CN
+    text: 说实话，大多数时候我还挺享受独处的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Pour être franche, j'aime bien être seule la plupart du temps.
+    voiceClip: {fileID: 8300000, guid: e252b10427c205a4d9048a239a789aed, type: 3}
+  - languageCode: pl
+    text: Szczerze mówiąc, większość czasu lubię swoje własne towarzystwo.
+    voiceClip: {fileID: 8300000, guid: 21f191260db2e7648b7d0b9c5a174285, type: 3}
+  - languageCode: vi
+    text: Thành thật mà nói, tôi thích dành thời gian một mình, hầu hết thời gian.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sincer, îmi place să stau singură, de cele mai multe ori.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Sejujurnya, aku menikmati waktu sendiriku, seringnya sih gitu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sa totoo lang, mas gusto ko mapag-isa madalas.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Açıkçası, çoğu zaman kendi başıma vakit geçirmekten hoşlanıyorum.
+    voiceClip: {fileID: 8300000, guid: 24f407e05b7e3d64c848d94c15f697e1, type: 3}
+  - languageCode: it
+    text: A dire il vero, mi piace passare del tempo da sola, per la maggior parte.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Úprimne, väčšinou som rada sama.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ehrlich gesagt verbringe ich die meiste Zeit gerne allein.
+    voiceClip: {fileID: 8300000, guid: 068a4707c31da2747ba84f9ec37cb6cb, type: 3}
+  - languageCode: pt-BR
+    text: Para ser sincero, gosto de passar um tempo sozinha — na maior parte do tempo.
+    voiceClip: {fileID: 8300000, guid: f398805187638054d9b943a89b768aa1, type: 3}
+  - languageCode: nl
+    text: Eerlijk gezegd ben ik meestal graag op mezelf.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 正直なところ、普段はひとりで過ごす時間を楽しんでいます
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Якщо чесно, я здебільшого люблю проводити час наодинці.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඇත්තම කිව්වොත් ගොඩක් වෙලාවට මම තනියම ඉන්න ආසයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 23ad40b381bc61e40ab05f70262cb100, type: 2}
+  voiceClip: {fileID: 8300000, guid: 147a6a49f4cee034396e9c0695ba2e1d, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0.04, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.4
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

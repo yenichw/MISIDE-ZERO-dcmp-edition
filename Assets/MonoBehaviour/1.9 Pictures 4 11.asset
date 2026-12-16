@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Pictures 4 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I would, if I was any good...
+  localizedText:
+  - languageCode: ru
+    text: Я бы показала, если бы я была хоть сколько-то хороша...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Eu mostraria, se fossem algo de jeito…
+    voiceClip: {fileID: 8300000, guid: 39bddd51dfb6bad4a9fab1aaffbc8390, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Lo haría... si fueran buenos...
+    voiceClip: {fileID: 8300000, guid: f296298463f6b6a48a1f030b5f18215d, type: 3}
+  - languageCode: es-MX
+    text: Lo haría... si fuera buena dibujando...
+    voiceClip: {fileID: 8300000, guid: 6122070f321515d4882ed9cac032c4e2, type: 3}
+  - languageCode: zh-CN
+    text: 如果我画得还不错的话，倒是可以……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: J’aimerais bien... mais je n'ai pas vraiment de talent pour ça...
+    voiceClip: {fileID: 8300000, guid: 69aca9028b25c254ea15af828f6e3d76, type: 3}
+  - languageCode: pl
+    text: Pokazałabym, gdybym umiała dobrze rysować…
+    voiceClip: {fileID: 8300000, guid: 81224e8c941728848802532d60c08493, type: 3}
+  - languageCode: vi
+    text: Giá mà mình vẽ đẹp thì mình cũng cho xem…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Aș face-o, dacă aș fi bun la asta...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Bakal aku tunjukin, kalau emang gambarku bagus...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Gagawin ko, kung magaling lang ako...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: İyi çiziyor olsaydım gösterirdim...
+    voiceClip: {fileID: 8300000, guid: c17f3635954ed06498b4b918ae0104a7, type: 3}
+  - languageCode: it
+    text: Te li mostrerei, se fossi brava…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Aj by som ti ich ukázala, keby som vedela dobre kresliť…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Würde ich ja, wenn ich gut darin wäre...
+    voiceClip: {fileID: 8300000, guid: 28e1821fc620d5b4ea46b94f56eb6d52, type: 3}
+  - languageCode: pt-BR
+    text: Eu até mostraria, mas não tem nada bom para mostrar...
+    voiceClip: {fileID: 8300000, guid: a3156df61983831439fee26c1b5c4cf0, type: 3}
+  - languageCode: nl
+    text: Als ik er goed in was, deed ik dat wel…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そんなに上手じゃないですから
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я б показала, якби добре малювала...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මට හොඳට අඳින්න පුළුවන් නම් පෙන්නනවා…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: fd8a61c6e2fdde345b3a3fc9f8c97855, type: 2}
+  voiceClip: {fileID: 8300000, guid: ba34e8424b92c6d4f8c351ae6d43e8f4, type: 3}
+  speakerName: Kind
+  delay: 1.25
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 3
+    useOffset: 1
+    offset: {x: -0.4, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

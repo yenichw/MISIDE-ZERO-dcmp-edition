@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Wardrobe 4 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: What...?! No way! Why would I be interested in a wardrobe!?
+  localizedText:
+  - languageCode: ru
+    text: Что...?! Да ну! С чего бы мне интересоваться гардеробом!
+    voiceClip: {fileID: 8300000, guid: 1209fd1b230428e4aa88e086b5b0c85c, type: 3}
+  - languageCode: pt-PT
+    text: O quê…?! Nada disso! Porque é que eu estaria interessado num guarda-roupa!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡¿Qué?! ¡Ni de coña! ¿Por qué iba a interesarme el armario?
+    voiceClip: {fileID: 8300000, guid: 91bad74de0557314a9d7a17dd5cb2a08, type: 3}
+  - languageCode: es-MX
+    text: ¿Qué…? ¡¿Cómo?! ¡Claro que no! ¿Por qué me interesaría un armario?
+    voiceClip: {fileID: 8300000, guid: 6093ee1f65879a849aa5c418b4ca4dce, type: 3}
+  - languageCode: zh-CN
+    text: 什……？！才没有！我为什么会对衣柜感兴趣啊？！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Quoi... ?! Mais pas du tout ! Pourquoi je m'intéresserais à une vieille armoire !
+    voiceClip: {fileID: 8300000, guid: 1c9de710df3ada441beaf2b14180af0f, type: 3}
+  - languageCode: pl
+    text: Co…?! No coś ty! Czemu miałbym się interesować szafą?!
+    voiceClip: {fileID: 8300000, guid: b7f35c96bd8152e4bade191f3e8ffa47, type: 3}
+  - languageCode: vi
+    text: Hả…?! Làm gì có! Mình để ý cái tủ làm gì chứ?!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ce...?! Nici vorbă! De ce m-ar interesa un dulap?!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apa...?! Nggak mungkin! Ngapain juga aku tertarik sama lemari!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ano...?! Hindi ah! Bakit naman ako magkakainteres sa aparador!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ne...?! Olur mu öyle şey! Gardıropla neden ilgileneyim ki!?
+    voiceClip: {fileID: 8300000, guid: d2f62187d3533944283e431f1200e375, type: 3}
+  - languageCode: it
+    text: Cosa…?! Macché! Perché mai dovrebbe interessarmi un armadio?!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Čo…?! Kdeže! Prečo by ma mala zaujímať nejaká skriňa?!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Was …?! Quatsch! Warum sollte mich ein Kleiderschrank interessieren?!
+    voiceClip: {fileID: 8300000, guid: 1f189b666860ee4498d3941c7ea36bdd, type: 3}
+  - languageCode: pt-BR
+    text: O quê...?! Nem pensar! Por que eu estaria interessado num guarda-roupa!
+    voiceClip: {fileID: 8300000, guid: c53fe8967371a5d43baa89cc540900d6, type: 3}
+  - languageCode: nl
+    text: Wat…?! Echt niet! Waarom zou ik geïnteresseerd zijn in een kast?!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: え！？ち、違うって！別に興味なんてないよ！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Що...?! Та ну! З чого б мені цікавитися гардеробом?!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මොකක්…?! පිස්සුද! මම මොකටද අල්මාරියක් ගැන උනන්දු වෙන්නේ?!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 82ece11b8167ead47838430d18fdae24, type: 2}
+  voiceClip: {fileID: 8300000, guid: dc139f61a5540f6468a9de62acfb4719, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: 1
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

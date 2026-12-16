@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 32
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Zero...?
+  localizedText:
+  - languageCode: ru
+    text: Зеро...?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Zero...?
+    voiceClip: {fileID: 8300000, guid: 7536841bb8a609842ac39e6736f6067e, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Zero...
+    voiceClip: {fileID: 8300000, guid: 4ad7d767d21a10b439ffa60d2e0d9fdc, type: 3}
+  - languageCode: es-MX
+    text: ¿Zero...?
+    voiceClip: {fileID: 8300000, guid: 064bd58e87ae88042ac88f55b87ae037, type: 3}
+  - languageCode: zh-CN
+    text: Zero……？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Zéro... ?
+    voiceClip: {fileID: 8300000, guid: 13621a68a25eaf241b1e6f996755e485, type: 3}
+  - languageCode: pl
+    text: Zero...?
+    voiceClip: {fileID: 8300000, guid: 3aff6e5417a797d41a0389418e5ebebe, type: 3}
+  - languageCode: vi
+    text: Không...?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Zero...?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Zero...?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Zero...?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Zero...?
+    voiceClip: {fileID: 8300000, guid: 4e40f15d99e0c0748becec858ad4cfd1, type: 3}
+  - languageCode: it
+    text: Zero...?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Zero…?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Zero...?
+    voiceClip: {fileID: 8300000, guid: 23f9c26bff97c4e4998213e6ba03664f, type: 3}
+  - languageCode: pt-BR
+    text: Zero...?
+    voiceClip: {fileID: 8300000, guid: 3e1471783434e5440910a16717e6aca9, type: 3}
+  - languageCode: nl
+    text: Zero…?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: Zeroさん…？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Зеро...?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: සීරෝ…?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f1b1a5e27a2f8e94f8ca9ac496989202, type: 2}
+  voiceClip: {fileID: 8300000, guid: cac9a38a0eeb3474bb9d12d45c1fbb35, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

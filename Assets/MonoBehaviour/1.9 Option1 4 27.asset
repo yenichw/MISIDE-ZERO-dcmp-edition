@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 27
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Then why would it taste so good if it's poisonous?!
+  localizedText:
+  - languageCode: ru
+    text: Тогда почему она такая вкусная, если она ядовита?!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Então porque é que sabe tão bem se é venenoso?
+    voiceClip: {fileID: 8300000, guid: bddbe8d7728ca1f4d92c5ff61f70a86b, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Entonces, ¿por qué sabe tan bien si es veneno?!
+    voiceClip: {fileID: 8300000, guid: 3e45f9598cf2dff43b126150754c7e3d, type: 3}
+  - languageCode: es-MX
+    text: ¡¿Porqué sabe tan bien si es venenosa?!
+    voiceClip: {fileID: 8300000, guid: 11ca31c5af7544d4eb85a40230a0aa3d, type: 3}
+  - languageCode: zh-CN
+    text: 可它明明那么好吃，怎么会有毒呢？！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais pourquoi c’est aussi bon si c’est du poison ?
+    voiceClip: {fileID: 8300000, guid: fee792283f364dd48adf6f97cec24d29, type: 3}
+  - languageCode: pl
+    text: To dlaczego smakuje tak dobrze, skoro jest trucizną?
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Vậy thì tại sao nó lại có vị ngon như vậy nếu nó có độc?!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Atunci de ce are gust atât de bun dacă e otrăvitoare?!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Terus kenapa rasanya enak banget kalau itu beracun?!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Edi bakit ang sarap niya kung nakalalason?!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tamam da, zehirlenmenin tadı nasıl bu kadar güzel olabilir ki??
+    voiceClip: {fileID: 8300000, guid: 3759db865f2fedc4fb3e4a38504ea21a, type: 3}
+  - languageCode: it
+    text: Se è velenoso allora perché ha un buon sapore?!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Prečo je potom také dobré, keď je jedovaté?!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wenn es schädlich ist, warum schmeckt es dann so gut?!
+    voiceClip: {fileID: 8300000, guid: e247e2345713ba248b7a98657abdb5d5, type: 3}
+  - languageCode: pt-BR
+    text: E desde quando veneno é tão gostoso assim?!
+    voiceClip: {fileID: 8300000, guid: 7313b9a29b0355942936d9ec2470c3db, type: 3}
+  - languageCode: nl
+    text: Waarom is het dan zo lekker als het giftig is?!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: なら、なんで体に悪いなのに美味しく感じるんですか？！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тоді чому вона така смачна, якщо вона отруйна?!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: වසක් නම් ඒක ඔච්චර රස ඇයි?!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7725407da766f734f95378ab6de8092b, type: 2}
+  voiceClip: {fileID: 8300000, guid: c6002923e51e76d4ca3f76190cecd502, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

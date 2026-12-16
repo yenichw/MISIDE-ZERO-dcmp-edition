@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Though I do wanna ask...
+  localizedText:
+  - languageCode: ru
+    text: Хотя я хочу спросить...
+    voiceClip: {fileID: 8300000, guid: 79fef94e215399740991bc1b3ac6b094, type: 3}
+  - languageCode: pt-PT
+    text: Embora eu queira ainda perguntar...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aunque sí que quería preguntarte...
+    voiceClip: {fileID: 8300000, guid: dc1cf68b08814ed4bace077b3321925b, type: 3}
+  - languageCode: es-MX
+    text: Aunque quisiera saber...
+    voiceClip: {fileID: 8300000, guid: f3bdb70cf95e2a24f8ff3e3e5a3ed447, type: 3}
+  - languageCode: zh-CN
+    text: 不过我还想问……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais du coup, je me demandais...
+    voiceClip: {fileID: 8300000, guid: f08d1e73c6007b44c841027513d4581c, type: 3}
+  - languageCode: pl
+    text: Ale coś mnie jeszcze zastanawia...
+    voiceClip: {fileID: 8300000, guid: 98bfab04b29b37145854adff562c395d, type: 3}
+  - languageCode: vi
+    text: Mặc dù tôi muốn hỏi...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dar tot vreau să întreb...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi aku mau tanya satu hal...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero gusto ko pang magtanong...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Gerçi bir sorum daha var...
+    voiceClip: {fileID: 8300000, guid: 7dc8a898690734c4780592ad13c2aa27, type: 3}
+  - languageCode: it
+    text: Però volevo chiederti...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale ešte ma niečo zaujíma…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Obwohl ich noch etwas fragen wollte...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Mas eu preciso perguntar...
+    voiceClip: {fileID: 8300000, guid: 121e3e5a69d87724cb7b17c56f45a565, type: 3}
+  - languageCode: nl
+    text: Maar ik wil nog wel iets vragen…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でもさ、ちょっと聞きたいんだけど…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хоча я таки хочу спитати...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හැබැයි තව දෙයක් අහන්න ඕනේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 94e5a1dd7febcce4686a60274b70338e, type: 2}
+  voiceClip: {fileID: 8300000, guid: 7c76b0da52fc63543a9ef9dff291bfd3, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

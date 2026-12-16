@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 PC 2 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Alright, level with me here.
+  localizedText:
+  - languageCode: ru
+    text: Ладно, давай на чистоту.
+    voiceClip: {fileID: 8300000, guid: 757f017d02888a1499a18caafc224b27, type: 3}
+  - languageCode: pt-PT
+    text: Okay, atualiza-me.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Venga, sé sincera conmigo.
+    voiceClip: {fileID: 8300000, guid: 7413294eacc48e34db48e7b469ba541f, type: 3}
+  - languageCode: es-MX
+    text: A ver, dime la verdad
+    voiceClip: {fileID: 8300000, guid: 60c9c873faa490d4f8cb022626d5dd6d, type: 3}
+  - languageCode: zh-CN
+    text: 好了，跟我说实话吧。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bon, allez, sois franche avec moi.
+    voiceClip: {fileID: 8300000, guid: dbe2a2995e67a894cbe40059810d6fc2, type: 3}
+  - languageCode: pl
+    text: Dobra, powiedz mi szczerze.
+    voiceClip: {fileID: 8300000, guid: c02dfb59b5da56b40810b98ed3181a64, type: 3}
+  - languageCode: vi
+    text: Rồi, nói thật với mình nhé.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Bine, spune-mi pe bune.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Oke, jujur ya sama aku.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sige, sabihin mo sa'kin totoo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tamam, şimdi benimle dürüst ol.
+    voiceClip: {fileID: 8300000, guid: 066e9bf505834214d99ba51d6aad4bdc, type: 3}
+  - languageCode: it
+    text: Okay, dimmi la verità.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Dobre, povedz mi na rovinu.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: 'Okay, sag mal ganz ehrlich:'
+    voiceClip: {fileID: 8300000, guid: 2fafd15606e4d694197a654f612ab7b3, type: 3}
+  - languageCode: pt-BR
+    text: Mas... fala a verdade pra mim.
+    voiceClip: {fileID: 8300000, guid: 6fe41ba5fd85a374f855940f54b4ca6b, type: 3}
+  - languageCode: nl
+    text: Oké, wees eens eerlijk.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: で、正直に答えて欲しいんだけど
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ладно, скажи мені чесно.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි, මට ඇත්ත කියන්නකෝ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 698d928304dbead4998051ae9460bd01, type: 2}
+  voiceClip: {fileID: 8300000, guid: c20d3ed056b7bac41b035b2f5be87c8d, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

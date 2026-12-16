@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 29
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: So, wait, when I leave...
+  localizedText:
+  - languageCode: ru
+    text: Так, подожди, когда я уйду...
+    voiceClip: {fileID: 8300000, guid: 110e1042791f9b845ac9e170abb6e2ab, type: 3}
+  - languageCode: pt-PT
+    text: Então, espera, quando eu sair…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Entonces, espera, si yo me voy...
+    voiceClip: {fileID: 8300000, guid: 298337d91d2595042a7a95e236fc130d, type: 3}
+  - languageCode: es-MX
+    text: Espera, entonces, cuando me vaya...
+    voiceClip: {fileID: 8300000, guid: 5fe40359a3d419f4aaa309e5ddd34ba9, type: 3}
+  - languageCode: zh-CN
+    text: 等等，那我离开之后……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais attends... quand je me déconnecte, ça se passe comment ?
+    voiceClip: {fileID: 8300000, guid: b1188c33f530e4e46baec54569d86596, type: 3}
+  - languageCode: pl
+    text: Czyli czekaj, kiedy opuszczę to miejsce...
+    voiceClip: {fileID: 8300000, guid: cbf51f0dc82e6164aa9577704174bd8d, type: 3}
+  - languageCode: vi
+    text: Vậy hãy đợi đã, khi tôi rời đi...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Deci stai, când plec eu...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Terus, kalau aku pergi...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: So, teka, kapag umalis ako...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bir dakika, dur... ben gittiğimde...
+    voiceClip: {fileID: 8300000, guid: afefeb8e9ee45dd40886216a50c1c1a7, type: 3}
+  - languageCode: it
+    text: Quindi aspetta, quando non ci sarò...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tak počkaj, keď odídem…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Moment, wenn ich gehe...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Então, espera, quando eu sair...
+    voiceClip: {fileID: 8300000, guid: 4c0d0a248e71eca47ac415f0e1beae26, type: 3}
+  - languageCode: nl
+    text: Dus wacht even, als ik wegga…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: じゃあさ、俺が帰ったあとって…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: То стривай, коли я піду...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එහෙනම් පොඩ්ඩක් ඉන්න, මම ගියාම…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 8f260888ceb76414a8ade3075c994ae2, type: 2}
+  voiceClip: {fileID: 8300000, guid: 510fb1e11c8ce1a449c3fc4f495985a6, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

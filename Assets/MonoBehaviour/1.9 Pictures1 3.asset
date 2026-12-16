@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Pictures1 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Either way, she's really pretty!
+  localizedText:
+  - languageCode: ru
+    text: В любом случае, она довольно милая!
+    voiceClip: {fileID: 8300000, guid: 935e849164c0f9c4aa3e32deb9fcbb44, type: 3}
+  - languageCode: pt-PT
+    text: De qualquer das formas, ela é tão gira!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: En cualquier caso... ¡está guapísima!
+    voiceClip: {fileID: 8300000, guid: d64d0d11de76c7a4fa5a292fcba9d97b, type: 3}
+  - languageCode: es-MX
+    text: De cualquier manera... ¡Es realmente linda!
+    voiceClip: {fileID: 8300000, guid: 9422eec673c19c74081fa70417af43b2, type: 3}
+  - languageCode: zh-CN
+    text: 不管怎样，她真的很漂亮！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: En tout cas, elle est super jolie !
+    voiceClip: {fileID: 8300000, guid: b23589ea2c00be64b8e9dde4e52460ee, type: 3}
+  - languageCode: pl
+    text: Tak czy inaczej, jest naprawdę śliczna!
+    voiceClip: {fileID: 8300000, guid: cf7aa9d376bc00b48a12109cc9deb4b0, type: 3}
+  - languageCode: vi
+    text: Dù sao đi nữa, cô ấy đẹp thật!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Oricum ar fi, e foarte frumoasă!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi mau yang mana pun, dia cantik banget!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Bukod sa mga iyon, napaka ganda niya!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Her türlü o çok güzel!
+    voiceClip: {fileID: 8300000, guid: 00dd4e4c2004edc49bc99d7c5005aafa, type: 3}
+  - languageCode: it
+    text: In ogni caso, è davvero carina!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tak či onak, je naozaj pekná!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: So oder so, sie ist wirklich hübsch!
+    voiceClip: {fileID: 8300000, guid: 318f2330b498b104594f73519e1701ca, type: 3}
+  - languageCode: pt-BR
+    text: De qualquer forma, ela é muito bonita!
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Hoe dan ook, ze is erg mooi!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: どっちにしても、すごく可愛いな…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: У будь-якому разі, вона дуже гарна!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: කොහොම වුණත්, එයා හරිම ලස්සනයි!
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: ee95f1c66e0e91242a1ca85a1383d0c3, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

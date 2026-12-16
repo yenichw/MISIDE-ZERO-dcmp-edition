@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 32
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...but I think I'd rather wait around for you.
+  localizedText:
+  - languageCode: ru
+    text: ...но я думаю, что предпочла бы подождать тебя.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: … Mas acho que preferia estar à tua espera.
+    voiceClip: {fileID: 8300000, guid: 14ea1c81e7a0061428c4d5990eadf886, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...pero creo que prefiero esperarte a ti.
+    voiceClip: {fileID: 8300000, guid: 5829694603ce6f24d8a7a32d8cb51d4f, type: 3}
+  - languageCode: es-MX
+    text: ...pero creo que prefiero esperarte.
+    voiceClip: {fileID: 8300000, guid: 02d65b0cc97fdb74485056b66644a865, type: 3}
+  - languageCode: zh-CN
+    text: ……不过，我想我还是更愿意在这里等你。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...mais je crois que je préfère rester ici à t'attendre.
+    voiceClip: {fileID: 8300000, guid: 512836c972a65464788c437fd1dd15ed, type: 3}
+  - languageCode: pl
+    text: ...ale chyba jednak wolę poczekać na ciebie.
+    voiceClip: {fileID: 8300000, guid: 65d291bcc751ee54f836a572a9b6c745, type: 3}
+  - languageCode: vi
+    text: ...nhưng tôi nghĩ tôi thà đợi bạn còn hơn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...dar cred că aș prefera să te aștept pe tine.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...tapi aku lebih milih nungguin kamu aja.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...pero parang mas gusto ko na lang maghintay para sa'yo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama açıkcası seni beklemeyi tercih ederim.
+    voiceClip: {fileID: 8300000, guid: fe4791563a784eb4eb5aab91a301890c, type: 3}
+  - languageCode: it
+    text: ...ma penso che preferirei aspettarti.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …ale myslím, že radšej počkám na teba.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...aber ich glaube, ich würde lieber auf dich warten.
+    voiceClip: {fileID: 8300000, guid: 339ad094abcaa7d4a956dfa1614f763b, type: 3}
+  - languageCode: pt-BR
+    text: ...mas eu prefiro esperar você.
+    voiceClip: {fileID: 8300000, guid: 1b4546a7a07efda49b364f060aaccf38, type: 3}
+  - languageCode: nl
+    text: …maar ik denk dat ik liever op jou wacht.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …でも、やっぱりあなたを待っていたいんです
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...але, думаю, я краще зачекаю на тебе.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …ඒත් මම ඔයා ආපහු එනකම් බලන් ඉන්න කැමතියි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d2f7e34c38df36e4291af704b9951e5e, type: 2}
+  voiceClip: {fileID: 8300000, guid: 2e3cd04b5593ac34a80069d2337451ef, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

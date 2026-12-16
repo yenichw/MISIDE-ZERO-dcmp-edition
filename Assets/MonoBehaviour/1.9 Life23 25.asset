@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 25
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You have.... quite the strong opinion.
+  localizedText:
+  - languageCode: ru
+    text: У тебя... довольно твёрдое мнение.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Tens… Uma opinião forte.
+    voiceClip: {fileID: 8300000, guid: 021f39d6b1b866641b74f595260ae09d, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Tienes... una opinión bastante fuerte.
+    voiceClip: {fileID: 8300000, guid: 69d2ca89c00fffc4a9427337f15c8a08, type: 3}
+  - languageCode: es-MX
+    text: Tienes una opinión.... bastante crítica.
+    voiceClip: {fileID: 8300000, guid: 66c545ea6fd9d7449b4fe43df4e7368a, type: 3}
+  - languageCode: zh-CN
+    text: 看来……你对自己的世界有不少看法。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je vois que tu as... un avis très tranché sur la question.
+    voiceClip: {fileID: 8300000, guid: d6bc2ba9ca894384191bd8ea373aac95, type: 3}
+  - languageCode: pl
+    text: Dość... mocna opinia.
+    voiceClip: {fileID: 8300000, guid: 9bb333ec757ef8d4a9ffafa81ff7fb48, type: 3}
+  - languageCode: vi
+    text: Bạn có... quan điểm khá mạnh mẽ.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ai... o părere foarte puternică.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu punya.... pendapat yang sangat kuat ya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ang... lakas ng opinyon mo ah.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu konuda çokça kötü düşüncen var..
+    voiceClip: {fileID: 8300000, guid: 257ac763a3d455c4c91883f51b1648b1, type: 3}
+  - languageCode: it
+    text: Caspita… hai le idee piuttosto chiare in proposito.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To máš na svoj svet… dosť silný názor.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du hast... eine ziemlich starke Meinung.
+    voiceClip: {fileID: 8300000, guid: 34ccf4a36ba049b4cb9fb758ad783719, type: 3}
+  - languageCode: pt-BR
+    text: Você tem... uma opinião bem forte.
+    voiceClip: {fileID: 8300000, guid: 3dfe15a9e1dac414db8358cdc83dea2f, type: 3}
+  - languageCode: nl
+    text: Je hebt er… nogal een uitgesproken mening over.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: かなりしっかりした意見ですね。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: У тебе... доволі тверда думка.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාට ඒ ගැන… සෑහෙන්න තද අදහසක් තියෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 92c3402af27fdaa4db08664a5426bd47, type: 2}
+  voiceClip: {fileID: 8300000, guid: 809f1bd52ea36e943878d9f38bafd95a, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

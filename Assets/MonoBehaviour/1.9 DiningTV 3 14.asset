@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 DiningTV 3 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It's not like you've been around here for a long time...
+  localizedText:
+  - languageCode: ru
+    text: Не то чтобы ты был тут долгое время...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Não é que estejas aqui há muito...
+    voiceClip: {fileID: 8300000, guid: 64b4adcafecc79a488f78f08d413d4e7, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No es como si llevaras mucho tiempo por aquí...
+    voiceClip: {fileID: 8300000, guid: e3ba307015555504b884e8e26b46a88a, type: 3}
+  - languageCode: es-MX
+    text: No es como si hubieras estado aquí mucho tiempo...
+    voiceClip: {fileID: 8300000, guid: 01c28d2bf61420243854725030b517ab, type: 3}
+  - languageCode: zh-CN
+    text: 你应该也没在这里待很久吧……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ce n’est pas comme si tu avais grandi dans ce salon...
+    voiceClip: {fileID: 8300000, guid: 585a26806a7da654e8ff4e16d5985934, type: 3}
+  - languageCode: pl
+    text: To nie tak, że jesteś tu od dawna...
+    voiceClip: {fileID: 8300000, guid: 2eb7a6499c4c994428446ee8f99d25f2, type: 3}
+  - languageCode: vi
+    text: Có vẻ như bạn đã ở đây lâu rồi...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu e ca și cum ai fi stat aici de mult timp...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Padahal kamu kan belum lama di sini...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi ka naman nandito nang matagal.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Buraya yeni geldin.
+    voiceClip: {fileID: 8300000, guid: 576d6570ad10b9d438692dd4e724448f, type: 3}
+  - languageCode: it
+    text: In realtà non sei qui da molto tempo...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Veď tu nie si až tak dlho…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du bist schließlich noch nicht lange hier gewesen...
+    voiceClip: {fileID: 8300000, guid: 1d5a10f097dd8774399749e6d3045cae, type: 3}
+  - languageCode: pt-BR
+    text: Não é como se você tivesse aqui há muito tempo...
+    voiceClip: {fileID: 8300000, guid: 5eff803e1ce1d584b955c23acdef8ac1, type: 3}
+  - languageCode: nl
+    text: Je bent hier toch nog niet zo lang…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ここにずっといたわけでもないのに…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Не те щоб ти був тут довго...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා මෙහෙට ඇවිල්ලා එච්චර කල් නෑනේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 9a4bcc08d28a1294ca4042974a209027, type: 2}
+  voiceClip: {fileID: 8300000, guid: 7622bb0eef1aabf448bbdf39727bc6d3, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

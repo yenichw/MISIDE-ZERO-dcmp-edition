@@ -1,0 +1,7 @@
+{
+  "name": "UIEffect_Demo",
+  "references": [
+    "UnityEngine.UI"
+  ],
+  "allowUnsafeCode": true
+}

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 StartMeal 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You really are an exception... aren't you?
+  localizedText:
+  - languageCode: ru
+    text: Ты довольно исключителен... не так ли?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: És mesmo uma exceção... Não és?
+    voiceClip: {fileID: 8300000, guid: 41f448f2e90fd4944a586f33cedc3969, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: La verdad es que eres toda una excepción... ¿verdad?
+    voiceClip: {fileID: 8300000, guid: 25a97b36d42328541ba8a4dd8445e137, type: 3}
+  - languageCode: es-MX
+    text: Realmente eres único, Zero~
+    voiceClip: {fileID: 8300000, guid: 984f8ea63860e0c418fbc145d4c25588, type: 3}
+  - languageCode: zh-CN
+    text: 你还真是个特别的人……对吧？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu es vraiment quelqu'un à part... Tu le sais ?
+    voiceClip: {fileID: 8300000, guid: 76a56fa3ab578314fb4c6cd0f5766b88, type: 3}
+  - languageCode: pl
+    text: Naprawdę jesteś wyjątkowy... co?
+    voiceClip: {fileID: 8300000, guid: cc713e579dc48cf4096147fa02874a13, type: 3}
+  - languageCode: vi
+    text: Bạn thực sự là một ngoại lệ... phải không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Chiar ești o excepție... nu-i așa?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu benar-benar pengecualian ya... kan?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Talagang kakaiba ka... ano?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sen gerçekten özelsin, Zero.
+    voiceClip: {fileID: 8300000, guid: 86fa783ef61cbb24e83c73d3dae097c6, type: 3}
+  - languageCode: it
+    text: Sei davvero eccezionale... lo sai?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ty si naozaj iný než ostatní… však?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du bist wirklich etwas Besonderes... weißt du das?
+    voiceClip: {fileID: 8300000, guid: d37e7c4b79dbbc44e8504a63b7e962da, type: 3}
+  - languageCode: pt-BR
+    text: Você é realmente diferente dos outros...né?
+    voiceClip: {fileID: 8300000, guid: 8f052d383e95f064caa02b56a85fa227, type: 3}
+  - languageCode: nl
+    text: Jij bent echt anders dan de rest… hè?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あなたって、本当に特別ですね…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти справді виняток... чи не так?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා ඇත්තටම අනිත් අයට වඩා වෙනස්… නේද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 59578b399ed6ab14693bd96556cf265b, type: 2}
+  voiceClip: {fileID: 8300000, guid: 42399297346aabc4eb5330b3331c0db5, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Love
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

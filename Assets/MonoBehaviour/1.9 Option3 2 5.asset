@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 2 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Nah, nah. That's not what I meant.
+  localizedText:
+  - languageCode: ru
+    text: Не-не. Я не это имел в виду.
+    voiceClip: {fileID: 8300000, guid: 0cbaa783e1bf5804d8e5f0cc3e7dd83e, type: 3}
+  - languageCode: pt-PT
+    text: Não, não. Não é isso que quero dizer.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No, no. No me refiero a eso.
+    voiceClip: {fileID: 8300000, guid: 9fccdb0e6c94cfa41a5b4b4d23034590, type: 3}
+  - languageCode: es-MX
+    text: No, no. No me refiero a eso.
+    voiceClip: {fileID: 8300000, guid: a78844ba92e59c04b9dea07f5c9890e4, type: 3}
+  - languageCode: zh-CN
+    text: 不不，我不是那个意思。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ah nan, nan. C’est pas du tout ce que je voulais dire.
+    voiceClip: {fileID: 8300000, guid: 414915c1d4f0bd340897ecf00b8a5c48, type: 3}
+  - languageCode: pl
+    text: Nie, nie. Nie o to mi chodziło.
+    voiceClip: {fileID: 8300000, guid: 6b512daac13c47f48ba7dda657cee9b5, type: 3}
+  - languageCode: vi
+    text: Không, không. Ý tôi không phải vậy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu, nu. Nu la asta mă refeream.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Bukan, bukan itu maksudku.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi, hindi. Hindi 'yan ibig kong sabihin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hayır, hayır. İngilizce kelime karşılığı böcek olan bug değil.
+    voiceClip: {fileID: 8300000, guid: 822f6fb0485f463429b25a8e176fceaf, type: 3}
+  - languageCode: it
+    text: Nah, nah. Non intendevo questo.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nie, nie. To som nemyslel.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nein, nein, das meinte ich nicht.
+    voiceClip: {fileID: 8300000, guid: 606441e96333c6d49987550e0839b3b1, type: 3}
+  - languageCode: pt-BR
+    text: Não, não. Não era isso que eu queria dizer.
+    voiceClip: {fileID: 8300000, guid: 861b9e320c0e7004db704b88149935b5, type: 3}
+  - languageCode: nl
+    text: Nee, nee. Dat bedoelde ik niet.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いやいや、それじゃなくてさ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ні-ні. Я не це мав на увазі.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: නෑ නෑ, මම කිව්වේ ඒක නෙවෙයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 5b53064745457ef44af057fbd11474a5, type: 2}
+  voiceClip: {fileID: 8300000, guid: c6dfcd7a2f479f948a58252dfa690984, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

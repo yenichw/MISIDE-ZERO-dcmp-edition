@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 2 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Oooooh!
+  localizedText:
+  - languageCode: ru
+    text: Оооооу!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Ooooooh!
+    voiceClip: {fileID: 8300000, guid: cc14981267b82e547989a05aaefda86c, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Oooooh!
+    voiceClip: {fileID: 8300000, guid: 69a9785f49adcc44999e3f028566b077, type: 3}
+  - languageCode: es-MX
+    text: ¡Oooooh!
+    voiceClip: {fileID: 8300000, guid: 582137b8d1846f74f88c7fef033e2776, type: 3}
+  - languageCode: zh-CN
+    text: 噢——原来是这个！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oooooh !
+    voiceClip: {fileID: 8300000, guid: 66b21cbbe234c34498b8c7f692a810be, type: 3}
+  - languageCode: pl
+    text: Aaa!
+    voiceClip: {fileID: 8300000, guid: c59d231fa1e0821449512cb2086c3f63, type: 3}
+  - languageCode: vi
+    text: Ồ!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Aaaah!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Oooooh!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oooooh!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Oooooh!
+    voiceClip: {fileID: 8300000, guid: 9cc8e7fa847f17644b390a0666889af3, type: 3}
+  - languageCode: it
+    text: Oooooh!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Oooooh!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ooooh!
+    voiceClip: {fileID: 8300000, guid: a3f236f2365dbb04e96fbf84f1307627, type: 3}
+  - languageCode: pt-BR
+    text: Aaaah!
+    voiceClip: {fileID: 8300000, guid: 7a106a3a97e5fbe4597739f2b10f6665, type: 3}
+  - languageCode: nl
+    text: Oooooh!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あああ！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Оооо!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ආආආ!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: fb00d30c6fe40dc42835f4b1f403c0a6, type: 2}
+  voiceClip: {fileID: 8300000, guid: 237e01f407c1d0b4898f6025df95d512, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: BigSmile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

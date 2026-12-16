@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Kind of a loaded question...
+  localizedText:
+  - languageCode: ru
+    text: Вопрос, конечно, неоднозначный...
+    voiceClip: {fileID: 8300000, guid: 857f239eca2835e4da2e1d55a210f85a, type: 3}
+  - languageCode: pt-PT
+    text: É uma pergunta e tanto…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Es una pregunta complicada...
+    voiceClip: {fileID: 8300000, guid: d0e9d1e4ea07f1f498a9ba12870e5ce6, type: 3}
+  - languageCode: es-MX
+    text: Esa pregunta és... complicada...
+    voiceClip: {fileID: 8300000, guid: 113f3ee8950ab904f97e913ae86be9f5, type: 3}
+  - languageCode: zh-CN
+    text: 这问题可真不好简单回答……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ah ouais, vaste question...
+    voiceClip: {fileID: 8300000, guid: 9d6135ed9ac05c548b1a740eed567519, type: 3}
+  - languageCode: pl
+    text: To dość podchwytliwe pytanie...
+    voiceClip: {fileID: 8300000, guid: f97bceb467dbf714581138ba838ef8e1, type: 3}
+  - languageCode: vi
+    text: Một loại câu hỏi được tải ...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Întrebare grea...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Pertanyaan yang cukup berat ya...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Medyo mabigat na tanong...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani biraz kapsamlı bir soru..
+    voiceClip: {fileID: 8300000, guid: 98f9c2e6b3b4ade4585f84f006008bb7, type: 3}
+  - languageCode: it
+    text: È un domandone…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To je celkom široká otázka…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das ist irgendwie eine Fangfrage...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Essa é uma pergunta complicada...
+    voiceClip: {fileID: 8300000, guid: 7be9e2515a240d54b83505c556958951, type: 3}
+  - languageCode: nl
+    text: Dat is best een grote vraag…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それはちょっと答えにくい質問だな…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Непросте питання...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක ලේසියෙන් උත්තර දෙන්න පුළුවන් ප්‍රශ්නයක් නෙවෙයිනේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: ef641ec8ead4ccb4baf860ddc532bc46, type: 2}
+  voiceClip: {fileID: 8300000, guid: e64f21a523e1c6b4ea037b1db3360886, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

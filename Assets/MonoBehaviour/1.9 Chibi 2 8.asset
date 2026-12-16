@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Chibi 2 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I take it that it's not exactly the easiest process though...
+  localizedText:
+  - languageCode: ru
+    text: Я так понимаю, что это не самый простой процесс...
+    voiceClip: {fileID: 8300000, guid: 5a82827d886090a4db95d5364ea84b7d, type: 3}
+  - languageCode: pt-PT
+    text: Mas suponho que não seja a coisa mais fácil do mundo...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aunque entiendo que no es precisamente sencillo de hacer...
+    voiceClip: {fileID: 8300000, guid: bfc5c0d417fe9184d8614e1f57e54c01, type: 3}
+  - languageCode: es-MX
+    text: Asumo que no es algo precisamente fácil de hacer...
+    voiceClip: {fileID: 8300000, guid: 904a7fd491be9d548bc92fa08ba1288a, type: 3}
+  - languageCode: zh-CN
+    text: 不过，制作起来应该没那么容易吧……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: J’imagine que c’est pas si simple à créer que ça, si ?
+    voiceClip: {fileID: 8300000, guid: 3748060f6abd36942ae23962b467e03d, type: 3}
+  - languageCode: pl
+    text: Ale to chyba dość złożony proces, prawda?..
+    voiceClip: {fileID: 8300000, guid: 66ef0f7a563c68548873cb2f1f4a86d7, type: 3}
+  - languageCode: vi
+    text: Nhưng anh cho rằng quá trình đó không hẳn là đơn giản gì...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Bănuiesc că nu e tocmai un proces simplu...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi aku tebak proses pembuatannya nggak mudah, ya?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sa tingin ko hindi siya yung tipong madali ang proseso...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama bunları yapmak çokta kolay görünmüyor.
+    voiceClip: {fileID: 8300000, guid: e0aa964758bef6c45ba5765ba9d6fab4, type: 3}
+  - languageCode: it
+    text: Ma penso che non sia proprio un processo semplice...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Beriem to tak, že to nie je práve najjednoduchší proces...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich nehme an, das ist nicht gerade einfach, oder...
+    voiceClip: {fileID: 8300000, guid: 8d9f433bea3823c41abad0991719b98a, type: 3}
+  - languageCode: pt-BR
+    text: Imagino que não seja fácil de fazer...
+    voiceClip: {fileID: 8300000, guid: 82a8e83a7feea7743b86ac1d48a7e30c, type: 3}
+  - languageCode: nl
+    text: Ik neem aan dat het niet makkelijk is, wel?..
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でも、作るのって結構大変なんでしょ？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Гадаю, це не найпростіший процес...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හැබැයි ඒවා හදන එක එච්චර ලේසි නෑ වගේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 3cf165bd0ddd6ea42af4b6b9d61fce83, type: 2}
+  voiceClip: {fileID: 8300000, guid: cde85c7786036764bab74df8cf106c8c, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

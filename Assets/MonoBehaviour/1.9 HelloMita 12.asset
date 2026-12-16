@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloMita 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'I guess just call me by my username:'
+  localizedText:
+  - languageCode: ru
+    text: 'Зови меня просто по нику:'
+    voiceClip: {fileID: 8300000, guid: 9d9a06906d623a74db655735ce607ca5, type: 3}
+  - languageCode: pt-PT
+    text: 'Podes só chamar-me pelo meu nome de utilizador:'
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: 'Supongo que puedes llamarme por mi nombre de usuario:'
+    voiceClip: {fileID: 8300000, guid: 655cc68b912c0154cb9041b507833238, type: 3}
+  - languageCode: es-MX
+    text: 'Puedes llamarme por mi nombre de usuario:'
+    voiceClip: {fileID: 8300000, guid: a3bffa89612c0414d9f63faed5e1b875, type: 3}
+  - languageCode: zh-CN
+    text: 叫我的用户名就好：
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: 'Je suppose que tu n''as qu''à utiliser mon pseudo :'
+    voiceClip: {fileID: 8300000, guid: 9fdb70ec8e03933499eda3ad58d61d4d, type: 3}
+  - languageCode: pl
+    text: 'Możesz mówić do mnie po mojej nazwie użytkownika:'
+    voiceClip: {fileID: 8300000, guid: 1dcd963e1cc67be4c87664c553e620a6, type: 3}
+  - languageCode: vi
+    text: 'Tôi nghĩ là cứ gọi theo tên người chơi:'
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: 'Cred că spune-mi doar pe numele meu de utilizator:'
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: 'Panggil saja pakai username-ku:'
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: 'Siguro tawagin mo lang ako sa palayaw ko:'
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani, sanırım kullanıcı adım iş görür.
+    voiceClip: {fileID: 8300000, guid: cb432ecb74a52624fbc58e46047f1551, type: 3}
+  - languageCode: it
+    text: 'Usa semplicemente il mio nickname:'
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: 'Myslím, že ma zavolajte mojím užívateľským menom:'
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: 'Nenn mich einfach bei meinem Nutzernamen:'
+    voiceClip: {fileID: 8300000, guid: d3bd3bb62216e6249bb98ee32854d2ad, type: 3}
+  - languageCode: pt-BR
+    text: 'Acho que pode me chamar pelo meu nome de usuário:'
+    voiceClip: {fileID: 8300000, guid: 5af4160359c557a4d84371eeb1ac1448, type: 3}
+  - languageCode: nl
+    text: Noem me maar gewoon bij mijn gebruikersnaam.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: じゃあ、ユーザー名で呼んでくれる？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: 'Та просто називай мене за ніком:'
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: 'මගේ යූසර්නේම් එකෙන් කතා කරන්නකෝ:'
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 8641811150fa94f4098d4ebff41a425f, type: 2}
+  voiceClip: {fileID: 8300000, guid: f329fcc27458bd34eb331f868842a220, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

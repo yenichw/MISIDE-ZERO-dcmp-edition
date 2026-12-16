@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Drawings 4 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: '"Do they look good", she says...'
+  localizedText:
+  - languageCode: ru
+    text: «Тебе нравятся?» — ещё спрашивает…
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: «Estão bonitos?», pergunta ela…
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Y todavía pregunta si me gustan…
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: Y todavía me pregunta si se ven bien…
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: « Tu les trouves beaux ? », qu’elle me demande…
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: „Ładnie wyszły?”, pyta…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Auzi la ea, „Ți se par reușite?”...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Masih nanya bagus atau nggak…
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Tinanong pa kung maganda raw…
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bir de “Güzel olmuşlar mı?” diye soruyor…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: „Sehen sie gut aus?“, fragt sie …
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: E ela ainda pergunta se eu gostei…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 「どうかな？」って…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: «Тобі подобаються?» — ще й питає…
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 你居然还问好不好看……
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Đẹp không á? Cậu còn phải hỏi…
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: «Ti sembrano belli?», mi chiede…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: „Vyzerajú dobre?“, pýta sa…
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: ‘Zijn ze mooi?’, vraagt ze…
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ලස්සනයිද කියලත් අහනවා…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b05b975a2a558cf439669045596feb1b, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

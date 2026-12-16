@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I mean, I feel fine.
+  localizedText:
+  - languageCode: ru
+    text: Ну, я в порядке.
+    voiceClip: {fileID: 8300000, guid: 946bd15bb6fd3ee4d80b19246b638fd5, type: 3}
+  - languageCode: pt-PT
+    text: Quer dizer, eu sinto-me bem.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Quiero decir, me siento bien.
+    voiceClip: {fileID: 8300000, guid: 05fb6efd72eb9404bbe88498b4ba97b5, type: 3}
+  - languageCode: es-MX
+    text: Quiero decir, estoy bien.
+    voiceClip: {fileID: 8300000, guid: 47e73e23f357605449cf0c995af425ea, type: 3}
+  - languageCode: zh-CN
+    text: 我是说，我感觉挺好的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Enfin... oui, je vais très bien.
+    voiceClip: {fileID: 8300000, guid: e61925401de70a043874b0932776676b, type: 3}
+  - languageCode: pl
+    text: Znaczy... Czuję się dobrze.
+    voiceClip: {fileID: 8300000, guid: 7083bc5296fbdd74fbbe947077e634cf, type: 3}
+  - languageCode: vi
+    text: Ý tôi là, tôi cảm thấy ổn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Adică... mă simt bine.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Maksudku, aku merasa baik kok.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ibig mong sabihin, okay naman ako.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani, kendimi iyi hissediyorum.
+    voiceClip: {fileID: 8300000, guid: 9cd2833943bcbad4ea1be40533d157cc, type: 3}
+  - languageCode: it
+    text: Voglio dire, io mi sento bene.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Teda, cítim sa fajn.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich meine, mir geht es gut.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Quer dizer, eu estou bem.
+    voiceClip: {fileID: 8300000, guid: 43c66173e07785448be417024b53f64d, type: 3}
+  - languageCode: nl
+    text: Nou, ik voel me prima.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いや、俺は大丈夫だよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну, я почуваюся нормально.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඉතින්, මම හොඳින්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 3192acfc719c68041b1910c523a9d88f, type: 2}
+  voiceClip: {fileID: 8300000, guid: 2e77e94cbe6a72a4b9a1e7f12c2f8c41, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

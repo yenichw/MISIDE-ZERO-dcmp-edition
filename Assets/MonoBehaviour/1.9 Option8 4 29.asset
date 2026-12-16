@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 29
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...but as for stuff I do on like... off days?
+  localizedText:
+  - languageCode: ru
+    text: ...но что касается того, чем я занимаюсь в... свободные дни?
+    voiceClip: {fileID: 8300000, guid: 53e6d2f637a51f748af0554e3130902a, type: 3}
+  - languageCode: pt-PT
+    text: … Mas quanto ao que faço nos tipo… Dias de folga?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...pero en mis días libres de verdad,
+    voiceClip: {fileID: 8300000, guid: 1f12161ef244dc346a8eba06d5720a51, type: 3}
+  - languageCode: es-MX
+    text: ...pero en mis pocos días... libres...
+    voiceClip: {fileID: 8300000, guid: 14fde6b3375828b46ad9acae0ae66b01, type: 3}
+  - languageCode: zh-CN
+    text: ……至于休息日会做的事情嘛……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...Mais qu'est-ce que je fais de mes jours de repos ?
+    voiceClip: {fileID: 8300000, guid: 6e81b9b70d5ffe646b3e3c2955ee6a7c, type: 3}
+  - languageCode: pl
+    text: ...a jeśli chodzi o rzeczy w... wolne dni?
+    voiceClip: {fileID: 8300000, guid: 9db26ba781df1a647880a883286e0223, type: 3}
+  - languageCode: vi
+    text: ...nhưng đối với những việc tôi làm vào... những ngày nghỉ?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...dar în zilele libere, gen...?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...tapi kalau hal yang aku lakuin pas hari libur?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...pero yung mga bagay na ginagawa ko sa mga araw na walang pasok?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ha tabi izin günlerimde falan..
+    voiceClip: {fileID: 8300000, guid: a014b2f8f59b35d4e906c9a070399047, type: 3}
+  - languageCode: it
+    text: …ma se parliamo di quello che faccio quando ho proprio un giorno libero…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …a keď mám fakt celý deň voľno?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...aber was Dinge angeht, die ich an meinen freien Tagen mache?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: ...E o que eu faço, tipo... nos dias de folga?
+    voiceClip: {fileID: 8300000, guid: d1aa0f10a5e6b2842b9e49e57c1666d6, type: 3}
+  - languageCode: nl
+    text: …maar op een dag dat ik echt vrij ben?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: まあ、休みの日にすることっていうと…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...а от чим я займаюся у... вихідні?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …ඒත් ඇත්තටම දවසක් නිවාඩු ලැබුණොත්?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c156575ad7d544e4498df909160cf3b1, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3a02889b4f7eb974fa652d7d80a6f529, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

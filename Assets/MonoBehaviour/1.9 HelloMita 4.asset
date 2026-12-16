@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloMita 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Uhh... yeah, I suppose so, heh.
+  localizedText:
+  - languageCode: ru
+    text: Э-э... да, наверное, хех.
+    voiceClip: {fileID: 8300000, guid: 99a57cb5ed9e2fb4dbe9052bb64574a3, type: 3}
+  - languageCode: pt-PT
+    text: Uhh... sim, suponho que sim, heh.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Uhh, si, supongo, jaja.
+    voiceClip: {fileID: 8300000, guid: 299cb4b1283fbe241b79e1a934f0ba15, type: 3}
+  - languageCode: es-MX
+    text: Uhh, si, supongo, jaja.
+    voiceClip: {fileID: 8300000, guid: 90deb22caea72524d81b4eb82cc90f3e, type: 3}
+  - languageCode: zh-CN
+    text: 呃……嗯，应该是吧，哈哈。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Euh... ouais, on peut dire ça, haha...
+    voiceClip: {fileID: 8300000, guid: 3445af9922c7409438ee5147ea0bf686, type: 3}
+  - languageCode: pl
+    text: Em... tak, chyba tak, heh.
+    voiceClip: {fileID: 8300000, guid: c5eb15939a2a79e4685a504174b4b8d9, type: 3}
+  - languageCode: vi
+    text: Ừ... đúng, tôi nghĩ vậy, heh.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ăă... da, cred că da, heh.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Uhh... iya, kayaknya sih gitu, hehe.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Uhh... oo sa palagay ko, heh.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ehh, evet sanırım öyle.
+    voiceClip: {fileID: 8300000, guid: b8e2a1a3f04d66f4d8ee41c78dcb9cf1, type: 3}
+  - languageCode: it
+    text: Uhh... Sì, presumo di sì, heh.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Uhh... áno, asi áno, heh.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ähm... ja, ich denke schon, hehe.
+    voiceClip: {fileID: 8300000, guid: 289bb732d46029b4d86d52760297533e, type: 3}
+  - languageCode: pt-BR
+    text: Hã... é, acho que sim, heh.
+    voiceClip: {fileID: 8300000, guid: 8bd6c95b84e28894f9abf100c762a567, type: 3}
+  - languageCode: nl
+    text: Uhh... ja, dat denk ik wel ja, heh.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あ、ああ…まあそうかな、へへ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну... так, мабуть, хе-хе.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අහ්… ඔව්, එහෙම හිතමුකෝ. හෙහ්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 6e3589357ce2a0b4f92cb6076590e5b4, type: 2}
+  voiceClip: {fileID: 8300000, guid: 876bd0afbd698fc489232d08621d3979, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

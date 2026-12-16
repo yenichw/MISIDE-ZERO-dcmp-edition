@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 ExitDoor 2 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Right... that must be quite alarming for you!
+  localizedText:
+  - languageCode: ru
+    text: Ага... видимо тебя это сильно тревожит!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Pois... Pode ser alarmante para ti...
+    voiceClip: {fileID: 8300000, guid: 85683768016a77b4391e3ee4fb977e01, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ya... ¡imagino que te ha rayado mucho!
+    voiceClip: {fileID: 8300000, guid: 2afd3462f4685b148a1f252b95836203, type: 3}
+  - languageCode: es-MX
+    text: Ya... ¡Me imagino que te habrá asustado!
+    voiceClip: {fileID: 8300000, guid: 08079043360660146a87d5fb206e1d08, type: 3}
+  - languageCode: zh-CN
+    text: 说得也是……这肯定让你很不安吧！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oh... C'est vrai que ça doit te paraître bizarre.
+    voiceClip: {fileID: 8300000, guid: d3349ea35b7b1f54f920a4ebfcfa1e07, type: 3}
+  - languageCode: pl
+    text: No tak... to musi być dla ciebie niepojące.
+    voiceClip: {fileID: 8300000, guid: 7919d07ac8bc6274fa6e2dd27ea878f5, type: 3}
+  - languageCode: vi
+    text: Phải rồi ha... điều đó khá là lo ngại đối với anh!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Da... trebuie să fie destul de neliniștitor pentru tine!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Benar juga... itu pasti bikin kamu panik!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Tama... for sure nakakabahala iyan sa'yo!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Aklına takılması normal.
+    voiceClip: {fileID: 8300000, guid: f85a41c1fbc0aef429071b0a070bf9c3, type: 3}
+  - languageCode: it
+    text: Giusto... deve essere preoccupante per te!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Správne... to musí byť pre teba dosť alarmujúce!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Stimmt... das muss ziemlich beunruhigend für dich sein!
+    voiceClip: {fileID: 8300000, guid: f1597fb9b67bd384db5a9df7380895d3, type: 3}
+  - languageCode: pt-BR
+    text: Ah... isso deve te dar um pouco de medo!
+    voiceClip: {fileID: 8300000, guid: 5ceaa45d0dc099845a9782157d99f011, type: 3}
+  - languageCode: nl
+    text: Ah, dat zal wel stressvol voor je zijn.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えっと…驚かせてしまいましたよね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ага... напевно, це тебе неабияк тривожить!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ආ… ඒකෙන් ඔයා කලබල වෙන්න ඇති නේ!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: acd511e6468956a4cbec914a6e9b4f2d, type: 2}
+  - {fileID: 11400000, guid: acd511e6468956a4cbec914a6e9b4f2d, type: 2}
+  voiceClip: {fileID: 8300000, guid: 09d3e7a95f20d0941969be3e9590dd98, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

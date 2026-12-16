@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 15
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'Simple: I was already aware of players prior to meeting you.'
+  localizedText:
+  - languageCode: ru
+    text: 'Всё просто: я уже знала об игроках до встречи с тобой.'
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: 'Simples: eu já sabia da existência de jogadores antes de te conhecer.'
+    voiceClip: {fileID: 8300000, guid: 10d86030f3c5e6f409967f9ba327fd0a, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: 'Simple: ya tenía ese conocimiento antes de conocerte.'
+    voiceClip: {fileID: 8300000, guid: 29d561f0f2efe564cb73675f34a2153e, type: 3}
+  - languageCode: es-MX
+    text: 'Fácil: ya sabía sobre los jugadores desde hace tiempo.'
+    voiceClip: {fileID: 8300000, guid: e9fe9006c36ce9749825be0f1b27570e, type: 3}
+  - languageCode: zh-CN
+    text: 很简单：在遇见你之前，我就已经知道玩家的存在了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: 'C’est simple : je connaissais leur existence bien avant de te rencontrer.'
+    voiceClip: {fileID: 8300000, guid: 5d3e3f7a8f841c44b812cddcddc711f3, type: 3}
+  - languageCode: pl
+    text: 'To proste: wiedziałam o graczach zanim jeszcze się poznaliśmy.'
+    voiceClip: {fileID: 8300000, guid: 9f899072a1e1fc74ba6eb7fbfb8ebff6, type: 3}
+  - languageCode: vi
+    text: 'Đơn giản: Tôi đã biết về người chơi trước khi gặp bạn.'
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: 'Simplu: știam deja despre jucători înainte să te întâlnesc.'
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Simpel. Aku sudah tahu soal adanya pemain bahkan sebelum ketemu kamu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: 'Simple: aware na ako sa mga player bago pa kita makilala.'
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: 'Basit: Seninle tanışmadan önce de oyuncuların farkındaydım.'
+    voiceClip: {fileID: 8300000, guid: 3b20bb544c7a6d24883cd315b7d078a3, type: 3}
+  - languageCode: it
+    text: 'Semplice: ero già a conoscenza dei giocatori già prima di incontrarti.'
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Jednoducho. Vedela som o nich už predtým, než som ťa stretla.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: 'Ganz einfach: Ich wusste bereits von Spielern, bevor ich dich getroffen habe.'
+    voiceClip: {fileID: 8300000, guid: 0407e6049f374554c877070e51b6f954, type: 3}
+  - languageCode: pt-BR
+    text: 'Simples: eu já sabia da existência de jogadores antes de conhecer você.'
+    voiceClip: {fileID: 8300000, guid: 3ed521e2a109e5548b66949b71fe63e9, type: 3}
+  - languageCode: nl
+    text: Simpel. Ik wist al van spelers voordat ik jou ontmoette.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 要するに、あなたに会う前からプレイヤーのことは知っていたんです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: 'Просто: я знала про гравців ще до зустрічі з тобою.'
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: සරලයි. ඔයාව හම්බ වෙන්න කලින්ම මම ක්‍රීඩකයෝ ගැන දැනගෙන හිටියා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: aa253a9cb23ada44eba668b61b96af30, type: 2}
+  voiceClip: {fileID: 8300000, guid: e6484469994d0b24a9743df35df2425a, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

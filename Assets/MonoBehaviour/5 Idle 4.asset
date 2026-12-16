@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 5 Idle 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Don't leave me alone here!
+  localizedText:
+  - languageCode: ru
+    text: Не бросай меня одну здесь!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Não me deixem sozinha!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡No me dejes sola!
+    voiceClip: {fileID: 0}
+  - languageCode: es-MX
+    text: ¡No me dejen sola!
+    voiceClip: {fileID: 8300000, guid: bc734403da60926488ab80a2f6ac2463, type: 3}
+  - languageCode: zh-CN
+    text: 别把我一个人丢在这里！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ne me laisse pas toute seule ici !
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Nie zostawiaj mnie tu samej!
+    voiceClip: {fileID: 8300000, guid: 67bd614dc7ec99d488a7e7ffdfd9c888, type: 3}
+  - languageCode: vi
+    text: Đừng bỏ mình một mình ở đây!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu mă lăsa singur aici!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Jangan tinggalin aku sendirian di sini!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Wag mo kong iwan dito!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Beni burada yalnız bırakma!
+    voiceClip: {fileID: 8300000, guid: e58f24482473d824e8f45e8e30a3436d, type: 3}
+  - languageCode: it
+    text: Non lasciarmi qui da sola!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nenechávaj ma tu samu!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Lass mich hier nicht allein!
+    voiceClip: {fileID: 8300000, guid: 9d1b1e34d101d9d4a95a7e70ba7dfc90, type: 3}
+  - languageCode: pt-BR
+    text: Não me deixa sozinha aqui!
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Laat me hier niet alleen!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ここに一人にしないで！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Не залишай мене тут саму!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මාව මෙතන තනියම දාලා යන්න එපා!
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 06df16787e1bccc439e0d16a62f5d100, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Scared
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

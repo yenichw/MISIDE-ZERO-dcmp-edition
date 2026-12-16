@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Cooking 3 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...don't burn yourself...
+  localizedText:
+  - languageCode: ru
+    text: ...не обжечься...
+    voiceClip: {fileID: 8300000, guid: 66f3ebab3fe3f7242ba8aab7557509be, type: 3}
+  - languageCode: pt-PT
+    text: ... Não te queimes...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...sin quermame...
+    voiceClip: {fileID: 8300000, guid: 5a2d397e21e326f4fb3666641a85076f, type: 3}
+  - languageCode: es-MX
+    text: ...no te quemes...
+    voiceClip: {fileID: 8300000, guid: 8a0ea6d4e26f15f4692e4340c65cb7c3, type: 3}
+  - languageCode: zh-CN
+    text: ……小心别烫着自己……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...en faisant attention à ne pas se brûler.
+    voiceClip: {fileID: 8300000, guid: 42bacbfab98ed0a4b923f0d1f0e69f49, type: 3}
+  - languageCode: pl
+    text: ...nie oparz się...
+    voiceClip: {fileID: 8300000, guid: 1ee20ed2ff493ce48b6fddf1939fbd96, type: 3}
+  - languageCode: vi
+    text: ...đừng tự thiêu...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...nu te arde...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...jangan sampai kena panas...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...huwag kang masunog please...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ...kendini yakma...
+    voiceClip: {fileID: 8300000, guid: 29598216cfa40ab4784b03bfa8f44a60, type: 3}
+  - languageCode: it
+    text: ...Senza bruciarmi...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …nepopáľ sa…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...und bloß nicht verbrennen...
+    voiceClip: {fileID: 8300000, guid: 73a5d059621249a4db2a34ca089b7ef8, type: 3}
+  - languageCode: pt-BR
+    text: ...cuidado para não se queimar...
+    voiceClip: {fileID: 8300000, guid: dee1138a9781e9d43b5701ff35999c7c, type: 3}
+  - languageCode: nl
+    text: …zorg dat je je niet brandt…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: やけどしないように…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...не обпечись...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …පුච්චගන්න එපා…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 485e6f39725306f4abecf43abcd53b19, type: 2}
+  voiceClip: {fileID: 8300000, guid: e6506870c745e6142bab2123dee501d5, type: 3}
+  speakerName: Kiri
+  delay: 2.5
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

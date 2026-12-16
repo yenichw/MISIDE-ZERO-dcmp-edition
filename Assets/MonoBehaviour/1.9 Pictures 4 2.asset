@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Pictures 4 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Did you draw them yourself?
+  localizedText:
+  - languageCode: ru
+    text: Ты сама их нарисовала?
+    voiceClip: {fileID: 8300000, guid: 1d6745069da61104d93d299cd4cf7973, type: 3}
+  - languageCode: pt-PT
+    text: Foste tu que os desenhaste?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Las dibujaste tú misma?
+    voiceClip: {fileID: 8300000, guid: 077b470517b92a845919cc4694b64936, type: 3}
+  - languageCode: es-MX
+    text: ¿Tú los dibujaste?
+    voiceClip: {fileID: 8300000, guid: d145d87770d7af64ab42f5d3cd24ec49, type: 3}
+  - languageCode: zh-CN
+    text: 都是你自己画的吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C’est toi qui les as dessinées ?
+    voiceClip: {fileID: 8300000, guid: f6c8704c5094a154fbad2862fa2596a4, type: 3}
+  - languageCode: pl
+    text: Sama je narysowałaś?
+    voiceClip: {fileID: 8300000, guid: bec694000d505cf46bd3558a9d09b5b8, type: 3}
+  - languageCode: vi
+    text: Cậu tự vẽ à?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Le-ai desenat tu?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apa kamu gambar sendiri?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ikaw ba ang gumuhit niyan?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Kendin mi çizdin?
+    voiceClip: {fileID: 8300000, guid: 30a387a9f540e5d47afd88633656beff, type: 3}
+  - languageCode: it
+    text: Li hai disegnati tu?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nakreslila si si ich sama?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hast du die selbst gezeichnet?
+    voiceClip: {fileID: 8300000, guid: a8dc10cddb7c6f1449964092a0ea9854, type: 3}
+  - languageCode: pt-BR
+    text: Foi você quem fez?
+    voiceClip: {fileID: 8300000, guid: d99ff6dbc705563468c49b5f29e4cacc, type: 3}
+  - languageCode: nl
+    text: Heb je die zelf getekend?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 自分で描いたの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти сама їх намалювала?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාමද මේවා ඇන්දේ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2a0ce347c850b074592b6319a8c1b18a, type: 2}
+  voiceClip: {fileID: 8300000, guid: 2f7d9623f15dd6d409a44d13e385b9f0, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

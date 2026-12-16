@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 MealFinish 3 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'Consider it payback for the hospitality. '
+  localizedText:
+  - languageCode: ru
+    text: Считай, что это благодарность за гостеприимство.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: É o mínimo que podia fazer pela tua hospitalidade.
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Es lo menos que podía hacer por recibirme tan bien.
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: Es lo menos que podía hacer por lo bien que me recibiste.
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C’était pour te remercier de m’avoir si bien accueilli.
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Potraktuj to jako rewanż za gościnę.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ia-o ca pe un mulțumesc pentru primirea asta.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Anggap aja balas budi karena kamu udah nerima aku dengan baik.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pambawi ko lang sa mainit mong pagtanggap.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Misafirperverliğine karşılık say.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Sieh’s als Dank dafür, dass du mich so nett aufgenommen hast.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: É o mínimo que eu podia fazer por você ter me recebido tão bem.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: おもてなしのお礼ってことで。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Вважай це подякою за гостинність.
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 就当是谢谢你这么热情招待我吧。
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Coi như mình đáp lại lòng hiếu khách của cậu.
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Consideralo un grazie per l’ospitalità.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ber to ako poďakovanie za pohostenie.
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Zie het maar als bedankje voor je gastvrijheid.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මාව මෙච්චර හොඳට පිළිගත්ත එකට පොඩි ස්තූතියක් කියලා හිතන්නකෝ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 04f0cc45fa5c7b2438c3bb79d3d63691, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

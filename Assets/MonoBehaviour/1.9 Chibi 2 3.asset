@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Chibi 2 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Awww, thank you!
+  localizedText:
+  - languageCode: ru
+    text: Оу-у-у, спасибо!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Awww, obrigada!
+    voiceClip: {fileID: 8300000, guid: 97db70def5679e748ac2bd951482e024, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Ay, gracias!
+    voiceClip: {fileID: 8300000, guid: cc005fc6af16506468ff23339f33b26c, type: 3}
+  - languageCode: es-MX
+    text: ¡Ay, gracias!
+    voiceClip: {fileID: 8300000, guid: 4334dfc6eda124647aa97827c328c4ee, type: 3}
+  - languageCode: zh-CN
+    text: 啊，谢谢你！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Awww, merci beaucoup ! Ça me touche.
+    voiceClip: {fileID: 8300000, guid: 67ef3228461bc5d46b686e9294547771, type: 3}
+  - languageCode: pl
+    text: Awww, dziękuję!
+    voiceClip: {fileID: 8300000, guid: 9b822da86037b67469ff13c2501e79b8, type: 3}
+  - languageCode: vi
+    text: Ỏooo, cảm ơn anh!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Awww, mulțumesc!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aww, makasih ya!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Awww, salamat!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yaaa, teşekkür ederim!
+    voiceClip: {fileID: 8300000, guid: 2b56e737e07762b4297c11c2644bd6fa, type: 3}
+  - languageCode: it
+    text: Awww, grazie!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Awww, ďakujem!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Awww, danke!
+    voiceClip: {fileID: 8300000, guid: b277ef71f169fbb42a8831b20deb4e3e, type: 3}
+  - languageCode: pt-BR
+    text: Ah, obrigada!
+    voiceClip: {fileID: 8300000, guid: af1badd4299a5334998c03114b259d18, type: 3}
+  - languageCode: nl
+    text: Awww, dankjewel!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あ、ありがとうございます…！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ой, дякую!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අනේ, ස්තූතියි!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 1f493012c377c0646b2f805a5bf9e484, type: 2}
+  voiceClip: {fileID: 8300000, guid: e0bfbea34707d5644abd7c5e0cc9f50d, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: BigSmile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I will admit I quite enjoy salty things.
+  localizedText:
+  - languageCode: ru
+    text: Признаю, я очень люблю солёную еду.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Eu vou admitir, gosto de coisas salgadas.
+    voiceClip: {fileID: 8300000, guid: c20201d4e421761408b327193b1f5d98, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Tengo que admitir que me encantan las cosas saladas.
+    voiceClip: {fileID: 8300000, guid: 502f63b048721ff4daf0820f7650a43e, type: 3}
+  - languageCode: es-MX
+    text: Debo admitir que disfruto de las comidas saladas.
+    voiceClip: {fileID: 8300000, guid: ca4f4fec721e9704483b6cf3a3c1be8a, type: 3}
+  - languageCode: zh-CN
+    text: 我承认，我确实很喜欢吃咸的东西。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je dois avouer que j’adore tout ce qui est salé.
+    voiceClip: {fileID: 8300000, guid: f422a72418c5d9348826dbc4007937a7, type: 3}
+  - languageCode: pl
+    text: Przyznaję, że smakują mi słone rzeczy.
+    voiceClip: {fileID: 8300000, guid: 7c1c0847c2d62c74c9c719cd509c1c8a, type: 3}
+  - languageCode: vi
+    text: Tôi phải thừa nhận là tôi khá thích đồ mặn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Recunosc că îmi plac foarte mult lucrurile sărate.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku akui aku memang suka makanan asin.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Inaamin ko na gustong gusto ko yung mga maaalat na bagay.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: İtiraf edeyim, tuzlu şeyleri çok seviyorum.
+    voiceClip: {fileID: 8300000, guid: ff9b7a846c95e6e4887559d373ad297e, type: 3}
+  - languageCode: it
+    text: Ammetto che adoro il salato.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Priznávam, slané veci mám celkom rada.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich muss zugeben, ich mag salzige Sachen wirklich gerne.
+    voiceClip: {fileID: 8300000, guid: 1e3e5b12c77b4e249a9ef373c52a4ae9, type: 3}
+  - languageCode: pt-BR
+    text: Eu devo admitir, adoro coisa salgada.
+    voiceClip: {fileID: 8300000, guid: 2964a690ba6595f409156067db2af030, type: 3}
+  - languageCode: nl
+    text: Ik moet toegeven dat ik best van zoute dingen hou.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 正直に言うと、塩辛いものが結構好きなんです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Зізнаюся, я дуже люблю солоне.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම ලුණු රස දේවල්වලට ගොඩක් ආසයි තමයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f4d76928eb91cc54183a93cf1893ba00, type: 2}
+  voiceClip: {fileID: 8300000, guid: 33eacc03001fa314fb2f23b113e85cdd, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

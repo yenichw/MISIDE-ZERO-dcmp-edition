@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Idle 3 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Dude. DO SOMETHING.
+  localizedText:
+  - languageCode: ru
+    text: Чувак. СДЕЛАЙ ХОТЬ ЧТО-НИБУДЬ.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: Meu. FAZ ALGUMA COISA.
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Tío. HAZ ALGO.
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: Güey. HAZ ALGO.
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mec. FAIS QUELQUE CHOSE.
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Stary. ZRÓB COŚ.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Frate. FĂ CEVA.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Bro. LAKUIN SESUATU.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pare. KUMILOS KA NAMAN.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Dostum. BİR ŞEY YAP.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Alter. MACH DOCH WAS.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: Cara. FAZ ALGUMA COISA.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: おい。何かしろってば。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Чувак. ЗРОБИ ХОЧ ЩОСЬ.
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 哥们，倒是做点什么啊！
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Ông ơi, LÀM GÌ ĐI CHỨ.
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Amico, FA’ QUALCOSA.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Kámo, UROB NIEČO.
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Gast. DOE IETS.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මචං. මොනවහරි කරපන්කෝ!
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 0}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

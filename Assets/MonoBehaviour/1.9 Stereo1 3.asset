@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stereo1 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Well, Mita totally heard that, right?
+  localizedText:
+  - languageCode: ru
+    text: Что ж, Мита наверняка услышала это, да?
+    voiceClip: {fileID: 8300000, guid: df9d006d7a1bffc40bf5de55ad0a7748, type: 3}
+  - languageCode: pt-PT
+    text: Bem, a Mita definitivamente ouviu, não é?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bueno, seguramente Mita ha oido eso, ¿verdad?
+    voiceClip: {fileID: 8300000, guid: 0d4f834f00412ab43beafaaf539666de, type: 3}
+  - languageCode: es-MX
+    text: Bueno, Mita definitivamente escuchó eso, ¿verdad?
+    voiceClip: {fileID: 8300000, guid: 4bf1e034be1f2ea4ebc553325cbf01bc, type: 3}
+  - languageCode: zh-CN
+    text: 米塔肯定听见了吧？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bon, je parie que Mita a absolument tout entendu, pas vrai ?
+    voiceClip: {fileID: 8300000, guid: 5d2f240efabc5a44f9b4febfdb71833d, type: 3}
+  - languageCode: pl
+    text: Nie ma szans, że Mita tego nie słyszała, co?
+    voiceClip: {fileID: 8300000, guid: c6a2f0a91802c244ca6bf90e9937bf58, type: 3}
+  - languageCode: vi
+    text: Hình như, Mita đã nghe rồi, phải không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ei bine, Mita sigur a auzit asta, nu?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aduh, Mita pasti dengar itu, kan?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Well, narinig siguro ni Mita iyon noh?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Mita'nın bunu duymama ihtimali yok. Değil mi?
+    voiceClip: {fileID: 8300000, guid: ffc4b9fd9a44be54f95d094c89f18875, type: 3}
+  - languageCode: it
+    text: Mita l'avrà sentito sicuramente, vero?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Mita to úplne počula, však?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Mita hat das bestimmt gehört, oder?
+    voiceClip: {fileID: 8300000, guid: 48458c46206cd1b4eaa03147b28603f1, type: 3}
+  - languageCode: pt-BR
+    text: Bom, a Mita com certeza ouviu isso, né?
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Uhm, Mita heeft dat echt wel gehoord, toch?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いや、これ絶対ミタに聞かれたよな…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну, Міта це точно почула, правда?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි, මීටාට නම් ඒක ඇහෙන්න ඇති නේද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: de09dddb41933f24cabc4bc0a76128f3, type: 2}
+  voiceClip: {fileID: 8300000, guid: 82b9dd3bcb4d0594d87a6082dcffcd84, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

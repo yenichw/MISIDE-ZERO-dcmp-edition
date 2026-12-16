@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 BathMirror 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I mean, I'm not complaining~
+  localizedText:
+  - languageCode: ru
+    text: Не то, чтобы я жаловался~
+    voiceClip: {fileID: 8300000, guid: ed25f3d05f794e04597142d962cfceff, type: 3}
+  - languageCode: pt-PT
+    text: Quer dizer, não estou a reclamar~
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: A ver, que no me quejo~
+    voiceClip: {fileID: 8300000, guid: 68d0f459a7c04f14cb46958306356dd5, type: 3}
+  - languageCode: es-MX
+    text: Dios, es para morirse~
+    voiceClip: {fileID: 8300000, guid: db7106443e739e14fbb26286dc59733d, type: 3}
+  - languageCode: zh-CN
+    text: 我倒不是在抱怨啦～
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Enfin, je ne vais pas m'en plaindre~
+    voiceClip: {fileID: 8300000, guid: 98aaa10d79ef4a14895f807a1589e964, type: 3}
+  - languageCode: pl
+    text: Nie, żebym narzekał~
+    voiceClip: {fileID: 8300000, guid: 404ee57ee23f7234c894ffcc1aa1bae2, type: 3}
+  - languageCode: vi
+    text: Ý tôi là, tôi không hề phàn nàn đâu~
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Adică, nu mă plâng~
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Maksudku, aku nggak komplain sih~
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: I mean, wala naman akong reklamo tungkol doon~
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani, şikayetçi değilim ama...
+    voiceClip: {fileID: 8300000, guid: 06ad23a31cac6814cb438aa47d9377a3, type: 3}
+  - languageCode: it
+    text: Beh, non me ne lamento~
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Teda, nesťažujem sa~
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich beschwere mich ja nicht~
+    voiceClip: {fileID: 8300000, guid: e3c6d947486165942a0d5f73aa6c625c, type: 3}
+  - languageCode: pt-BR
+    text: Quer dizer, não estou reclamando~
+    voiceClip: {fileID: 8300000, guid: 16d573ae49e16d94db311d8a916cbfff, type: 3}
+  - languageCode: nl
+    text: Ik bedoel, ik klaag niet~
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: まあ、別に文句はないけどさ〜
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я ж не скаржуся~
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම නරකක් කියනවා නෙවෙයි හොඳේ~
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: afa4d07ee91c55340bb59cbb13a1b7ae, type: 2}
+  voiceClip: {fileID: 8300000, guid: 4ff769ce4ebc94940b435fa994e438a6, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

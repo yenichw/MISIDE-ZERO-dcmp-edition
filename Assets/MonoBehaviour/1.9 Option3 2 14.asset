@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 2 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Don't worry, Zero.
+  localizedText:
+  - languageCode: ru
+    text: Не волнуйся, Зеро.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Não te preocupes, Zero.
+    voiceClip: {fileID: 8300000, guid: 8d337605b05077c42aaf47f946d83a78, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No te preocupes Zero.
+    voiceClip: {fileID: 8300000, guid: 92ec00f8f9fdefc4aafa6d6e236c7bc1, type: 3}
+  - languageCode: es-MX
+    text: No te preocupes Zero.
+    voiceClip: {fileID: 8300000, guid: 51114ffa0070d8d4ea3ffb5e2693e04b, type: 3}
+  - languageCode: zh-CN
+    text: 放心吧，Zero。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ne t'en fais pas, Zéro.
+    voiceClip: {fileID: 8300000, guid: e4080b41961ac0549bc08a69503cca13, type: 3}
+  - languageCode: pl
+    text: Nie martw się, Zero.
+    voiceClip: {fileID: 8300000, guid: 51263d813c3d12442b5ca070e7679aaf, type: 3}
+  - languageCode: vi
+    text: Đừng lo lắng, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu-ți face griji, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tenang saja, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Huwag kang magalala, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Merak etme Zero
+    voiceClip: {fileID: 8300000, guid: c4b4b55d2262b9d42b8f8b2eab667e99, type: 3}
+  - languageCode: it
+    text: Stai tranquillo, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Neboj sa, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Keine Sorge, Zero.
+    voiceClip: {fileID: 8300000, guid: 526ff454fc9fc0d4383d04b6aa6c17b4, type: 3}
+  - languageCode: pt-BR
+    text: Não se preocupe, Zero.
+    voiceClip: {fileID: 8300000, guid: 33562e618a6665447b6ab317fe5ee218, type: 3}
+  - languageCode: nl
+    text: Maak je geen zorgen, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 心配しないでくださいZeroさん。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Не хвилюйся, Зеро.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: බය වෙන්න එපා, සීරෝ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c5e701126aa71e0468f08ca9d08c7ef4, type: 2}
+  voiceClip: {fileID: 8300000, guid: 9ac4b6c662bb8904282feaf29ec178bd, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

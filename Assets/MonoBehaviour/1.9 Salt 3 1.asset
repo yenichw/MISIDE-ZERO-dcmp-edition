@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Salt 3 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: There it is.
+  localizedText:
+  - languageCode: ru
+    text: Вот она.
+    voiceClip: {fileID: 8300000, guid: efd61b7b6bec8e54984ae211428b5cf6, type: 3}
+  - languageCode: pt-PT
+    text: Está aqui.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ahí está.
+    voiceClip: {fileID: 8300000, guid: 1131dc3c56de27b4f8adfc2d9f20dacf, type: 3}
+  - languageCode: es-MX
+    text: Ahí está.
+    voiceClip: {fileID: 8300000, guid: 5bc30845c6b6e2b409681cc9c849da29, type: 3}
+  - languageCode: zh-CN
+    text: 就是它了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ok, la voilà.
+    voiceClip: {fileID: 8300000, guid: bb5889c20d3ddfb4a8bb8589726b5947, type: 3}
+  - languageCode: pl
+    text: Mam cię.
+    voiceClip: {fileID: 8300000, guid: 8caed372aa9c4a44a93de8e218b015ea, type: 3}
+  - languageCode: vi
+    text: Nó đây rồi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Aici e.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nah, ini dia.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ito na.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: İşte burada.
+    voiceClip: {fileID: 8300000, guid: 1fce12f85a2c7f14db663ab0719fe196, type: 3}
+  - languageCode: it
+    text: Eccolo qui.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tu je.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Da ist es ja.
+    voiceClip: {fileID: 8300000, guid: 0d9dc96871f5ce84a888dcc8808032d5, type: 3}
+  - languageCode: pt-BR
+    text: Aqui está.
+    voiceClip: {fileID: 8300000, guid: 606c81df049419b46bab0bfc726b97a4, type: 3}
+  - languageCode: nl
+    text: Daar is het.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あった。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ось вона.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔය තියෙන්නේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d88bc93b394da494982ecd80ae1272ea, type: 2}
+  voiceClip: {fileID: 8300000, guid: f2ab2778ca326614bbe24f8f7aeff866, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

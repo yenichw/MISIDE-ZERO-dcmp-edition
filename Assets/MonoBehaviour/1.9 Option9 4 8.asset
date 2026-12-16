@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I do have some social knowledge built in to me.
+  localizedText:
+  - languageCode: ru
+    text: У меня есть определенные социальные навыки, встроенные в меня.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Tenho algum conhecimento de socialização programado dentro de mim.
+    voiceClip: {fileID: 8300000, guid: f3fbf805dee38094f8bb6dee3dcfc4b0, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sí que tengo cierto conocimiento social incorporado.
+    voiceClip: {fileID: 8300000, guid: cdb85854f4241204c9fc2d01aeb54a0d, type: 3}
+  - languageCode: es-MX
+    text: Si que tengo algo de conocimiento sobre como hacerlo.
+    voiceClip: {fileID: 8300000, guid: a43797cccc6487940a16801f7fd13507, type: 3}
+  - languageCode: zh-CN
+    text: 但我的程序里确实包含了一些社交方面的知识。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...mais j'ai quand même quelques bases sociales qui ont été... disons... préinstallées.
+    voiceClip: {fileID: 8300000, guid: 0ecf425cc355df14987676113bc56db6, type: 3}
+  - languageCode: pl
+    text: ...ale znam się trochę na ludziach
+    voiceClip: {fileID: 8300000, guid: cd756dee6ccb3c9438e0fe4bce48d250, type: 3}
+  - languageCode: vi
+    text: Tôi có một số kiến ​​thức xã hội được tích hợp sẵn trong tôi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Am totuși niște cunoștințe sociale „integrate” în mine.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku punya beberapa pengetahuan sosial yang sudah tertanam di diriku.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: may nakadikit namang kaunting kaalaman sa'kin tungkol sa pakikisalamuha.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Kodlarımda sosyallikle alakalı bazı bilgiler var.
+    voiceClip: {fileID: 8300000, guid: 36252cb0e79096240897b972d86500cf, type: 3}
+  - languageCode: it
+    text: ho comunque delle conoscenze sociali integrate nella mia conoscienza
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …ale mám v sebe zabudované základy toho, ako sa ľudia správajú.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...habe ich einiges an sozialem Wissen in mir.
+    voiceClip: {fileID: 8300000, guid: 2e81ffb36e2dea54fb5ffce0cb737c43, type: 3}
+  - languageCode: pt-BR
+    text: Eu tenho sim um conhecimento sobre interação social.
+    voiceClip: {fileID: 8300000, guid: 998c144ac4e13f44aa2e60914aa19d9a, type: 3}
+  - languageCode: nl
+    text: …maar ik heb wel wat kennis van hoe mensen met elkaar omgaan ingebouwd gekregen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 社会についての基本的な知識は持っています。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: у мене є певні соціальні знання, закладені в мене.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …මිනිස්සු එකිනෙකා එක්ක හැසිරෙන විදිහ ගැන දැනුම ටිකක් මට ඇතුළත් කරලා තියෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2a3697a1a4bf02548a631278ce1672e1, type: 2}
+  voiceClip: {fileID: 8300000, guid: 469088369b9d4e047942cc1d0b2d70e2, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smug
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

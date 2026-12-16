@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 BathMirror 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Wait... is it just me, or do I look better in here?
+  localizedText:
+  - languageCode: ru
+    text: Подожди... это только мне так кажется, или я здесь выгляжу лучше?
+    voiceClip: {fileID: 8300000, guid: 8695143df616161409a5df3cc3fdfdbf, type: 3}
+  - languageCode: pt-PT
+    text: Calma... Sou só eu, ou sou mais bonito aqui?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Espera... ¿estoy loco, o me veo mejor aquí?
+    voiceClip: {fileID: 8300000, guid: bb3ded5c8accfc44abfb52a8e0d70ad1, type: 3}
+  - languageCode: es-MX
+    text: Espera… un momento… ¿Soy yo, o aquí me veo mucho mejor?
+    voiceClip: {fileID: 8300000, guid: d3246bc5ad8667e468d4005c4429840b, type: 3}
+  - languageCode: zh-CN
+    text: 等等……是我的错觉吗？我怎么觉得自己在这里变好看了？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Attends… c’est moi, ou j'ai l'air plus beau ici ?
+    voiceClip: {fileID: 8300000, guid: 26bd0e124fdd1a541ba5f914e9bae895, type: 3}
+  - languageCode: pl
+    text: Czekaj... wydaje mi się, czy lepiej wyglądam?
+    voiceClip: {fileID: 8300000, guid: da4738418a3475442ab648157720bf79, type: 3}
+  - languageCode: vi
+    text: Khoan đã... chỉ mình tôi thấy, hay là tôi đẹp trai hơn ở trong này thế?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Stai... mi se pare mie sau arăt mai bine aici?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tunggu... apa cuma perasaanku aja, atau aku kelihatan lebih ganteng di sini?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Teka... ako lang ba o mas maganda tingin ko dito?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bekle, ben burada daha mı güzel görünüyorum? Yoksa bana mı öyle geliyor?
+    voiceClip: {fileID: 8300000, guid: c5b677fc51248174d8ea87fab4631f3f, type: 3}
+  - languageCode: it
+    text: Aspetta... sbaglio oppure ho un aspetto migliore?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Počkaj... som to len ja, alebo tu vyzerám lepšie?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Moment... bilde ich mir das ein, oder sehe ich hier besser aus?
+    voiceClip: {fileID: 8300000, guid: 5d378b4fc71e9e14e8b376f610e761e6, type: 3}
+  - languageCode: pt-BR
+    text: Espera... é impressão minha ou eu estou mais bonito aqui?
+    voiceClip: {fileID: 8300000, guid: 61b4ff456173b9a42b689fa5fb82c183, type: 3}
+  - languageCode: nl
+    text: Wacht... Ligt het aan mij of zie ik er hier beter uit?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ねぇ…気のせいかな？ここだと俺、なんかちょっとかっこよく見えない？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Зачекай... чи то мені здається, чи я тут виглядаю краще?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: පොඩ්ඩක් ඉන්න… මට විතරද හිතෙන්නේ, නැත්නම් මෙතනදි මගේ පෙනුම හොඳයිද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 441be638ce4f7fc46b605cb0ee1b98b8, type: 2}
+  voiceClip: {fileID: 8300000, guid: 71d3a07fcfd36df47a16533c069fa74e, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 2 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Almost like some kind of void...
+  localizedText:
+  - languageCode: ru
+    text: Почти как некая пустота...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Como uma espécie de vazio...
+    voiceClip: {fileID: 8300000, guid: 8cdef40eb952a5240b8a65243f847ec0, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Casi como si fueran ilusiones.
+    voiceClip: {fileID: 8300000, guid: a69295639ff709e4eb0c21bb69f7afa2, type: 3}
+  - languageCode: es-MX
+    text: Casi como si fuera un vacío.
+    voiceClip: {fileID: 8300000, guid: 825c1b89fdf4f0e41b8cf320eeffa05f, type: 3}
+  - languageCode: zh-CN
+    text: 就像某种虚空一样……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Le tout entouré d'un grand vide immaculé de blanc.
+    voiceClip: {fileID: 8300000, guid: bd2639ca6cd9e4c43ae87c1986997203, type: 3}
+  - languageCode: pl
+    text: Prawie jak jakaś pustka...
+    voiceClip: {fileID: 8300000, guid: d24f4143901511242839f1d03409a880, type: 3}
+  - languageCode: vi
+    text: Gần giống như một khoảng trống nào đó...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Aproape ca un fel de vid...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Hampir kayak semacam ruang hampa...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Parang void narin...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hatta bir boşluk bile diyebiliriz.
+    voiceClip: {fileID: 8300000, guid: ae6df0f14cf839743970b3395e39bc3f, type: 3}
+  - languageCode: it
+    text: Quasi come se fosse del tutto vuoto...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Skoro ako nejaká prázdnota...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Fast wie eine Art Leere...
+    voiceClip: {fileID: 8300000, guid: 0bd2ec57713b37341933f1760681b4a4, type: 3}
+  - languageCode: pt-BR
+    text: Quase como se fosse uma espécie de vazio...
+    voiceClip: {fileID: 8300000, guid: 841aa151c7858964abe613006e184474, type: 3}
+  - languageCode: nl
+    text: Bijna een soort leegte…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ほとんど、ある種の虚無のようなものです…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Майже як якась порожнеча...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හිස් අවකාශයක් වගේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f3d8bf96f8622654b8e4a70fa98352fb, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3bfb9abc9cab72049b0bef80996a986c, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

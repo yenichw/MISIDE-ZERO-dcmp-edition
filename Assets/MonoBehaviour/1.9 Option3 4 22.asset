@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 22
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I may have thought it was non-functional...
+  localizedText:
+  - languageCode: ru
+    text: ...мне показалось, что он просто нерабочий...
+    voiceClip: {fileID: 8300000, guid: 47d906721aa358243b628afc219b5352, type: 3}
+  - languageCode: pt-PT
+    text: Posso ter pensado que não era funcional…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Pensé que a lo mejor solo era decoración...
+    voiceClip: {fileID: 8300000, guid: 0bafbe4a832257d4bb59fef05091e0d3, type: 3}
+  - languageCode: es-MX
+    text: Pensé que ni siquiera funcionaba...
+    voiceClip: {fileID: 8300000, guid: 17ef9edbbf5f7f047812e065d786601a, type: 3}
+  - languageCode: zh-CN
+    text: 我还以为它只是个摆设，不能用……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je pensais qu'il était purement décoratif.
+    voiceClip: {fileID: 8300000, guid: f7fe8409d07b24444b8dab38cd16a2f1, type: 3}
+  - languageCode: pl
+    text: …chyba uznałem, że są atrapą.
+    voiceClip: {fileID: 8300000, guid: 7891b6780cc45e14c9a823ac72067c32, type: 3}
+  - languageCode: vi
+    text: Mình cứ tưởng nó chỉ để làm cảnh…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: m-am gândit că poate nu funcționează...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku mungkin mikirnya itu nggak berfungsi...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...na baka hindi gumagana...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Çalışmadığını düşünmüştüm..
+    voiceClip: {fileID: 8300000, guid: eb8575c2ce0f2ab44a3186035ff051e8, type: 3}
+  - languageCode: it
+    text: Forse pensavo che fosse lì per bellezza…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Asi som si myslel, že sú len na okrasu…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich dachte vielleicht, er würde nicht funktionieren...
+    voiceClip: {fileID: 8300000, guid: b18cf1eecda92eb46b6784da8da348b3, type: 3}
+  - languageCode: pt-BR
+    text: Achei que talvez não funcionasse...
+    voiceClip: {fileID: 8300000, guid: 799b1bd83d78a89408c85624a0467899, type: 3}
+  - languageCode: nl
+    text: Ik dacht misschien dat die voor de sier was…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: なんかさ…ミタの世界って俺の世界より安定してるよな
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Мені здалося, що він не працює...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක නිකං පෙන්නන්න තියපු එකක් කියලා හිතුවා…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c83bb82528085754689e6511f5370f42, type: 2}
+  voiceClip: {fileID: 8300000, guid: a45887db65e04244d99d72b9e019e0ba, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

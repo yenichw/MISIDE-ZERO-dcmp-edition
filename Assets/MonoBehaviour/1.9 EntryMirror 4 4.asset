@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 EntryMirror 4 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Yeah... I don't exactly know why that is.
+  localizedText:
+  - languageCode: ru
+    text: Да... Я не совсем понимаю, почему так.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Pois… Não sei porquê.
+    voiceClip: {fileID: 8300000, guid: 211b28d4780c0194389a4431f57452f5, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sí... la verdad es que no sé por qué pasa eso.
+    voiceClip: {fileID: 8300000, guid: 2fe1c1e11e98a3841b32d5f0c729e508, type: 3}
+  - languageCode: es-MX
+    text: Sí... La verdad no sabría decirte por qué.
+    voiceClip: {fileID: 8300000, guid: 430d45ddafea26841bd015683c0bb9d1, type: 3}
+  - languageCode: zh-CN
+    text: 是啊……我也不太清楚为什么会这样。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: En effet... Je ne sais pas trop pourquoi.
+    voiceClip: {fileID: 8300000, guid: 5358dcdea75fd93478986ac6c5f0618f, type: 3}
+  - languageCode: pl
+    text: No… sama nie wiem, dlaczego tak jest.
+    voiceClip: {fileID: 8300000, guid: 53a198f95fadfef448988715ca5cd8c9, type: 3}
+  - languageCode: vi
+    text: Ừ… Mình cũng không rõ tại sao.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Da... nici eu nu știu exact de ce.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Iya... aku sendiri nggak tahu kenapa bisa gitu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo... 'di ko rin alam kung bakit yun.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evet... onu bende çözemedim hala
+    voiceClip: {fileID: 8300000, guid: f3bebea8e690b9645bc839b7b12f4855, type: 3}
+  - languageCode: it
+    text: Già… non so bene il perché.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Hej… ani ja presne neviem prečo.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ja... ich weiß auch nicht genau, warum das so ist.
+    voiceClip: {fileID: 8300000, guid: 11656b1c26d08b6409963480353def08, type: 3}
+  - languageCode: pt-BR
+    text: É... não sei exatamente por que isso acontece.
+    voiceClip: {fileID: 8300000, guid: 075ad0106988dec49aa0db755c699937, type: 3}
+  - languageCode: nl
+    text: Ja… ik weet eigenlijk niet precies hoe dat komt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: うーん…正直、私も理由はよく分からないんです
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Так... Я й сама не зовсім розумію, чому так.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්… ඒ ඇයි කියලා මමත් හරියට දන්නේ නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 6ba1ed207b4d0144fa5400a3e5ae51d9, type: 2}
+  voiceClip: {fileID: 8300000, guid: 0efb215d12b1c654d8353649611042d7, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

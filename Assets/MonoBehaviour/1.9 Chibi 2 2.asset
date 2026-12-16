@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Chibi 2 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: But that little statue of you is adorable!
+  localizedText:
+  - languageCode: ru
+    text: Но эта маленькая статуэтка тебя просто очаровательна!
+    voiceClip: {fileID: 8300000, guid: ab6e306f2a18dbd43a023e2971b23879, type: 3}
+  - languageCode: pt-PT
+    text: Mas aquela mini estátua tua é adorável!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Pero esa figura tuya es una monada!
+    voiceClip: {fileID: 8300000, guid: 5e65bcc2c46067e4ea82e57388a2548b, type: 3}
+  - languageCode: es-MX
+    text: ¡Pero esa figurita tuya es adorable!
+    voiceClip: {fileID: 8300000, guid: 2f187c4cbc2d6c447be660a69569237a, type: 3}
+  - languageCode: zh-CN
+    text: 但那个你的迷你雕像也太可爱了吧！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais ta petite figurine est vraiment trop chou !
+    voiceClip: {fileID: 8300000, guid: 3902a2993b4ea354bbdfe02995af3f95, type: 3}
+  - languageCode: pl
+    text: Ta twoja malutka figurka wygląda przeuroczo!
+    voiceClip: {fileID: 8300000, guid: 09897d77be182ec4e9e09c80da53e13b, type: 3}
+  - languageCode: vi
+    text: Nhưng bức tượng tí hon đó của cô dễ thương thật!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dar statueta aia mică cu tine e adorabilă!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi patung kecilmu ini lucu banget!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero ang cute ng maliit mong statue!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama senin bu küçük heykelin çok tatlı görünüyor!
+    voiceClip: {fileID: 8300000, guid: 040ae498e8f33d841be843b5bc1782f9, type: 3}
+  - languageCode: it
+    text: Questa statuina è adorabile!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale tá tvoja malá socha je rozkošná!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: aber diese kleine Statue von dir ist echt niedlich!
+    voiceClip: {fileID: 8300000, guid: 0ed93d5e5f8937e4aa600ee0d98c9f0d, type: 3}
+  - languageCode: pt-BR
+    text: Mas aquela figure sua é uma gracinha!
+    voiceClip: {fileID: 8300000, guid: f648df988084f3f4f93386edc7495900, type: 3}
+  - languageCode: nl
+    text: maar dat kleine beeldje van jou is echt super schattig!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: この小さな君の像…すごく可愛いね！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Але ця маленька статуетка тебе просто чарівна!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒත් ඔයාගේ අර චූටි පිළිමේ නම් හරිම හුරතල්!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2295d73693be23245ae6db482c673010, type: 2}
+  voiceClip: {fileID: 8300000, guid: 96a79f7c7cb0c7d44bde138be28a2040, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

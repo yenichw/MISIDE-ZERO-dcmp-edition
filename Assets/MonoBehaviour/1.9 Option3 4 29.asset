@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 29
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I wouldn't mind that.
+  localizedText:
+  - languageCode: ru
+    text: Я бы не возражала.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Eu não me importaria.
+    voiceClip: {fileID: 8300000, guid: 58c6fae2dfac9a3449dcb6d27b2647f6, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Por mi, genial.
+    voiceClip: {fileID: 8300000, guid: 3e1234809d88fde4ab286919045f4e91, type: 3}
+  - languageCode: es-MX
+    text: Me encantaría.
+    voiceClip: {fileID: 8300000, guid: a42cf9bd2ed6f00419894d3d6e97a0b8, type: 3}
+  - languageCode: zh-CN
+    text: 我倒是不介意。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ça ne me déplairait pas.
+    voiceClip: {fileID: 8300000, guid: 33f526b2efab9f74fa26c2586fb901d4, type: 3}
+  - languageCode: pl
+    text: Nie mam nic przeciwko.
+    voiceClip: {fileID: 8300000, guid: 1f5f1aac71ac6af48869150392eb560d, type: 3}
+  - languageCode: vi
+    text: Tôi sẽ không bận tâm điều đó.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu m-aș supăra.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku nggak keberatan kok.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi naman ako tutol doon.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Buna itiraz etmem.
+    voiceClip: {fileID: 8300000, guid: 60ad9ba86d480484ab44739c6909c26b, type: 3}
+  - languageCode: it
+    text: Non mi dispiacerebbe.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To by mi neprekážalo.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das würde mir nichts ausmachen.
+    voiceClip: {fileID: 8300000, guid: 1c40c1c137f753c479b555135e1308a7, type: 3}
+  - languageCode: pt-BR
+    text: De fato, não seria um incômodo.
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Dat zou ik helemaal niet erg vinden.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そうしてくれるなら私は…嬉しいです
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я б не заперечувала.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒකට මට කමක් නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 7f75345451f3ca247be9040becdff768, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smug
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

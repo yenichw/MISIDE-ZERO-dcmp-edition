@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 DiningTV 3 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: But not in a bad way. Like a nostalgic way.
+  localizedText:
+  - languageCode: ru
+    text: Но не в плохом смысле. Скорее ностальгично.
+    voiceClip: {fileID: 8300000, guid: 844df35d34758bd4d9d71f5e61cf500c, type: 3}
+  - languageCode: pt-PT
+    text: Não num mau sentido. Tipo, num nostálgico.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Pero no lo veo como algo malo. Tiene un toque nostálgico.
+    voiceClip: {fileID: 8300000, guid: 50ad25015baf6d048b1f3e7aae9caa6c, type: 3}
+  - languageCode: es-MX
+    text: Pero no de mala forma. Como algo nostálgico.
+    voiceClip: {fileID: 8300000, guid: 4bcec39b9fc6df340818199476f65946, type: 3}
+  - languageCode: zh-CN
+    text: 但不是贬义啦，有种怀旧的感觉。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais attention, pas en mal ! C’est juste que... ça me rend nostalgique.
+    voiceClip: {fileID: 8300000, guid: e19e1086e875bd346992badf115201a9, type: 3}
+  - languageCode: pl
+    text: Ale nie w złym tego słowa znaczeniu. Jest... nostalgiczny.
+    voiceClip: {fileID: 8300000, guid: b1727b370e4882d41898a7586779fa1e, type: 3}
+  - languageCode: vi
+    text: Nhưng không phải theo cách xấu. Giống như một cách hoài cổ.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dar nu într-un mod rău. Mai degrabă... nostalgic.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi bukan dalam artian buruk. Lebih ke arah nostalgia.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi naman sa masamang paraan. Parang nostalgic siya.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Kötü anlamda değil. Nostaljik gibi.
+    voiceClip: {fileID: 8300000, guid: 71fa0dfbd4dfb464188a367ca23422f4, type: 3}
+  - languageCode: it
+    text: Ma non nel senso brutto del termine, più nel senso nostalgico.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale v dobrom. Tak nostalgicky.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Aber nicht auf eine schlechte Art. Eher auf eine nostalgische Weise.
+    voiceClip: {fileID: 8300000, guid: f152ea9216ce93741b40e131e81e2819, type: 3}
+  - languageCode: pt-BR
+    text: Mas não de um jeito ruim. De um jeito nostálgico.
+    voiceClip: {fileID: 8300000, guid: 5b13d74e726f0b04a8c9644afda44ae2, type: 3}
+  - languageCode: nl
+    text: Maar op een leuke manier. Gewoon nostalgisch.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でも悪い意味じゃないんだ。ただ懐かしい感じっていうか。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Але не в поганому сенсі. Радше ностальгійно.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක නරකක් නෙවෙයි. පරණ මතක මතක් වෙනවා වගේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 35730bb8670bc5848bf34a8f569aa365, type: 2}
+  voiceClip: {fileID: 8300000, guid: 152e02ef05febde44b325e7fe7994502, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Cooking 3 15
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Sure thing, I'll be right back.
+  localizedText:
+  - languageCode: ru
+    text: Конечно, сейчас вернусь.
+    voiceClip: {fileID: 8300000, guid: f61a750560c71f0478eed612aebc9ece, type: 3}
+  - languageCode: pt-PT
+    text: Claro, já volto.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Claro, ahora vuelvo.
+    voiceClip: {fileID: 8300000, guid: 04447b4b72c1e6e49bc335b653e16e9f, type: 3}
+  - languageCode: es-MX
+    text: Por ti, Mita, obvio que voy.
+    voiceClip: {fileID: 8300000, guid: 22ae3d0901c838a45adabee720e98b8c, type: 3}
+  - languageCode: zh-CN
+    text: 没问题，我马上回来。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ça marche, je reviens tout de suite.
+    voiceClip: {fileID: 8300000, guid: 98e75bb24a863bb4a90d35efef80508f, type: 3}
+  - languageCode: pl
+    text: Pewnie, zaraz wrócę.
+    voiceClip: {fileID: 8300000, guid: 1c4220961bde46645acd0a43621e4244, type: 3}
+  - languageCode: vi
+    text: Chắc chắn rồi, tôi sẽ quay lại ngay.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sigur, revin imediat.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Oke, aku segera kembali.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sige ba, balikan lang kita.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tabii ki, hemen getiriyorum.
+    voiceClip: {fileID: 8300000, guid: 1d5f2581e10a45c4d9c61f9faa36e779, type: 3}
+  - languageCode: it
+    text: Certo, torno subito.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Jasné, hneď som späť.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Natürlich, ich bin gleich wieder da.
+    voiceClip: {fileID: 8300000, guid: 095621f84f49d7b409ce08c1156c6985, type: 3}
+  - languageCode: pt-BR
+    text: Claro, já volto.
+    voiceClip: {fileID: 8300000, guid: 2b1985c22d3cbad4e93c1147a1162884, type: 3}
+  - languageCode: nl
+    text: Tuurlijk, ik ben zo terug.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: もちろん、すぐ戻るよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Звісно, я миттю.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි, මම ඉක්මනට එන්නම්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d83c9827c30566b4097c62432a931b8e, type: 2}
+  voiceClip: {fileID: 8300000, guid: 79ad77b71451f1745abeb0fffc6e9477, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

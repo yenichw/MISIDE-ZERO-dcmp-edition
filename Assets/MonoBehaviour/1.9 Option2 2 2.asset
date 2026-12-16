@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 2 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: What's the deal outside?
+  localizedText:
+  - languageCode: ru
+    text: Что там снаружи?
+    voiceClip: {fileID: 8300000, guid: 7cc0565bfcbe6f046a560306aba9a8fc, type: 3}
+  - languageCode: pt-PT
+    text: O que é que se passa lá fora?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Qué pasa con el exterior?
+    voiceClip: {fileID: 8300000, guid: 892922776229dfe4bbac18a98ef1bae7, type: 3}
+  - languageCode: es-MX
+    text: ¿Qué pasa con el exterior?
+    voiceClip: {fileID: 8300000, guid: 35cc57e0bd14ff44b8b5921e6649f865, type: 3}
+  - languageCode: zh-CN
+    text: 外面到底是什么情况？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C’est censé être quoi, ce vide, dehors ?
+    voiceClip: {fileID: 8300000, guid: 13d2eb7ac7ddc764596ddbb451989cc7, type: 3}
+  - languageCode: pl
+    text: O co chodzi z obszarem na zewnątrz?
+    voiceClip: {fileID: 8300000, guid: e3e0de1b383038c489b5f0b3324a19d0, type: 3}
+  - languageCode: vi
+    text: Bên ngoài có chuyện gì thế?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Care e faza cu exteriorul?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ada apa sih di luar sana?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Anong meron sa labas?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Dışarısı neden böyle?
+    voiceClip: {fileID: 8300000, guid: c9247e597398ad24a8c0262a59278369, type: 3}
+  - languageCode: it
+    text: Che succede fuori?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Aká je dohoda vonku?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Was ist eigentlich da draußen?
+    voiceClip: {fileID: 8300000, guid: 473e1fb19ac106d4c9b40a5de02dd083, type: 3}
+  - languageCode: pt-BR
+    text: Como é lá fora?
+    voiceClip: {fileID: 8300000, guid: f3db75ef4377c9941a831b84c27a9dee, type: 3}
+  - languageCode: nl
+    text: Hoe zit het eigenlijk buiten?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 外のことって、どうなってるの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Що там назовні?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එළියේ ඇත්තටම මොකක්ද තියෙන්නේ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 0177577806531b54b84bc82b955c46a6, type: 2}
+  voiceClip: {fileID: 8300000, guid: 352f348373eb7e6499984567589b456b, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

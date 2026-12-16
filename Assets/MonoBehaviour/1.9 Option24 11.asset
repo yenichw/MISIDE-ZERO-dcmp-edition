@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option24 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: So I typically assume that after a main event type of deal, like our meal,
+  localizedText:
+  - languageCode: ru
+    text: Так что я обычно считаю, что после какого-то основного события, вроде нашего обеда,
+    voiceClip: {fileID: 8300000, guid: b0823d8602464014b9ea4d2608480f5d, type: 3}
+  - languageCode: pt-PT
+    text: Então normalmente assumo que depois de um grande evento, como a nossa refeição,
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Por eso normalmente asumo que, después de un evento principal como nuestra comida,
+    voiceClip: {fileID: 8300000, guid: 6d5f834e18115d24b86ae6c46f8d78a2, type: 3}
+  - languageCode: es-MX
+    text: Usualmente doy por hecho que, despues de un rato como este, luego de la comida,
+    voiceClip: {fileID: 8300000, guid: 4656649b63ed0b941af0c7dd130da755, type: 3}
+  - languageCode: zh-CN
+    text: 所以我通常会觉得，像我们一起吃饭这种比较重要的活动结束之后，
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et depuis, je me suis toujours dis qu'après un "gros morceau", comme notre repas,
+    voiceClip: {fileID: 8300000, guid: 37f1b9ae477c27940a951ba442e6f1cd, type: 3}
+  - languageCode: pl
+    text: Dlatego zwykle zakładam, że jak już skończy się to, po co przyszedłem, na przykład nasz obiad,
+    voiceClip: {fileID: 8300000, guid: bfdcb60a031ac6449a75c937a52de8fb, type: 3}
+  - languageCode: vi
+    text: Nên mình thường nghĩ, làm xong việc chính rồi, như bữa ăn của tụi mình chẳng hạn,
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Așa că, de obicei, presupun că după un „eveniment principal”, ca masa noastră,
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Jadi aku biasanya berasumsi setelah acara utama selesai, kayak makan tadi,
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kaya ang default ko, after ng main event tulad ng pagkain natin,
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sadece, yemek gibi ana etkileşim sayılabilecek bir durumdan sonra..
+    voiceClip: {fileID: 8300000, guid: f5f22867f4984b14faa9e8ca81a249db, type: 3}
+  - languageCode: it
+    text: Di solito penso che, una volta finito quello per cui ci si è visti, come il nostro pranzo,
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Preto si zvyčajne vravím, že keď už skončí to hlavné, napríklad naše jedlo,
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Normalerweise denke ich mir deshalb, dass man nach einem größeren Ereignis, wie zum Beispiel unserem Essen,
+    voiceClip: {fileID: 8300000, guid: a7f5124128e5c3c429bdeeca6dd5642a, type: 3}
+  - languageCode: pt-BR
+    text: Então, sempre passa pela minha cabeça que, depois de um evento principal — tipo a nossa refeição —,
+    voiceClip: {fileID: 8300000, guid: 5a2c5fc03f8a60248a5d82627e274116, type: 3}
+  - languageCode: nl
+    text: Daarom denk ik meestal dat, als het belangrijkste voorbij is, zoals dat eten van ons,
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 食事とかメインのイベントが終わったら
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тому я зазвичай вважаю, що після чогось такого основного, як наша їжа,
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒ නිසා අපේ කෑම වගේ ප්‍රධාන දේ ඉවර වුණාම,
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 0e1200469dbc6a94d859e48607d95a00, type: 2}
+  voiceClip: {fileID: 8300000, guid: 1e8c2d500f2e87c4db22caf7763bc45e, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

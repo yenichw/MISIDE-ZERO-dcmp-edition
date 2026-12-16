@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 26
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Do you not like your world?
+  localizedText:
+  - languageCode: ru
+    text: Тебе не нравится твой мир?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Não gostas do teu mundo?
+    voiceClip: {fileID: 8300000, guid: a65485036d6aae94eb183903377856db, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿No te gusta tu mundo?
+    voiceClip: {fileID: 8300000, guid: e33cd3b2676b48a468e8fcb156352d62, type: 3}
+  - languageCode: es-MX
+    text: ¿No te gusta tu mundo?
+    voiceClip: {fileID: 8300000, guid: c3b021f7e328e7c41b309be5a1653dbe, type: 3}
+  - languageCode: zh-CN
+    text: 你不喜欢自己的世界吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Est-ce que tu n’aimes pas ton monde ?
+    voiceClip: {fileID: 8300000, guid: ba1f357613d5d5c45af5f48d4189552a, type: 3}
+  - languageCode: pl
+    text: Nie podoba ci się twój świat?
+    voiceClip: {fileID: 8300000, guid: 5bee60b6e1884ac48a71116217bf2c4d, type: 3}
+  - languageCode: vi
+    text: Bạn không thích thế giới của mình à?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu-ți place lumea ta?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apa kamu nggak suka duniamu?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Di mo ba gusto ang mundo mo?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Kendi gerçekliğini sevmiyor musun?
+    voiceClip: {fileID: 8300000, guid: 4f53a3ea8dda96f4f96f23eca84a9541, type: 3}
+  - languageCode: it
+    text: Non ti piace il tuo mondo?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nemáš rád svoj svet?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Magst du deine Welt nicht?
+    voiceClip: {fileID: 8300000, guid: c8e90e2e4ff6d804394ed301cfb150bf, type: 3}
+  - languageCode: pt-BR
+    text: Você não gosta do seu mundo?
+    voiceClip: {fileID: 8300000, guid: 6d386f18fd0873f47985a2a04d684e03, type: 3}
+  - languageCode: nl
+    text: Hou je niet van jouw wereld?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 自分の世界はあまり好きじゃないんですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тобі не подобається твій світ?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා ඔයාගේ ලෝකෙට කැමති නැද්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 21fd542572d26954881e37fad7bbf260, type: 2}
+  voiceClip: {fileID: 8300000, guid: 102a84770e0148c4d94a85d654f4faf6, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

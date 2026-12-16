@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Remote1 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Now where was I...
+  localizedText:
+  - languageCode: ru
+    text: Итак, на чём я остановился...
+    voiceClip: {fileID: 8300000, guid: 2ba5b6c581dda2f4f9b2d6d74d854410, type: 3}
+  - languageCode: pt-PT
+    text: Bem, onde é que eu ia...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Por donde iba...
+    voiceClip: {fileID: 8300000, guid: ae47745cdde0dff4499e37ff31c30086, type: 3}
+  - languageCode: es-MX
+    text: Ahora, ¿que estaba...?
+    voiceClip: {fileID: 8300000, guid: 1be6343faf077444bbf993d04b33e5ce, type: 3}
+  - languageCode: zh-CN
+    text: 我刚才想到哪儿了……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bon, j'en étais où, moi...
+    voiceClip: {fileID: 8300000, guid: a58fd7ef7a76f844c860f3de35749b42, type: 3}
+  - languageCode: pl
+    text: No dobra... Na czym to ja skończyłem?..
+    voiceClip: {fileID: 8300000, guid: 00d5d9c7d604db84c8ec49ae419fdba4, type: 3}
+  - languageCode: vi
+    text: Bây giờ thì mình vừa mới...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Acum unde eram...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tadi sampai mana ya...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nasaan ako ngayon...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Nerede kalmıştım?
+    voiceClip: {fileID: 8300000, guid: 7d71325dd4857d34d8b3e8d92603ebc2, type: 3}
+  - languageCode: it
+    text: Dov'ero rimasto...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Kde som bol teraz...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wo war ich nochmal...
+    voiceClip: {fileID: 8300000, guid: d9cfbf8ae88ae264783f6f1d77f0b430, type: 3}
+  - languageCode: pt-BR
+    text: Onde é que eu estava mesmo...
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Waar was ik...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: さてと、どこまでやったっけ…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Так, на чому я зупинився...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම මොකක්ද කරන්න හැදුවේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e4c3fcbf2c48c794098f7b5781beb652, type: 2}
+  voiceClip: {fileID: 8300000, guid: a9739123e1402a645b3d409d15cd2ff4, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression:
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

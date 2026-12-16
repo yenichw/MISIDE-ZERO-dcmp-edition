@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option24 17
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: So is it cool if I spend a bit more time here?
+  localizedText:
+  - languageCode: ru
+    text: Тогда ничего, если я посижу с тобой ещё чуток?
+    voiceClip: {fileID: 8300000, guid: c3169f5a1f0d2aa429b40ecf5b9a78cc, type: 3}
+  - languageCode: pt-PT
+    text: Então tá tudo bem se quiser ficar mais tempo aqui?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Entonces, ¿te parece bien que me quede un rato más?
+    voiceClip: {fileID: 8300000, guid: b52a2e31da3cc364cbea0dfeb9e0ea5c, type: 3}
+  - languageCode: es-MX
+    text: Entonces, ¿no hay problema si te hago compañía otro rato?
+    voiceClip: {fileID: 8300000, guid: c4106ab7213a1b74fac90e60c7466666, type: 3}
+  - languageCode: zh-CN
+    text: 那我再待一会儿，可以吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ça te gêne pas si je squatte un peu dans le coin ?
+    voiceClip: {fileID: 8300000, guid: fe5edb9416233104eaaee149b8e0a67c, type: 3}
+  - languageCode: pl
+    text: To mogę jeszcze trochę u ciebie posiedzieć?
+    voiceClip: {fileID: 8300000, guid: 8b1ab742d2a735f438ec94a9e82a088e, type: 3}
+  - languageCode: vi
+    text: Vậy mình ở thêm một lát được không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Deci e ok dacă mai petrec puțin timp aici?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Jadi nggak apa-apa kalau aku habisin waktu sedikit lebih lama di sini?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: So okay lang ba kung mags-stay pa ako ng konti dito?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: O zaman burada biraz daha vakit geçirsem sorun olur mu?
+    voiceClip: {fileID: 8300000, guid: 42ec24ce6f0b6474790fc17c1085cf8d, type: 3}
+  - languageCode: it
+    text: Allora posso restare ancora un po’?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tak môžem ešte chvíľu zostať?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Also... ist es okay, wenn ich noch ein bisschen hierbleibe?
+    voiceClip: {fileID: 8300000, guid: a8fca002b295fb1468791b39c8b79007, type: 3}
+  - languageCode: pt-BR
+    text: Se importa se eu ficar mais um pouco?
+    voiceClip: {fileID: 8300000, guid: e3e1acdc712d3f248a50c3451187207a, type: 3}
+  - languageCode: nl
+    text: Vind je het dan goed als ik nog even blijf?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: じゃあもう少しここに居てもいいか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: То нічого, якщо я побуду тут ще трохи?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එහෙනම් මම තව පොඩ්ඩක් හිටියාට කමක් නැද්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7ac5623f62897a547b9e41b16541a169, type: 2}
+  voiceClip: {fileID: 8300000, guid: 4831ba43bdf5a61479e8bfb8b6b0b4a4, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

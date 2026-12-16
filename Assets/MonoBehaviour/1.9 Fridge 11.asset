@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Fridge 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Are you sure?
+  localizedText:
+  - languageCode: ru
+    text: Ты уверен?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Tens a certeza?
+    voiceClip: {fileID: 8300000, guid: aca19189a297f604c8710522bdda7764, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Estás seguro?
+    voiceClip: {fileID: 8300000, guid: 042c892288c6a4845be86e21ada17046, type: 3}
+  - languageCode: es-MX
+    text: ¿Seguro?
+    voiceClip: {fileID: 8300000, guid: 600528cf897ff0d42b1b3407f5fbfab7, type: 3}
+  - languageCode: zh-CN
+    text: 你确定吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu es sûr ?
+    voiceClip: {fileID: 8300000, guid: 37b9728fa8610d04a8c704954bf72bb6, type: 3}
+  - languageCode: pl
+    text: Jesteś pewny?
+    voiceClip: {fileID: 8300000, guid: 81340857910d69448bb8fcdf3afdd053, type: 3}
+  - languageCode: vi
+    text: Bạn có chắc không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ești sigur?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu yakin?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sigurado ka?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Emin misin?
+    voiceClip: {fileID: 8300000, guid: 312232db4f7ec9a4dbc7a05c826ce4e5, type: 3}
+  - languageCode: it
+    text: Ne sei sicuro?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: si si istý?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Bist du dir sicher?
+    voiceClip: {fileID: 8300000, guid: 5776afdc3e540544885dfca1d8f37e58, type: 3}
+  - languageCode: pt-BR
+    text: Tem certeza?
+    voiceClip: {fileID: 8300000, guid: 07c4374971cfc7640a8f080cc22ffe6f, type: 3}
+  - languageCode: nl
+    text: Weet je het zeker?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 本当ですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти впевнений?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ෂුවර්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 04db660b062d6764281568fe279a6340, type: 2}
+  voiceClip: {fileID: 8300000, guid: 9ebc5a22565b0b149b0883c45bceb0bb, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

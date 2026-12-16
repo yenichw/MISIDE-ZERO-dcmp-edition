@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life21 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Is it too bright? Do I need to turn it down?
+  localizedText:
+  - languageCode: ru
+    text: Слишком светло? Нужно ли уменьшить яркость?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: É demasiado claro? Queres que eu diminua?
+    voiceClip: {fileID: 8300000, guid: b85d78e99df24ea47a842b0a1f87a205, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Es demasiado? ¿Quieres que baje el brillo?
+    voiceClip: {fileID: 8300000, guid: fca241e06e2e03946882fc23ec76b641, type: 3}
+  - languageCode: es-MX
+    text: ¿Te molesta? ¿Necesitas que le baje el brillo?
+    voiceClip: {fileID: 8300000, guid: ded17a9503165dc4caec8385475b4e0e, type: 3}
+  - languageCode: zh-CN
+    text: 是不是太亮了？要不要我把亮度调低一点？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C'est trop éclairé ? Tu veux que je baisse l'intensité ?
+    voiceClip: {fileID: 8300000, guid: bead722038ca30247a04e657859341d9, type: 3}
+  - languageCode: pl
+    text: Jest za jasno? Powinnam trochę ściemnić?
+    voiceClip: {fileID: 8300000, guid: be681058137a979489912782745ccde9, type: 3}
+  - languageCode: vi
+    text: Có sáng quá không? Tôi có cần tắt nó đi không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: E prea luminos? Vrei să-l reduc?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apa terlalu terang? Perlu aku redupin?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sobrang liwanag ba? Kailangan ko bang patayin?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Çok mu aydınlık? Karaltmamı ister misin?
+    voiceClip: {fileID: 8300000, guid: 1a699a81716bf7844a0d52e0e6b6fe9a, type: 3}
+  - languageCode: it
+    text: Non ti piace? posso sistemarlo.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Je to príliš svetlé? Musím to stíšiť?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ist es zu hell? Soll ich die Helligkeit reduzieren?
+    voiceClip: {fileID: 8300000, guid: 580226b39f91a504f810b61b336a63e9, type: 3}
+  - languageCode: pt-BR
+    text: Está claro demais? Quer que eu diminua o brilho?
+    voiceClip: {fileID: 8300000, guid: a3d7d388ba0a8934b9a0a17d67ca4278, type: 3}
+  - languageCode: nl
+    text: Te licht? Zal ik het wat dimmen?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 明るすぎますかね……？暗くしましょうか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Занадто яскраво? Мені приглушити світло?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එළිය වැඩිද? මම ටිකක් අඩු කරන්නද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: bcaa07cd53602d54d9ce66086e00788a, type: 2}
+  voiceClip: {fileID: 8300000, guid: 593111ffc32413a46aa75ec4426fc1fa, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

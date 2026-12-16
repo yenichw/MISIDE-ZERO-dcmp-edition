@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 19
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I mean, the world's got enough problems as is.
+  localizedText:
+  - languageCode: ru
+    text: В том смысле, что в мире хватает всяких проблем.
+    voiceClip: {fileID: 8300000, guid: 94385355b30672646945a75bacd1c286, type: 3}
+  - languageCode: pt-PT
+    text: Quer dizer, o mundo já tem demasiados problemas como está.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Quiero decir, el mundo ya tiene bastantes problemas.
+    voiceClip: {fileID: 8300000, guid: e8624e40f8ee7da45be981ec4634580d, type: 3}
+  - languageCode: es-MX
+    text: Quiero decir, el mundo ya tiene bastantes problemas.
+    voiceClip: {fileID: 8300000, guid: faa171a53c6600e42bd95f565586fd86, type: 3}
+  - languageCode: zh-CN
+    text: 我是说，这个世界已经有够多问题要解决了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je veux dire, le monde a déjà bien assez de problèmes...
+    voiceClip: {fileID: 8300000, guid: 6e725336fba1dcc42b3f98eb7b75fd20, type: 3}
+  - languageCode: pl
+    text: Nie żeby coś, ale świat ma wystarczająco dużo problemów...
+    voiceClip: {fileID: 8300000, guid: 968604f7af5dd254988490651b6de5b4, type: 3}
+  - languageCode: vi
+    text: Ý tôi là thế giới này đã có đủ vấn đề rồi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Adică, lumea are deja destule probleme.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Maksudku, dunia sudah punya cukup banyak masalah.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ibig kong sabihin, ang dami nang problema ng mundo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani, dünyanın zaten başlı başına yeterince sorunu var.
+    voiceClip: {fileID: 8300000, guid: 3515032eec9b435488d73bc7f1ef3b73, type: 3}
+  - languageCode: it
+    text: Cioè, il mondo ha già abbastanza problemi così.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Veď svet už má problémov dosť.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich meine, die Welt hat ohnehin schon genug Probleme.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: O mundo já tem problemas demais.
+    voiceClip: {fileID: 8300000, guid: 0d3cc4708086d624ca3954707cec9ec9, type: 3}
+  - languageCode: nl
+    text: De wereld heeft al genoeg problemen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: だって、世の中には問題がたくさんあるでしょ？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Бо у світі й так вистачає проблем.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ලෝකෙට දැනටමත් ප්‍රශ්න ඇති තරම් තියෙනවනේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: cc3a9b9005ae243419d40fa4504fbcbf, type: 2}
+  voiceClip: {fileID: 8300000, guid: 9f05715e109344b42bede86dc4ab6d7a, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 PC 2 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Wait, do you have a mousepad?
+  localizedText:
+  - languageCode: ru
+    text: Погоди, а коврика для мышки у тебя нет?
+    voiceClip: {fileID: 8300000, guid: ff82dbd6bdf47b847b31385ef904d07f, type: 3}
+  - languageCode: pt-PT
+    text: Calma, tens um tapete para o rato?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Espera, ¿tienes alfombrilla?
+    voiceClip: {fileID: 8300000, guid: e11117841ba379e4e8987c3d4cc49aa9, type: 3}
+  - languageCode: es-MX
+    text: Espera, ¿tienes mousepad?
+    voiceClip: {fileID: 8300000, guid: 8100fae369a76694cb1d8297e9ae189c, type: 3}
+  - languageCode: zh-CN
+    text: 等等，你有鼠标垫吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Attends, t'as un tapis de souris j'espère ?
+    voiceClip: {fileID: 8300000, guid: 8b4190890c1133a40b1bbec9a214239c, type: 3}
+  - languageCode: pl
+    text: Zaraz, a masz podkładkę pod mysz?
+    voiceClip: {fileID: 8300000, guid: b75a51c65fc09294f8759762219fc53a, type: 3}
+  - languageCode: vi
+    text: Khoan, cậu có lót chuột không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Stai, ai mousepad?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tunggu, kamu punya mousepad nggak?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Teka, may mousepad ka ba?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bekle, bir mousepad'in mi var.
+    voiceClip: {fileID: 8300000, guid: b7c7dbc8ed80fd44bb8c2177952a6a0b, type: 3}
+  - languageCode: it
+    text: Aspetta, hai un tappetino per il mouse?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Počkaj, máš podložku pod myš?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Moment, hast du überhaupt ein Mauspad?
+    voiceClip: {fileID: 8300000, guid: 4de93ec3d4b9c1f47bc652d9fb22be32, type: 3}
+  - languageCode: pt-BR
+    text: Espera, você tem mousepad?
+    voiceClip: {fileID: 8300000, guid: 7e002a36f5e87094ea67846f1669db0b, type: 3}
+  - languageCode: nl
+    text: Wacht, heb je een muismat?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あれ、マウスパッドは？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Стривай, а килимка для миші в тебе немає?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: පොඩ්ඩක් ඉන්න, මවුස් පෑඩ් එකක් තියෙනවද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: ca668b9bd8469f141924e981fe66d8fa, type: 2}
+  voiceClip: {fileID: 8300000, guid: 59ff68e30b7cb88419f7b60d76d6bac0, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

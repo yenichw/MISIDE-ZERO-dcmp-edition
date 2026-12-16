@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life22 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Are you feeling hungry by any chance?
+  localizedText:
+  - languageCode: ru
+    text: Ты случайно не проголодался?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Estás com fome, por acaso?
+    voiceClip: {fileID: 8300000, guid: 5710895257a186447a00949fc69b4be0, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Por algun casual, tienes hambre?
+    voiceClip: {fileID: 8300000, guid: b289e2da36e1e5e419e4028a760a8393, type: 3}
+  - languageCode: es-MX
+    text: ¿De casualidad, tienes hambre?
+    voiceClip: {fileID: 0}
+  - languageCode: zh-CN
+    text: 你是不是有点饿了？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Est-ce que tu aurais un petit creux par hasard ?
+    voiceClip: {fileID: 8300000, guid: 682b18bf8499e934faa49104786d6e97, type: 3}
+  - languageCode: pl
+    text: Jesteś może głodny?
+    voiceClip: {fileID: 8300000, guid: d539ad9fbf1827447a6007427106df0c, type: 3}
+  - languageCode: vi
+    text: Bạn có cảm thấy đói không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ți-e foame cumva?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apa kamu merasa lapar?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nagugutom ka ba?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Acıktın mı?
+    voiceClip: {fileID: 8300000, guid: 5cb30743bf7828b4e9dd0f00101c8597, type: 3}
+  - languageCode: it
+    text: Sei affamato, per caso?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nemáš náhodou hlad?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hast du vielleicht Hunger?
+    voiceClip: {fileID: 8300000, guid: 084829f4e6ff6164daa84d060aa2ca6a, type: 3}
+  - languageCode: pt-BR
+    text: Você por acaso está com fome?
+    voiceClip: {fileID: 8300000, guid: deb154ae260bea644959c9f90072c135, type: 3}
+  - languageCode: nl
+    text: Heb je toevallig trek?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: もしかしてお腹空いてますか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти, часом, не зголоднів?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාට බඩගිනිද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 9f3c944a158a4674096e8976e2693553, type: 2}
+  voiceClip: {fileID: 8300000, guid: 60872e7e490ad1a4a935dd8c1f186d3a, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Drawings 4 20
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'd love to take a look at all your works.
+  localizedText:
+  - languageCode: ru
+    text: Я бы с удовольствием посмотрел все твои работы.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: Adorava ver todos os teus trabalhos.
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Me encantaría ver todos tus dibujos.
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: Me encantaría ver todos tus dibujos.
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: J’aimerais bien voir tout ce que tu fais.
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Chętnie obejrzałbym wszystkie twoje prace.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mi-ar plăcea să văd tot ce ai desenat.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku pengin lihat semua karyamu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Gusto ko talagang makita lahat ng gawa mo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bütün çalışmalarını görmeyi çok isterim.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich würd mir am liebsten alle deine Zeichnungen ansehen.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: Eu adoraria ver todos os seus desenhos.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ミタの絵なら全部見てみたいな。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я б із задоволенням подивився всі твої роботи.
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 你画的我都想看。
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Mình muốn xem tất cả những gì cậu đã vẽ.
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Mi piacerebbe vedere tutti i tuoi disegni.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Rád by som videl všetky tvoje kresby.
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Ik zou al je werk graag zien.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා ඇඳපු හැම චිත්‍රයක්ම මම බලන්න ආසයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 470663dc09ba0d34182e8baacbbef53a, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

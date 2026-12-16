@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Start 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Though... where's Mita?
+  localizedText:
+  - languageCode: ru
+    text: Только... Где Мита?
+    voiceClip: {fileID: 8300000, guid: 0101422a15f7a8e4fb8a4f928d833752, type: 3}
+  - languageCode: pt-PT
+    text: Mas... Onde está a Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aunque... ¿dónde está Mita?
+    voiceClip: {fileID: 8300000, guid: f6add6eed43106d488db372675b3722f, type: 3}
+  - languageCode: es-MX
+    text: Aunque... ¿Dónde está Mita?
+    voiceClip: {fileID: 8300000, guid: c7db119226815334591ed522fde0dfd4, type: 3}
+  - languageCode: zh-CN
+    text: 不过……米塔在哪儿？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais... où est passée Mita ?
+    voiceClip: {fileID: 8300000, guid: fd617a2369ef07f4894f80955e3d84c8, type: 3}
+  - languageCode: pl
+    text: Ale... gdzie Mita?
+    voiceClip: {fileID: 8300000, guid: 18a60c3d275c3754bacf7ebf485bb5a5, type: 3}
+  - languageCode: vi
+    text: Mà... Mita ở đâu nhỉ?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Totuși... unde e Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi... Mita di mana ya?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Bukod sa mga iyon, napaka ganda niya!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama Mita nerede?
+    voiceClip: {fileID: 8300000, guid: baa1d40b17b5197459357893eba7726d, type: 3}
+  - languageCode: it
+    text: Però... dov'è Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Aj keď... kde je Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Aber... wo ist Mita?
+    voiceClip: {fileID: 8300000, guid: 97222532a6ec3e247a6e290adb19fc4e, type: 3}
+  - languageCode: pt-BR
+    text: Mas... cadê a Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Maar... waar is Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でも…ミタはどこだ？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хоча... де ж Міта?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒත්… මීටා කොහෙද?
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: d0a7422a60f384f4cacf304dc933d350, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

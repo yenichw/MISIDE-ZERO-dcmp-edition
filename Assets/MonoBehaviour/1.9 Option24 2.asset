@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option24 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Should I leave or...?
+  localizedText:
+  - languageCode: ru
+    text: Мне собираться или...?
+    voiceClip: {fileID: 8300000, guid: aac8ffc84eab91748b83cf25be9c9242, type: 3}
+  - languageCode: pt-PT
+    text: Devia ir andando, ou…?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Debería irme o...?
+    voiceClip: {fileID: 8300000, guid: 0b805b71d87de894b85e33c8965fb452, type: 3}
+  - languageCode: es-MX
+    text: ¿Quieres que me vaya o...?
+    voiceClip: {fileID: 8300000, guid: 8dce5497d65575d4488a635f7aa52b48, type: 3}
+  - languageCode: zh-CN
+    text: 我是不是该走了，还是……？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je devrais peut-être y aller, ou bien... ?
+    voiceClip: {fileID: 8300000, guid: 6bf2c42c2f4c8334aa2d5710337ef843, type: 3}
+  - languageCode: pl
+    text: Powinienem już iść czy…?
+    voiceClip: {fileID: 8300000, guid: d3dbed56dea8014429a2fd8e56450732, type: 3}
+  - languageCode: vi
+    text: Mình nên về hay là…?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ar trebui să plec sau...?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apa aku harus pergi atau...?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Aalis na ba ako o...?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Gideyim mi, ya da..?
+    voiceClip: {fileID: 8300000, guid: 0a5c72a164ac253499b21038c3e9d181, type: 3}
+  - languageCode: it
+    text: È meglio che vada o…?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Mal by som už ísť, alebo…?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Soll ich gehen oder...?
+    voiceClip: {fileID: 8300000, guid: f64e7a579081a294b948d2c4298a6343, type: 3}
+  - languageCode: pt-BR
+    text: Será que devo ir embora ou...?
+    voiceClip: {fileID: 8300000, guid: 28bf1548f024d844aaf5b27ab5f342b9, type: 3}
+  - languageCode: nl
+    text: Zal ik maar gaan, of…?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そろそろ帰った方がいいか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Мені йти чи...?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම දැන් යන්නද, නැත්නම්…?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4d6a6b4ac100361469247eda32a0ff7a, type: 2}
+  voiceClip: {fileID: 8300000, guid: 6c40319534148864ea729767e545c6eb, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Nervous
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

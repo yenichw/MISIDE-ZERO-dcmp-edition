@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Wardrobe 4 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Or like a secret room! You know, like in the Lion, the Witch, and the Wardrobe?
+  localizedText:
+  - languageCode: ru
+    text: Или тайная комната! Знаешь, как в "Льве, колдунье и платяном шкафу“?
+    voiceClip: {fileID: 8300000, guid: 367c4b10a76e5234789ee5377057f457, type: 3}
+  - languageCode: pt-PT
+    text: Ou uma sala secreta! Tu sabes, como em o Leão, a Bruxa, e o Guarda-Roupa?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡O una habitación secreta! Ya sabes, como en Las Crónicas de Narnia.
+    voiceClip: {fileID: 8300000, guid: 4eb9461e9d2264f489d3c5a491e7fea8, type: 3}
+  - languageCode: es-MX
+    text: ¡O una habitación secreta! Ya sabes, como en Las Crónicas de Narnia
+    voiceClip: {fileID: 8300000, guid: 92a77a24e4d59864ca1346388d0d09a9, type: 3}
+  - languageCode: zh-CN
+    text: 或者秘密房间！你懂的，就像《狮子、女巫和魔衣橱》那样？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ou une pièce secrète ! Tu sais, comme dans Le Monde de Narnia ?
+    voiceClip: {fileID: 8300000, guid: 424cc99308a1a8942a607c4a567f2536, type: 3}
+  - languageCode: pl
+    text: Albo tajny pokój! No wiesz, jak w „Lwie, czarownicy i starej szafie”.
+    voiceClip: {fileID: 8300000, guid: b4fbd0c972513544798141fa133092a4, type: 3}
+  - languageCode: vi
+    text: Hoặc phòng bí mật! Như trong Sư tử, Phù thủy và Cái tủ áo ấy, cậu biết không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sau o cameră secretă! Știi, ca în „Leul, Vrăjitoarea și Dulapul”?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Atau kayak ruangan rahasia! Tahu kan, kayak di cerita Narnia?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: O parang secret room! Yung tipong sa Lion, the Witch, and the Wardrobe?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ya da gizli bir oda?! Hani Narnia Günlüklerindeki gibi.
+    voiceClip: {fileID: 8300000, guid: 6dc951db3e223b34f8a2f000e7cca747, type: 3}
+  - languageCode: it
+    text: O una stanza segreta! Sai, come ne Il leone, la strega e l’armadio?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Alebo tajná miestnosť! Vieš, ako v Levovi, šatníku a čarodejnici?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Oder ein Geheimraum! Du weißt schon, wie in „Der König von Narnia“?
+    voiceClip: {fileID: 8300000, guid: afa86e7aab1d4824bb1ef20879d81f02, type: 3}
+  - languageCode: pt-BR
+    text: Ou tipo uma sala secreta! Sabe, igual em "O Leão, a Feiticeira e o Guarda-Roupa"?
+    voiceClip: {fileID: 8300000, guid: 227f88e905818e4409123b47056f1626, type: 3}
+  - languageCode: nl
+    text: Of een geheime kamer! Je weet wel, zoals in De leeuw, de heks en de kleerkast.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ゲーマーの探索本能ってやつだよ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Або таємна кімната! Ну знаєш, як у «Леві, Білій Відьмі та шафі»?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: නැත්නම් රහස් කාමරයක්! දන්නවනේ, නාර්නියා කතාවේ අල්මාරිය වගේ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 60e0e5a6ee12e0846aa2afbf288708a5, type: 2}
+  voiceClip: {fileID: 8300000, guid: 0b92f4bd349abba49a5a0bfa6232f616, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

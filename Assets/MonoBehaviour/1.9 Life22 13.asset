@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life22 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: That would be very much appreciated.
+  localizedText:
+  - languageCode: ru
+    text: Я была бы очень признательна.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Eu agradecia imenso.
+    voiceClip: {fileID: 8300000, guid: 9bece00a7f3fe8748be66a2273e21fd3, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Lo agradecería mucho.
+    voiceClip: {fileID: 8300000, guid: 91a753cf2693e0f4fb6b9e5860fe6236, type: 3}
+  - languageCode: es-MX
+    text: Te lo agradecería mucho, Zero.
+    voiceClip: {fileID: 8300000, guid: e3be0075748de7d4db1d58eadb62ee4f, type: 3}
+  - languageCode: zh-CN
+    text: 那就太感谢了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C'est vraiment super gentil de ta part.
+    voiceClip: {fileID: 8300000, guid: 9cfeec4a337a89b4bbc30e6efd3b4585, type: 3}
+  - languageCode: pl
+    text: W takim razie doceniam.
+    voiceClip: {fileID: 8300000, guid: 5297c96183dc4ab44bc4ca008c06df2f, type: 3}
+  - languageCode: vi
+    text: Điều đó sẽ được đánh giá rất cao.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Apreciez mult asta.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku sangat menghargai itu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Lubos ko iyan na pinahahalagahan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu çok güzel olur.
+    voiceClip: {fileID: 8300000, guid: 63a4d7fbc1d3a504b8a3791702901cd5, type: 3}
+  - languageCode: it
+    text: Lo apprezzerei molto.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To by sa veľmi ocenilo.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das würde ich sehr zu schätzen wissen.
+    voiceClip: {fileID: 8300000, guid: 481b6610c7f877c47b88b994047895cd, type: 3}
+  - languageCode: pt-BR
+    text: Eu ficaria muito grata.
+    voiceClip: {fileID: 8300000, guid: de90ec8e3910c024f98c88e65f2e8a66, type: 3}
+  - languageCode: nl
+    text: Dat zou ik heel fijn vinden.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それは本当に助かります!
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я була б дуже вдячна.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක මට ගොඩක් උදව්වක් වෙයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f421d802f514e7d4298ba0d2dc7efb98, type: 2}
+  voiceClip: {fileID: 8300000, guid: fa53806a145620944a357594380db0cb, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

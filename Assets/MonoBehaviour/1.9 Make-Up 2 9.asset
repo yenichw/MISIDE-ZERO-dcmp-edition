@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Make-Up 2 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...but I am allowed to use the items at my disposal as well to alter my appearance.
+  localizedText:
+  - languageCode: ru
+    text: ...но мне разрешено использовать имеющиеся в моем распоряжении предметы, чтобы изменить свою внешность.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: ... Mas também posso usar objetos à minha disposição para alterar a minha aparência.
+    voiceClip: {fileID: 8300000, guid: fea836e6d7d1f7a46b3050cd86ee8147, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: pero también puedo usar los objetos que tengo por aquí para cambiar mi apariencia.
+    voiceClip: {fileID: 8300000, guid: 65a9ffb62b7b0d543b055d33c3703cb2, type: 3}
+  - languageCode: es-MX
+    text: ...pero yo misma puedo usar los objetos que tenga a disposición para alterar mi apariencia.
+    voiceClip: {fileID: 8300000, guid: c05cca5236c2c9b499f995be7007dd0c, type: 3}
+  - languageCode: zh-CN
+    text: ……不过，我自己也能使用手头的物品来改变外貌。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...mais je peux aussi utiliser ce que j'ai sous la main pour changer de look.
+    voiceClip: {fileID: 8300000, guid: 361dc86ec0c72754d894b81ba48fde30, type: 3}
+  - languageCode: pl
+    text: ...ale sama mogę używać przedmiotów, które mam do dyspozycji, aby zmieniać swój wygląd.
+    voiceClip: {fileID: 8300000, guid: 5dd4978c69a2790439b04239ea3ac6ec, type: 3}
+  - languageCode: vi
+    text: ...nhưng tôi cũng được phép sử dụng những vật phẩm theo ý mình để thay đổi diện mạo của mình.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...dar pot folosi și obiectele pe care le am la dispoziție pentru a-mi schimba înfățișarea.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...tapi aku juga boleh pakai barang-barang yang ada untuk mengubah penampilanku.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...pero puwede akong gumamit ng mga item para baguhin yung itsura ko.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama dış görünüşümü değiltirmek için makyaj da kullanabilirim.
+    voiceClip: {fileID: 8300000, guid: ccbd91bbdc0e17142978e53135b34f26, type: 3}
+  - languageCode: it
+    text: ...Ma anche io posso modificare il mio aspetto a mio piacimento.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: ...ale môžem použiť veci, ktoré mám k dispozícii, aj na zmenu svojho vzhľadu.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...aber ich darf auch die Gegenstände hier benutzen, um mein Aussehen zu verändern.
+    voiceClip: {fileID: 8300000, guid: 3bf5082a90b1ebe4392de92f5f8de035, type: 3}
+  - languageCode: pt-BR
+    text: ...mas eu também tenho permissão para usar os itens à minha disposição para mudar minha aparência.
+    voiceClip: {fileID: 8300000, guid: 20ca14402a891ab40afcac651f1d59b7, type: 3}
+  - languageCode: nl
+    text: ...maar ik heb de vrijheid om mijn uiterlijk aan te passen met de spullen die ik heb.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 自分でアイテムを使って見た目を調整することができるんです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...але мені також дозволено користуватися наявними речами, щоб змінювати свою зовнішність.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …ඒත් මගේ ළඟ තියෙන බඩුවලින් මටම මගේ පෙනුම වෙනස් කරගන්නත් පුළුවන්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 0c6179325e8855d46baa76db0ea7d102, type: 2}
+  voiceClip: {fileID: 8300000, guid: c76b88019579a3d4ea7d9d619bac2b77, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

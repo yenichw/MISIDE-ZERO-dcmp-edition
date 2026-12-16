@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life21 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It was actually a compliment. I like how vibrant it is.
+  localizedText:
+  - languageCode: ru
+    text: На самом деле это был комплимент. Мне нравится, насколько живо тут.
+    voiceClip: {fileID: 8300000, guid: e8f01a596ab86244ebbc829b2f1ca8ff, type: 3}
+  - languageCode: pt-PT
+    text: É um elogio, na verdade. Gosto do quão vibrante é.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Era un cumplido. Me gusta lo vibrante que es.
+    voiceClip: {fileID: 8300000, guid: f16b54adbf7c7eb4a9d894337a42aa11, type: 3}
+  - languageCode: es-MX
+    text: Era un cumplido. Me gusta lo vibrante que es.
+    voiceClip: {fileID: 8300000, guid: c961352d1177a0c42952ab8de635383b, type: 3}
+  - languageCode: zh-CN
+    text: 我其实是在夸这里。我喜欢这种明亮鲜艳的感觉。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C'était un compliment, en fait. J'aime le côté éclatant de cette endroit.
+    voiceClip: {fileID: 8300000, guid: 9b7e66aa0cb6b724b98fb5f97e4e3154, type: 3}
+  - languageCode: pl
+    text: To był komplement. Lubię tę żywiołość.
+    voiceClip: {fileID: 8300000, guid: 218bad79f13ed7b43aa983d4946a0e55, type: 3}
+  - languageCode: vi
+    text: Đó thực sự là một lời khen. Tôi thích sự sôi động của nó.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Era un compliment. Îmi place cât de vibrant e.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Itu sebenarnya pujian. Aku suka suasananya yang cerah.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Papuri iyon. Nagustuhan ko kung gaano ka-vibrant ang liwanag.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Aslında böyle daha güzel, daha canlı hissettiriyor.
+    voiceClip: {fileID: 8300000, guid: 6736a2835fb617a4783219ddedc7643f, type: 3}
+  - languageCode: it
+    text: Era solo un complimento. Mi piace questa vivacità
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Bol to vlastne kompliment. Páči sa mi, aké je to živé.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das war eigentlich als Kompliment gemeint. Mir gefällt, wie lebendig alles wirkt.
+    voiceClip: {fileID: 8300000, guid: 32a364e935731fc4a8ce80ca0658fa70, type: 3}
+  - languageCode: pt-BR
+    text: Na verdade, foi um elogio. Gosto de como o ambiente é vibrante.
+    voiceClip: {fileID: 8300000, guid: c869156b4479d2d46bf66512f8d050a3, type: 3}
+  - languageCode: nl
+    text: Het was als compliment bedoeld. Ik vind het juist mooi, al die kleuren.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: むしろ褒めてるんだよ。こういう鮮やかな感じ、好きだな。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Насправді це був комплімент. Мені подобається, як тут жваво.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක හොඳක් කියලා කිව්වේ. මේ පාට මෙච්චර දීප්තිමත් එකට මම කැමතියි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4db776c7a02ddad4ab3da3a9b303a8a5, type: 2}
+  voiceClip: {fileID: 8300000, guid: 57b69754b76a29f4187e16eee3db4e97, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

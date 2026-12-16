@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Apple 1 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Huh, these feel... nice?
+  localizedText:
+  - languageCode: ru
+    text: Хм, выглядят довольно недурно?
+    voiceClip: {fileID: 8300000, guid: dc9e6799c592e384e9ddc2953df5fec2, type: 3}
+  - languageCode: pt-PT
+    text: Huh, o toque é... bom?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Mmm... se sienten... bien, creo.
+    voiceClip: {fileID: 8300000, guid: 9dfbff7c4a5e3fa40b043dc474df9158, type: 3}
+  - languageCode: es-MX
+    text: Mmm... se ven bien... ¿jugosas?
+    voiceClip: {fileID: 8300000, guid: d066ef47f00065c4db76e1a91f48f051, type: 3}
+  - languageCode: zh-CN
+    text: 嗯？摸起来……还挺不错？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Euh... Bah, elles ont l'air... plutôt pas mal ?
+    voiceClip: {fileID: 8300000, guid: 7654e6cbc353a9d49977aab494e9afd6, type: 3}
+  - languageCode: pl
+    text: Hmm... wydają się przyjemne.
+    voiceClip: {fileID: 8300000, guid: b39a28f9ec7a50a41a9872ec2b9e8d27, type: 3}
+  - languageCode: vi
+    text: Hmm, cảm giác thật... dễ chịu.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Hm, par… bune.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Lho, buahnya terasa... enak?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Huh, itong lasa na'to... ang sarap?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bunlar... gayet taze görünüyor?
+    voiceClip: {fileID: 8300000, guid: 94b429a3e0c283b47ad00499df2a2269, type: 3}
+  - languageCode: it
+    text: Uh, sembrano così... perfette?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Hm, tieto sú... dobré?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hm, die fühlen sich... gut an!
+    voiceClip: {fileID: 8300000, guid: 765fb26cce70cc34ea06d78e5445dcd4, type: 3}
+  - languageCode: pt-BR
+    text: Hã, elas parecem... boas?
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Huh, deze voelen... prettig?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ん？触った感じ…これいいかも？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хм, на дотик вони... непогані?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ආ… අල්ලලා බැලුවාම නරකම නෑනේ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 580662d3a30690b4e9115878850785f6, type: 2}
+  voiceClip: {fileID: 8300000, guid: 4b50919f777616843a743fa8bdd5d349, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

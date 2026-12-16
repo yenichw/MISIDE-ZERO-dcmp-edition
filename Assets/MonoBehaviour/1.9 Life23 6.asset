@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Nah, I'm fine. Don't sweat it.
+  localizedText:
+  - languageCode: ru
+    text: Не, всё в порядке. Не переживай.
+    voiceClip: {fileID: 8300000, guid: 7577d3a5d4f056f46932fde4d8d488fd, type: 3}
+  - languageCode: pt-PT
+    text: Nah, estou bem. Não penses nisso.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Nah, estoy bien. No te preocupes.
+    voiceClip: {fileID: 8300000, guid: ccd983c762a2d634d80363ae819490bb, type: 3}
+  - languageCode: es-MX
+    text: Estoy bien, No te preocupes.
+    voiceClip: {fileID: 8300000, guid: 29768f10d8768c24f91cd3377d1f727f, type: 3}
+  - languageCode: zh-CN
+    text: 没事，我挺好的。别担心。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais non, tout va bien. T'en fais pas.
+    voiceClip: {fileID: 8300000, guid: 999852f8db4d1a840b59f4e1ccfd6e48, type: 3}
+  - languageCode: pl
+    text: Co ty, jest okej. Nie bój żaby.
+    voiceClip: {fileID: 8300000, guid: 15a9d2fc9ba8da5419aad4d34fcd6e5c, type: 3}
+  - languageCode: vi
+    text: Không, tôi ổn. Đừng đổ mồ hôi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu, sunt bine. Stai liniștită.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nggak kok, aku aman. Jangan dipikirin.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nah, ayos lang ako. Huwag kang magalala.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ben iyiyim, merak etme.
+    voiceClip: {fileID: 8300000, guid: 50a51e110f1f03549b6ef93c684e9014, type: 3}
+  - languageCode: it
+    text: Nah, sto bene. Non preoccuparti.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nie, mám sa dobre. Nepotite sa.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nein, mir geht es gut. Mach dir keine Sorgen.
+    voiceClip: {fileID: 8300000, guid: 5317f2e6059a0a3468ee0fb805ffc608, type: 3}
+  - languageCode: pt-BR
+    text: Que nada, estou bem. Não se preocupe com isso.
+    voiceClip: {fileID: 8300000, guid: 13838a00a97fb3840aa3f51b5c42d86c, type: 3}
+  - languageCode: nl
+    text: Nee hoor, gaat prima. Maak je geen zorgen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いや、大丈夫だよ。気にしないで。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ні, усе добре. Не парся.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: නෑ, මම හොඳින්. කරදර වෙන්න එපා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 54727f892e125c94c965a79c2e0a0c2d, type: 2}
+  voiceClip: {fileID: 8300000, guid: b723dba1cd1419c449610da087e57bee, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

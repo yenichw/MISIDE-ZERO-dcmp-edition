@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 15
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Though, I can understand how it may be grating to a player...
+  localizedText:
+  - languageCode: ru
+    text: Хотя я могу понять, как это может раздражать игрока...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Mas entendo como pode ser desgastante para um jogador...
+    voiceClip: {fileID: 8300000, guid: 27e635145d33c694e99b5c2bdcd1f354, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aunque entiendo que para un jugador pueda ser pesado...
+    voiceClip: {fileID: 8300000, guid: a98fffb21df2c7a4f899291d5d59f80f, type: 3}
+  - languageCode: es-MX
+    text: Pero, entiendo que para un jugador pueda ser molesto...
+    voiceClip: {fileID: 8300000, guid: 920b284d0d455f44ebc534eaacfb0c70, type: 3}
+  - languageCode: zh-CN
+    text: 不过，我也能理解玩家为什么可能会觉得它有些刺耳……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Après, je comprends que ça puisse être saoulant à force pour un joueur.
+    voiceClip: {fileID: 8300000, guid: aa854cde8512a274bb9640f66b7012a1, type: 3}
+  - languageCode: pl
+    text: Ale... rozumiem dlaczego może być drażniąca dla graczy.
+    voiceClip: {fileID: 8300000, guid: c4cf43d8d2ac4ab449a393dfa2f1aaea, type: 3}
+  - languageCode: vi
+    text: Mặc dù vậy, tôi có thể hiểu điều đó có thể gây khó chịu cho người chơi như thế nào...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Deși, înțeleg cum ar putea fi obositor pentru un jucător...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi aku paham kalau buat pemain mungkin kedengarannya berisik...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Gayunpaman, naiitindihan ko naman kung gaano siya kalala sa isang player...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yine de bunun bir oyuncu için ne kadar sinir bozucu olabileceğini tahmin edebiliyorum.
+    voiceClip: {fileID: 8300000, guid: 1cd43762e03879348b289c73b85670d7, type: 3}
+  - languageCode: it
+    text: Comunque capisco che per un giocatore possa essere irritante...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale chápem, že hráčovi by mohla liezť na nervy…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Obwohl ich verstehen kann, dass sie für einen Spieler störend sein könnte...
+    voiceClip: {fileID: 8300000, guid: 2f2e14f74acd499498db1e016e1e2382, type: 3}
+  - languageCode: pt-BR
+    text: Mas eu consigo entender como isso pode ser incômodo para um jogador...
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Ik snap wel dat een speler het vervelend kan vinden…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ですが、プレイヤーにとっては少し耳障りに感じることもあるかもしれませんね。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хоча я можу зрозуміти, як це може діставати гравця...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හැබැයි ක්‍රීඩකයෙකුට ඒක කරදරයක් වෙන්න පුළුවන් කියලා තේරෙනවා…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 3510ec3e83349684791efa0d0bfb47a7, type: 2}
+  voiceClip: {fileID: 8300000, guid: b7c3af0886b5eb44da6c89ee04e07c0c, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

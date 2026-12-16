@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stereo22 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Still... I shouldn't have gone poking around without finding you first.
+  localizedText:
+  - languageCode: ru
+    text: Все же... я не должен был начинать копаться, не найдя тебя сначала.
+    voiceClip: {fileID: 8300000, guid: 768ae4599a9ffdc40a4057b30008599e, type: 3}
+  - languageCode: pt-PT
+    text: Mesmo assim... Não devia ter andando a escarafunchar sem sequer ter-te encontrado.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aun así... no debería haberme puesto a toquetear todo sin hablar contigo primero.
+    voiceClip: {fileID: 8300000, guid: 0859e992e646d614d97f8d30ce86c6ab, type: 3}
+  - languageCode: es-MX
+    text: Aun así... no debí haberme puesto a tocar todas tus cosas sin encontrarte primero.
+    voiceClip: {fileID: 8300000, guid: 236f4a9c3faca6c42891c265b9bf4c33, type: 3}
+  - languageCode: zh-CN
+    text: 只是……我不该在没先找到你的情况下就到处乱翻。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: N'empêche... j'aurais pas dû fouiller partout avant de te trouver.
+    voiceClip: {fileID: 8300000, guid: c8f414fbdd3245f4a92a1ed6e866a17b, type: 3}
+  - languageCode: pl
+    text: Mimo wszystko... powinienem był cię najpierw znaleźć, a nie wpychać palce między drzwi.
+    voiceClip: {fileID: 8300000, guid: 78075fe3ab5f75c4d9de052046e563f7, type: 3}
+  - languageCode: vi
+    text: Tuy nhiên... lẽ ra tôi không nên đi loanh quanh mà không tìm thấy bạn trước.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Totuși... n-ar fi trebuit să umblu prin lucruri fără să te caut mai întâi.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tetap saja... harusnya aku nggak asal pegang sebelum nemuin kamu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero still... dapat hindi ko nalang pinakialaman hanggang sa mahanap kita.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yine de... ilk önce seni bulmam gerekirdi.
+    voiceClip: {fileID: 8300000, guid: e041ab4065d4dc74bad853b388eaee94, type: 3}
+  - languageCode: it
+    text: Però non avrei comunque dovuto curiosare in giro.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Napriek tomu... nemal som sa tam hrabať bez toho, aby som ťa najskôr našiel.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Trotzdem... ich hätte nicht einfach herumstöbern sollen, bevor ich dich gefunden habe.
+    voiceClip: {fileID: 8300000, guid: d941c9b3e79324449b8dbbd7e1b40f6c, type: 3}
+  - languageCode: pt-BR
+    text: Mesmo assim... eu não deveria sair mexendo nas suas coisas sem ter te encontrado antes.
+    voiceClip: {fileID: 8300000, guid: 05ef812a629ebfa43a4815d5ddfb856b, type: 3}
+  - languageCode: nl
+    text: Alsnog... ik had niet rond moeten neuzen zonder jou eerst te zoeken.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でもさ…最初に君を見つける前に触るのは良くなかったよね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Але все ж... мені не слід було нишпорити, не знайшовши спершу тебе.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒ වුණාට… මම ගේ ඇතුළේ අවුස්සන්න කලින් ඔයාව හොයාගන්න තිබුණේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 8f718caae5b3af9418b5f53b8e0244c3, type: 2}
+  voiceClip: {fileID: 8300000, guid: 38aa88f177d79d64599c284fbab35f81, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Sad
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

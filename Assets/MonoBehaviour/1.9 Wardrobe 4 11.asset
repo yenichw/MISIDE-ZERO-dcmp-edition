@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Wardrobe 4 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: NO! Wait, let me explain!
+  localizedText:
+  - languageCode: ru
+    text: НЕТ! Подожди, дай мне объяснить!
+    voiceClip: {fileID: 8300000, guid: 06f714576c35bce48a6d660b4907ba5b, type: 3}
+  - languageCode: pt-PT
+    text: NÃO! Calma, deixa-me explicar!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡NO! ¡Espera, déjame explicarme!
+    voiceClip: {fileID: 8300000, guid: 2f568ad8adfa15740911c0c22cd8c13e, type: 3}
+  - languageCode: es-MX
+    text: ¡NO! ¡Espera, déjame explicarlo!
+    voiceClip: {fileID: 8300000, guid: eea49f4fbd45fa847a06de57996d4544, type: 3}
+  - languageCode: zh-CN
+    text: 不！等等，让我解释！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: -FIN NON ! Attends, laisse-moi t'expliquer !
+    voiceClip: {fileID: 8300000, guid: 2a919041b4d9361419f7bf3be09528b4, type: 3}
+  - languageCode: pl
+    text: NIE! Czekaj, daj mi wyjaśnić!
+    voiceClip: {fileID: 8300000, guid: 931c7d8f36f98f449b884de9b38513dc, type: 3}
+  - languageCode: vi
+    text: KHÔNG! Khoan, để mình giải thích!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: NU! Stai, lasă-mă să explic!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: NGGAK! Tunggu, biar aku jelasin dulu!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: HINDE! Teka, paliwanag ko lang!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: DUR DUR AÇIKLAMAMA İZİN VER..
+    voiceClip: {fileID: 8300000, guid: 537b8d0baa2bbda44b0f10a8ba505750, type: 3}
+  - languageCode: it
+    text: NO! Aspetta, lascia che ti spieghi!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: NIE! Počkaj, nechaj ma to vysvetliť!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: NEIN! Warte, lass mich das erklären!
+    voiceClip: {fileID: 8300000, guid: af74a49803aecc54d961acbbc8f13d18, type: 3}
+  - languageCode: pt-BR
+    text: NÃO! Espera, deixa eu explicar!
+    voiceClip: {fileID: 8300000, guid: 7b92263ba1a4d9f47bef2e1b6ac07feb, type: 3}
+  - languageCode: nl
+    text: NEE! Wacht, ik kan het uitleggen!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ほら…奥にダンジョンとかあるかもしれないだろ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: НІ! Стривай, дай пояснити!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: නෑ! පොඩ්ඩක් ඉන්න, මට පැහැදිලි කරන්න දෙන්න!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d2c5cfb7f7011c7469181219493f4164, type: 2}
+  voiceClip: {fileID: 8300000, guid: 16c5c8c00c25ab84e9e7a5069e11f33d, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Surprised
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

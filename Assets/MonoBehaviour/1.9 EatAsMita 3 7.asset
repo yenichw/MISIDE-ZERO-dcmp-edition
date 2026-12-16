@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 EatAsMita 3 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Itadakimasu!
+  localizedText:
+  - languageCode: ru
+    text: Итадакимасу!
+    voiceClip: {fileID: 8300000, guid: a7a624c7337ea734488ecc203eda6e76, type: 3}
+  - languageCode: pt-PT
+    text: Itadakimasu!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Itedakimasu!
+    voiceClip: {fileID: 8300000, guid: e149c4f8f6ab2ad49a1d136c779ef700, type: 3}
+  - languageCode: es-MX
+    text: ¡Itedakimasu!
+    voiceClip: {fileID: 8300000, guid: db9e0ed90eeca8e458a5097ef1190636, type: 3}
+  - languageCode: zh-CN
+    text: 我开动了！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bon appétit !
+    voiceClip: {fileID: 8300000, guid: 529de5b5d2807e642a27b286ca85f4a0, type: 3}
+  - languageCode: pl
+    text: Wzajemnie!
+    voiceClip: {fileID: 8300000, guid: f210997f7dbbb254d8a81282e505cd20, type: 3}
+  - languageCode: vi
+    text: Chúc ngon miệng!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Itadakimasu!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Itadakimasu!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Itadakimasu!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Itadakimasu!
+    voiceClip: {fileID: 8300000, guid: c8f940c300eae764c8f0718d267a36a3, type: 3}
+  - languageCode: it
+    text: Itedakimasu!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Itadakimasu!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Itadakimasu!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Itadakimasu!
+    voiceClip: {fileID: 8300000, guid: 2685483b33d09374d9df704e46ccdd21, type: 3}
+  - languageCode: nl
+    text: Itadakimasu!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いただきます！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ітадакімасу!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඉතදකිමස්!
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 3a9707d7813506341a6c1de161cad6ab, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

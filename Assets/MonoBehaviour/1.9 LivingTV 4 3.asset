@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 LivingTV 4 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I mean... why would it not?
+  localizedText:
+  - languageCode: ru
+    text: А... а почему он не должен?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Quer dizer… Porque não funcionaria?
+    voiceClip: {fileID: 8300000, guid: 39e030dee65b0104b869808961ac8cba, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: A ver... ¿por qué no funcionaría?
+    voiceClip: {fileID: 8300000, guid: ed10070d68d78d14cb8154c0ea15c283, type: 3}
+  - languageCode: es-MX
+    text: Ehm... ¿por qué no iba a funcionar?
+    voiceClip: {fileID: 8300000, guid: 76d0e08621ebb5943a303051c5837bf4, type: 3}
+  - languageCode: zh-CN
+    text: 我是说……它为什么不能用呢？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et bien... pourquoi elle ne marcherait pas ?
+    voiceClip: {fileID: 8300000, guid: 5dd2ea6e390a32e429c03eb7c93bf8a9, type: 3}
+  - languageCode: pl
+    text: A… czemu miałby nie działać?
+    voiceClip: {fileID: 8300000, guid: e1ec189f54fbdfc4fb95198e91a08b17, type: 3}
+  - languageCode: vi
+    text: Thì… sao lại không bật được?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Adică... de ce n-ar funcționa?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Maksudku... kenapa nggak nyala?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ibig kong sabihin... bakit naman hindi?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani... neden çalışmasın ki?
+    voiceClip: {fileID: 8300000, guid: d2054f4f2e48da54782210162a881c46, type: 3}
+  - languageCode: it
+    text: Cioè… perché non dovrebbe funzionare?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: No… a prečo by nemal fungovať?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich meine... warum sollte er nicht funktionieren?
+    voiceClip: {fileID: 8300000, guid: ba47b6f925fa2b242af4016c3695bf26, type: 3}
+  - languageCode: pt-BR
+    text: Sim, quer dizer... por que não funcionaria?
+    voiceClip: {fileID: 8300000, guid: 1d8e46df0e2d83147abbb66c6b82f263, type: 3}
+  - languageCode: nl
+    text: Nou… waarom zou hij het niet doen?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: え？どうして動かないと思うんですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тобто... а чому він не мав би працювати?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඉතින්… වැඩ කරන්නේ නැත්තේ ඇයි?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 744e5bb4e05f2274eac6ce176605e652, type: 2}
+  voiceClip: {fileID: 8300000, guid: 875dec29862c3c34d8c07c23d8488b57, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

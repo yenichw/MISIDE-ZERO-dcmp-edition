@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Apple 4 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Had you told me earlier, I would've cut up some apple slices for us.
+  localizedText:
+  - languageCode: ru
+    text: Скажи ты мне это раньше, я бы нарезала нам яблоки.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Se me tivesses dito antes, tinha cortado algumas para nós.
+    voiceClip: {fileID: 8300000, guid: 8a54487f1e3527145bb4e254feb29724, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Si me lo hubieras dicho antes, te habría cortado unas rodajitas de manzana para los dos.
+    voiceClip: {fileID: 8300000, guid: 9dc65c19d7326214cb4badf2f1a95210, type: 3}
+  - languageCode: es-MX
+    text: Me lo podrías haber dicho, hubiera cortado unos trocitos para nosotros.
+    voiceClip: {fileID: 8300000, guid: 1afd4d00ae380324e877ae4bfae1db54, type: 3}
+  - languageCode: zh-CN
+    text: 你要是早点告诉我，我就给我们切些苹果片了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Si tu me l’avais dit plus tôt, je nous en aurais coupé quelques quartiers.
+    voiceClip: {fileID: 8300000, guid: 06c3c66ba69a4b94aa116923ded44ed2, type: 3}
+  - languageCode: pl
+    text: Gdybyś powiedział wcześniej, pokroiłabym nam parę jabłek.
+    voiceClip: {fileID: 8300000, guid: 2086e8b5c9d627f4cb78a3967bd58b20, type: 3}
+  - languageCode: vi
+    text: Cậu nói sớm thì mình đã cắt vài miếng cho hai đứa rồi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dacă îmi spuneai mai devreme, îți tăiam niște felii de măr pentru noi.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kalau kamu bilang dari tadi, aku bakal potong-potong apelnya buat kita.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kung sinabi mo sa'kin kanina, naghiwa sana ako ng mansanas para sa atin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Önceden söyleseydin bir elma tabağı hazırlardım.
+    voiceClip: {fileID: 8300000, guid: 2a379bb4ed30b89468e58ab4da1f8d05, type: 3}
+  - languageCode: it
+    text: Se me l’avessi detto prima, ne avrei tagliata una a spicchi per noi.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Keby si mi to povedal skôr, nakrájala by som nám pár kúskov.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wenn du mir das vorher gesagt hättest, hätte ich ein paar Apfelscheiben für uns geschnitten.
+    voiceClip: {fileID: 8300000, guid: f1c32c58c0cdd90488997952c7e21d9f, type: 3}
+  - languageCode: pt-BR
+    text: Se você tivesse me dito antes, eu teria cortado para você.
+    voiceClip: {fileID: 8300000, guid: 6662fba75dcac214e90daca32871a488, type: 3}
+  - languageCode: nl
+    text: Als je het eerder had gezegd, had ik er een paar voor ons in partjes gesneden.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 先に言ってくれてたら、りんごを切って出してあげたのに。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Якби ти сказав раніше, я б нарізала нам яблук.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා කලින් කිව්වා නම්, මම අපි දෙන්නට ඇපල් ටිකක් කපනවනේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 5a761ad86711fd54d932dec993a51f16, type: 2}
+  voiceClip: {fileID: 8300000, guid: 044802425f4274142a46b2ba22162340, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

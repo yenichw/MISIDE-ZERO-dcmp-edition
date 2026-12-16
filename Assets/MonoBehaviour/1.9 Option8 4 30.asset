@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 30
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Mostly it's stuff like playing video games or watching shows.
+  localizedText:
+  - languageCode: ru
+    text: В основном чем-то вроде видеоигр или просмотра сериалов.
+    voiceClip: {fileID: 8300000, guid: e4ac07839fba5f640ab0bf875bb7262e, type: 3}
+  - languageCode: pt-PT
+    text: Costumo jogar videojogos ou ver alguma série.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: lo que más suelo hacer es jugar a videojuegos o ver series.
+    voiceClip: {fileID: 8300000, guid: 0c26a818bcd3dc44889956ec34f543e8, type: 3}
+  - languageCode: es-MX
+    text: Suelo jugar a videojuegos o ver series, soy un friki, lo sé.
+    voiceClip: {fileID: 8300000, guid: d7052e7c912f7ff48947fb6bc1400dcd, type: 3}
+  - languageCode: zh-CN
+    text: 大多就是玩电子游戏，或者追追剧之类的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bah... La plupart du temps, je joue aux jeux vidéo ou je regarde des séries.
+    voiceClip: {fileID: 8300000, guid: ac66fd88127a1364d918ef02a50b4f09, type: 3}
+  - languageCode: pl
+    text: Większość czasu spędzam na granie w gry albo oglądanie seriali.
+    voiceClip: {fileID: 8300000, guid: 0b6dc511d7dfc9042b5f678d1606ece7, type: 3}
+  - languageCode: vi
+    text: Chủ yếu là những việc như chơi trò chơi điện tử hoặc xem chương trình truyền hình.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: În mare, chestii ca jocuri video sau seriale.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Seringnya sih main video game atau nonton film.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Madalas puro laro ng video games o nood ng mga palabas.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bir iki el oyun girip Devrim ağacı falan izliyorum
+    voiceClip: {fileID: 8300000, guid: 1ea15441e28c0ca4c99be3a339c481b5, type: 3}
+  - languageCode: it
+    text: Di solito gioco ai videogiochi o guardo qualche serie.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Väčšinou hrám hry alebo pozerám seriály.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Meistens sowas wie Videospiele spielen oder Serien schauen.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Eu jogo muito videogame e vejo séries.
+    voiceClip: {fileID: 8300000, guid: 2369bce7430b6684aa634051fe6ce161, type: 3}
+  - languageCode: nl
+    text: Dan game ik meestal of kijk ik een serie.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ゲームしたりテレビ見たりって感じかな。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Здебільшого це щось таке, як відеоігри чи перегляд серіалів.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: වැඩිපුරම කරන්නේ ගේම් ගහන එක හරි සීරිස් බලන එක හරි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 27587be1925aff046a35fd743719f3c5, type: 2}
+  voiceClip: {fileID: 8300000, guid: 186d7b02cd07c9d4d9b7d3e9a8a38ca2, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

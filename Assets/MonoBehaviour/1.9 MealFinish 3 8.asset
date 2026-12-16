@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 MealFinish 3 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Anything you wanna do now?
+  localizedText:
+  - languageCode: ru
+    text: Хочешь чем-нибудь теперь заняться?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: Queres fazer alguma coisa agora?
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Te apetece hacer algo ahora?
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: ¿Quieres hacer algo ahora?
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: T’as envie de faire quelque chose, maintenant ?
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Masz ochotę coś teraz porobić?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ai chef să facem ceva acum?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Sekarang pengin ngapain?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: May gusto kang gawin ngayon?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Şimdi yapmak istediğin bir şey var mı?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Möchtest du jetzt was unternehmen?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: Quer fazer alguma coisa agora?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: このあと何かしたいことある？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хочеш тепер чимось зайнятися?
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 接下来想做点什么吗？
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Giờ cậu muốn làm gì không?
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Ti va di fare qualcosa adesso?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Chceš teraz niečo robiť?
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Wil je nu nog iets doen?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: දැන් මොනවහරි කරන්න කැමතිද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d93dda36a6c184f47a585917382eea4f, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

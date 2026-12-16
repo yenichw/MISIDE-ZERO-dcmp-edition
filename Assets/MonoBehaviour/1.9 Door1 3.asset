@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Door1 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: DAMN IT!
+  localizedText:
+  - languageCode: ru
+    text: ЧЁРТ ЕГО ПОБРАЛ!
+    voiceClip: {fileID: 8300000, guid: 9904f847990203f4b98ae6faeced92ed, type: 3}
+  - languageCode: pt-PT
+    text: PORRA!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡JODER!
+    voiceClip: {fileID: 8300000, guid: cfe629352302cb247b175feca60093d4, type: 3}
+  - languageCode: es-MX
+    text: ¡MIERDA!
+    voiceClip: {fileID: 8300000, guid: aa406ddc9ecf6414d822d02ea124f0d6, type: 3}
+  - languageCode: zh-CN
+    text: 我靠！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: FAIS CHIER !
+    voiceClip: {fileID: 8300000, guid: c3ea519cfc2bea24b9c44fe731ea297c, type: 3}
+  - languageCode: pl
+    text: CHOLERA!
+    voiceClip: {fileID: 8300000, guid: b544cc2830d55a94ba5cc333dcae1f42, type: 3}
+  - languageCode: vi
+    text: CHẾT TIỆT!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: LA NAIBA!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: SIALAN!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: LECHE!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sikeyim ya!
+    voiceClip: {fileID: 8300000, guid: e5c18e32a6319eb43beb04cb7c91b6cc, type: 3}
+  - languageCode: it
+    text: DANNAZIONE!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: DOČERTA!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Verdammt!
+    voiceClip: {fileID: 8300000, guid: 593ca368b80424e4d83fff1c41bef9e8, type: 3}
+  - languageCode: pt-BR
+    text: DROGA!
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: GODVER!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: くそっ！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ЧОРТ!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ෂික්!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 91a0628a5ed7ffc43a318970a3cb8943, type: 2}
+  voiceClip: {fileID: 8300000, guid: ab5b8d4af80971743b28d39517ca4b11, type: 3}
+  speakerName: Kiri
+  delay: 2
+  expression: Angry
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

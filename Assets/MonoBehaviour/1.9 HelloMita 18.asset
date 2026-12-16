@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloMita 18
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Care to show me around?
+  localizedText:
+  - languageCode: ru
+    text: Не покажешь мне вокруг?
+    voiceClip: {fileID: 8300000, guid: 59063a997548cc24cb737925ee832362, type: 3}
+  - languageCode: pt-PT
+    text: Podes mostrar-me a casa?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Te importaría enseñarme un poco el lugar?
+    voiceClip: {fileID: 8300000, guid: a15f1ff0f7d819d44b9480e87446ccab, type: 3}
+  - languageCode: es-MX
+    text: ¿Te importaría enseñarme la casa?
+    voiceClip: {fileID: 8300000, guid: 8007f64d3772fb249a5d565067283416, type: 3}
+  - languageCode: zh-CN
+    text: 能带我四处看看吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ça te dirait de me faire visiter la maison ?
+    voiceClip: {fileID: 8300000, guid: 881ad4fb4a870d643a732bc143ff0f4e, type: 3}
+  - languageCode: pl
+    text: Mogłabyś mnie oprowadzić?
+    voiceClip: {fileID: 8300000, guid: 8918cdd87fa494e469665a5cff602f2b, type: 3}
+  - languageCode: vi
+    text: Cô có thể khi dẫn tôi đi tham quan không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Vrei să-mi arăți împrejurimile?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Bisa bantu antarkan aku keliling?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Puwede mo ba akong I-tour guide?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bana evini gezdirmeye ne dersin?
+    voiceClip: {fileID: 8300000, guid: 21224c922ee79d5439d06697a3ed0da9, type: 3}
+  - languageCode: it
+    text: Ti dispiacerebbe mostarmi un po' la casa?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Chceš mi to ukázať?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Magst du mir alles zeigen?
+    voiceClip: {fileID: 8300000, guid: b7115fedd2e9b4848835b04432853e80, type: 3}
+  - languageCode: pt-BR
+    text: Quer me mostrar a casa?
+    voiceClip: {fileID: 8300000, guid: 9cd46e110218cd647ac3129c3985d93f, type: 3}
+  - languageCode: nl
+    text: Wil je me een rondleiding geven?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: よかったら部屋を案内してくれる？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Не покажеш мені тут усе?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මට මේ වටපිටාව පොඩ්ඩක් පෙන්නන්න පුළුවන්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2860373d805aca1498dd90904a519e9c, type: 2}
+  voiceClip: {fileID: 8300000, guid: 9e92ff99eee325542847c35b121a78d6, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

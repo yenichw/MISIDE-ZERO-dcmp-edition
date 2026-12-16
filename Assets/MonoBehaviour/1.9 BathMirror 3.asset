@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 BathMirror 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: No stubble, no pimples... just perfect smooth skin.
+  localizedText:
+  - languageCode: ru
+    text: Нет щетины, никаких прыщей... только идеально гладкая кожа.
+    voiceClip: {fileID: 8300000, guid: 3043c356a330c4840a2d4172ed9a2e3c, type: 3}
+  - languageCode: pt-PT
+    text: Sem imperfeições, sem borbulhas... Só uma pele incrível.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sin barba, sin granos... solo una piel perfectamente lisa y cuidada.
+    voiceClip: {fileID: 8300000, guid: 51f0101f2432b1b4699c7cd2af0cca1a, type: 3}
+  - languageCode: es-MX
+    text: No tengo barba… ni granos. La piel está perfecta y suave.
+    voiceClip: {fileID: 8300000, guid: 3b868f6dbb0efa3428e76d49b0a74efa, type: 3}
+  - languageCode: zh-CN
+    text: 没有胡茬，也没有痘痘……皮肤光滑得简直完美。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Pas un poil qui dépasse, pas un bouton… juste une peau parfaitement lisse.
+    voiceClip: {fileID: 8300000, guid: 93f4fccf1e8f9e34a97bd3a6a08d0531, type: 3}
+  - languageCode: pl
+    text: Zniknął koper, nie ma pryszczy... tylko idealnie gładka skóra.
+    voiceClip: {fileID: 8300000, guid: 84ae9ee4e69d4004a889f6097aba53b3, type: 3}
+  - languageCode: vi
+    text: Không râu ria lởm chởm, không mụn... da mặt mượt mà một cách hoàn hảo
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Fără barbă neîngrijită, fără coșuri... doar piele perfect netedă.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nggak ada bekas jenggot, nggak ada jerawat... kulitku mulus banget.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Walang stubble, walang tagyawat ... perpekto at smooth ang skin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yüzümde hiç sivilce yok, tamamen pürüzsüz.
+    voiceClip: {fileID: 8300000, guid: 6cefbc087c303504a8aecd1c27e66718, type: 3}
+  - languageCode: it
+    text: Niente barba e nessun brufolo... solo una pelle perfettamente liscia.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Žiadne strnisko, žiadne pupienky...len dokonalá hladká pokožka.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Keine Stoppeln, keine Pickel... einfach perfekt glatte Haut.
+    voiceClip: {fileID: 8300000, guid: 6dc7959fc1866174fa290b6215a60cf3, type: 3}
+  - languageCode: pt-BR
+    text: Sem barba falha, sem espinhas... só uma carinha lisa e perfeita.
+    voiceClip: {fileID: 8300000, guid: 11bbb1c8d1a352847b3a732a3ce240a1, type: 3}
+  - languageCode: nl
+    text: Geen baardje, geen pukkeltjes... Gewoon een gladde huid.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ヒゲもないし、ニキビもないし…肌がめちゃくちゃツルツル。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Жодної щетини, жодних прищів... лише ідеально гладенька шкіра.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: රැවුල් කොට නෑ, කුරුලෑ නෑ… හම හරිම සිනිඳුයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 76f533ea1bbd9b643bf1e1740fece8db, type: 2}
+  voiceClip: {fileID: 8300000, guid: 5dcd2b3da770606469e2cf01f30217f3, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

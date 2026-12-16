@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 25
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: All those are symptoms of sodium overdose!
+  localizedText:
+  - languageCode: ru
+    text: Это все симптомы передозировки натрия!
+    voiceClip: {fileID: 8300000, guid: 40e7f0dba7ff485428289eed29e0d93f, type: 3}
+  - languageCode: pt-PT
+    text: Todos esses sintomas são de overdose de sódio!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Todos esos son síntomas de exceso de sodio!
+    voiceClip: {fileID: 8300000, guid: 787b5d9e4718a28408eefc3bb0b5dc6d, type: 3}
+  - languageCode: es-MX
+    text: ¡Esos síntomas son de sobredosis de sodio!
+    voiceClip: {fileID: 8300000, guid: de0a22914851bc54786af3999a08676f, type: 3}
+  - languageCode: zh-CN
+    text: 这些都是钠摄入过量的症状！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ce que tu ressens, ce sont les symptômes typiques d'un excès de sel !
+    voiceClip: {fileID: 8300000, guid: a956931fb11106143826ae6cb2643b90, type: 3}
+  - languageCode: pl
+    text: To objawy przedawkowania sodu!
+    voiceClip: {fileID: 8300000, guid: d9984fc70f3cd2140befa4b556a224ee, type: 3}
+  - languageCode: vi
+    text: Tất cả những điều đó đều là triệu chứng của quá liều natri!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Toate astea sunt simptome de supradoză de sodiu!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Itu semua gejala kelebihan natrium!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Lahat ng 'yon ay sintomas ng sodium overdose!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bütün bu semptomlar aşırı dozda sodyumun belirtileri.
+    voiceClip: {fileID: 8300000, guid: b3ffafe106afe1441b53a5ad434469d7, type: 3}
+  - languageCode: it
+    text: Sono tutti sintomi di overdose di sodio!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To všetko sú príznaky toho, že prijímaš priveľa sodíka!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das sind alles Symptome einer Natriumüberdosis!
+    voiceClip: {fileID: 8300000, guid: 505c77b616c75f84aa3f745b72ebab2d, type: 3}
+  - languageCode: pt-BR
+    text: Tudo isso são sintomas de pressão alta!
+    voiceClip: {fileID: 8300000, guid: 2665324d666e71742809f82b08ea99b3, type: 3}
+  - languageCode: nl
+    text: Dat zijn allemaal symptomen van te veel natrium!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: だってそれ、全部塩分の摂りすぎの症状だよ！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Усе це симптоми передозування натрію!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒ ඔක්කොම සෝඩියම් වැඩි වුණාම එන ලක්ෂණ!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d57179f1cf62dec44a2538916c227af6, type: 2}
+  voiceClip: {fileID: 8300000, guid: ebfd79be16d025740ab6778b90ea7366, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Nervous
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

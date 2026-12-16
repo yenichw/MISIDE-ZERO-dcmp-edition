@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life2 4 17
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I... wouldn't wager against it.
+  localizedText:
+  - languageCode: ru
+    text: Я... пожалуй, не стану с этим спорить.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Eu… Não diria que não.
+    voiceClip: {fileID: 8300000, guid: a1f076dd21dad034e96fdf232b69b9a5, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Yo... no apostaría en contra.
+    voiceClip: {fileID: 8300000, guid: eef0aa25137d9df45ae6ac5906d32dd7, type: 3}
+  - languageCode: es-MX
+    text: Yo... no lo descartaría.
+    voiceClip: {fileID: 8300000, guid: f459e62f7c00c5a40a1cdd923e85b97b, type: 3}
+  - languageCode: zh-CN
+    text: 我……觉得也不能排除这种可能。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je... je ne parierais pas le contraire.
+    voiceClip: {fileID: 8300000, guid: 520880b8344b0fb49b6a5ea96f2a0970, type: 3}
+  - languageCode: pl
+    text: Cóż… nie wykluczałabym tego.
+    voiceClip: {fileID: 8300000, guid: 4617c6fc628b3404da136f0e5fe065b2, type: 3}
+  - languageCode: vi
+    text: Mình… cũng không loại trừ khả năng đó.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Eu... n-aș paria împotriva ideii.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku... nggak bakal kaget sih kalau iya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi... ako sasang-ayon laban diyan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani aksini iddia edemem..
+    voiceClip: {fileID: 8300000, guid: c3dd3ddeec1d81b4e940a2a22cb2e580, type: 3}
+  - languageCode: it
+    text: Non… lo escluderei.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: No… nevylučovala by som to.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich... würde nicht dagegen wetten.
+    voiceClip: {fileID: 8300000, guid: 8ce2578c2901a804097b23addf7c2cf1, type: 3}
+  - languageCode: pt-BR
+    text: Eu... não diria que não.
+    voiceClip: {fileID: 8300000, guid: 7d9939c76815f65488b3ca43dd702074, type: 3}
+  - languageCode: nl
+    text: Dat… zou ik niet uitsluiten.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 体も、まだこの世界に慣れてないかもしれないね……でも大丈夫。私がいるから。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я... не стала би це виключати.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒකත්… වෙන්න පුළුවන්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2be74068178e6ce499a5bbcc46f88e30, type: 2}
+  voiceClip: {fileID: 8300000, guid: 29f9129e09e93424eabc39535c1011ec, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.75
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

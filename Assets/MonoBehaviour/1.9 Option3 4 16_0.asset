@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 16
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I mean, I personally think it sounds nice.
+  localizedText:
+  - languageCode: ru
+    text: Лично мне кажется, что это звучит неплохо.
+    voiceClip: {fileID: 8300000, guid: 415bf226b4db0f945a2b47f2c366d4c6, type: 3}
+  - languageCode: pt-PT
+    text: Quer dizer, eu, pessoalmente, gosto.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: A mí me parece que suena bien.
+    voiceClip: {fileID: 8300000, guid: 5649f2e6446ea9f4ba1c54beec1a4074, type: 3}
+  - languageCode: es-MX
+    text: Si te soy sincero, me gusta la música.
+    voiceClip: {fileID: 8300000, guid: f561dbb1849e06d429fbfabca4a28ec5, type: 3}
+  - languageCode: zh-CN
+    text: 我是说，我个人觉得这音乐挺好听的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oh, je trouve ça plutôt sympa, honnêtement.
+    voiceClip: {fileID: 8300000, guid: b92eb6ea408b3eb4d80ed369bf76a550, type: 3}
+  - languageCode: pl
+    text: Znaczy sie... osobiście uważam, że brzmi przyjemnie.
+    voiceClip: {fileID: 8300000, guid: ba3c18ce5ffb3d94492ba3529b9c1f25, type: 3}
+  - languageCode: vi
+    text: Ý tôi là, cá nhân tôi nghĩ nó nghe hay đấy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Adică, mie personal mi se pare că sună bine.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kalau menurutku sih musiknya enak.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: I mean, Sapalagay ko ayos naman siya pakinggan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani, şahsen kulağa hoş geldiğini düşünüyorum.
+    voiceClip: {fileID: 8300000, guid: 155034a4a50f1f64e87a8149f8aec218, type: 3}
+  - languageCode: it
+    text: Beh, io la ritengo piacevole.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Mne osobne sa páči.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich persönlich finde jedenfalls, dass sie schön klingt.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Quer dizer, eu pessoalmente acho o som muito agradável.
+    voiceClip: {fileID: 8300000, guid: 1c2f1fa82b9e80643a335603aff033a2, type: 3}
+  - languageCode: nl
+    text: Zelf vind ik het eigenlijk wel mooi.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 俺としては、普通にいい曲だと思うけどな。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Мені особисто здається, що звучить непогано.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මට පෞද්ගලිකව නම් ඒක ලස්සනයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4577113b87da5244abecd1ab3dbd83fa, type: 2}
+  voiceClip: {fileID: 8300000, guid: 370575735e693f4429350f4f000e6fc0, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Nervous
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

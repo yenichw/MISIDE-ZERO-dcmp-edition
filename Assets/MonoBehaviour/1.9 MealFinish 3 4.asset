@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 MealFinish 3 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Are you full, or do you need more?
+  localizedText:
+  - languageCode: ru
+    text: Наелся или хочешь ещё?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: Já estás cheio ou queres mais?
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Ya estás lleno o quieres repetir?
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: ¿Ya te llenaste o quieres más?
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: T’as assez mangé ou t’en veux encore ?
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Najadłeś się czy chcesz dokładkę?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Te-ai săturat sau mai vrei?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Udah kenyang atau mau tambah?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Busog ka na o gusto mo pa?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Doydun mu, biraz daha ister misin?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Bist du satt oder möchtest du noch was?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: Já tá satisfeito ou quer mais?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: お腹いっぱい？ それともおかわりする？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Наївся чи хочеш ще?
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 你吃饱了吗？还要不要再来点？
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Cậu no chưa, hay muốn ăn thêm?
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Sei sazio o ne vuoi ancora?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Už si sýty, či chceš ešte?
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Zit je vol, of wil je nog wat?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: බඩ පිරුණාද, නැත්නම් තව ටිකක් ඕනෙද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 14f4836e395addb458bbd770820ff893, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 20
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You're free from your duties here.
+  localizedText:
+  - languageCode: ru
+    text: Здесь ты свободен от своих обязанностей.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Estás livre das tuas obrigações aqui.
+    voiceClip: {fileID: 8300000, guid: be2cca524b497f14db3c049a68547c81, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aquí estás libre de tus obligaciones.
+    voiceClip: {fileID: 8300000, guid: 240d5ed1fc971e543976951d0c1b0323, type: 3}
+  - languageCode: es-MX
+    text: Aquí estas libre de quehaceres.
+    voiceClip: {fileID: 8300000, guid: 1cb7669de6425c248951980a54678a9b, type: 3}
+  - languageCode: zh-CN
+    text: 你在这里不用再履行职责了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et puis, tu n'as plus aucune obligation ici.
+    voiceClip: {fileID: 8300000, guid: e99d11bcbf1b93f4f910f00206700ac8, type: 3}
+  - languageCode: pl
+    text: Jesteś tu wolny od swojego brzemienia.
+    voiceClip: {fileID: 8300000, guid: fcfc818c35422ca47b5acf4b73b4feeb, type: 3}
+  - languageCode: vi
+    text: Anh đã xong việc tại đây rồi đó.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ești liber de îndatoriri aici.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Di sini kamu bebas dari tugas-tugasmu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Malaya ka sa mga tungkulin mo rito.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Burada sorumluluk diye bir şey yok.
+    voiceClip: {fileID: 8300000, guid: 22e337449f0713e47a2811da62a18acd, type: 3}
+  - languageCode: it
+    text: Non hai alcun dovere qui.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tu si oslobodený od svojich povinností.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du bist von deinen Plichten hier befreit.
+    voiceClip: {fileID: 8300000, guid: 53017130657add34a92a21a60913d73e, type: 3}
+  - languageCode: pt-BR
+    text: Aqui você está livre de responsabilidades.
+    voiceClip: {fileID: 8300000, guid: d2a91c7c912e87242ac6c406d3146dc7, type: 3}
+  - languageCode: nl
+    text: Je hoeft je hier geen zorgen te maken.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ここでは好きにしていいんですから
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тут ти вільний від своїх обов'язків.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මෙහෙදි ඔයාට ඒ වගේ වැඩ කරන්න ඕනෙ නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: acf1dfd850d8ea04f8158370e8fcce96, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3f94e1e844077bf4f9c3d799a7bb46af, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smug
+  lookBehavior:
+    id:
+    emotion:
+    duration: 4
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

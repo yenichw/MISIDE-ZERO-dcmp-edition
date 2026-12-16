@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 24
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: The power has never gone out so I am unsure if it works or not.
+  localizedText:
+  - languageCode: ru
+    text: Свет ещё ни разу не пропадал, так что я и сама без понятия, рабочий он или нет.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: A luz nunca foi abaixo, então não sei se funciona ou não.
+    voiceClip: {fileID: 8300000, guid: 62889cb789340ed44b98ebd8c39b06a9, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: La luz nunca ha fallado, así que no estoy segura de si funciona o no.
+    voiceClip: {fileID: 8300000, guid: b05e803fcc17f5847a523452099075ae, type: 3}
+  - languageCode: es-MX
+    text: La electricidad nunca se ha ido, así que no estoy segura.
+    voiceClip: {fileID: 8300000, guid: 00812e74e7785824cbbeb4b7855db0a6, type: 3}
+  - languageCode: zh-CN
+    text: 不过电力从来没有中断过，所以我也不确定它到底能不能正常工作。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Il n'y a jamais eu de coupure de courant, alors je n'en suis pas tout à fait sûre de s'il fonctionne bel et bien ou non.
+    voiceClip: {fileID: 8300000, guid: e58fad99b8c39654f8153d71781bbd88, type: 3}
+  - languageCode: pl
+    text: Nigdy nie zabrakło prądu, więc nie jestem pewna.
+    voiceClip: {fileID: 8300000, guid: 19c0a7d9d38364749a132dd00c4d1647, type: 3}
+  - languageCode: vi
+    text: Trước giờ chưa cúp điện bao giờ nên mình cũng không chắc.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Curentul nu a picat niciodată, așa că nu știu sigur dacă merge sau nu.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Listriknya nggak pernah mati, jadi aku nggak yakin itu beneran jalan atau nggak.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi pa naman nagbrownout kaya 'di ako sigurado kung gumagana o hindi.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Elektrik hiç kesilmedi, bu yüzden çalışıp çalışmadığından emin değilim.
+    voiceClip: {fileID: 8300000, guid: 21fff161e1bb0ee43a05037a9b6bedaa, type: 3}
+  - languageCode: it
+    text: Non è mai saltata la corrente, quindi non ne sono sicura.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Prúd tu ešte nikdy nevypadol, takže si nie som istá.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Der Strom ist hier noch nie ausgefallen, also weiß ich nicht, ob er überhaupt funktioniert.
+    voiceClip: {fileID: 8300000, guid: 68104e20724e1a3478020e6706b77c0a, type: 3}
+  - languageCode: pt-BR
+    text: A energia nunca acabou, então não tenho certeza se funciona ou não.
+    voiceClip: {fileID: 8300000, guid: b77d47158e9db48429ad01d275842f29, type: 3}
+  - languageCode: nl
+    text: De stroom is nog nooit uitgevallen, dus zeker weet ik het niet.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 壊れたりなんてさせないわ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Світло ще жодного разу не вимикалося, тож я не знаю, чи він взагалі працює.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: කවදාවත් ලයිට් ගිහින් නෑ. ඒ නිසා ඒක වැඩ කරනවද කියලා ෂුවර් නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 04446328cba77944e9d4e98ff5ae64cf, type: 2}
+  voiceClip: {fileID: 8300000, guid: 11e24355308c4294cb2cf9adc538407e, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

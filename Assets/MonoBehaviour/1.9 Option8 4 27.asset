@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 27
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Nah, I do. Just not enough when finals come around...
+  localizedText:
+  - languageCode: ru
+    text: Не, есть. Просто не хватает времени, когда экзамены на подходе...
+    voiceClip: {fileID: 8300000, guid: 7b02bb7663569cb41ab28d12415436bb, type: 3}
+  - languageCode: pt-PT
+    text: Nah, eu tenho. Mas não o suficiente quando é época de exames…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sí que tengo, solo que nunca es suficiente cuando se acercan los exámenes...
+    voiceClip: {fileID: 8300000, guid: 444d4d28cc33f4343a8d074af58ad1af, type: 3}
+  - languageCode: es-MX
+    text: Tranquila, si tengo. Solo que no mucho cuando se acercan los exámenes...
+    voiceClip: {fileID: 8300000, guid: e45d14cf8aebbe947a369357466e7fd7, type: 3}
+  - languageCode: zh-CN
+    text: 也不是啦。只是期末考试的时候，空闲时间实在少得可怜……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Si, quand même. Mais pas assez quand les partiels arrivent...
+    voiceClip: {fileID: 8300000, guid: 586e34bd380d61d4293abb8d8eaaf2c8, type: 3}
+  - languageCode: pl
+    text: Nie no, mam. Tylko nie wtedy, jak mam sesje.
+    voiceClip: {fileID: 8300000, guid: d16502806dc4ec74ab23bb452597c7e0, type: 3}
+  - languageCode: vi
+    text: Không, tôi biết. Chỉ là chưa đủ khi trận chung kết sắp đến...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ba da. Doar că nu destul când vine sesiunea...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nggak juga sih. Cuma nggak cukup aja kalau sudah musim ujian...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Meron naman. 'Di lang sapat kapag may finals...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yok, oluyor. Sadece finaller geldiğinde pek yeterli olmuyor...
+    voiceClip: {fileID: 8300000, guid: 80a2e2f2ee007ce4da0415facb519e23, type: 3}
+  - languageCode: it
+    text: Sì, ce l’ho. È che sotto esami ne ho pochissimo…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale mám. Len keď sa blížia skúšky, je ho málo…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Doch, habe ich. Nur nicht genug, wenn die Abschlussprüfungen anstehen...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Ah, até tenho. Só não o bastante quando chegam as provas finais...
+    voiceClip: {fileID: 8300000, guid: 3b0424d516653b54c87b9b0f51c472ac, type: 3}
+  - languageCode: nl
+    text: Jawel. Alleen rond de tentamens heb ik er niet zoveel…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いや、あるにはあるんだけど…テストの時期は全然足りないんだ…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Та є. Просто його бракує, коли наближаються іспити...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: තියෙනවා. අන්තිම විභාග ළං වෙද්දි විතරයි වෙලාව අඩු…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e0e3d51fdb19a0a4e9c943600c1ece2a, type: 2}
+  voiceClip: {fileID: 8300000, guid: b8fba098dce07f44f9a6512cfc8574af, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

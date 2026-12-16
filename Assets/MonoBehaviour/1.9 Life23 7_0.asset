@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You know, now that you say it...
+  localizedText:
+  - languageCode: ru
+    text: Знаешь, раз уж ты об этом заговорила...
+    voiceClip: {fileID: 8300000, guid: fb0764a40a283694bbd4ba37262f3e1e, type: 3}
+  - languageCode: pt-PT
+    text: Sabes, agora que falas nisso…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sabes, ahora que lo dices...
+    voiceClip: {fileID: 8300000, guid: e0afbec97cc6fa54088ce7560e22a170, type: 3}
+  - languageCode: es-MX
+    text: Sabes, ahora que lo dices...
+    voiceClip: {fileID: 8300000, guid: dcba55d763dcd6a428887383f7ef468a, type: 3}
+  - languageCode: zh-CN
+    text: 你这么一说……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mmm, maintenant que tu le dis...
+    voiceClip: {fileID: 8300000, guid: 661ed378bebf2bc4a8cc8ab22aa704e9, type: 3}
+  - languageCode: pl
+    text: Jak tak o tym wspomniałaś...
+    voiceClip: {fileID: 8300000, guid: 59bc22888c4f8ee408559ceca9fd4d18, type: 3}
+  - languageCode: vi
+    text: Bạn biết đấy, bây giờ bạn nói điều đó...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Știi, acum că spui...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tahu nggak, pas kamu bilang gitu...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Alam mo, ngayon na sinabi mo...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Böyle diyince..
+    voiceClip: {fileID: 8300000, guid: 120c6034f28c9304ab0053d023a7cd57, type: 3}
+  - languageCode: it
+    text: Sai, ora che me lo fai notare…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Vieš čo, keď to tak vravíš…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Weißt du, jetzt, wo du es erwähnst...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Sabe, agora que você falou...
+    voiceClip: {fileID: 8300000, guid: e818160fa51baa240a024af8450004e4, type: 3}
+  - languageCode: nl
+    text: Weet je, nu je het zegt…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そう言われてみると…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Знаєш, раз ти про це заговорила...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා ඔහොම කිව්වමයි හිතුණේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7ff1ac0899fecc1439a0dce7f4dc2706, type: 2}
+  voiceClip: {fileID: 8300000, guid: ea07828094767cd45a85e6407c7f6b98, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

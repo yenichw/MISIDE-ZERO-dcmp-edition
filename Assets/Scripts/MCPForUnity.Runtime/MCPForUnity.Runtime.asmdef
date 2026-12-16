@@ -1,0 +1,7 @@
+{
+  "name": "MCPForUnity.Runtime",
+  "references": [
+    "Newtonsoft.Json"
+  ],
+  "allowUnsafeCode": true
+}

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option4 4 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You don't have to talk if you don't wanna.
+  localizedText:
+  - languageCode: ru
+    text: Ты можешь не говорить, если не хочешь.
+    voiceClip: {fileID: 8300000, guid: 164f59cbc88ea5d4f81235b296f43177, type: 3}
+  - languageCode: pt-PT
+    text: Não temos que falar sobre isto se não quiseres.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No hace falta que hables si no quieres.
+    voiceClip: {fileID: 8300000, guid: 31e9e64da92b61a4c91d99ad03884c0a, type: 3}
+  - languageCode: es-MX
+    text: No hace falta que respondas si no quieres.
+    voiceClip: {fileID: 8300000, guid: d91ecf5aa858c2b4b9ce8e934b6c40e6, type: 3}
+  - languageCode: zh-CN
+    text: 如果你不想说，也没关系。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu sais, t'es pas obligée d'en parler si tu n'en as pas envie.
+    voiceClip: {fileID: 8300000, guid: f77876f2524ce124586193fdabb0a3f5, type: 3}
+  - languageCode: pl
+    text: Nie musisz o tym mówić, jeśli nie chcesz.
+    voiceClip: {fileID: 8300000, guid: 55072e01a7a559c468c0e33080d0f439, type: 3}
+  - languageCode: vi
+    text: Bạn không cần phải nói chuyện nếu bạn không muốn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu trebuie să vorbești dacă nu vrei.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu nggak perlu jawab kalau nggak mau.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Di mo naman kailangang sumagot kung ayaw mo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: İstemiyorsan konuşmak zorunda değilsin.
+    voiceClip: {fileID: 8300000, guid: 5fddaf4a08d5855449dca4be5027d7cd, type: 3}
+  - languageCode: it
+    text: Non devi parlarmene se non vuoi.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ak nechceš, nemusíš o tom hovoriť.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du musst nicht reden, wenn du nicht möchtest.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Não precisa falar se não quiser.
+    voiceClip: {fileID: 8300000, guid: b6fbd7dc899ce8f4da159845ade3b81d, type: 3}
+  - languageCode: nl
+    text: Je hoeft er niet over te praten als je niet wilt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 話したくなかったら、無理に話さなくて大丈夫だよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Можеш не говорити, якщо не хочеш.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: කැමති නැත්නම් ඒ ගැන කතා කරන්න ඕනෙ නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c1898750000f2764891bc2d1c7680164, type: 2}
+  voiceClip: {fileID: 8300000, guid: c99f9baaf30a1c443bb3c90bc4e83de3, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Sad
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: -0.04, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0.4
+    eyeWeight: 0.4
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

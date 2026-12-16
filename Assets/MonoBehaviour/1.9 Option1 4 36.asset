@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 36
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Think higher. Like Alcohol.
+  localizedText:
+  - languageCode: ru
+    text: Мысли шире. Алкоголь.
+    voiceClip: {fileID: 8300000, guid: 5497db2b513e09c498ce7403cd1771ce, type: 3}
+  - languageCode: pt-PT
+    text: Pensa mais alto. Tipo Alcóol.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Dale una vuelta más. Por ejemplo, el alcohol.
+    voiceClip: {fileID: 8300000, guid: c0e12f7b5c3fc914eada392099102d32, type: 3}
+  - languageCode: es-MX
+    text: No, Mita. Alcohol
+    voiceClip: {fileID: 8300000, guid: ad6473e9ac54c91479bd08744067dab0, type: 3}
+  - languageCode: zh-CN
+    text: 再刺激一点。比如酒。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Vise plus haut. Comme l’alcool.
+    voiceClip: {fileID: 8300000, guid: b01d6e68570448f45b3a216e9f3a1df8, type: 3}
+  - languageCode: pl
+    text: Nie, lepiej. Alkohol.
+    voiceClip: {fileID: 8300000, guid: 9808f9527e2c123448ba56706ef5722d, type: 3}
+  - languageCode: vi
+    text: Hãy suy nghĩ cao hơn. Giống như Rượu.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Gândește mai sus. Alcool.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Coba yang lebih tinggi lagi. Kayak Alkohol.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Mas mataas pa. Katulad ng alak.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Daha büyük düşün, alkol gibi mesela.
+    voiceClip: {fileID: 8300000, guid: fc627a9c23a00df43b95f271292c1c81, type: 3}
+  - languageCode: it
+    text: Pensa più in grande. Tipo l'alcol.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Mier vyššie. Napríklad alkohol.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Denk größer. Zum Beispiel Alkohol.
+    voiceClip: {fileID: 8300000, guid: 6fbc42fb8dd26d34ab05b55a3b331623, type: 3}
+  - languageCode: pt-BR
+    text: Pense em algo mais forte. Tipo álcool.
+    voiceClip: {fileID: 8300000, guid: 6bf6b909d28c0474e9c1cf7f40c6dbb4, type: 3}
+  - languageCode: nl
+    text: Denk groter. Alcohol, bijvoorbeeld.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: もっと危険なやつ。お酒とか
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Мисли ширше. Наприклад, алкоголем.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඊට වඩා ලොකු දෙයක් හිතන්නකෝ. මත්පැන් වගේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 717490b91c5fb0e46b0425c9dd535312, type: 2}
+  voiceClip: {fileID: 8300000, guid: a58dc993a00ad20419e81b3f707cedd7, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

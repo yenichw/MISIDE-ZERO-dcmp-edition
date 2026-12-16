@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Drawings 4 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Good art takes time. No artist in history makes a masterpiece rushing their work.
+  localizedText:
+  - languageCode: ru
+    text: На хорошую работу нужно время. Ни один художник не создал шедевр второпях.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: A boa arte leva tempo. Nunca nenhum artista fez uma obra-prima à pressa.
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: El buen arte lleva su tiempo. Nadie ha creado una obra maestra con prisas.
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: Las cosas buenas toman tiempo. Nadie ha hecho una obra maestra a las carreras.
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Le bon travail prend du temps. Aucun artiste n’a créé un chef-d’œuvre à la va-vite.
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Dobra sztuka wymaga czasu. Żaden artysta nie stworzył arcydzieła w pośpiechu.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Arta cere timp. Niciun artist n-a făcut vreodată o capodoperă pe fugă.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Karya bagus memang butuh waktu. Nggak ada seniman yang bikin mahakarya sambil buru-buru.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kailangan ng oras para sa magandang sining. Wala pang artistang nakagawa ng obra maestra nang minamadali.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: İyi sanat zaman ister. Hiçbir sanatçı aceleyle başyapıt yapmamıştır.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Gute Kunst braucht Zeit. Noch nie hat jemand ein Meisterwerk dahingeschludert.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: Arte boa leva tempo. Ninguém faz uma obra-prima na correria.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いい絵には時間がかかる。急いで傑作を描いた画家なんていないよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Гарне мистецтво потребує часу. Ще ніхто не створив шедевра нашвидкуруч.
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 好作品需要时间。哪有艺术家匆匆忙忙就画出杰作的？
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Tác phẩm đẹp thì cần thời gian. Làm gì có họa sĩ nào vẽ vội mà ra kiệt tác.
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Per fare un bel disegno ci vuole tempo. Nessun artista ha mai sfornato un capolavoro di fretta.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Dobré umenie chce čas. Ešte nikto nevytvoril majstrovské dielo narýchlo.
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Goede kunst kost tijd. Je maakt geen meesterwerk door je af te haasten.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හොඳ චිත්‍රයක් අඳින්න කාලේ ඕනෙ. කලබලේට ඇඳලා කවුරුත් විශිෂ්ට චිත්‍රයක් හදලා නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 868b824ff7eea90499d002ca64953a3e, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

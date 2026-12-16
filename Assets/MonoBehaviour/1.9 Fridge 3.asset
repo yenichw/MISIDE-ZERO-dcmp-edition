@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Fridge 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Come on! What if I just found the fridge interesting?
+  localizedText:
+  - languageCode: ru
+    text: Да ладно! А что, если холодильник просто показался мне интересным?
+    voiceClip: {fileID: 8300000, guid: eb8e4a1e688cf85458d075c873f168b7, type: 3}
+  - languageCode: pt-PT
+    text: Opa! E se eu só acho que o frigorífico é interessante?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Por Dios! ¿No podría simplemente haberme parecido interesante la nevera?
+    voiceClip: {fileID: 8300000, guid: 50ddf98094c864040bc377e873514785, type: 3}
+  - languageCode: es-MX
+    text: ¡Enserio! ¿Y si solo me pareció interesante el refri?
+    voiceClip: {fileID: 8300000, guid: 4c440bd3fcefab348b991d5ccb4482cb, type: 3}
+  - languageCode: zh-CN
+    text: 拜托！说不定我只是觉得冰箱很有意思呢？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oh, ça va ! Et si c'était juste ton frigo que je trouvais intéressant ?
+    voiceClip: {fileID: 8300000, guid: 98994eac1b13cea469491b598f4baa48, type: 3}
+  - languageCode: pl
+    text: No weź! A co jeśli tylko zainteresowała mnie lodówka?
+    voiceClip: {fileID: 8300000, guid: 6d3d4a7e0fee25c4c9c4b6a315eb0cf4, type: 3}
+  - languageCode: vi
+    text: Cố lên! Nếu tôi vừa thấy tủ lạnh thú vị thì sao?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Haide! Dacă doar mi s-a părut interesant frigiderul?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ayolah! Gimana kalau aku cuma tertarik sama kulkasnya?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sige na! Paano kung may nakita akong interesado sa ref?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hadi ama! Ya buzdolabını ilginç bulduysam?
+    voiceClip: {fileID: 8300000, guid: 9850279510e0145449a76ce6803ab8d7, type: 3}
+  - languageCode: it
+    text: Andiamo! E se avessi solo trovato il frigo interessante?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Poď! Čo ak ma práve tá chladnička zaujala?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Komm schon! Vielleicht fand ich den Kühlschrank einfach nur interessant!
+    voiceClip: {fileID: 8300000, guid: a25a89667bba6e046829c098e9597074, type: 3}
+  - languageCode: pt-BR
+    text: Qual é! E se eu só tiver só achado a geladeira interessante?
+    voiceClip: {fileID: 8300000, guid: 67b30828ab866d14ab7fa969cf188ee3, type: 3}
+  - languageCode: nl
+    text: Kom op! Misschien vind ik die koelkast gewoon interessant.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ちょっと待ってよ！ただ冷蔵庫が気になっただけかもしれないじゃん！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Та ну! А якщо мені просто цікавий холодильник?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අයියෝ! මට ෆ්‍රිජ් එක ගැන නිකං උනන්දුවක් ඇති වුණා වෙන්න බැරිද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: bbc2027791c1f9b48966f8c6496bc6ae, type: 2}
+  voiceClip: {fileID: 8300000, guid: 5b46e3d86fcb79944a0e3c37b03de1cf, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0.54
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

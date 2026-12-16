@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Windows1 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Damn it's bright outside...
+  localizedText:
+  - languageCode: ru
+    text: Черт, снаружи так ярко...
+    voiceClip: {fileID: 8300000, guid: 0d7b58e63a1692c46b09ce8df6323139, type: 3}
+  - languageCode: pt-PT
+    text: Cruzes, está claro lá fora...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Joder, si que hace sol afuera...
+    voiceClip: {fileID: 8300000, guid: 811ca29bfb987af41888904e1c8007cf, type: 3}
+  - languageCode: es-MX
+    text: Maldito sol, qué brillante está afuera...
+    voiceClip: {fileID: 8300000, guid: bfd6ba92d9897d943a73d8dead465667, type: 3}
+  - languageCode: zh-CN
+    text: 外面也太亮了吧……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: La vache, ça arrache les yeux dehors...
+    voiceClip: {fileID: 8300000, guid: 9894f4f1418501341897625b1a6739ce, type: 3}
+  - languageCode: pl
+    text: Kurde, jasno tam za oknem...
+    voiceClip: {fileID: 8300000, guid: 840f4cba50f3eb94aaee5ca0261df2e8, type: 3}
+  - languageCode: vi
+    text: Mẹ kiếp chói thế?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: La naiba, e foarte luminos afară...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Sial, di luar terang banget...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Grabe ang liwanag sa labas...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hay, dışarısı çok aydınlık.
+    voiceClip: {fileID: 8300000, guid: 4b2fb96892ba510478f58534e525f4b6, type: 3}
+  - languageCode: it
+    text: È così accecante fuori...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Vonku je sakra jasno...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Verdammt, draußen ist es hell...
+    voiceClip: {fileID: 8300000, guid: 91958fa41d9cfa54db516e82dce6f4bf, type: 3}
+  - languageCode: pt-BR
+    text: Nossa, tá muito claro lá fora...
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Damn, het is echt fel buiten...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: うわ、すごい明るいな…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Чорт, надворі так яскраво...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එළියේ පට්ට එළියයිනේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c21cac901674e55419560a9aa242ce61, type: 2}
+  voiceClip: {fileID: 8300000, guid: 1099df118ce8517409e303b27d209f7c, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

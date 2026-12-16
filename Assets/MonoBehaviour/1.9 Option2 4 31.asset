@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 31
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I mean, I could...
+  localizedText:
+  - languageCode: ru
+    text: Ну, я могла бы...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Quer dizer, eu podia…
+    voiceClip: {fileID: 8300000, guid: baa72ba1ce7d66b45b68afbddcf16422, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: A ver, podría...
+    voiceClip: {fileID: 8300000, guid: 296847f6ae3a27c46b67b16b1b09ad5e, type: 3}
+  - languageCode: es-MX
+    text: Bueno, podría...
+    voiceClip: {fileID: 8300000, guid: 07f8babe32ad20643ac1234fcea7bb27, type: 3}
+  - languageCode: zh-CN
+    text: 我是可以……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je pourrais...
+    voiceClip: {fileID: 8300000, guid: 868a4678a4f7bda43ade8de9b9fcd07c, type: 3}
+  - languageCode: pl
+    text: Znaczy, mam taką możliwość...
+    voiceClip: {fileID: 8300000, guid: 9284eb4dbb5df424cb39a7f5c01f8f2d, type: 3}
+  - languageCode: vi
+    text: Ý tôi là, tôi có thể...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Adică, aș putea...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Bisa saja sih...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ibig kong sabihin, kaya ko naman...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani, buluşabilirim...
+    voiceClip: {fileID: 8300000, guid: d2c95743f624f69418bb6597386f7523, type: 3}
+  - languageCode: it
+    text: Sì, potrei...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: No, mohla by som…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich könnte...
+    voiceClip: {fileID: 8300000, guid: bb1d92d9c37defd44b6cd038625feeb4, type: 3}
+  - languageCode: pt-BR
+    text: Eu até poderia...
+    voiceClip: {fileID: 8300000, guid: 9a4851b7e97de5e40933b8e057e0f022, type: 3}
+  - languageCode: nl
+    text: Nou, dat zou kunnen…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: できなくはありませんが…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну, могла б...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඉතින්, මට එහෙම කරන්න පුළුවන්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: cbdce078c25864b46a8f432348c6f93a, type: 2}
+  voiceClip: {fileID: 8300000, guid: 2897e2d5b76d11549b35f41086e646e2, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

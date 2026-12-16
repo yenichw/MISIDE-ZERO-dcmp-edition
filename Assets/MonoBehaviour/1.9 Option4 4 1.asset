@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option4 4 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: This... might be a bit more melancholy than our previous discussions...
+  localizedText:
+  - languageCode: ru
+    text: Это... может быть, немного более меланхолично, чем наши предыдущие беседы...
+    voiceClip: {fileID: 8300000, guid: 7a163de4df80cff4baf49e92f02fc6b1, type: 3}
+  - languageCode: pt-PT
+    text: Isto… Pode soar mais melancólico que as nossas conversas anteriores…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Esto... podría sonar más triste que nuestras anteriores conversaciones...
+    voiceClip: {fileID: 8300000, guid: 68f1df5e6f3a3ff459c52c5595183813, type: 3}
+  - languageCode: es-MX
+    text: Lo que diré puede sonar más... triste que nuestras otras conversaciones...
+    voiceClip: {fileID: 8300000, guid: 0a4e611231ad49a418dcf9eb51dc7b52, type: 3}
+  - languageCode: zh-CN
+    text: 接下来这个话题……可能会比我们之前聊的那些更伤感一些……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: On s'éloigne un peu de nos discussions habituelles, c'est... plus mélancolique...
+    voiceClip: {fileID: 8300000, guid: 0d976f38254748a4d83f4ffc99fb14fc, type: 3}
+  - languageCode: pl
+    text: To... może być nieco bardziej melancholijne, w porównaniu z naszymi ostatnimi rozmowami...
+    voiceClip: {fileID: 8300000, guid: b79e802fbf56c984d97dae40a461c459, type: 3}
+  - languageCode: vi
+    text: Chuyện này... có lẽ còn buồn hơn một chút so với những cuộc thảo luận trước đây của chúng ta...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Asta... s-ar putea să fie puțin mai melancolic decât discuțiile noastre de până acum...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ini... mungkin bakal agak lebih sedih dari obrolan kita sebelumnya...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ito... baka mas malungto ng konti kumpara sa mga nauna nating usapan...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu... önceki konuşmalarımızdan daha üzücü olabilir...
+    voiceClip: {fileID: 8300000, guid: 5ea4851c15cc6004987102d93240c43f, type: 3}
+  - languageCode: it
+    text: Questo... potrebbe essere un po’ più malinconico rispetto alle nostre conversazioni precedenti...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Toto bude asi trochu smutnejšia téma než tie predtým…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das hier ist vielleicht etwas melancholischer als unsere bisherigen Gespräche...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Isso... deve ser um assunto um pouco difícil...
+    voiceClip: {fileID: 8300000, guid: e93744b1798429545955c9529a0ce9fa, type: 3}
+  - languageCode: nl
+    text: Dit is misschien wat somberder dan onze eerdere gesprekken…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: これ…前の話よりちょっと重いかもしれないんだけど…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Це... може бути трохи сумніше, ніж наші попередні розмови...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේක අපි කලින් කතා කරපු දේවලට වඩා ටිකක් දුක හිතෙන දෙයක් වෙන්න පුළුවන්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 6743a9fb05d91bd42a57a8e8797c1ba1, type: 2}
+  voiceClip: {fileID: 8300000, guid: de4485eeedc475a4f89b6d7a42428662, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Sad
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

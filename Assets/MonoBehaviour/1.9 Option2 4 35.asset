@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 35
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: My pleasure, Zero.
+  localizedText:
+  - languageCode: ru
+    text: С радостью, Зеро.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Não tens de quê, Zero.
+    voiceClip: {fileID: 8300000, guid: a796f4d0076172143a2512f65cb91ef8, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Es un placer, Zero.
+    voiceClip: {fileID: 8300000, guid: 293318bd6d394514ca2e62a26d1e0bdc, type: 3}
+  - languageCode: es-MX
+    text: Es un placer, Zero.
+    voiceClip: {fileID: 8300000, guid: 24033ae15493da240b6ffd32ba290cca, type: 3}
+  - languageCode: zh-CN
+    text: 这是我的荣幸，Zero。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tout le plaisir est pour moi, Zero.
+    voiceClip: {fileID: 8300000, guid: 45478ad57c7fda148bb4d447b11c7a65, type: 3}
+  - languageCode: pl
+    text: Przyjemność po mojej stronie, Zero.
+    voiceClip: {fileID: 8300000, guid: fcd0cf93d15d9474985517c2e48cdbee, type: 3}
+  - languageCode: vi
+    text: Rất hân hạnh, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Cu plăcere, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Sama-sama, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Walang anuman, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Rica ederim, Zero.
+    voiceClip: {fileID: 8300000, guid: aacef0e373824474c8f48dd50d2adb7a, type: 3}
+  - languageCode: it
+    text: Piacere mio, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Rado sa stalo, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Sehr gerne, Zero
+    voiceClip: {fileID: 8300000, guid: 515830e03ef807c43990727d321e2102, type: 3}
+  - languageCode: pt-BR
+    text: Eu que agradeço.
+    voiceClip: {fileID: 8300000, guid: 57709848a3ad6b04dac553c02346d690, type: 3}
+  - languageCode: nl
+    text: Graag gedaan, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: どういたしまして、Zeroさん
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Із задоволенням, Зеро.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඕක මොකක්ද, සීරෝ.
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: cb7636b1f455f8245922ab47afb17780, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

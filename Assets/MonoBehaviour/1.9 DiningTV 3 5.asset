@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 DiningTV 3 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Old?
+  localizedText:
+  - languageCode: ru
+    text: Старым?
+    voiceClip: {fileID: 8300000, guid: 1261ab59594fc0e4cb0af2a7833dd68c, type: 3}
+  - languageCode: pt-PT
+    text: Velha?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Antigua?
+    voiceClip: {fileID: 8300000, guid: 18509142f5bded14e87500693f0f363f, type: 3}
+  - languageCode: es-MX
+    text: ¿Viejo?
+    voiceClip: {fileID: 8300000, guid: df5bf6cf99654be44985b9b6db8d80b1, type: 3}
+  - languageCode: zh-CN
+    text: 很旧？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Vieille ?
+    voiceClip: {fileID: 8300000, guid: 80f3323c6748454419a79f1b84860a77, type: 3}
+  - languageCode: pl
+    text: Stary?
+    voiceClip: {fileID: 8300000, guid: 727b06bfa9099a34a97c6fa91fee97d6, type: 3}
+  - languageCode: vi
+    text: Cũ?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Vechi?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tua?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Luma?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: eski görünüyor.
+    voiceClip: {fileID: 8300000, guid: cb25661cfdeb0ad489bbf99e124919eb, type: 3}
+  - languageCode: it
+    text: Datata?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Staro?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...alt aussieht?
+    voiceClip: {fileID: 8300000, guid: 384f931cc7947284babeac580dd39576, type: 3}
+  - languageCode: pt-BR
+    text: Antiga?
+    voiceClip: {fileID: 8300000, guid: bfecf24c847e5d74d9c5d9eb967ac20d, type: 3}
+  - languageCode: nl
+    text: Oud uitziet?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ちょっと古くさいなって
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Старим?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: පරණයි වගේ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 8d9e94ca3b100b140ba1aaa8fdbff35c, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3e4b369a522d5ac4f823cf8fd4a16f86, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

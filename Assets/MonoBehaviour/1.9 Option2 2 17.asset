@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 2 17
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I won't bore you with my explanation...
+  localizedText:
+  - languageCode: ru
+    text: Не буду докучать тебя своими объяснениями...
+    voiceClip: {fileID: 8300000, guid: 809eeda5b47a9f944b456e294cdd3537, type: 3}
+  - languageCode: pt-PT
+    text: Não te vou chatear com explicações...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No te voy a dar la chapa con la explicación...
+    voiceClip: {fileID: 8300000, guid: 05cb1b78ea1d65e41ba24db9245613cf, type: 3}
+  - languageCode: es-MX
+    text: No quiero aburrirte con mi explicación...
+    voiceClip: {fileID: 8300000, guid: 9d94de53b1a7d134cb846c9df521cd38, type: 3}
+  - languageCode: zh-CN
+    text: 我就不拿解释来烦你了……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je ne vais pas t'assommer avec mes explications.
+    voiceClip: {fileID: 8300000, guid: fa2b1b7f7e8ae334f939f5a275b12d4e, type: 3}
+  - languageCode: pl
+    text: Nie będę cię zanudzał wyjaśnieniami.
+    voiceClip: {fileID: 8300000, guid: 1b0f40bb9d9e6a34dab788ae6927ba9d, type: 3}
+  - languageCode: vi
+    text: Tôi sẽ không làm bạn chán với lời giải thích của tôi ...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu te plictisesc cu explicația mea...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku nggak bakal ngebosenin kamu sama penjelasanku...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Di ka mababagot sa mga paliwanag ko.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Açıklamamla seni sıkmayayım.
+    voiceClip: {fileID: 8300000, guid: 3adbfe2b6f7c8f44bb35fe1df38cfa17, type: 3}
+  - languageCode: it
+    text: Non ti annoierò con le mie spiegazioni...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nebudem ťa nudiť svojim vysvetľovaním...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich will dich nicht mit meiner Erklärung langweilen...
+    voiceClip: {fileID: 8300000, guid: 3a4edba54a3cf774cb8ad00c656fd014, type: 3}
+  - languageCode: pt-BR
+    text: Não vou te entediar com a minha explicação...
+    voiceClip: {fileID: 8300000, guid: 8145792501bdfcf44b89752494d14e98, type: 3}
+  - languageCode: nl
+    text: Ik zal je niet vervelen met de uitleg…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 説明すると退屈させちゃうかも…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Не буду нудити тебе своїми поясненнями...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම ඒ ගැන කියලා ඔයාව කම්මැලි කරවන්නේ නෑ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4e20de30601979e4983247836b389ef1, type: 2}
+  voiceClip: {fileID: 8300000, guid: 5c68226e08f4eed4b84aa3f55ad348b5, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

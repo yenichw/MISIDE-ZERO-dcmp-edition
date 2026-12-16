@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 2 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Inside of the house is full of tangeable objects.
+  localizedText:
+  - languageCode: ru
+    text: Внутри дома полно осязаемых предметов.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: A casa é cheia de objetos tangíveis.
+    voiceClip: {fileID: 8300000, guid: 3464d063151ab1e4a8d999f7ffb96b0d, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Dentro de esta casa hay todo tipo de objetos tangibles.
+    voiceClip: {fileID: 8300000, guid: f9fdefa04d5da4a48bec3ee71deb5f77, type: 3}
+  - languageCode: es-MX
+    text: El interior de la casa está lleno de objetos tangibles.
+    voiceClip: {fileID: 8300000, guid: 51926f2edbafd99468aa117c5ee77b80, type: 3}
+  - languageCode: zh-CN
+    text: 房子里面充满了实实在在的物体。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: L’intérieur de la maison est rempli d’objets bien réels et tangibles.
+    voiceClip: {fileID: 8300000, guid: a062b8d3ab06783499b78dfc871fc96a, type: 3}
+  - languageCode: pl
+    text: W domu jest pełno namacalnych rzeczy.
+    voiceClip: {fileID: 8300000, guid: e4d3c4c52d41d6449980aa439b9831c3, type: 3}
+  - languageCode: vi
+    text: Bên trong ngôi nhà chứa đầy đồ vật hữu hình.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: În interiorul casei sunt obiecte tangibile.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Di dalam rumah ini penuh dengan benda nyata.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Dito sa loob ng bahay ay puno ng mga nahahawakan na bagay.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evin içerisinde etkileşime geçebileceğin bir sürü eşyalar var.
+    voiceClip: {fileID: 8300000, guid: fae0af8284f712a46885b2e680a37752, type: 3}
+  - languageCode: it
+    text: Dentro questa casa è pieno di oggetti tangibili.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Vnútro domu je plné hmatateľných predmetov.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Im Haus gibt es greifbare Objekte.
+    voiceClip: {fileID: 8300000, guid: 78995c73d48262648bae14f2367b3016, type: 3}
+  - languageCode: pt-BR
+    text: Dentro da casa, tem um monte de objetos tangíveis.
+    voiceClip: {fileID: 8300000, guid: 0582a1c7d70aa8542ba3e0cf3a0e3223, type: 3}
+  - languageCode: nl
+    text: In huis staan allemaal dingen die tastbaar zijn.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 家の中には触れられる物がありますよね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Усередині будинку повно відчутних предметів.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ගේ ඇතුළේ අල්ලන්න පුළුවන් දේවල් ගොඩක් තියෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f9fbab40cb2235e46a0011be17f8beb8, type: 2}
+  voiceClip: {fileID: 8300000, guid: 5fe37e8acd22db74b960b407439f6a03, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

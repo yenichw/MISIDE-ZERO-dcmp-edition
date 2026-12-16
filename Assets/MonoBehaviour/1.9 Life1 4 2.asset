@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life1 4 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: This is probably the best first impression I've ever gotten of a place.
+  localizedText:
+  - languageCode: ru
+    text: Ни одно место ещё не производило на меня такого крутого первого впечатления.
+    voiceClip: {fileID: 8300000, guid: 8d2202e34ce1ce141ad4ea71bdf4ae18, type: 3}
+  - languageCode: pt-PT
+    text: É provavelmente a melhor primeira impressão que tive de um lugar.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Probablemente sea la mejor primera impresión que he tenido nunca de una casa.
+    voiceClip: {fileID: 8300000, guid: eacbb43853dddfc4a92574eb552c27cc, type: 3}
+  - languageCode: es-MX
+    text: Creo que nunca había tenido tan buena primera impresión de un lugar.
+    voiceClip: {fileID: 8300000, guid: 5805bdb12886b0347bd0c8ca361d1fd1, type: 3}
+  - languageCode: zh-CN
+    text: 这大概是我对一个地方产生过的最好的第一印象了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Honnêtement, c'est sûrement la meilleure première impression que j'aie jamais eue d'un endroit.
+    voiceClip: {fileID: 8300000, guid: 564c2cfc79d3f3d4090be1f37f290af4, type: 3}
+  - languageCode: pl
+    text: Chyba żadne miejsce nigdy nie zrobiło na mnie tak dobrego pierwszego wrażenia.
+    voiceClip: {fileID: 8300000, guid: 3bad4f1d980e8314497d2fcde1897727, type: 3}
+  - languageCode: vi
+    text: Chắc chưa có nơi nào cho mình ấn tượng ban đầu tốt như vậy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Probabil e cea mai bună primă impresie pe care am avut-o vreodată despre un loc.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ini mungkin kesan pertama terbaik yang pernah aku dapetin dari sebuah tempat.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ito na siguro ang pinakamagandang first impression na nakuha ko sa isang lugar.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sanırım bir yer hakkında hayatımda aldığım en iyi ilk izlenim bu.
+    voiceClip: {fileID: 8300000, guid: dccc4451fcec46948ad661efd387320c, type: 3}
+  - languageCode: it
+    text: Credo che nessun posto mi abbia mai fatto una prima impressione così bella.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Asi na mňa žiadne miesto ešte neurobilo taký dobrý prvý dojem.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das ist warscheinlich der beste erste Eindruck, den ich jemals von einem Ort bekommen habe.
+    voiceClip: {fileID: 8300000, guid: 6acde4a1047b2f941a3ffc8ff3b4573f, type: 3}
+  - languageCode: pt-BR
+    text: Essa com certeza é a melhor primeira impressão que eu já tive de um lugar
+    voiceClip: {fileID: 8300000, guid: e100aaf664cd9154492a3eb2a74d548e, type: 3}
+  - languageCode: nl
+    text: Volgens mij heeft een plek nog nooit zo’n goede eerste indruk op me gemaakt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 正直に言うとさ。こんなに第一印象がいい場所、今までなかったかもしれない。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Мабуть, це найкраще перше враження від якогось місця, яке я коли-небудь мав.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: තැනකට ආපු ගමන් මෙච්චර හොඳයි කියලා මට කවදාවත් හිතිලා නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 0}
+  voiceClip: {fileID: 8300000, guid: c01177bdafa260645a4a6e388a689b55, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

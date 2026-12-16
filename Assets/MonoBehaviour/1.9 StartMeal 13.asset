@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 StartMeal 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Let's eat!
+  localizedText:
+  - languageCode: ru
+    text: Приступим к еде!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Vamos comer!
+    voiceClip: {fileID: 8300000, guid: 390942120f4e7e643b3668fb824f5802, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡A comer!
+    voiceClip: {fileID: 8300000, guid: 82be58203c0c1e54cbdd35bd3c73f0ba, type: 3}
+  - languageCode: es-MX
+    text: ¡A comer!
+    voiceClip: {fileID: 0}
+  - languageCode: zh-CN
+    text: 我们开动吧！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Allez à table !
+    voiceClip: {fileID: 8300000, guid: 35722315bb30a3a4a94a6d169959eea1, type: 3}
+  - languageCode: pl
+    text: Zjedzmy!
+    voiceClip: {fileID: 8300000, guid: 070cccbf0ccbdb44b8c08ca258c5b9b5, type: 3}
+  - languageCode: vi
+    text: Hãy ăn đi!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Hai să mâncăm!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ayo makan!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kain na tayo!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hadi yiyelim!
+    voiceClip: {fileID: 8300000, guid: 6da23609b3b57aa4c8edfe33e39da6bc, type: 3}
+  - languageCode: it
+    text: Mangiamo!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tak poďme jesť!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Lass uns essen!
+    voiceClip: {fileID: 8300000, guid: 9ae6af9ce6f4ba6468a0c1358039a99d, type: 3}
+  - languageCode: pt-BR
+    text: Vamos comer!
+    voiceClip: {fileID: 8300000, guid: fbb4b5974b3860e40b09a23015456234, type: 3}
+  - languageCode: nl
+    text: Laten we eten!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: さあ、食べましょう！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Приймаймося до їжі!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එහෙනම් කමු!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: a5e249daba9934549b18a88806c6cb4d, type: 2}
+  voiceClip: {fileID: 8300000, guid: 718056139a9445d4d95ef57a1a368c37, type: 3}
+  speakerName: Kind
+  delay: 0.5
+  expression: BigSmile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

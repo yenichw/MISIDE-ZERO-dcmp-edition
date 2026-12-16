@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 19
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Don't worry Zero, your secret's safe with me.
+  localizedText:
+  - languageCode: ru
+    text: Не волнуйся, Зеро, я сохраню твой секрет.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Não te preocupes Zero, o teu segredo está seguro comigo.
+    voiceClip: {fileID: 8300000, guid: 21c215e4d5a49fb4ea988ae1980011c8, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No te preocupes Zero, tus secretos están a salvo conmigo.
+    voiceClip: {fileID: 8300000, guid: a6ed3f28d0e036940b1f799d8c0e1640, type: 3}
+  - languageCode: es-MX
+    text: No te preocupes Zero, tu secreto está a salvo conmigo.
+    voiceClip: {fileID: 8300000, guid: 57cdf843aba285c4fa9565bbc80fca36, type: 3}
+  - languageCode: zh-CN
+    text: 放心吧，Zero，你的小秘密我会替你保密的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ne t'en fais pas, Zéro. Ton secret sera bien gardé.
+    voiceClip: {fileID: 8300000, guid: 7589c1ee53d57504da179ed1a037c3b8, type: 3}
+  - languageCode: pl
+    text: Nie martw się, Zero, twoje sekrety są ze mną bezpieczne.
+    voiceClip: {fileID: 8300000, guid: 00d407d085c18fa48ae01f68fe617b3d, type: 3}
+  - languageCode: vi
+    text: Đừng lo lắng Zero, bí mật của anh sẽ được an toàn khi ở bên em.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu-ți face griji, Zero, secretul tău e în siguranță cu mine.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tenang aja Zero, rahasiamu aman bersamaku.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Don't worry Zero, ligtas ang sekreto mo sa'kin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Merak etme Zero. Sırların bende güvende.
+    voiceClip: {fileID: 8300000, guid: 6ec8098ee06e752428b137daf06c76c1, type: 3}
+  - languageCode: it
+    text: Nessun problema, Zero! Il tuo segreto è al sicuro con me.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Neboj sa Zero, tvoje tajomstvo je u mňa v bezpečí.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Keine Sorge, Zero. Dein Geheimnis ist beiu mir sicher.
+    voiceClip: {fileID: 8300000, guid: 64ac7a2fad3d5534fb9d42d701c4f7f6, type: 3}
+  - languageCode: pt-BR
+    text: Não se preocupe, Zero; seu segredo está seguro comigo.
+    voiceClip: {fileID: 8300000, guid: 0ed8742bd6251334fb1500b0d0f21783, type: 3}
+  - languageCode: nl
+    text: Maak je niet druk Zero, mijn lippen blijven gesloten.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 大丈夫ですよ、Zeroさん。秘密は守ります
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Не хвилюйся, Зеро, твоя таємниця в безпеці.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: බය වෙන්න එපා, සීරෝ. මම ඕක කාටවත් කියන්නේ නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d4113995e40244b46be290a5e367d6f2, type: 2}
+  voiceClip: {fileID: 8300000, guid: 8703310a70c80c046934f8d4bebf06e4, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: BigSmirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 4
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 17
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You don't gotta worry about me so much, Mita.
+  localizedText:
+  - languageCode: ru
+    text: Мита, тебе не нужно так обо мне беспокоиться.
+    voiceClip: {fileID: 8300000, guid: 534148d0b89802d4b91cfecd9b4acc93, type: 3}
+  - languageCode: pt-PT
+    text: Não tens que preocupar-te tanto comigo, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No tienes que preocuparte tanto por mí, Mita.
+    voiceClip: {fileID: 8300000, guid: d1edc3f53569c334dbcf434e4224f80f, type: 3}
+  - languageCode: es-MX
+    text: En serio, no te preocupes tanto por mí, Mita.
+    voiceClip: {fileID: 8300000, guid: 39313e4a4e65a854ba493ede060250a4, type: 3}
+  - languageCode: zh-CN
+    text: 你不用这么操心我，米塔。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: T'en fais pas autant pour moi, Mita.
+    voiceClip: {fileID: 8300000, guid: 8963ba39320f59d4aac4874140158ff2, type: 3}
+  - languageCode: pl
+    text: Nie musisz się tak o mnie martwić, Mita.
+    voiceClip: {fileID: 8300000, guid: 0a9381cb98497484eade8395bf0cf87b, type: 3}
+  - languageCode: vi
+    text: Cậu không cần phải lo lắng cho tôi nhiều thế đâu, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu trebuie să-ți faci atâtea griji pentru mine, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu nggak perlu terlalu khawatir soal aku, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Di mo na kailangang masyadong mag-alala sa'kin, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Benim için bu kadar endişelenmene gerek yok, Mita.
+    voiceClip: {fileID: 8300000, guid: bbfc09b6b4032ee4294e3195e202d537, type: 3}
+  - languageCode: it
+    text: Non devi preoccuparti così tanto per me, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nemusíš si o mňa robiť toľké starosti, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du musst dir nicht so viele Sorgen um mich machen, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Não se preocupa tanto comigo, Mita.
+    voiceClip: {fileID: 8300000, guid: 4f5d3abfad157134cb0ce19ec9e65e8c, type: 3}
+  - languageCode: nl
+    text: Je hoeft je niet zo’n zorgen om me te maken, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そんなに心配しなくていいよ、ミタ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Міто, тобі не треба так за мене хвилюватися.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මං ගැන ඔච්චර කරදර වෙන්න ඕනෙ නෑ, මීටා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 883f57ffaffa34a41b064a323771fd8d, type: 2}
+  voiceClip: {fileID: 8300000, guid: 83ca39e58926c2b448002533d8b5b56d, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

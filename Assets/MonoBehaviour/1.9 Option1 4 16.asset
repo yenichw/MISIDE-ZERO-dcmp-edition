@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 16
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Is there something wrong?
+  localizedText:
+  - languageCode: ru
+    text: Что-то не так?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Há algo de mal?
+    voiceClip: {fileID: 8300000, guid: 0aa16902fd630ac4e95db047eba5f43a, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿He dicho algo malo?
+    voiceClip: {fileID: 8300000, guid: a40aa4ba99debd04b8141a349a5ff98e, type: 3}
+  - languageCode: es-MX
+    text: ¿Dije algo malo?
+    voiceClip: {fileID: 8300000, guid: 216b365146c8ae44296ad410312da49f, type: 3}
+  - languageCode: zh-CN
+    text: 怎么了？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Qu’est-ce qu’il y a ? Un problème ?
+    voiceClip: {fileID: 8300000, guid: 7a5006edd57788e43afaab7905e16fcc, type: 3}
+  - languageCode: pl
+    text: Coś nie tak?
+    voiceClip: {fileID: 8300000, guid: 24f05214c5859e5448ca615c65edb2a8, type: 3}
+  - languageCode: vi
+    text: Có điều gì sai trái phải không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: E ceva în neregulă?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ada yang salah?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: May mali ba?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Noldu ya..?
+    voiceClip: {fileID: 8300000, guid: 861a764eba7749a4fb789e90db010195, type: 3}
+  - languageCode: it
+    text: Cosa c'è di strano?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Deje sa niečo?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ist etwas nicht in Ordnung?
+    voiceClip: {fileID: 8300000, guid: 3b1fea6c1ac96aa4cb2c886be3f66e69, type: 3}
+  - languageCode: pt-BR
+    text: Não entendi..?
+    voiceClip: {fileID: 8300000, guid: 01f0f52bdf76e804f928a0fc2a348198, type: 3}
+  - languageCode: nl
+    text: Is er iets mis?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: なにかおかしいでしょうか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Щось не так?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මොකක්හරි අවුලක්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b72592deb001e034f8a773a558f6f69e, type: 2}
+  voiceClip: {fileID: 8300000, guid: 9f3e9b5a58d4f9243aaa25755eef4f15, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Fridge 16
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Alright then. I'll prepare the rice, can you chop the carrots and put the meat into the pan?
+  localizedText:
+  - languageCode: ru
+    text: Хорошо. Я приготовлю рис, а ты порежь морковь и положи мясо на сковороду?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Pronto. Vou preparar o arroz, podes cortar as cenouras e pôr a carne a fazer?
+    voiceClip: {fileID: 8300000, guid: 4d25da4f056286b4db6f3acee679616a, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Está bien. Prepararé el arroz. ¿Puedes cortar las zanahorias y poner la carne en la sartén?
+    voiceClip: {fileID: 8300000, guid: 0393e216cd0de9d4bad227a64ce26ef9, type: 3}
+  - languageCode: es-MX
+    text: Okey. Prepararé el arroz, ¿Puedes cortar las zanahorias y saltear la carne en el sartén?
+    voiceClip: {fileID: 8300000, guid: 3f8ed42b09017cb4babfbe67028b52af, type: 3}
+  - languageCode: zh-CN
+    text: 那好吧。我来准备米饭，你能帮我把胡萝卜切好，再把肉放进锅里吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bon, d’accord. Je m’occupe du riz. Si tu peux couper les carottes et faire cuire la viande à la poêle, ce serait super.
+    voiceClip: {fileID: 8300000, guid: ae8611affbca5dc418e2377eb95b13c7, type: 3}
+  - languageCode: pl
+    text: No dobrze. Ja ogarnę ryż, a ty w tym czasie posiekaj marcheweczki i wrzuć mięso na patelnie.
+    voiceClip: {fileID: 8300000, guid: 0ca19b0416ec648419613cbd08839470, type: 3}
+  - languageCode: vi
+    text: Được rồi. Tôi sẽ chuẩn bị cơm, bạn có thể thái cà rốt và cho thịt vào chảo được không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Bine atunci. Eu pregătesc orezul, poți tăia morcovii și pune carnea în tigaie?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Baiklah kalau begitu. Aku bakal siapin nasinya, kamu bisa potong wortel dan masukin dagingnya ke wajan?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: O sige, ihahanda ko lang yung bigas, puwede bang pakihiwa ang karot at ilagay ang karne sa pan?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tamam öyleyse, ben pilavı hazırlayacağım. Sende havuçları doğrayıp eti tavaya koyar mısın?
+    voiceClip: {fileID: 8300000, guid: e30dbb8779f7fe44c86f1c964c0fff84, type: 3}
+  - languageCode: it
+    text: Bene allora, io preparerò il riso. Tu potresti tagliare le carote e mettete la carne nella padella?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Dobre teda. Pripravím ryžu, môžete nakrájať mrkvu a dať mäso do panvice?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Na gut. Ich koche den Reis, kannst du die Karotten schneiden und das Fleisch in die Pfanne geben?
+    voiceClip: {fileID: 8300000, guid: 96367fcf8d2380248bd5af9a4526f89a, type: 3}
+  - languageCode: pt-BR
+    text: Tudo bem então. Eu vou preparar o arroz; você pode picar as cenouras e colocar a carne na panela?
+    voiceClip: {fileID: 8300000, guid: ba0759df0e6bfab41ad493caa4e479ed, type: 3}
+  - languageCode: nl
+    text: Goed dan. Ik maak de rijst. Snij jij de wortels en doe je het vlees in de pan?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: じゃあお願いします。私はご飯を用意するので、人参を切ってお肉をフライパンに入れてもらえますか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Гаразд. Я приготую рис, а ти наріжеш моркву й покладеш м'ясо на сковорідку?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි එහෙනම්. මම බත් උයන්නම්. ඔයා කැරට් කපලා මස් පෑන් එකට දානවද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: fbbaf86df327c814fb0cfba421b51674, type: 2}
+  voiceClip: {fileID: 8300000, guid: 17dfe4a7207b6694796e9d579e38b5b5, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

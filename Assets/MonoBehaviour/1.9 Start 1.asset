@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Start 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Huh.
+  localizedText:
+  - languageCode: ru
+    text: Хм.
+    voiceClip: {fileID: 8300000, guid: c61fa05f30535904799a5b1f0213f769, type: 3}
+  - languageCode: pt-PT
+    text: Huh.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Vaya.
+    voiceClip: {fileID: 8300000, guid: 9f703c66089b6fa4db94324fd39de252, type: 3}
+  - languageCode: es-MX
+    text: Vale.
+    voiceClip: {fileID: 8300000, guid: b535091ba9152034ca2d9adc395ab973, type: 3}
+  - languageCode: zh-CN
+    text: 嗯？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Euh...
+    voiceClip: {fileID: 8300000, guid: 798799f434436fe4f9acb1e0723de1fd, type: 3}
+  - languageCode: pl
+    text: Hm.
+    voiceClip: {fileID: 8300000, guid: 4d197fe23deb0a74eb6b07c6ad82a228, type: 3}
+  - languageCode: vi
+    text: Hả.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Hm.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Hmm.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Huh.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ha?
+    voiceClip: {fileID: 8300000, guid: 4a02723be0a6b1b47847dcd92f07f0cb, type: 3}
+  - languageCode: it
+    text: Uh.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Huh.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hm.
+    voiceClip: {fileID: 8300000, guid: b400823b8a2d8704a826c6783cf62039, type: 3}
+  - languageCode: pt-BR
+    text: huh.
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Huh.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ふぅ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хм.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ම්?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: ee41af08a023984498534f6349925761, type: 2}
+  voiceClip: {fileID: 8300000, guid: 5fe5f8fbefbc9554a853945f2507f282, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e10192b5f2cb592ffc62303c55409cc, type: 3}
+  m_Name: Tiny Broken
+  m_EditorClassIdentifier:
+  characterName: Broken Tiny
+  mainColor: {r: 0.6862745, g: 0.4, b: 0.72156864, a: 1}
+  mainColorAlpha: {r: 0.6856008, g: 0.40117472, b: 0.7207546, a: 0.60784316}
+  secondaryColor: {r: 0.36078432, g: 0.50980395, b: 0.7294118, a: 1}
+  secondaryColorAlpha: {r: 0.3614026, g: 0.509781, b: 0.7283019, a: 0.60784316}
+  tertiaryColor: {r: 0.040120997, g: 0.07017063, b: 0.18490559, a: 0.60784316}
+  textColor: {r: 0.80392474, g: 0.60409397, b: 0.90188676, a: 1}
+  highlight: {r: 0, g: 0, b: 0, a: 0}
+  highlight2: {r: 0, g: 0, b: 0, a: 0}
+  primaryGradientColor: {r: 0.8887113, g: 0.33863285, b: 0.90188676, a: 1}
+  secondaryGradientColor: {r: 0.32809532, g: 0.48758608, b: 0.85660374, a: 1}
+  tertiaryGradientColor: {r: 0.8901961, g: 0.3372549, b: 0.9019608, a: 1}
+  quaterniaryGradientColor: {r: 0.32941177, g: 0.4862745, b: 0.85490197, a: 1}
+  backingColor: {r: 0.86415094, g: 0.86415094, b: 0.86415094, a: 1}
+  backingColor2: {r: 0.8666667, g: 0.8666667, b: 0.8666667, a: 0.29411766}
+  tmpGradient: {fileID: 0}
+  material: {fileID: 0}

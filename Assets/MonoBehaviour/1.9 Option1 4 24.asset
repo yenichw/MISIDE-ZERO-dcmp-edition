@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 24
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Mita, you're poisoning yourself!
+  localizedText:
+  - languageCode: ru
+    text: Мита, ты травишь себя!
+    voiceClip: {fileID: 8300000, guid: 5773c36b5a453154690482d2e3058cc0, type: 3}
+  - languageCode: pt-PT
+    text: Mita, estás a envenenar-te!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Mita, te estás envenenando!
+    voiceClip: {fileID: 8300000, guid: 330dd05700317634c9f5cd6e2e8e7239, type: 3}
+  - languageCode: es-MX
+    text: Mita… ¡te estás envenenando!
+    voiceClip: {fileID: 8300000, guid: 4edfd60bccf06e142ac2011ca4568500, type: 3}
+  - languageCode: zh-CN
+    text: 米塔，你这是在给自己下毒啊！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais Mita, arrête ! Tu es en train de t’empoisonner, là !
+    voiceClip: {fileID: 8300000, guid: 7309fa9a91819664299161af8db32060, type: 3}
+  - languageCode: pl
+    text: Mita, trujesz się!
+    voiceClip: {fileID: 8300000, guid: 561805a7d3c91f94087b5d77569cb652, type: 3}
+  - languageCode: vi
+    text: Mita, bạn đang tự đầu độc chính mình!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mita, te otrăvești singură!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Mita, kamu ngeracunin diri sendiri!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Mita, nilalason mo sarili mo!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Mita, kendini resmen zehirliyorsun!
+    voiceClip: {fileID: 8300000, guid: 9c1b5cdb34b365f45829f56276407855, type: 3}
+  - languageCode: it
+    text: Mita, ti stai avvelenando!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Mita, veď sa sama otravuješ!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Mita, du vergiftest dich selbst!
+    voiceClip: {fileID: 8300000, guid: 69bd854f6a13d104e883acaac1e64061, type: 3}
+  - languageCode: pt-BR
+    text: Mita, você está se matando!
+    voiceClip: {fileID: 8300000, guid: 450761bc5beaa634da28445d758e2841, type: 3}
+  - languageCode: nl
+    text: Mita, je vergiftigt jezelf!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ミタ、それ体に悪すぎるよ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Міто, ти труїш себе!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මීටා, ඔයා ඔයාටම වස දෙනවා!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 305328692f2da22438ff6093e27a017f, type: 2}
+  voiceClip: {fileID: 8300000, guid: 479016065ed9bcd4187ef1296c198141, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Surprise
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

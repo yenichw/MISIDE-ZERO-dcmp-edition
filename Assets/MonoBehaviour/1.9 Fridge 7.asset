@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Fridge 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: How about a quick stir fry?
+  localizedText:
+  - languageCode: ru
+    text: Как насчет чего-нибудь простого, например, жаркого?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: E se for algo simples, tipo um salteado?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Qué tal algo simple, como un salteado?
+    voiceClip: {fileID: 0}
+  - languageCode: es-MX
+    text: ¿Algo simple? ¡Ya sé, un salteado!
+    voiceClip: {fileID: 0}
+  - languageCode: zh-CN
+    text: 来点简单的怎么样？比如炒菜？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Que dirais-tu d'un truc simple, comme un riz sauté ?
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Co powiesz na coś prostego, z patelni?
+    voiceClip: {fileID: 8300000, guid: decf6ec56fe90c7458e6cd2405663565, type: 3}
+  - languageCode: vi
+    text: Thế còn món gì đơn giản, như món xào thì sao?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ce zici de ceva simplu, cum ar fi o mâncare la tigaie?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Gimana kalau yang simpel aja, kayak tumis-tumisan?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Paano kung yung bagay na simple, katulad ng stir fry?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Basit bir şey yapalım, kızartmaya ne dersin?
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Che ne dici di qualcosa di semplice, come un soffritto?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Čo tak niečo jednoduché, napríklad praženica?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wie wäre es mit etwas Einfachem, zum Beispiel einer Pfanne mit Gemüse und Fleisch?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Que tal algo simples, tipo um refogado?
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: How about something simple, like a stir fry?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 簡単な炒め物なんてどうでしょう？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Як щодо чогось простого, наприклад, смаженини з овочами?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඉක්මනට මොනවහරි තෙල් දාලා ගමුද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4f3b43a5de72b164598acfc58b50c87e, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

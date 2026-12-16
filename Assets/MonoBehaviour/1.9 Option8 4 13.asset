@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I see...
+  localizedText:
+  - languageCode: ru
+    text: Понятно...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Estou a ver…
+    voiceClip: {fileID: 8300000, guid: 1eba61452872e7c4d82fcd0f4ef8ffee, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ya veo...
+    voiceClip: {fileID: 8300000, guid: 37e7e11ee7b4bc64eac56392558474b7, type: 3}
+  - languageCode: es-MX
+    text: Entiendo...
+    voiceClip: {fileID: 8300000, guid: 1e389ce2a0d6d7d4c850ebaaee04bcc3, type: 3}
+  - languageCode: zh-CN
+    text: 我明白了……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je vois...
+    voiceClip: {fileID: 8300000, guid: e46d93c4b2f56c643ad61a974783c5be, type: 3}
+  - languageCode: pl
+    text: Rozumiem...
+    voiceClip: {fileID: 8300000, guid: 84c7908ea1db68e47bfea47343777d42, type: 3}
+  - languageCode: vi
+    text: Tôi hiểu rồi...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Înțeleg...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Begitu ya...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ah ganun...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Anlıyorum...
+    voiceClip: {fileID: 8300000, guid: e767643dba416f545b6595f0eef5a6d4, type: 3}
+  - languageCode: it
+    text: Capisco…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Chápem…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Verstehe...
+    voiceClip: {fileID: 8300000, guid: d7160bf080a41a847a17021fa581ba37, type: 3}
+  - languageCode: pt-BR
+    text: Entendi...
+    voiceClip: {fileID: 8300000, guid: a987ecd2d75112547bb358aff5d028a3, type: 3}
+  - languageCode: nl
+    text: Ik snap het…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そうなんですね…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Зрозуміло...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: තේරෙනවා…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b33105431411a904b870be19b365df4e, type: 2}
+  voiceClip: {fileID: 8300000, guid: f08192b62b0f0974f94fe8fcba3ee00c, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

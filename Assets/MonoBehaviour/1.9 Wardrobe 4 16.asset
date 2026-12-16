@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Wardrobe 4 16
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It's a normal closet with my clothes in it. Just trust me.
+  localizedText:
+  - languageCode: ru
+    text: Это обычный шкаф с моей одеждой. Просто поверь мне.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: É um armário normal com roupas. Confia em mim.
+    voiceClip: {fileID: 8300000, guid: dd3da728c003e684e90812380544cac3, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Es un armario normal con mi ropa. Confía en mí.
+    voiceClip: {fileID: 8300000, guid: fd44506cc66ae5f438d618dc22b89fe6, type: 3}
+  - languageCode: es-MX
+    text: Es un clóset normal, con mi ropa. Confía en mí.
+    voiceClip: {fileID: 8300000, guid: 06674efd00b44654d887016e86368183, type: 3}
+  - languageCode: zh-CN
+    text: 它就是个放衣服的普通衣柜。相信我就好。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C'est une armoire tout à fait normale avec mes vêtements dedans. Fais-moi confiance.
+    voiceClip: {fileID: 8300000, guid: 319d0bb7668b398489535193ccd719b7, type: 3}
+  - languageCode: pl
+    text: To zwykła szafa, trzymam w niej ubrania. Zaufaj mi.
+    voiceClip: {fileID: 8300000, guid: 2cbeae7562be13d48ae9a8d6c638713c, type: 3}
+  - languageCode: vi
+    text: Đó chỉ là tủ đựng quần áo bình thường. Tin mình đi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: E un dulap normal, cu hainele mele în el. Crede-mă.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ini cuma lemari biasa isinya baju-bajuku. Percaya deh.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Normal na aparador lang yan na may mga damit ko. Maniwala ka lang.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sadece kıyafetlerimin olduğu sıradan bir dolap işte.
+    voiceClip: {fileID: 8300000, guid: 313db927efd870042b130d61d8862189, type: 3}
+  - languageCode: it
+    text: È un normalissimo armadio con dentro i miei vestiti. Fidati.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Je to obyčajná skriňa na oblečenie. Ver mi.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Es ist einfach ein ganz normaler Kleiderschrank mit meinen Klamotten darin. Vertrau mir.
+    voiceClip: {fileID: 8300000, guid: 2901424ca400b32418ae54dd9e3497e5, type: 3}
+  - languageCode: pt-BR
+    text: É só um guarda-roupa normal, com as minhas roupas. Confia em mim.
+    voiceClip: {fileID: 8300000, guid: 7b46b1e18e1f97e45aa7d9ed45ecf96c, type: 3}
+  - languageCode: nl
+    text: Het is gewoon een kast met kleren erin. Vertrouw me nou maar.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 普通に服が入ってるだけです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Це звичайна шафа з моїм одягом. Просто повір мені.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: සාමාන්‍ය අල්මාරියක්. ඒකේ තියෙන්නේ මගේ ඇඳුම් විතරයි. මාව විශ්වාස කරන්න.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 923e82f991a51ff4cb3b14d57f822afb, type: 2}
+  voiceClip: {fileID: 8300000, guid: 65add3d7c05f8a24ca5ff9e99f0c9a4a, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

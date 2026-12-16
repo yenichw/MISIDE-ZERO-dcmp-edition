@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloMita 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Monotonous?
+  localizedText:
+  - languageCode: ru
+    text: Однообразно?
+    voiceClip: {fileID: 8300000, guid: f0baa27180cdd444eb8bb5a164462f2e, type: 3}
+  - languageCode: pt-PT
+    text: Monótono?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Monótono?
+    voiceClip: {fileID: 8300000, guid: 0ccd873b46385b947b52229129736775, type: 3}
+  - languageCode: es-MX
+    text: ¿Extraño?
+    voiceClip: {fileID: 8300000, guid: f131a4ff5f2c96d4bba4c4b7fecf352f, type: 3}
+  - languageCode: zh-CN
+    text: 有点单调？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Monotone ?
+    voiceClip: {fileID: 8300000, guid: 9ab99c0fe1f9ff446a29662fc31f94ad, type: 3}
+  - languageCode: pl
+    text: Monotonnie?
+    voiceClip: {fileID: 8300000, guid: fe1c9165d55e3a54a880ff9fac5dc03d, type: 3}
+  - languageCode: vi
+    text: Đơn điệu?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Monoton?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Membosankan?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Monotonous?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sıkıcı mı?
+    voiceClip: {fileID: 8300000, guid: 764e82b6f9137a74ab9a12c34d803d6f, type: 3}
+  - languageCode: it
+    text: Monotono?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Monotónne?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Monoton?
+    voiceClip: {fileID: 8300000, guid: ecd71666e2923394183eedd14a4b5980, type: 3}
+  - languageCode: pt-BR
+    text: Monótono?
+    voiceClip: {fileID: 8300000, guid: 69c10762cd2211c43939ed96198f6e45, type: 3}
+  - languageCode: nl
+    text: Monotoon?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: なんか単純すぎる？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Одноманітно?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එකම විදිහයි වගේද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f5bb1f066cea88043a7b0fc293f701e9, type: 2}
+  voiceClip: {fileID: 8300000, guid: eca50052fecad5644a40bcd48bd5555a, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

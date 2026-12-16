@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 ExitDoor 2 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'Okay, elephant in the room here:'
+  localizedText:
+  - languageCode: ru
+    text: 'Итак, вернёмся к насущному:'
+    voiceClip: {fileID: 8300000, guid: 427b59692bfff974d8beaf0c0e0e810e, type: 3}
+  - languageCode: pt-PT
+    text: 'Okay, vamos parar com os rodeios:'
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: 'Vale, el tema importante:'
+    voiceClip: {fileID: 8300000, guid: 33b42e38615a16042af89d7d5dcd6709, type: 3}
+  - languageCode: es-MX
+    text: 'Okey, dejémonos de rodeos y vayamos al grano:'
+    voiceClip: {fileID: 8300000, guid: 3e88c71a8f55ee4419f34c40f20b5b9d, type: 3}
+  - languageCode: zh-CN
+    text: 好吧，有件事我一直想问：
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bon Mita, faut qu’on en parle.
+    voiceClip: {fileID: 8300000, guid: 92691bbd29dab0d45a30bff7e362ae18, type: 3}
+  - languageCode: pl
+    text: 'Dobra, przestańmy owijać w bawełnę:'
+    voiceClip: {fileID: 8300000, guid: c2ec3a686a6112745b909ed5c5863d54, type: 3}
+  - languageCode: vi
+    text: 'Được rồi, vấn đề lớn ở đây là:'
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: 'Bine, întrebarea evidentă:'
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: 'Oke, langsung aja ya:'
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: 'Okay, nandito na ang elepante sa kuwarto:'
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: 'Evet, görmezden gelinen büyük bir sorun:'
+    voiceClip: {fileID: 8300000, guid: 7e4990fefdc0427478ecd242dc739ca1, type: 3}
+  - languageCode: it
+    text: 'Ok, parliamone:'
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: 'Dobre, tu je slon v miestnosti:'
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: 'Okaz, sprechen wir mal das Offentsichtliche an:'
+    voiceClip: {fileID: 8300000, guid: df9bcc68534714f45bcd4e84635d75f4, type: 3}
+  - languageCode: pt-BR
+    text: 'Ok, vamos tirar o elefante da sala:'
+    voiceClip: {fileID: 8300000, guid: 3e16ab016fbbc7c4fb270f5683ea9cde, type: 3}
+  - languageCode: nl
+    text: Oke, om meteen maar de angel eruit te halen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ちょっとさ、気になってること言っていい？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: 'Гаразд, поговорімо про очевидне:'
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි, මේක නම් අහන්නම ඕනේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 8d3dffba52c7e4b48a85e0869432e57d, type: 2}
+  - {fileID: 11400000, guid: 8d3dffba52c7e4b48a85e0869432e57d, type: 2}
+  voiceClip: {fileID: 8300000, guid: c1f867fba7bdfe141b74aad87b718698, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

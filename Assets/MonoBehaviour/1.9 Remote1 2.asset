@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Remote1 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Nah, I should probably find Mita first...
+  localizedText:
+  - languageCode: ru
+    text: Не, всё же надо найти Миту сначала...
+    voiceClip: {fileID: 8300000, guid: 0b77fc72175e19f4a9e206cddc5ae406, type: 3}
+  - languageCode: pt-PT
+    text: Nah, provavelmente devia encontrar com a Mita primeiro...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Nah, creo que debería encontrar primero a Mita...
+    voiceClip: {fileID: 8300000, guid: 8a36a6f19642dc249a556852d9d7a849, type: 3}
+  - languageCode: es-MX
+    text: Nah, creo que debería encontrar a Mita primero...
+    voiceClip: {fileID: 8300000, guid: c45cf3f738a7493418ed5d473dadf8f2, type: 3}
+  - languageCode: zh-CN
+    text: 算了，我还是先去找米塔吧……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Non, je devrais probablement trouver Mita d'abord...
+    voiceClip: {fileID: 8300000, guid: 1ce10ea85edb0c948926850d66bb7ade, type: 3}
+  - languageCode: pl
+    text: Nie, lepiej najpierw znajdę Mitę...
+    voiceClip: {fileID: 8300000, guid: 8cfd11a0b7019144696789d9dc829b07, type: 3}
+  - languageCode: vi
+    text: Không, tôi nên tìm Mita trước...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nah, probabil ar trebui să o găsesc pe Mita mai întâi...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Enggak deh, mending aku cari Mita dulu...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nah, siguro kailangan ko munang hanapin si Mita..
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yok ya, galiba ilk Mita'yı bulmalıyım...
+    voiceClip: {fileID: 8300000, guid: beef8fb05daff904793ffbfb987e6eba, type: 3}
+  - languageCode: it
+    text: Nah, dovrei prima cercare Mita...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nie, asi by som mal najskôr nájsť Mita...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nein, ich sollte lieber zuerst Mita finden...
+    voiceClip: {fileID: 8300000, guid: 3435d4d9651c0dc448b934b5dfb442d9, type: 3}
+  - languageCode: pt-BR
+    text: Não, acho que eu devia procurar a Mita primeiro...
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Nah, Ik zal eerst Mita zoeken...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いや、まずミタを探さないとだな…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ні, спочатку, мабуть, треба знайти Міту...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එක්කෝ ඉස්සෙල්ලා මීටාව හොයාගන්න එක හොඳයි…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 422a6f5eb36d0974f8c662dbe94e9f5d, type: 2}
+  voiceClip: {fileID: 8300000, guid: 45759a38209dae643bb069c04b0ce77e, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression:
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

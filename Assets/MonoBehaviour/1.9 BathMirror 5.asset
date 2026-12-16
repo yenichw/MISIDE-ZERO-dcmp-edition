@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 BathMirror 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...but are there seriously no imperfections here?
+  localizedText:
+  - languageCode: ru
+    text: ...но разве здесь действительно нет никаких недостатков?
+    voiceClip: {fileID: 8300000, guid: 51d7ee04cb296b54bad5819881fb774c, type: 3}
+  - languageCode: pt-PT
+    text: ... Mas não há mesmo imperfeições aqui?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...¿pero de verdad no hay imperfecciones aquí?
+    voiceClip: {fileID: 8300000, guid: 98de477792655344c913e001d25338ec, type: 3}
+  - languageCode: es-MX
+    text: Pero… ¿de verdad no existen imperfecciones en este mundo?
+    voiceClip: {fileID: 8300000, guid: 834cd94cfee70464db1061e7f193ffdc, type: 3}
+  - languageCode: zh-CN
+    text: ……不过，这里真的一点瑕疵都没有吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: … mais, sans rire, il n'y a vraiment aucun défaut ici ?
+    voiceClip: {fileID: 8300000, guid: 518a454359422a9499993e5ea4f9eba9, type: 3}
+  - languageCode: pl
+    text: ...ale czy tu naprawde nie istnieją niedoskonałości?
+    voiceClip: {fileID: 8300000, guid: cbb9598f8f584cf4e9d77db904edad74, type: 3}
+  - languageCode: vi
+    text: ...nhưng thực sự là nơi này không có khuyết điểm nào sao?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...dar chiar nu există nicio imperfecțiune aici?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...tapi apa serius nggak ada cacat sedikit pun di sini?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...pero seryoso wala bang imperfection dito?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ...burada gerçekten her şey kusursuz mu?
+    voiceClip: {fileID: 8300000, guid: 45b2541725b6b5d4abd041d2a9f76115, type: 3}
+  - languageCode: it
+    text: Però... per davvero qui non c'è nessuna imperfezione?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: ...ale vážne tu nie sú žiadne nedokonalosti?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...aber gibt es hier wirklich keinerlei Makel?
+    voiceClip: {fileID: 8300000, guid: ac4e028c98fefb447bc70cff4fcded17, type: 3}
+  - languageCode: pt-BR
+    text: ...mas é sério que não tem nenhuma imperfeição aqui?
+    voiceClip: {fileID: 8300000, guid: 69db273f598aea94fa03595e5706ee9f, type: 3}
+  - languageCode: nl
+    text: ...maar, zijn er serieus geen imperfecties hier?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …でも、ここって本当に欠点とかないの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...але невже тут справді немає жодних недоліків?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …ඒත් මෙහෙ ඇත්තටම කිසිම අඩුපාඩුවක් නැද්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f8a690811606f2e4abc8b2a2326ebf58, type: 2}
+  voiceClip: {fileID: 8300000, guid: e6df45abc7f8ecc44bb3efdb5c15d9b1, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 28
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Especially as of late.
+  localizedText:
+  - languageCode: ru
+    text: Особенно в последнее время.
+    voiceClip: {fileID: 8300000, guid: 721af05336709e648a836b9818703988, type: 3}
+  - languageCode: pt-PT
+    text: Especialmente ultimamente.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: En especial en los últimos acontecimientos.
+    voiceClip: {fileID: 8300000, guid: c285632ce0e2d6542a83681cb8d190fe, type: 3}
+  - languageCode: es-MX
+    text: Especialmente ahora.
+    voiceClip: {fileID: 8300000, guid: 70a2792a02f2cb94c9d51ee2dd12d8a6, type: 3}
+  - languageCode: zh-CN
+    text: 尤其是最近这段时间。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Surtout ces temps-ci.
+    voiceClip: {fileID: 8300000, guid: c972a21a8a10c9a4da59f79239349386, type: 3}
+  - languageCode: pl
+    text: Zwłaszcza ostatnio.
+    voiceClip: {fileID: 8300000, guid: b95cfab43f077664eafaaf8a1d18abf4, type: 3}
+  - languageCode: vi
+    text: Đặc biệt là gần đây.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mai ales în ultima vreme.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apalagi belakangan ini.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Lalo na nitong mga nakaraan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Özellikle de son zamanlarda.
+    voiceClip: {fileID: 8300000, guid: e1542b74e62b988429d75d9836ed7f3b, type: 3}
+  - languageCode: it
+    text: Ultimamente, soprattutto.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Najmä v poslednom čase.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Vor allem in letzter Zeit.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Principalmente esses tempos para cá.
+    voiceClip: {fileID: 8300000, guid: 21feb03a1f19d0f43ba5b29ecd8780fa, type: 3}
+  - languageCode: nl
+    text: Vooral de laatste tijd.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 特に最近はね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Особливо останнім часом.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: විශේෂයෙන්ම මේ දවස්වල.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 615d145199b42af40ad8ca57f15f7371, type: 2}
+  voiceClip: {fileID: 8300000, guid: 134160c2ff696714aa4624e10aa1ca2a, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Sad
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

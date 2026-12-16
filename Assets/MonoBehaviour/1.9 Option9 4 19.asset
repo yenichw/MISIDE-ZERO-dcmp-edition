@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 19
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Your place is gorgeous. Seriously. It feels euphoric in a way.
+  localizedText:
+  - languageCode: ru
+    text: Твой дом просто потрясающий. Серьёзно. В каком-то смысле это вызывает эйфорию.
+    voiceClip: {fileID: 8300000, guid: e6724f7a2624d79479f1d79579983d4f, type: 3}
+  - languageCode: pt-PT
+    text: A tua casa é incrível. A sério. Até me sinto eufórico.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Tu casa es preciosa. En serio. Se respira una sensación muy euforizante.
+    voiceClip: {fileID: 8300000, guid: 20c1f4067707fcb4e9610fc54be5e029, type: 3}
+  - languageCode: es-MX
+    text: Tu casa es preciosa. En serio. Da una sensación de euforia, en cierto modo.
+    voiceClip: {fileID: 8300000, guid: ce8c4d538a7dfe948926be5f6bc280fb, type: 3}
+  - languageCode: zh-CN
+    text: 这里真的很漂亮。说真的，有种令人心旷神怡的感觉。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C'est incroyable ici. Franchement. C'est... une vraie bouffée d'air frais.
+    voiceClip: {fileID: 8300000, guid: 7e89b7b55d6a5db4e81c6f4c727783f7, type: 3}
+  - languageCode: pl
+    text: To miejsce jest piękne. Serio. Panuje tu cudowna atmosfera.
+    voiceClip: {fileID: 8300000, guid: d4fa54c976f4b714199aff51729e46e0, type: 3}
+  - languageCode: vi
+    text: Nơi của bạn thật tuyệt đẹp. Nghiêm túc. Theo một cách nào đó, nó mang lại cảm giác hưng phấn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Locul tău e superb. Serios. E ca o euforie, într-un fel.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tempatmu indah banget. Serius. Rasanya menenangkan gitu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Napakaganda ng lugar mo. Seryoso. Para kang nasa langit sa sarap ng pakiramdam.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Burası cidden harika, yani en azından bana huzur veriyor
+    voiceClip: {fileID: 8300000, guid: b662b042467574941ac3e7d755e6a69d, type: 3}
+  - languageCode: it
+    text: Casa tua è stupenda. Davvero. Ha un qualcosa di euforico.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Je tu nádherne. Vážne, človek je tu skoro až v eufórii.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Dein Ort ist wunderschön. Wirklich. Er fühlt sich irgendwie euphorisch an.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Seu lugar é lindo. De verdade. Eu adoro a sensação que ele me passa
+    voiceClip: {fileID: 8300000, guid: 581bfdb5084bebf47a3e67f4d0ae5201, type: 3}
+  - languageCode: nl
+    text: Het is hier prachtig. Echt, ik word er bijna euforisch van.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 君の場所本当に綺麗だよ、真面目な話ちょっと夢みたいな感じがするんだ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Твій дім просто чудовий. Серйозно. У певному сенсі він викликає ейфорію.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාගේ ගේ හරිම ලස්සනයි. ඇත්තමයි. මෙහෙ ඉන්නකොට හිතට පුදුම සතුටක් දැනෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 05f72e9397cd0f547a67ce1618227c9a, type: 2}
+  voiceClip: {fileID: 8300000, guid: d5ee3627a0d28ac478763b99585f75f4, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

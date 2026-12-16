@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloAlt 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Well... I can sympathize.
+  localizedText:
+  - languageCode: ru
+    text: Ну... Я могу понять.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Bem... Consigo entender.
+    voiceClip: {fileID: 8300000, guid: 00565ed066ba1db498a5a51701162838, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bueno... Te entiendo.
+    voiceClip: {fileID: 8300000, guid: 56abc8a997dd9884c88a611bf4a8df20, type: 3}
+  - languageCode: es-MX
+    text: Sí, lo entiendo...
+    voiceClip: {fileID: 8300000, guid: db6c36687a1067e47ac1a061862c8774, type: 3}
+  - languageCode: zh-CN
+    text: 嗯……我能理解。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Eh bien... je suppose que je peux comprendre.
+    voiceClip: {fileID: 8300000, guid: c4f3805cab870cb40ad46574f8d6d14b, type: 3}
+  - languageCode: pl
+    text: No cóż... po części cie rozumiem.
+    voiceClip: {fileID: 8300000, guid: 412eb67b38a90674eac39b823fb9dabd, type: 3}
+  - languageCode: vi
+    text: Không sao... em có thể thông cảm được.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ei bine... pot înțelege.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Yah... aku paham kok.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ah... naiintindihan kita.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Seni anlayabiliyorum.
+    voiceClip: {fileID: 8300000, guid: 4aa58a5572936b64a995ed1b39990626, type: 3}
+  - languageCode: it
+    text: Sì... non ti biasimo.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: No... môžem sympatizovať.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nun... das kann ich verstehen.
+    voiceClip: {fileID: 8300000, guid: 4cea1dbd820e97146b25e4f28fbddd07, type: 3}
+  - languageCode: pt-BR
+    text: Bom... eu consigo te entender.
+    voiceClip: {fileID: 8300000, guid: 3697c6bd85ec05146a195626231ef9a6, type: 3}
+  - languageCode: nl
+    text: Tja, ik begrijp het wel hoor.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でも大丈夫です…気持ちは分かりますから
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну... можу тебе зрозуміти.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හ්ම්… මට ඒක තේරෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: ffafdb1049f22e94591e29659d8ba93f, type: 2}
+  voiceClip: {fileID: 8300000, guid: dc41fa32aee3a7a4ba2eec80da6068e2, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id: Sideye
+    emotion: Annoyed
+    duration: 3
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 1}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.9
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

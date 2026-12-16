@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 2 20
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Well you know what?
+  localizedText:
+  - languageCode: ru
+    text: Тогда знаешь что?
+    voiceClip: {fileID: 8300000, guid: 559a20d2e83e3dc4fb46b6300f6d0fae, type: 3}
+  - languageCode: pt-PT
+    text: Ai, é? Sendo assim.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bueno, ¿sabes qué?
+    voiceClip: {fileID: 8300000, guid: c271475e4e819b349aae850432ff5401, type: 3}
+  - languageCode: es-MX
+    text: ¿Enserio? ¿Sabes qué?
+    voiceClip: {fileID: 8300000, guid: bb29c6e934146864bab5af6e2519a0b6, type: 3}
+  - languageCode: zh-CN
+    text: 那你知道吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et bien, tu sais quoi ?
+    voiceClip: {fileID: 8300000, guid: 1148cae29d7da4245a20cbc3906aa58b, type: 3}
+  - languageCode: pl
+    text: A wiesz co?
+    voiceClip: {fileID: 8300000, guid: 4910e200bb5a5584797ba74eab3dc69c, type: 3}
+  - languageCode: vi
+    text: Vâng, bạn biết những gì?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Știi ceva?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tahu nggak?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Alam mo ba?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Biliyor musun?
+    voiceClip: {fileID: 8300000, guid: 70b2fe311131111468bb85d5cafc8181, type: 3}
+  - languageCode: it
+    text: Sai cosa, allora?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: No vieš čo?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Weißt du was?
+    voiceClip: {fileID: 8300000, guid: bb4a6b27c2e0f8741b2e8e7e78cbea5d, type: 3}
+  - languageCode: pt-BR
+    text: Quer saber?
+    voiceClip: {fileID: 8300000, guid: a064ec1c295bd0b498adaac97a011428, type: 3}
+  - languageCode: nl
+    text: Weet je wat?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そうだね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тоді знаєш що?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි, දන්නවද මොකක්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: fa01fd04eb6afa243a3a5e095b676897, type: 2}
+  voiceClip: {fileID: 8300000, guid: 356742f72adfa3f4f8e7df4b92311960, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 22
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: '*sigh...*'
+  localizedText:
+  - languageCode: ru
+    text: '*вздох...*'
+    voiceClip: {fileID: 8300000, guid: 76bcf01fd8422ff448d6cab94d855007, type: 3}
+  - languageCode: pt-PT
+    text: '*suspira…*'
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: '*suspira...*'
+    voiceClip: {fileID: 8300000, guid: cd923ecb73ca8c04c818248995b348b9, type: 3}
+  - languageCode: es-MX
+    text: '*suspiro...*'
+    voiceClip: {fileID: 8300000, guid: 93150925ac18ece4087bd07c5c1ebeb9, type: 3}
+  - languageCode: zh-CN
+    text: '*唉……*'
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: '*soupir...*'
+    voiceClip: {fileID: 8300000, guid: 7ec065f599745764db2f2ae190b25593, type: 3}
+  - languageCode: pl
+    text: '*sigh...*'
+    voiceClip: {fileID: 8300000, guid: d10caf693c2fb3547b2d1dc86c05aceb, type: 3}
+  - languageCode: vi
+    text: '*thở dài...*'
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: '*oftat...*'
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: '*Huft...*'
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: '*sigh...*'
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: '*İç çeker...*'
+    voiceClip: {fileID: 8300000, guid: 958d62c96c5af394a99dd681348981a6, type: 3}
+  - languageCode: it
+    text: '*sigh...*'
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: '*vzdych...*'
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: '*seufz...*'
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: '*suspiro...*'
+    voiceClip: {fileID: 8300000, guid: d6f8e8c2d1cee824e90695af67342ff6, type: 3}
+  - languageCode: nl
+    text: '*zucht...*'
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: はぁ…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: '*зітхає...*'
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අනේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2f1c81bd9fafa4f4ca7f05658780ccb0, type: 2}
+  voiceClip: {fileID: 8300000, guid: 2813719378e56ee4a97ce84b22b96cd2, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Sad
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

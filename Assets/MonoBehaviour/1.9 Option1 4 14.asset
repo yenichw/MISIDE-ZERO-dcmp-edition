@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Sometimes, I just put the salt on my finger or tongue and eat it straight.
+  localizedText:
+  - languageCode: ru
+    text: Иногда я просто кладу соль на палец или язык и ем прямо так.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Às vezes, ponho sal no meu dedo ou na língua e como assim.
+    voiceClip: {fileID: 8300000, guid: a04855936b9629348825026e43560d5e, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: A veces incluso me echo sal en el dedo o en la lengua y me la como directamente.
+    voiceClip: {fileID: 8300000, guid: 9c34740afbb927a45ae38ee525e0f674, type: 3}
+  - languageCode: es-MX
+    text: A veces solo pongo sal en mi dedo… o en la lengua… y me la como así, directamente.
+    voiceClip: {fileID: 8300000, guid: eec58c7be09fc5749b32c4b104e0c666, type: 3}
+  - languageCode: zh-CN
+    text: 有时候，我甚至会把盐倒在手指上或者舌头上，直接吃。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Parfois, je mets juste un peu de sel sur mon doigt ou sur ma langue, et hop, je l’avale comme ça.
+    voiceClip: {fileID: 8300000, guid: bed42cac2c17a7249a05d17b72e1f862, type: 3}
+  - languageCode: pl
+    text: Czasem sypię sól na palec lub język i jem ją bezpośrednio.
+    voiceClip: {fileID: 8300000, guid: ab356304f10013943972919adb579da1, type: 3}
+  - languageCode: vi
+    text: Đôi khi tôi chỉ cần cho muối vào ngón tay hoặc lưỡi rồi ăn thẳng.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Uneori, pun sarea pe deget sau pe limbă și o mănânc așa.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kadang, aku cuma taruh garam di jari atau lidah terus aku makan langsung.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Minsan, nilalagay ko yung asin sa daliri ko o sa dila ko at kakainin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bazen tuzu öylece parmağıma ya da dilime döküp yiyorum.
+    voiceClip: {fileID: 8300000, guid: 6bbab3d5a770752478e4ebfa548501a3, type: 3}
+  - languageCode: it
+    text: Qualche volta anche sulle dita o sulla lingua e lo mangio direttamente.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Niekedy si ju dám rovno na prst alebo na jazyk a zjem ju len tak.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Manchmal streue ich mir einfach Salz auf den Finger oder direkt auf die Zunge und esse es so.
+    voiceClip: {fileID: 8300000, guid: 44edb0a6a2210574380426093686ece0, type: 3}
+  - languageCode: pt-BR
+    text: Tem vezes que até coloco o sal no dedo e lambo, é bem gostoso.
+    voiceClip: {fileID: 8300000, guid: 1a94df48ab93ed141a954c1600abce75, type: 3}
+  - languageCode: nl
+    text: Soms doe ik gewoon wat zout op m’n vinger of tong en eet ik het zo op.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 時々なんですけど、指や舌につけてそのまま食べることがあって…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Іноді я просто кладу сіль на палець чи язик і їм її так.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: සමහර වෙලාවට මම නිකං ලුණු ඇඟිල්ලට හරි දිවට හරි දාගෙන ඒ විදිහටම කනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: aee289bb1e27e3941b09f937906a4f12, type: 2}
+  voiceClip: {fileID: 8300000, guid: 846c748637f2b584294d649bdea30881, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

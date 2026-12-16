@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Cooking 3 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Okay, let's see here...
+  localizedText:
+  - languageCode: ru
+    text: Окей, сейчас посмотрим...
+    voiceClip: {fileID: 8300000, guid: 08912ad9cdee9eb42bcf6e86fa405c5c, type: 3}
+  - languageCode: pt-PT
+    text: Okay, vamos lá ver...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bueno, al lío...
+    voiceClip: {fileID: 8300000, guid: ee21bf0be0a8b1c47b8baeb655f17183, type: 3}
+  - languageCode: es-MX
+    text: Okey, que hacemos aquí...
+    voiceClip: {fileID: 8300000, guid: fc431dce6e897414fbc9e3ee57a0cd0b, type: 3}
+  - languageCode: zh-CN
+    text: 好，我看看……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bon, voyons voir ça...
+    voiceClip: {fileID: 8300000, guid: 15898c8234092644da00450e76c3baa1, type: 3}
+  - languageCode: pl
+    text: Dobra, zobaczmy...
+    voiceClip: {fileID: 8300000, guid: f134c211b14cc1143afb02948e254a89, type: 3}
+  - languageCode: vi
+    text: Được rồi, hãy xem ở đây...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Bine, să vedem...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Oke, coba kita lihat...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Okay, tingnan natin..
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bir bakalım...
+    voiceClip: {fileID: 8300000, guid: 3b42bd37a361b5a44943a61749fe962e, type: 3}
+  - languageCode: it
+    text: Okay, vediamo...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Dobre, tak sa na to pozrime…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Okay, mal sehen...
+    voiceClip: {fileID: 8300000, guid: 0ea5b0d40cb89c34fa711a1907445db5, type: 3}
+  - languageCode: pt-BR
+    text: Certo, vejamos...
+    voiceClip: {fileID: 8300000, guid: d9b52fe697107ed40b727b348325e852, type: 3}
+  - languageCode: nl
+    text: Oké, even kijken…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: さてと…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Гаразд, дивимось...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි, බලමු මොනවද කරන්න තියෙන්නේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 230e26649e17eee4b807477596cd8494, type: 2}
+  voiceClip: {fileID: 8300000, guid: d541fa177053a2d46a44fc4fb0e4f9ca, type: 3}
+  speakerName: Kiri
+  delay: 2.5
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

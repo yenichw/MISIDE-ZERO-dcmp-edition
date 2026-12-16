@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 ExitDoor 2 18
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Yes. I'm even better now that you're here.
+  localizedText:
+  - languageCode: ru
+    text: Да. Теперь, когда ты здесь, я чувствую себя еще лучше.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Sim. Melhor ainda agora que estás aqui.
+    voiceClip: {fileID: 8300000, guid: e67716e5598788f4683a0786d32b559b, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Si. Estoy todavía mejor ahora que estás aquí.
+    voiceClip: {fileID: 8300000, guid: 2b7dc004563a58146b9f3f6b8f7257a5, type: 3}
+  - languageCode: es-MX
+    text: Si. Estoy incluso mejor ahora que estás aquí.
+    voiceClip: {fileID: 8300000, guid: cfc09a1acf0dda246a0142ec91e07664, type: 3}
+  - languageCode: zh-CN
+    text: 当然。尤其是现在有你陪着我，我就更好了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oui. Je me sens tellement mieux depuis que tu es là.
+    voiceClip: {fileID: 8300000, guid: a492ff514198d9b4484352e259de90cc, type: 3}
+  - languageCode: pl
+    text: Tak. Zwłaszcza teraz, kiedy tu jesteś, jest mi tu jeszcze lepiej.
+    voiceClip: {fileID: 8300000, guid: 50556d7246448fa4ca93c2d56c9fbccd, type: 3}
+  - languageCode: vi
+    text: Vâng. Em thấy tốt hơn khi anh ở đây đấy chứ.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Da. Chiar mai bine acum că ești aici.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Iya. Aku malah merasa lebih baik sekarang karena ada kamu di sini.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo. Mas better ngayon na nandito ka na.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evet, hem senin burada olman beni daha da mutlu ediyor.
+    voiceClip: {fileID: 8300000, guid: 9d1ad5094e34be443948dc11f348986e, type: 3}
+  - languageCode: it
+    text: Sì. E ora che ci sei tu sto anche meglio.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: áno. Teraz som ešte lepší, keď si tu.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ja. Jetzt, wo du hier bist, sogar noch mehr.
+    voiceClip: {fileID: 8300000, guid: 0256f65d516fb484abcc2ee3f8da00ac, type: 3}
+  - languageCode: pt-BR
+    text: Sim. Melhor agora com você aqui.
+    voiceClip: {fileID: 8300000, guid: a610af1ea88a47741928f979eee9be96, type: 3}
+  - languageCode: nl
+    text: Ja. En nog beter met jou erbij.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ええ…！あなたが来てくれて前よりずっといいくらいです！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Так. А відколи ти тут, мені стало ще краще.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්. දැන් ඔයත් ඉන්න නිසා මම තවත් හොඳින්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b0d7c10180112374ba7f85a8f27cc04c, type: 2}
+  - {fileID: 11400000, guid: b0d7c10180112374ba7f85a8f27cc04c, type: 2}
+  voiceClip: {fileID: 8300000, guid: bbd85988a29c47b47b9658e36e614419, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

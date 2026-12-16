@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...but do you have a freaking soundtrack?!
+  localizedText:
+  - languageCode: ru
+    text: ..но у тебя есть долбаный саундтрек?!
+    voiceClip: {fileID: 8300000, guid: 3f8548ec0143ed34193c32267b057285, type: 3}
+  - languageCode: pt-PT
+    text: ... Mas tu tens um raio de uma música de fundo?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...pero ¿tienes una banda sonora o qué?
+    voiceClip: {fileID: 8300000, guid: 5982734beb7338040af3aff3ae197f54, type: 3}
+  - languageCode: es-MX
+    text: ¡¿...tienes un maldito soundtrack?!
+    voiceClip: {fileID: 8300000, guid: 1d693e2ac94fe8344a4b2e9e0dc80b45, type: 3}
+  - languageCode: zh-CN
+    text: ……但你是不是有专属背景音乐啊？！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...mais est-ce que tu as carrément une bande-son qui tourne, là ?!
+    voiceClip: {fileID: 8300000, guid: 8c0c727d205b18a45af7eee9aa27cf7f, type: 3}
+  - languageCode: pl
+    text: ...ale czy ty masz cholerną ścieżkę dźwiękową?!
+    voiceClip: {fileID: 8300000, guid: 82f460096344b7c46a4b53b573333523, type: 3}
+  - languageCode: vi
+    text: ...nhưng bạn có nhạc nền quái đản không?!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...dar ai, pe bune, o coloană sonoră?!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...tapi apa kamu punya soundtrack sendiri?!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...pero meron ka bang nakakatakot na soundtrack?!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama... bir tema müziğin var mı?!
+    voiceClip: {fileID: 8300000, guid: 45f3f7073bd397c4dbdc9f82d25dae6d, type: 3}
+  - languageCode: it
+    text: ...ma hai anche una diavolo di colonna sonora?!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …ale ty tu máš naozaj vlastný soundtrack?!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...aber hast du etwa einen verdammten Soundtrack?!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: ...mas você tem uma trilha sonora própria?!
+    voiceClip: {fileID: 8300000, guid: ae9f1a17b9ed90345a7d0ac508aaf33d, type: 3}
+  - languageCode: nl
+    text: …maar heb jij hier gewoon een eigen soundtrack?!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …ここってさ、なんかBGMとか流れてたりするの？！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...але в тебе що, є шалений саундтрек?!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …ඒත් ඔයාට ඇත්තටම වෙනම බැක්ග්‍රවුන්ඩ් මියුසික් එකක් තියෙනවද?!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 5b8fc077362beea42b3a04de7a3535fb, type: 2}
+  voiceClip: {fileID: 8300000, guid: effac725c70d8934ab8c8b035ab9108a, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Surprise
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

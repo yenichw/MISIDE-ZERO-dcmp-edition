@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 20
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I mean, it's a compliment... I do like the track, after all.
+  localizedText:
+  - languageCode: ru
+    text: Ну, это комплимент... Мне ведь нравится эта музыка.
+    voiceClip: {fileID: 8300000, guid: 6185fb14d6cd73647954bee14dd82287, type: 3}
+  - languageCode: pt-PT
+    text: Quer dizer, é um elogio... Eu realmente gosto da música.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: A ver, es un cumplido... Me gusta la canción, después de todo.
+    voiceClip: {fileID: 8300000, guid: 60509cd4bb69cd24a9818193f2eebb19, type: 3}
+  - languageCode: es-MX
+    text: Quiero decir, es un cumplido... Disfruto de la música, enserio.
+    voiceClip: {fileID: 8300000, guid: e88e5ac79cc8e4f4cbb195080b0b105b, type: 3}
+  - languageCode: zh-CN
+    text: 我的意思是，这是在夸你……毕竟我确实喜欢这首曲子。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C'était un compliment ! J'aime beaucoup ce morceau, vraiment.
+    voiceClip: {fileID: 8300000, guid: 49a1da5cf70229a40b384a4b861b96ae, type: 3}
+  - languageCode: pl
+    text: Znaczy... to był komplement. Ogólnie podoba mi się ta ścieżka.
+    voiceClip: {fileID: 8300000, guid: 248f9c63dcd27a6418c5eb47e1ad84fa, type: 3}
+  - languageCode: vi
+    text: Ý tôi là, đó là một lời khen... Dù sao thì tôi cũng thích bài hát này.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Adică, e un compliment... îmi place piesa, până la urmă.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Maksudku, itu pujian... lagipula aku memang suka musiknya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Compliment 'yon... nagustuhan ko naman yung tugtugin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu bir iltifattı, ne de olsa bu parçayı gerçekten seviyorum.
+    voiceClip: {fileID: 8300000, guid: 1b2a86c4da4284a429d7b505f75d9cbb, type: 3}
+  - languageCode: it
+    text: Doveva essere un complimento... dopotutto mi piace la traccia
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Myslím to ako kompliment. Tá hudba sa mi fakt páči.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich meine... es ist ein Kompliment... schließlich mag ich das Lied auch.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Quer dizer, é um elogio... afinal, eu gosto da música.
+    voiceClip: {fileID: 8300000, guid: 33b1011a93aae4c45bb454afbb889e72, type: 3}
+  - languageCode: nl
+    text: Het is een compliment, hoor. Ik vind het nummer echt mooi.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いや、褒めてるんだよ…この曲、俺も気に入ってるから
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну, це комплімент... Мені ж подобається ця музика.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හොඳක් කිව්වේ… මම ඇත්තටම ඒ සින්දුවට ආසයිනේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: fdf18003f79fc6241b1d85c13e5e3e2a, type: 2}
+  voiceClip: {fileID: 8300000, guid: 094e7548b1a94634590154adfafbb9af, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

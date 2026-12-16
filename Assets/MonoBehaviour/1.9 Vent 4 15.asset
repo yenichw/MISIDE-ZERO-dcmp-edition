@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Vent 4 15
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: As to where the steam goes...
+  localizedText:
+  - languageCode: ru
+    text: А вот куда этот пар девается дальше...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Mas para onde o vapor vai…
+    voiceClip: {fileID: 8300000, guid: e95d130b2ed2cc945987e4089bd36f1d, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: En cuanto a dónde va el vapor...
+    voiceClip: {fileID: 8300000, guid: 46b6cb30a69a0404885f843805fd3b26, type: 3}
+  - languageCode: es-MX
+    text: Y sobre a donde va...
+    voiceClip: {fileID: 0}
+  - languageCode: zh-CN
+    text: 至于那些水蒸气会排到哪里……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bon, après, où est-ce que cette vapeur finit par aller...
+    voiceClip: {fileID: 8300000, guid: b376a4da47c970f48bc7578073a43dbb, type: 3}
+  - languageCode: pl
+    text: A dokąd właściwie leci…
+    voiceClip: {fileID: 8300000, guid: 9f9046ac13e70cb40b6ef12c2ed0fb54, type: 3}
+  - languageCode: vi
+    text: Còn hơi nước đi đâu thì…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Iar unde se duce aburul...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Soal uapnya pergi ke mana...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kung saan napupunta yung steam...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Buharın nereye gittiğine gelince...
+    voiceClip: {fileID: 8300000, guid: d68238c021a0d0c449d0d71db994959c, type: 3}
+  - languageCode: it
+    text: E dove vada a finire il vapore…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: A kam tá para vlastne ide…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wo der Dampf allerdings hingeht...
+    voiceClip: {fileID: 8300000, guid: 2cf6b6d1e6cb226478393eca6e0e4081, type: 3}
+  - languageCode: pt-BR
+    text: Mas para onde ela vai...
+    voiceClip: {fileID: 8300000, guid: 281e32e3632029c4ea30efc01900ed03, type: 3}
+  - languageCode: nl
+    text: En waar die stoom dan naartoe gaat…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: その蒸気がどこに行くのかというと…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: А от куди дівається ця пара...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: වාෂ්ප ඊට පස්සේ කොහෙද යන්නේ කියලා නම්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 9e88b6c7091071441b937d7724bccd49, type: 2}
+  voiceClip: {fileID: 8300000, guid: 11c10c5ac80c1664f9ebeae638edd2f5, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

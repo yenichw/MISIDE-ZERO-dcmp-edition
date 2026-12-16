@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 DiningTV 3 15
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Probably because it reminds me of the TV at my grandma's place.
+  localizedText:
+  - languageCode: ru
+    text: Скорее потому, что он напоминает мне телевизор моей бабушки.
+    voiceClip: {fileID: 8300000, guid: 5fd3164dcfdc5b94d8394a9911e1afe3, type: 3}
+  - languageCode: pt-PT
+    text: Provavelmente porque me lembra da televisão da casa da minha avó.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Probablemente porque me recuerda a la tele que tenía mi abuela.
+    voiceClip: {fileID: 8300000, guid: 69a1fb8edb725d24bbbc5ffddb8cc546, type: 3}
+  - languageCode: es-MX
+    text: Probablemente es porque me recuerda a la TV de la casa de mi abuela.
+    voiceClip: {fileID: 8300000, guid: 7a6e3e1c413d82f499d7064e4422df67, type: 3}
+  - languageCode: zh-CN
+    text: 大概是因为它让我想起了我奶奶家的电视。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C’est sûrement parce qu’elle me rappelle celle de ma grand-mère.
+    voiceClip: {fileID: 8300000, guid: b9239d197832f204c87e234fb93b6d1e, type: 3}
+  - languageCode: pl
+    text: Pewnie dlatego, że przypomina mi ten u mojej babci.
+    voiceClip: {fileID: 8300000, guid: fb78ebaf4aaf2164494501591998f9e2, type: 3}
+  - languageCode: vi
+    text: Có lẽ vì nó làm tôi nhớ đến chiếc TV ở nhà bà tôi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Probabil pentru că îmi amintește de televizorul de la bunica.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Mungkin karena TV ini mirip sama yang ada di rumah nenekku.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Siguro dahil naaalala ko yung TV ng lola ko.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yüksek ihtimalle bana büyükbabamın evindeki televizyonunu hatılattığı için.
+    voiceClip: {fileID: 8300000, guid: c16949a3a0a48634497d85b9296aeb3d, type: 3}
+  - languageCode: it
+    text: Probabilmente perché mi ricorda della TV che c'è a casa di mia nonna.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Asi mi pripomína televízor u babky.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wahrscheinlich, weil er mich an den Fernseher meiner Oma erinnert.
+    voiceClip: {fileID: 8300000, guid: 22d96a033f4ec4a448406ef5c1dcc681, type: 3}
+  - languageCode: pt-BR
+    text: Provavelmente porque ela me lembra a casa da minha avó.
+    voiceClip: {fileID: 8300000, guid: 540cf94e3e504d143b8aa8edd1d6dbec, type: 3}
+  - languageCode: nl
+    text: Hij doet me waarschijnlijk denken aan de tv bij mijn oma thuis.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: たぶん、祖母の家にあったテレビを思い出すからかな。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Мабуть, тому що він нагадує мені телевізор у бабусі.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේක දැක්කම අපේ ආච්චිගේ ගෙදර තිබුණු ටීවී එක මතක් වෙනවා ඇති.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2d7f5d1f6aa555942894fff663682b4e, type: 2}
+  voiceClip: {fileID: 8300000, guid: 75ebd921d6e3ffb438c8f7a733c7203f, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

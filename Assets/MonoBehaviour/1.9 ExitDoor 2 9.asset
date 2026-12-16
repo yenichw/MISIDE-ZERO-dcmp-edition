@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 ExitDoor 2 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I hope it's not too alarming for you...
+  localizedText:
+  - languageCode: ru
+    text: Надеюсь, это не слишком тебя встревожит...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Espero que não seja assustador para ti...
+    voiceClip: {fileID: 8300000, guid: 9ab4dc398c549e847b43e1b82f77df14, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Espero que no te asuste mucho...
+    voiceClip: {fileID: 8300000, guid: 6b5a20964266b144cac6a4cb41a65b12, type: 3}
+  - languageCode: es-MX
+    text: Espero que no te asuste mucho...
+    voiceClip: {fileID: 8300000, guid: c6c586997a982fe418cb3d9ac2542357, type: 3}
+  - languageCode: zh-CN
+    text: 希望这不会让你太害怕……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: J'espère que ça ne te fait pas trop peur...
+    voiceClip: {fileID: 8300000, guid: a7251ca403b09864fbf6d7bc69451ebc, type: 3}
+  - languageCode: pl
+    text: Mam nadzieję, że nie jest to dla Ciebie zbyt niepokojące...
+    voiceClip: {fileID: 8300000, guid: c4379e241059880438c029388dfd3d7a, type: 3}
+  - languageCode: vi
+    text: Em mong là anh không quá lo ngại với nó.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sper că nu te neliniștește prea tare...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku harap ini nggak bikin kamu terlalu takut...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sana hindi nakakabahala iyon sa'yo...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Umarım sana çok garip gelmemiştir.
+    voiceClip: {fileID: 8300000, guid: e44988133954a7d4495cd731abb58898, type: 3}
+  - languageCode: it
+    text: Spero che non ti faccia sentire così a disagio...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Dúfam, že to pre vás nie je príliš alarmujúce...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich hoffe, das macht dir nicht zu viel Angst...
+    voiceClip: {fileID: 8300000, guid: ae5f93f69e2969f4eadd8f9dc4415187, type: 3}
+  - languageCode: pt-BR
+    text: Eu espero que isso não seja alarmante para você...
+    voiceClip: {fileID: 8300000, guid: c40148867ae9d9244bf0b6b1f80228a5, type: 3}
+  - languageCode: nl
+    text: Ik hoop dat je daar niet al te veel van schrikt...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あまり驚かせていなければいいのですが…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Сподіваюся, це тебе не надто лякає...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා ගොඩක් බය වුණේ නෑ කියලා හිතනවා…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 997eb3e14e58cfd468d4bf2467477088, type: 2}
+  - {fileID: 11400000, guid: 997eb3e14e58cfd468d4bf2467477088, type: 2}
+  voiceClip: {fileID: 8300000, guid: b455b3d93de6ee74b8784ac8e7e92b3c, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

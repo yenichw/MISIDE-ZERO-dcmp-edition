@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 LivingTV 4 15
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'm here with you. I wanna spend time with you, ya know?
+  localizedText:
+  - languageCode: ru
+    text: Я же здесь, с тобой. И мне хочется провести время с тобой, ну ты понимаешь?
+    voiceClip: {fileID: 8300000, guid: d56d42c83d9edab4d8d92381bf72e106, type: 3}
+  - languageCode: pt-PT
+    text: Estou aqui contigo. Quero passar tempo contigo, sabes?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Estoy aquí contigo. Quiero pasar tiempo contigo, ¿sabes?
+    voiceClip: {fileID: 8300000, guid: 1cbe0fe7bf4578040947f3440a5a8e1a, type: 3}
+  - languageCode: es-MX
+    text: Estoy aquí contigo. Prefiero estar a tu lado un rato.
+    voiceClip: {fileID: 8300000, guid: 9602d047f15f3954a9509f9c04e9ee52, type: 3}
+  - languageCode: zh-CN
+    text: 我现在正和你待在一起呢。我更想陪陪你，你懂吧？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Pour l'instant, je suis là, avec toi. Et c'est tout ce qui compte.
+    voiceClip: {fileID: 8300000, guid: 6c67645c7466f7e4c9d8b55f17ccb72c, type: 3}
+  - languageCode: pl
+    text: Przyszedłem do ciebie. Chcę spędzić z tobą trochę czasu, wiesz?
+    voiceClip: {fileID: 8300000, guid: 920d43a309baaf549afc8c8f287b82c8, type: 3}
+  - languageCode: vi
+    text: Mình đến đây với cậu mà. Mình muốn dành thời gian với cậu, hiểu không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sunt aici cu tine. Vreau să petrec timp cu tine, știi?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku kan di sini bareng kamu. Aku mau habisin waktu sama kamu, tahu nggak?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nandito ako kasama mo. Gusto kitang makasama, alam mo yun?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Seninle birlikteyim. Seninle vakit geçirmek istiyorum yani, anladın mı?
+    voiceClip: {fileID: 8300000, guid: 7d0e128411219fd4cb6def1e3f1d2efe, type: 3}
+  - languageCode: it
+    text: Sono qui con te. Voglio passare del tempo con te, capisci?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Som tu s tebou. Chcem byť chvíľu s tebou, chápeš?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich bin hier bei dir. Ich möchte Zeit mit dir verbringen, weißt du?
+    voiceClip: {fileID: 8300000, guid: 48818d2613426e14c834848142622d33, type: 3}
+  - languageCode: pt-BR
+    text: Eu estou aqui para passar tempo com você, sabe?
+    voiceClip: {fileID: 8300000, guid: ae396a91fb3758147836afe24756e2af, type: 3}
+  - languageCode: nl
+    text: Ik ben hier bij jou. Ik wil tijd met jou doorbrengen, snap je?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: せっかく来たんだし、ミタと話してたいしな。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я ж тут із тобою. Хочу просто провести з тобою час, розумієш?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම ආවේ ඔයා ළඟටනේ. මට ඔයා එක්ක කාලේ ගත කරන්න ඕනෙ, තේරෙනවද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4d7c205d0cba9814292095fd1b9955ac, type: 2}
+  voiceClip: {fileID: 8300000, guid: 683760cc578f86e43be0d2def1132d01, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

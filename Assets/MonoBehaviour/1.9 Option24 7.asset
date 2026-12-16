@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option24 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Why would you think that?
+  localizedText:
+  - languageCode: ru
+    text: С чего ты это взял?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Porque é que pensas isso?
+    voiceClip: {fileID: 8300000, guid: b826af4797bd20a41b7bacb4235db03c, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Por qué ibas a pensar eso?
+    voiceClip: {fileID: 8300000, guid: c1603e4bca678f5419fecfb1d7946f57, type: 3}
+  - languageCode: es-MX
+    text: ¿Qué te hace pensar eso?
+    voiceClip: {fileID: 0}
+  - languageCode: zh-CN
+    text: 你为什么会这么想？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Pourquoi tu penserais une chose pareille ?
+    voiceClip: {fileID: 8300000, guid: 6424507c3dc400540983d3690e124dad, type: 3}
+  - languageCode: pl
+    text: Dlaczego tak pomyślałeś?
+    voiceClip: {fileID: 8300000, guid: de031ed94b5c31049a019b38dd301a5d, type: 3}
+  - languageCode: vi
+    text: Sao cậu lại nghĩ vậy?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: De ce ai crede asta?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kenapa kamu mikir gitu?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Bakit mo naman naisip yun?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Neden öyle düşündün?
+    voiceClip: {fileID: 8300000, guid: b652449682ece1e46896df690aa4cee6, type: 3}
+  - languageCode: it
+    text: Come mai pensi una cosa del genere?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Prečo si si to myslel?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Warum solltest du das denken?
+    voiceClip: {fileID: 8300000, guid: ebd4ae4a0ba79184bb171720153a3526, type: 3}
+  - languageCode: pt-BR
+    text: Por que você pensaria isso?
+    voiceClip: {fileID: 8300000, guid: 296a069fbfdb49042b0c84110275257f, type: 3}
+  - languageCode: nl
+    text: Waarom denk je dat?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: どうして？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Чому ти так думаєш?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඇයි ඔයාට එහෙම හිතුණේ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: bf02202a65dd57443be6e6321af75748, type: 2}
+  voiceClip: {fileID: 8300000, guid: f0cedd3e86c0e084da6ce98b9b34ddee, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

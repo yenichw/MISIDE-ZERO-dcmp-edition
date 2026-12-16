@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: Kiri Idle 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Hey! Where'd you go?
+  localizedText:
+  - languageCode: ru
+    text: Эй! Ты куда делся?
+    voiceClip: {fileID: 8300000, guid: ca64244927a8b92448ae0525e93326dc, type: 3}
+  - languageCode: pt-PT
+    text: Ei! Onde é que foste?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Oye! ¿A dónde te has ido?
+    voiceClip: {fileID: 8300000, guid: 1b4d8971889cf7e43bf5ee94a17c1473, type: 3}
+  - languageCode: es-MX
+    text: ¡Hey! ¿A dónde fuiste?
+    voiceClip: {fileID: 8300000, guid: 01d11c4acc8d56b45bdb8db543337dc4, type: 3}
+  - languageCode: zh-CN
+    text: 嘿！你跑哪儿去了？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Hé ! Mais t'es parti où ?
+    voiceClip: {fileID: 8300000, guid: 24732ed5c2cf4604fb6473da8ec80f27, type: 3}
+  - languageCode: pl
+    text: Hej! Gdzie jesteś?
+    voiceClip: {fileID: 8300000, guid: f27db6a9d683b7041ad5fbf2a6989742, type: 3}
+  - languageCode: vi
+    text: Này! Anh đi đâu rồi?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Hei! Unde ai dispărut?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Hei! Kamu ke mana sih?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hoy! Saan ka nagpunta?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hey! Nereye gittin?
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Hey! Dove sei finito?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Hej! Kam si išiel?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hey! Wo bist du hingegangen?
+    voiceClip: {fileID: 8300000, guid: 0875ddc7b4416f248b4c80d547bbcbfd, type: 3}
+  - languageCode: pt-BR
+    text: Ei! Para onde você foi?
+    voiceClip: {fileID: 8300000, guid: 6f33eed101ecd46488a0712435f0b9df, type: 3}
+  - languageCode: nl
+    text: Hey! Waar ben je heen?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えっ、どこに行っちゃったの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Гей! Ти куди подівся?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒයි! ඔයා කොහෙද ගියේ?
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 0}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

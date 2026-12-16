@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 EntryMirror 4 22
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: No, you would not...
+  localizedText:
+  - languageCode: ru
+    text: Нет...
+    voiceClip: {fileID: 8300000, guid: f99bc6a46d564e44eaed537df9b9c413, type: 3}
+  - languageCode: pt-PT
+    text: Pois, não serias…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No, no lo serías...
+    voiceClip: {fileID: 8300000, guid: 4472f0a69ece11b4dbe213fdf670c93f, type: 3}
+  - languageCode: es-MX
+    text: No… definitivamente no.
+    voiceClip: {fileID: 8300000, guid: 13f632a695d2d5f459c8a06a7c4f4ef9, type: 3}
+  - languageCode: zh-CN
+    text: 确实不算……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: En effet...
+    voiceClip: {fileID: 8300000, guid: 69faf54ffe36b104fb7ed2c67cb3c0e3, type: 3}
+  - languageCode: pl
+    text: No, kiepska…
+    voiceClip: {fileID: 8300000, guid: a39dc1467cdf2494990a8e706ee7dac0, type: 3}
+  - languageCode: vi
+    text: Ừ, vậy thì không rồi…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu, n-ai fi...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Iya, jangan ya...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo, hindi talaga...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bence de...
+    voiceClip: {fileID: 8300000, guid: 828a451c9fd42814c9de252fc2c00d71, type: 3}
+  - languageCode: it
+    text: Eh no, direi di no…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nie, to by si veru nebola…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nein, wärst du nicht...
+    voiceClip: {fileID: 8300000, guid: 5cb3b7cf70474e840a43a8cf52563a2e, type: 3}
+  - languageCode: pt-BR
+    text: Não, não seria...
+    voiceClip: {fileID: 8300000, guid: 24470f4302f2a614485f64c383f3ae21, type: 3}
+  - languageCode: nl
+    text: Nee, inderdaad…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それは助かる…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ні, не була б...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්, ඒක නම් එහෙම තමයි…
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 4eb79d9108f76bb4bbc5ad729716bb9f, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Nervous
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

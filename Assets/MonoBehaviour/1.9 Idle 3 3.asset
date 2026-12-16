@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Idle 3 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Ummm... Zero? You there?
+  localizedText:
+  - languageCode: ru
+    text: Э-э… Зеро? Ты здесь?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: Hã… Zero? Estás aí?
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Eeeh… ¿Zero? ¿Estás ahí?
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: Eeeh… ¿Zero? ¿Andas ahí?
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Euh… Zero ? T’es toujours là ?
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Yyy… Zero? Jesteś tam?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ăăă... Zero? Mai ești aici?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Eee… Zero? Kamu masih di situ?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Uhm… Zero? Nandiyan ka pa ba?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Şey… Zero? Orada mısın?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ähm … Zero? Bist du noch da?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: Ahn… Zero? Tá me ouvindo?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えっと…ゼロ？ 聞こえてる？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ем… Зеро? Ти тут?
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 呃……零？你在听吗？
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Ờm… Zero? Cậu còn nghe không?
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Ehm… Zero? Ci sei?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ehm… Zero? Si tam?
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Ehm… Zero? Ben je er nog?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අහ්… සීරෝ? ඔයාට ඇහෙනවද?
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 0}
+  speakerName: Kind
+  delay: 0.75
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

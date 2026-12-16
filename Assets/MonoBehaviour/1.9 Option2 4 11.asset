@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: To reiterate, yes, you are my first player.
+  localizedText:
+  - languageCode: ru
+    text: Повторюсь, да, ты мой первый игрок.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Só para esclarecer, sim, és o meu primeiro jogador.
+    voiceClip: {fileID: 8300000, guid: c5796b5f9789c7b4b961a7eb550715fb, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Reitero, sí, eres mi primer jugador.
+    voiceClip: {fileID: 8300000, guid: f5696f9f6114f0c498bd402a208b8446, type: 3}
+  - languageCode: es-MX
+    text: Te lo remarco, sí, eres mi primer jugador.
+    voiceClip: {fileID: 8300000, guid: 7b8de7952bdf8ef478e0d4aefd2e4881, type: 3}
+  - languageCode: zh-CN
+    text: 再说一遍，没错，你是我的第一个玩家。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: 'Je le répète : oui, tu es mon premier joueur.'
+    voiceClip: {fileID: 8300000, guid: a1f8d0e32cbb33e4f9ae3934054805e1, type: 3}
+  - languageCode: pl
+    text: 'Wracając: tak, jesteś moim pierwszym graczem.'
+    voiceClip: {fileID: 8300000, guid: eaba884d6cd6e2b42ae4145effcbfef0, type: 3}
+  - languageCode: vi
+    text: Để nhắc lại, vâng, bạn là người chơi đầu tiên của tôi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ca să repet, da, tu ești primul meu jucător.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Intinya, iya, kamu adalah pemain pertamaku.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Liwanagin ko, oo, ikaw ang first player ko.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tekrar ediyorum, sen benim ilk oyuncumsun.
+    voiceClip: {fileID: 8300000, guid: 5eb857a44f7e6f3498abf9d8ad617797, type: 3}
+  - languageCode: it
+    text: 'RIbadisco: sì, sei il mio primo giocatore'
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale áno, naozaj si môj prvý hráč.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: 'Um es noch einmal zu sagen: Ja, du bist mein erster Spieler.'
+    voiceClip: {fileID: 8300000, guid: 7bf092cf44bb61e47a730aef8c896e5c, type: 3}
+  - languageCode: pt-BR
+    text: Mas sim, você é o meu primeiro jogador.
+    voiceClip: {fileID: 8300000, guid: be3c011bfe5444b449d01c101c9b652b, type: 3}
+  - languageCode: nl
+    text: Maar ja, je bent echt m’n eerste speler.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 改めて言いますが、あなたが私の初めてのプレイヤーです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: 'Повторюся: так, ти мій перший гравець.'
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හැබැයි ඔව්, ඇත්තටම මගේ පළවෙනි ක්‍රීඩකයා ඔයා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 147c2bb6f8dbcb641a62d2e34a971313, type: 2}
+  voiceClip: {fileID: 8300000, guid: 31d877b23618e3245b1307cc9cec50d8, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

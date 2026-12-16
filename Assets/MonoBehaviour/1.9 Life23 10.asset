@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It kinda blows my reality out of the water.
+  localizedText:
+  - languageCode: ru
+    text: Что немного выбивает меня из колеи.
+    voiceClip: {fileID: 8300000, guid: 2e675469d3187704993d6cb6e4ea5628, type: 3}
+  - languageCode: pt-PT
+    text: A realidade não se compara a isto.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Deja mi realidad a la altura del betún.
+    voiceClip: {fileID: 8300000, guid: 378401ed2d76acc44b99fa3a902870af, type: 3}
+  - languageCode: es-MX
+    text: Básicamente deja mi realidad por los suelos.
+    voiceClip: {fileID: 8300000, guid: f9914d2564635c74693f178d5518d867, type: 3}
+  - languageCode: zh-CN
+    text: 感觉简直把我原来的现实世界甩在了身后。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ça n’a strictement vraiment rien à voir avec mon monde.
+    voiceClip: {fileID: 8300000, guid: ac0ed81ca4842974fa2d55ba993be57c, type: 3}
+  - languageCode: pl
+    text: To trochę burzy moje poczucie rzeczywistości.
+    voiceClip: {fileID: 8300000, guid: b4624feb179ce064aa3b888919265761, type: 3}
+  - languageCode: vi
+    text: Nó gần như thổi bay thực tế của tôi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Parcă îmi lasă realitatea în urmă.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Rasanya jauh lebih baik daripada duniaku.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Napapaganda ang realidad ko kumpara dito.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ne yalan söyliyim kendi gerçekliğime hiç dönesim gelmiyor.
+    voiceClip: {fileID: 8300000, guid: ec2935dde1824e940b7d4b4f1c318615, type: 3}
+  - languageCode: it
+    text: …che il mio mondo, al confronto, non regge proprio.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …môj svet sa na to vôbec nechytá.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...stellt es meine Realität irgendwie völlig in den Schatten.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Faz a minha realidade ser bem inferior.
+    voiceClip: {fileID: 8300000, guid: 99d7b0f4d3662e349a43cd1152fb1150, type: 3}
+  - languageCode: nl
+    text: …daar kan mijn wereld echt niet tegenop.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 自分の世界が霞んで見える…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Що моя реальність поруч із цим просто меркне.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …මගේ ලෝකෙට මේකත් එක්ක හැරෙන්නවත් බෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e59f40b92ae1f9147af78656a6c2fa2a, type: 2}
+  voiceClip: {fileID: 8300000, guid: f2316748a01f0264c8110beb209c2e2a, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

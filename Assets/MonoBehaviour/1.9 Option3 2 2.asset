@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 2 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Do you ever get any... glitches or bugs?
+  localizedText:
+  - languageCode: ru
+    text: У тебя тут когда-нибудь бывают... глюки или "жуки"?
+    voiceClip: {fileID: 8300000, guid: 1b807bf06da503e4991d642136613c07, type: 3}
+  - languageCode: pt-PT
+    text: Já tiveste algum glitch ou bugs...?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Ves en algún momento algún tipo de... errores o bugs?
+    voiceClip: {fileID: 8300000, guid: f6853e119c6b1a54c80fba5987b7805c, type: 3}
+  - languageCode: es-MX
+    text: ¿Alguna vez tienes... errores o fallos?
+    voiceClip: {fileID: 8300000, guid: a39d4af77cf26404abe926b689c3fed7, type: 3}
+  - languageCode: zh-CN
+    text: 你这里会出现……故障或者程序错误吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Est-ce qu'il t'arrive d'avoir des... glitchs ou des parasites ?
+    voiceClip: {fileID: 8300000, guid: 443806ba67c631a4bbdc4eb6c3eda563, type: 3}
+  - languageCode: pl
+    text: Napotykasz tu czasem jakieś... bugi, albo inne tego typu robactwo?
+    voiceClip: {fileID: 8300000, guid: 87b62e8a650e3fc4e94888d7cf84e35d, type: 3}
+  - languageCode: vi
+    text: Bạn có bao giờ gặp phải bất kỳ... trục trặc hoặc lỗi nào không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ai vreodată... erori sau buguri?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apa kamu pernah kena... glitch atau bug?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Mayroon ka bang nakukuhang... mga glitch o bug?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evde hiç bug oluyor mu?
+    voiceClip: {fileID: 8300000, guid: ed18ddda11019da4487d68bf8b1de51a, type: 3}
+  - languageCode: it
+    text: Ti capita di avere... glitch o bug?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Máte niekedy nejaké... závady alebo chyby?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hast du hier manchmal... Glitches oder Bugs?
+    voiceClip: {fileID: 8300000, guid: 1995aaf61e8b1ee4cb7006253d3029ab, type: 3}
+  - languageCode: pt-BR
+    text: Você chega a ter... glitchs ou bugs?
+    voiceClip: {fileID: 8300000, guid: df23bac1024ff87488447b72c44f969e, type: 3}
+  - languageCode: nl
+    text: Heb jij weleens last van… glitches of bugs?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: バグとか、不具合って起きる？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: У тебе тут коли-небудь трапляються... глюки чи баги?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මෙහෙ කවදාවත්… ග්ලිච් හරි බග් හරි එනවද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 31b4c2757b3ee1746a8a70c33db821fb, type: 2}
+  voiceClip: {fileID: 8300000, guid: 6edc6839c56567742b041f5072c9ed18, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Nervous
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

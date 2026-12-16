@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fb4563a6cfb0f67a808627acf3841a3, type: 3}
+  m_Name: KiriMarble
+  m_EditorClassIdentifier:
+  stepInterval: 0.65
+  volume: 0.35
+  pitchMin: 0.8
+  pitchMax: 1
+  footstepClips:
+  - {fileID: 8300000, guid: 0c1b3395325a7a44f9f3d9ffd46ea6dd, type: 3}
+  - {fileID: 8300000, guid: cdd62c9007908c946a92317d04c5e5b6, type: 3}
+  - {fileID: 8300000, guid: d2dcda68ddce7f940a1ead1e027dcefc, type: 3}
+  - {fileID: 8300000, guid: ee4475a6900c8b9459076c7458469759, type: 3}
+  - {fileID: 8300000, guid: 30f5339335e7b124dbe7805bdf7ede48, type: 3}

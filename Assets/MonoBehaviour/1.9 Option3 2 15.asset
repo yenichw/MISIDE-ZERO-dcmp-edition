@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 2 15
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You're in good hands!
+  localizedText:
+  - languageCode: ru
+    text: Ты в надежных руках!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Estás em boas mãos!
+    voiceClip: {fileID: 8300000, guid: 976e251cf356582499e1e3f6faa9ff77, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Estás en buenas manos!
+    voiceClip: {fileID: 8300000, guid: 3608a8d3a04b4b34981679c7fc00a9e0, type: 3}
+  - languageCode: es-MX
+    text: ¡Estás en las mejores manos!
+    voiceClip: {fileID: 8300000, guid: e3193074c32d088499b6d763987a90de, type: 3}
+  - languageCode: zh-CN
+    text: 有我在，你不会有事的！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu es entre de bonnes mains !
+    voiceClip: {fileID: 8300000, guid: 390189c0c0a54ea4799553a0db749b06, type: 3}
+  - languageCode: pl
+    text: Jesteś w dobrych rękach!
+    voiceClip: {fileID: 8300000, guid: b90d23d0f47574c4ca007e25d1d83540, type: 3}
+  - languageCode: vi
+    text: Bạn đang ở trong tay tốt!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ești pe mâini bune!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu di tangan yang aman!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nasa mabuting kamay ka!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Burada güvendesin.
+    voiceClip: {fileID: 8300000, guid: 5a8d501673ad9b240bbfc94cd593ea1e, type: 3}
+  - languageCode: it
+    text: Sei in buone mani!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ste v dobrých rukách!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du bist hier in guten Händen.
+    voiceClip: {fileID: 8300000, guid: ac1c8500d5ae6434498a041b9a17917b, type: 3}
+  - languageCode: pt-BR
+    text: Você está em boas mãos!
+    voiceClip: {fileID: 8300000, guid: 3cdc1e2e406a8ef4483e4cfaeaa8ac21, type: 3}
+  - languageCode: nl
+    text: Je bent in goede handen!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あなたは安心できる環境にいますよ！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти в надійних руках!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම ඉන්නවනේ. ඔයා ආරක්ෂිතයි!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 54380484a0173354f912d1bdcfcb77fd, type: 2}
+  voiceClip: {fileID: 8300000, guid: e54599f4d4a4431408000c271c3af5e6, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

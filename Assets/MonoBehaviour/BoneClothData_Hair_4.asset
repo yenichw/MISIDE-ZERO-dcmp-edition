@@ -1,0 +1,465 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ed57233082791c28c52d501f4778d32, type: 3}
+  m_Name: BoneClothData_Hair
+  m_EditorClassIdentifier:
+  dataHash: 1477296984
+  dataVersion: 5
+  triangleBendAlgorithm: 1
+  restoreRotationAlgorithm: 1
+  clampRotationAlgorithm: 1
+  useVertexList: 000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b000000
+  selectionData: 020000000100000001000000020000000100000001000000020000000100000001000000020000000100000001000000
+  maxLevel: 3
+  vertexFlagLevelList: 010000000200000003000100010000000200000003000100010000000200000003000100010000000200000003000100
+  vertexDepthList:
+  - 0
+  - 0.5
+  - 1
+  - 0
+  - 0.5
+  - 1
+  - 0
+  - 0.5
+  - 1
+  - 0
+  - 0.5
+  - 1
+  rootList: ffffffff0000000000000000ffffffff0300000003000000ffffffff0600000006000000ffffffff0900000009000000
+  parentList: ffffffff0000000001000000ffffffff0300000004000000ffffffff0600000007000000ffffffff090000000a000000
+  structDistanceDataList:
+  - vertexIndex: 0
+    targetVertexIndex: 1
+    length: 0.06421071
+  - vertexIndex: 1
+    targetVertexIndex: 0
+    length: 0.06421071
+  - vertexIndex: 1
+    targetVertexIndex: 2
+    length: 0.033792287
+  - vertexIndex: 2
+    targetVertexIndex: 1
+    length: 0.033792287
+  - vertexIndex: 3
+    targetVertexIndex: 4
+    length: 0.05283178
+  - vertexIndex: 4
+    targetVertexIndex: 3
+    length: 0.05283178
+  - vertexIndex: 4
+    targetVertexIndex: 5
+    length: 0.042864937
+  - vertexIndex: 5
+    targetVertexIndex: 4
+    length: 0.042864937
+  - vertexIndex: 6
+    targetVertexIndex: 7
+    length: 0.053820025
+  - vertexIndex: 7
+    targetVertexIndex: 6
+    length: 0.053820025
+  - vertexIndex: 7
+    targetVertexIndex: 8
+    length: 0.05897
+  - vertexIndex: 8
+    targetVertexIndex: 7
+    length: 0.05897
+  - vertexIndex: 9
+    targetVertexIndex: 10
+    length: 0.053820316
+  - vertexIndex: 10
+    targetVertexIndex: 9
+    length: 0.053820316
+  - vertexIndex: 10
+    targetVertexIndex: 11
+    length: 0.058969494
+  - vertexIndex: 11
+    targetVertexIndex: 10
+    length: 0.058969494
+  structDistanceReferenceList:
+  - startIndex: 0
+    count: 1
+  - startIndex: 1
+    count: 2
+  - startIndex: 3
+    count: 1
+  - startIndex: 4
+    count: 1
+  - startIndex: 5
+    count: 2
+  - startIndex: 7
+    count: 1
+  - startIndex: 8
+    count: 1
+  - startIndex: 9
+    count: 2
+  - startIndex: 11
+    count: 1
+  - startIndex: 12
+    count: 1
+  - startIndex: 13
+    count: 2
+  - startIndex: 15
+    count: 1
+  bendDistanceDataList: []
+  bendDistanceReferenceList: []
+  nearDistanceDataList: []
+  nearDistanceReferenceList: []
+  rootDistanceDataList:
+  - vertexIndex: 1
+    targetVertexIndex: 0
+    length: 0.06421071
+  - vertexIndex: 2
+    targetVertexIndex: 0
+    length: 0.09684569
+  - vertexIndex: 4
+    targetVertexIndex: 3
+    length: 0.05283178
+  - vertexIndex: 5
+    targetVertexIndex: 3
+    length: 0.09476877
+  - vertexIndex: 7
+    targetVertexIndex: 6
+    length: 0.053820025
+  - vertexIndex: 8
+    targetVertexIndex: 6
+    length: 0.1127839
+  - vertexIndex: 10
+    targetVertexIndex: 9
+    length: 0.053820316
+  - vertexIndex: 11
+    targetVertexIndex: 9
+    length: 0.11278368
+  rootDistanceReferenceList:
+  - startIndex: 0
+    count: 0
+  - startIndex: 0
+    count: 1
+  - startIndex: 1
+    count: 1
+  - startIndex: 2
+    count: 0
+  - startIndex: 2
+    count: 1
+  - startIndex: 3
+    count: 1
+  - startIndex: 4
+    count: 0
+  - startIndex: 4
+    count: 1
+  - startIndex: 5
+    count: 1
+  - startIndex: 6
+    count: 0
+  - startIndex: 6
+    count: 1
+  - startIndex: 7
+    count: 1
+  clampDistance2DataList: []
+  clampDistance2RootInfoList: []
+  restoreRotationDataList: []
+  restoreRotationReferenceList: []
+  clampRotationDataList: []
+  clampRotationRootInfoList: []
+  compositeRotationDataList:
+  - vertexIndex: 1
+    parentVertexIndex: 0
+    localPos:
+      x: 3.405174E-06
+      y: 1.0000002
+      z: -1.6003415E-06
+    localRot:
+      value:
+        x: 0.047134973
+        y: 0.082182385
+        z: -0.15414003
+        w: -0.98349655
+  - vertexIndex: 2
+    parentVertexIndex: 1
+    localPos:
+      x: -3.8479548E-06
+      y: 1.0000001
+      z: 1.3359121E-05
+    localRot:
+      value:
+        x: 0.044778574
+        y: -0.064415015
+        z: 0.13344029
+        w: 0.9879471
+  - vertexIndex: 4
+    parentVertexIndex: 3
+    localPos:
+      x: -5.8693518E-06
+      y: 0.99999994
+      z: 2.9267835E-07
+    localRot:
+      value:
+        x: -0.08860057
+        y: -0.04461376
+        z: -0.10798224
+        w: 0.9891913
+  - vertexIndex: 5
+    parentVertexIndex: 4
+    localPos:
+      x: 1.9480665E-06
+      y: 1.0000001
+      z: -2.8944288E-07
+    localRot:
+      value:
+        x: -0.10771273
+        y: 0.05586128
+        z: -0.22694498
+        w: 0.9663196
+  - vertexIndex: 7
+    parentVertexIndex: 6
+    localPos:
+      x: 6.1807286E-06
+      y: 0.99999994
+      z: -3.86008E-06
+    localRot:
+      value:
+        x: 0.008251154
+        y: 0.017222075
+        z: -0.00638581
+        w: 0.9997972
+  - vertexIndex: 8
+    parentVertexIndex: 7
+    localPos:
+      x: 4.5269877E-07
+      y: 1
+      z: 1.0916262E-06
+    localRot:
+      value:
+        x: 0.021066887
+        y: 0.0013266563
+        z: -0.008905291
+        w: 0.9997375
+  - vertexIndex: 10
+    parentVertexIndex: 9
+    localPos:
+      x: 2.9896007E-06
+      y: 1
+      z: -8.2127195E-07
+    localRot:
+      value:
+        x: 0.008251141
+        y: -0.01722212
+        z: 0.006385693
+        w: 0.99979734
+  - vertexIndex: 11
+    parentVertexIndex: 10
+    localPos:
+      x: -4.986698E-06
+      y: 1.0000004
+      z: 3.680567E-06
+    localRot:
+      value:
+        x: 0.021066897
+        y: -0.0013265191
+        z: 0.0089053195
+        w: 0.9997376
+  compositeRotationRootInfoList:
+  - startIndex: 0
+    dataLength: 2
+  - startIndex: 2
+    dataLength: 2
+  - startIndex: 4
+    dataLength: 2
+  - startIndex: 6
+    dataLength: 2
+  twistDataList: []
+  twistReferenceList: []
+  adjustRotationDataList: []
+  triangleBendDataList: []
+  triangleBendReferenceList: []
+  triangleBendWriteBufferCount: 0
+  volumeDataList: []
+  volumeReferenceList: []
+  volumeWriteBufferCount: 0
+  lineRotationDataList:
+  - vertexIndex: 0
+    childCount: 1
+    childStartDataIndex: 1
+    localPos:
+      x: 0
+      y: 0
+      z: 0
+    localRot:
+      value:
+        x: 0
+        y: 0
+        z: 0
+        w: 1
+  - vertexIndex: 1
+    childCount: 1
+    childStartDataIndex: 2
+    localPos:
+      x: 2.1839371E-07
+      y: 0.06421073
+      z: -1.0319814E-07
+    localRot:
+      value:
+        x: 0.047134973
+        y: 0.082182385
+        z: -0.15414003
+        w: -0.98349655
+  - vertexIndex: 2
+    childCount: 0
+    childStartDataIndex: 0
+    localPos:
+      x: -1.3007192E-07
+      y: 0.033792295
+      z: 4.5127072E-07
+    localRot:
+      value:
+        x: 0.044778574
+        y: -0.064415015
+        z: 0.13344029
+        w: 0.9879471
+  - vertexIndex: 3
+    childCount: 1
+    childStartDataIndex: 4
+    localPos:
+      x: 0
+      y: 0
+      z: 0
+    localRot:
+      value:
+        x: 0
+        y: 0
+        z: 0
+        w: 1
+  - vertexIndex: 4
+    childCount: 1
+    childStartDataIndex: 5
+    localPos:
+      x: -3.098393E-07
+      y: 0.052831776
+      z: 1.4796587E-08
+    localRot:
+      value:
+        x: -0.08860057
+        y: -0.04461376
+        z: -0.10798224
+        w: 0.9891913
+  - vertexIndex: 5
+    childCount: 0
+    childStartDataIndex: 0
+    localPos:
+      x: 8.310009E-08
+      y: 0.04286494
+      z: -1.2246376E-08
+    localRot:
+      value:
+        x: -0.10771273
+        y: 0.05586128
+        z: -0.22694498
+        w: 0.9663196
+  - vertexIndex: 6
+    childCount: 1
+    childStartDataIndex: 7
+    localPos:
+      x: 0
+      y: 0
+      z: 0
+    localRot:
+      value:
+        x: 0
+        y: 0
+        z: 0
+        w: 1
+  - vertexIndex: 7
+    childCount: 1
+    childStartDataIndex: 8
+    localPos:
+      x: 3.334084E-07
+      y: 0.053820025
+      z: -2.0803994E-07
+    localRot:
+      value:
+        x: 0.008251154
+        y: 0.017222075
+        z: -0.00638581
+        w: 0.9997972
+  - vertexIndex: 8
+    childCount: 0
+    childStartDataIndex: 0
+    localPos:
+      x: 2.6980661E-08
+      y: 0.058969997
+      z: 6.402987E-08
+    localRot:
+      value:
+        x: 0.021066887
+        y: 0.0013266563
+        z: -0.008905291
+        w: 0.9997375
+  - vertexIndex: 9
+    childCount: 1
+    childStartDataIndex: 10
+    localPos:
+      x: 0
+      y: 0
+      z: 0
+    localRot:
+      value:
+        x: 0
+        y: 0
+        z: 0
+        w: 1
+  - vertexIndex: 10
+    childCount: 1
+    childStartDataIndex: 11
+    localPos:
+      x: 1.6064145E-07
+      y: 0.053820316
+      z: -4.4095003E-08
+    localRot:
+      value:
+        x: 0.008251141
+        y: -0.01722212
+        z: 0.006385693
+        w: 0.99979734
+  - vertexIndex: 11
+    childCount: 0
+    childStartDataIndex: 0
+    localPos:
+      x: -2.9445843E-07
+      y: 0.058969516
+      z: 2.1735981E-07
+    localRot:
+      value:
+        x: 0.021066897
+        y: -0.0013265191
+        z: 0.0089053195
+        w: 0.9997376
+  lineRotationRootInfoList:
+  - startIndex: 0
+    dataLength: 3
+  - startIndex: 3
+    dataLength: 3
+  - startIndex: 6
+    dataLength: 3
+  - startIndex: 9
+    dataLength: 3
+  triangleRotationDataList: []
+  triangleRotationIndexList:
+  edgeCollisionDataList: []
+  edgeCollisionReferenceList: []
+  edgeCollisionWriteBufferCount: 0
+  penetrationDataList: []
+  penetrationReferenceList: []
+  penetrationDirectionDataList: []
+  penetrationMode: 0
+  baseSkinningDataList: []
+  baseSkinningBindPoseList: []
+  initScale: {x: 102.49998, y: 102.49994, z: 102.49995}

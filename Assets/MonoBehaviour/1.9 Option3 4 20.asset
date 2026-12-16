@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 20
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Given your observation skills, I'm surprised you didn't see the breaker by the front door...
+  localizedText:
+  - languageCode: ru
+    text: Учитывая твою наблюдательность, я удивлена, что ты не заметил электрощиток прямо у входной двери...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Tendo em conta que reparas em tudo, estou surpreendida que não tenhas visto o quadro ao pé da porta da entrada…
+    voiceClip: {fileID: 8300000, guid: e18b132af6666894882869fb6b12333a, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Con lo observador que eres, me sorprende que no vieras el cuadro eléctrico al lado de la puerta de entrada...
+    voiceClip: {fileID: 8300000, guid: e8b23cf817f4eb24ab100715fd21dc3b, type: 3}
+  - languageCode: es-MX
+    text: Me sorprende que no hayas visto la caja de fusibles que está en la entrada.
+    voiceClip: {fileID: 8300000, guid: 1c103e2279d82e241a589de38b414ae2, type: 3}
+  - languageCode: zh-CN
+    text: 以你的观察力，我还以为你早就注意到前门旁边的配电箱了……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Avec ton sens de l'observation, je suis surprise que tu n'aies pas vu le disjoncteur près de l'entrée...
+    voiceClip: {fileID: 8300000, guid: 7538518d66313ff4fa93c9b7a2b92b5a, type: 3}
+  - languageCode: pl
+    text: Jesteś spostrzegawczy. Dziwię się, że nie zauważyłeś bezpieczników przy drzwiach…
+    voiceClip: {fileID: 8300000, guid: 03ae206ca60871d468c3b5d77199155b, type: 3}
+  - languageCode: vi
+    text: Cậu để ý kỹ thế mà mình ngạc nhiên là cậu không thấy hộp cầu dao cạnh cửa chính…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Având în vedere cât de atent ești, mă mir că nu ai văzut tabloul electric de lângă ușa de la intrare...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Melihat kemampuan observasimu, aku kaget kamu nggak lihat panel listrik di dekat pintu depan...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sa galing mo mag-observe, nagulat ako na 'di mo napansin yung breaker sa may pinto...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu kadar iyi gözlem yapmana kıyasla  giriş kapısında ki sigorta kutusunu görmemiş olman şaşırtıcı
+    voiceClip: {fileID: 8300000, guid: fb0b78dadaa075e48973c8377c459ec8, type: 3}
+  - languageCode: it
+    text: Con l’occhio che hai, mi stupisce che non ti sia accorto del quadro elettrico accanto alla porta d’ingresso…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Máš dobrý postreh. Čudujem sa, že si si nevšimol ističe pri vchodových dverách…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Bei deinen guten Beobachtungsgaben bin ich überrascht, dass du den Sicherungskasten neben der Haustür nicht gesehen hast...
+    voiceClip: {fileID: 8300000, guid: c5d9ce36a96a78f4db3071ca6f405de5, type: 3}
+  - languageCode: pt-BR
+    text: Dada a sua capacidade de observação, fico surpreso que não tenha visto o quadro de força perto da porta da frente...
+    voiceClip: {fileID: 8300000, guid: 3435c430409a5914faa2ee9c0c9c6227, type: 3}
+  - languageCode: nl
+    text: Voor iemand die zo goed oplet, verbaast het me dat je de meterkast bij de voordeur niet hebt gezien…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あなたの観察力なら、玄関の近くにあるブレーカーにも気づいたと思ったけど…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: З твоєю спостережливістю я здивована, що ти не помітив щиток біля вхідних дверей...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා ඔච්චර දේවල් දකින කෙනෙක් වෙලත් ඉස්සරහා දොර ළඟ විදුලි පෙට්ටිය දැක්කේ නැද්ද…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 1c1c6267ffb1ab24da9dd2019b31a719, type: 2}
+  voiceClip: {fileID: 8300000, guid: 904628686ea875b4d996ce4ee06dce6f, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

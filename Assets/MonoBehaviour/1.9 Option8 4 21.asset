@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 21
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You really are sweet, you know that?
+  localizedText:
+  - languageCode: ru
+    text: Ты действительно милый, ты знал об этом?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Tu és mesmo querido, sabias?
+    voiceClip: {fileID: 8300000, guid: 2b41e5c81ad8fd1469b313620c82c0ea, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: La verdad es que eres un encanto, ¿lo sabías?
+    voiceClip: {fileID: 8300000, guid: 81ddb625a3f24d043899abf6c4eedf64, type: 3}
+  - languageCode: es-MX
+    text: Eres muy dulce, ¿sabías eso?
+    voiceClip: {fileID: 8300000, guid: 99290d7ac2a262d4789e989b252df03f, type: 3}
+  - languageCode: zh-CN
+    text: 你真的很善良，你知道吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu es vraiment quelqu’un de bien, tu sais ?
+    voiceClip: {fileID: 8300000, guid: 9a3c57e1b37d46c4ab81dd7ad7e5066c, type: 3}
+  - languageCode: pl
+    text: Jesteś słodki, wiesz?
+    voiceClip: {fileID: 8300000, guid: b4b455b24704b7b4c9f26505501e7ee5, type: 3}
+  - languageCode: vi
+    text: Cậu thực sự rất ngọt ngào, cậu biết không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ești foarte dulce, știi asta?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu benar-benar manis ya, tahu nggak?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ang sweet mo talaga, alam mo ba yun?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Aww gerçekten çok tatlısın..
+    voiceClip: {fileID: 8300000, guid: 325f3658498c7224baded2639de160ba, type: 3}
+  - languageCode: it
+    text: Sei davvero dolce, lo sai?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Si naozaj milý, vieš?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du bist wirklich süß, weißt du das?
+    voiceClip: {fileID: 8300000, guid: 8da8fcef49d7b6e4595cc3f2e124b7c2, type: 3}
+  - languageCode: pt-BR
+    text: Você é muito gentil, sabia?
+    voiceClip: {fileID: 8300000, guid: 5a9653ada7187714a8b10f9845825191, type: 3}
+  - languageCode: nl
+    text: Je bent echt lief, weet je dat?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 本当に優しい人ですね…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти справді милий, знаєш про це?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා හරිම කරුණාවන්තයි, ඒක දන්නවද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: a3153579a3f0488439a4af966cb70b1b, type: 2}
+  voiceClip: {fileID: 8300000, guid: 7a7e417ecc1983d44a9a4a8649782286, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Love
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

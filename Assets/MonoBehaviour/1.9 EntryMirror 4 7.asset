@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 EntryMirror 4 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Considering that this world likely runs off a central processing system...
+  localizedText:
+  - languageCode: ru
+    text: Учитывая, что этот мир, вероятно, работает на базе центральной вычислительной системы...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Considerando que este mundo provavelmente funciona através de um sistema central de processamento…
+    voiceClip: {fileID: 8300000, guid: 58a3e02c1a1cbb348bb4ceb5855b319b, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Teniendo en cuenta que este mundo parece funcionar como un proceso en un ordenador...
+    voiceClip: {fileID: 8300000, guid: 44a843c25dde3b947b178f7ec81f5735, type: 3}
+  - languageCode: es-MX
+    text: Si este mundo funciona con algún sistema central de procesamiento…
+    voiceClip: {fileID: 8300000, guid: 705afe6ba5cd4f941840258e0aeb4ae4, type: 3}
+  - languageCode: zh-CN
+    text: 考虑到这个世界很可能由某个中央处理系统驱动……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Puisque ce monde tourne sur un serveur centralisé,
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Skoro ten świat pewnie działa na jakimś centralnym procesorze…
+    voiceClip: {fileID: 8300000, guid: d14000b32d3fd8f43a198cafce8e4a86, type: 3}
+  - languageCode: vi
+    text: Nếu cả thế giới này chạy nhờ một hệ thống xử lý trung tâm…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Având în vedere că lumea asta probabil rulează pe un sistem central de procesare...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Mengingat dunia ini kemungkinan besar berjalan di sistem pemrosesan pusat...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kasi malamang ang mundong ito ay umaandar sa isang central processing system...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Buranın bir merkezi işletme sistemi tarafından çalıştırıldığını düşünürsek.
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Se questo mondo gira su un sistema di elaborazione centrale…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ak tento svet beží na nejakom centrálnom procesore…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wenn man bedenkt, dass diese Welt wahrscheinlich über ein zentrales Verarbeitungssystem läuft...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Considerando que este mundo provavelmente roda em um sistema de processamento central...
+    voiceClip: {fileID: 8300000, guid: 1a26ef7424d92f2409d74f9796ba8e5d, type: 3}
+  - languageCode: nl
+    text: Als deze wereld op een centraal systeem draait…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: この世界は、おそらく中央の処理システムによって動いているのではないでしょうか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Зважаючи на те, що цей світ, імовірно, працює на якійсь центральній системі...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේ ලෝකෙම එක මධ්‍යම සැකසුම් පද්ධතියකින් දුවනවා නම්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b7c496e1b0803904cbba03e6d6314d25, type: 2}
+  voiceClip: {fileID: 8300000, guid: 895a7f7d6005f3d4a85a4f5e06c43e76, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

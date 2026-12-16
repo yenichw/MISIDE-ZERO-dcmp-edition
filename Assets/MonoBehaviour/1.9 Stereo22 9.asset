@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stereo22 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Sorry about that, seriously.
+  localizedText:
+  - languageCode: ru
+    text: Извини, я серьезно.
+    voiceClip: {fileID: 8300000, guid: f63585699d2a5b446b635512980b6445, type: 3}
+  - languageCode: pt-PT
+    text: Desculpa por isso, mesmo.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Lo siento por eso.
+    voiceClip: {fileID: 8300000, guid: da86ba52ead42464593258f6667ead76, type: 3}
+  - languageCode: es-MX
+    text: Lo siento, de verdad.
+    voiceClip: {fileID: 8300000, guid: 2093bf3d25e63ad49a1cf1c4f9193fdc, type: 3}
+  - languageCode: zh-CN
+    text: 真的很抱歉。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Désolé pour ça, vraiment.
+    voiceClip: {fileID: 8300000, guid: 4f8d1ecf53ae44d42b8fd33a95e06e2f, type: 3}
+  - languageCode: pl
+    text: Przepraszam za to. Naprawdę.
+    voiceClip: {fileID: 8300000, guid: a4c62eff758fcba49a966794aec1525a, type: 3}
+  - languageCode: vi
+    text: Xin lỗi về điều đó, nghiêm túc đấy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Chiar îmi pare rău.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Maaf ya, serius.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Seryoso ako, pasensiya na.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Özür dilerim.
+    voiceClip: {fileID: 8300000, guid: e78d3beef0a0462418bad6c810f7b9a1, type: 3}
+  - languageCode: it
+    text: Mi dispiace davvero.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Prepáčte, vážne.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Tut mir wirklich leid, ehrlich.
+    voiceClip: {fileID: 8300000, guid: bf414d1ba2f4f2a47bfaabca1945be34, type: 3}
+  - languageCode: pt-BR
+    text: Desculpa por isso, sério.
+    voiceClip: {fileID: 8300000, guid: ae5bb9ffcb9cac54c9baf5beb09fb1f3, type: 3}
+  - languageCode: nl
+    text: Serieus, sorry daarvoor.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 本当にごめん。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Пробач за це, серйозно.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒකට ඇත්තටම සමාවෙන්න.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 244e0760d653e5f49a276ca4f2dffda4, type: 2}
+  voiceClip: {fileID: 8300000, guid: 6cccf069a266d354ca005825b3e2da5b, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Sad
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

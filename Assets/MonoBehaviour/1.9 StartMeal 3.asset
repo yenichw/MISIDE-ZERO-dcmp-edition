@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 StartMeal 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Here, take a seat. I've set the table and everything!
+  localizedText:
+  - languageCode: ru
+    text: Вот, садись. Я приготовила стол и всё остальное!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Vamos, senta-te. Já meti a mesa e tudo!
+    voiceClip: {fileID: 8300000, guid: 22e9b16abbc1acd4a8e119bf27e5d514, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Venga, siéntate. ¡Ya he puesto la mesa y todo!
+    voiceClip: {fileID: 8300000, guid: 160a946cf717d0048a58486a12d3ad6c, type: 3}
+  - languageCode: es-MX
+    text: Toma asiento, mira. Puse la mesa para los dos~!
+    voiceClip: {fileID: 8300000, guid: 34f90747103ca484ca84d60f5592fcec, type: 3}
+  - languageCode: zh-CN
+    text: 来，坐吧。我已经把餐桌都布置好了！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Allez, assieds-toi. J'ai déjà mis le couvert et tout le reste.
+    voiceClip: {fileID: 8300000, guid: 6e4e27cac0a3c5d438cd3a9f5f9546d3, type: 3}
+  - languageCode: pl
+    text: Siadaj. Zastawiłam stół i wszystko przygotowałam.
+    voiceClip: {fileID: 8300000, guid: efc9c1916c826f8448bedbc8c33e1da8, type: 3}
+  - languageCode: vi
+    text: Đây, ngồi đi. Tôi đã dọn bàn và mọi thứ rồi!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Hai, ia loc. Am pus masa și tot!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ayo, duduk dulu. Aku sudah siapkan meja dan semuanya!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ito, maupo ka. Inayos ko na yung mesa pati narin lahat!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Gel otur, masayı hazırladım.
+    voiceClip: {fileID: 8300000, guid: d4352a4fe806bff478f3667bd37acc0a, type: 3}
+  - languageCode: it
+    text: Accomodati. Ho già apparecchiato!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Poď si sadnúť. Už som aj prestrela stôl!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Komm, setz dich. Ich habe den Tisch schon gedeckt!
+    voiceClip: {fileID: 8300000, guid: 019c299a92bb88e44a6649e82344760b, type: 3}
+  - languageCode: pt-BR
+    text: Aqui, pode sentar. Eu já arrumei a mesa.
+    voiceClip: {fileID: 8300000, guid: cde611cfa0ee5ce48bee2dd75c1535af, type: 3}
+  - languageCode: nl
+    text: Ga lekker zitten. Ik heb de tafel al gedekt en alles!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: さあ、座ってください。テーブルもちゃんと整えましたから！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Сідай. Я накрила на стіл і все таке!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මෙන්න, වාඩි වෙන්න. මම මේසේත් ලෑස්ති කරලා!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: cd70523c80d6b0148b9db6cc6b83e51a, type: 2}
+  voiceClip: {fileID: 8300000, guid: df709b5a99bae014397b2a8174a015a7, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

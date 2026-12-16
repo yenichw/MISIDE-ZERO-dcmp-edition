@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life22 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Why not return the favor, even if in a small way?
+  localizedText:
+  - languageCode: ru
+    text: Почему бы не отплатить за добро, пусть даже небольшим жестом?
+    voiceClip: {fileID: 8300000, guid: 5316d6f9ab6453d418b8ddacc6411e13, type: 3}
+  - languageCode: pt-PT
+    text: Porque não retribuir o favor? Por menor que seja.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿...por qué no te devuelvo el favor, aunque sea con un acto menor?
+    voiceClip: {fileID: 8300000, guid: 10ef946e7fb432c479affa0ea7bdd760, type: 3}
+  - languageCode: es-MX
+    text: Por eso quiero devolverte el favor, aunque sea con una tontería.
+    voiceClip: {fileID: 8300000, guid: 8d7172050291c54498ec1b59af8e10a5, type: 3}
+  - languageCode: zh-CN
+    text: 我也该回报一下你，哪怕只是出一份小力。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: c’est normal que je te renvoie l’ascenseur, même si ce n’est pas grand-chose.
+    voiceClip: {fileID: 8300000, guid: ffa15a04036de4d45b694a3fca6e33f5, type: 3}
+  - languageCode: pl
+    text: Dlaczego by nie odwdzięczyć się, choćby w niewielkim stopniu?
+    voiceClip: {fileID: 8300000, guid: ca7771bed1834074fb4d9460e13ececb, type: 3}
+  - languageCode: vi
+    text: Tại sao không trả ơn, dù chỉ một cách nhỏ nhặt?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: De ce să nu întorc favorul, chiar și puțin?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kenapa aku nggak balas budi juga, meskipun cuma hal kecil?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Bakit hindi ko susuklian ng kabutihan, kahit sa maliit na paraan?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu da sana geri ödememin bir yolu.
+    voiceClip: {fileID: 8300000, guid: 68f642b883678944bbade1f2f629aa81, type: 3}
+  - languageCode: it
+    text: Perché non ricambiarti il favore, anche se in minima parte?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Prečo to neoplatiť, aj keď v malom?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Warum sollte ich mich nicht revanchieren, selbst wenn es nur eine Kleinigkeit ist?
+    voiceClip: {fileID: 8300000, guid: 83b2e749b9361cc4fa1ce2822f698ad2, type: 3}
+  - languageCode: pt-BR
+    text: Por que não retribuir o favor, nem que seja de um jeito simples?
+    voiceClip: {fileID: 8300000, guid: 703905d2f91bb71499e9ace72c1506c5, type: 3}
+  - languageCode: nl
+    text: Dan kan ik toch op z’n minst iets terugdoen?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 少しでもお返しするのは悪くないだろ？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Чому б не віддячити, нехай навіть по-малому?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: පොඩි උදව්වක් හරි කරලා මමත් ඔයාට සලකන්න ඕනෙනේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f8520bf5855861241a806ec4a0d2f290, type: 2}
+  voiceClip: {fileID: 8300000, guid: 1efd344cf89c98a4c9de06a2209a7852, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

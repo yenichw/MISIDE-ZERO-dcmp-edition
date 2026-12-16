@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 End1 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Heh... I guess I will be staying, then.
+  localizedText:
+  - languageCode: ru
+    text: Хех... Полагаю я задержусь тогда.
+    voiceClip: {fileID: 8300000, guid: d0b61a8db00012746b1fe9ab4eafad35, type: 3}
+  - languageCode: pt-PT
+    text: Heh… Acho que vou ficar por aqui, então…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Je... supongo que me quedaré.
+    voiceClip: {fileID: 8300000, guid: b7c6bcb99c600604f8b4f8bf1f8b0555, type: 3}
+  - languageCode: es-MX
+    text: Je.. parece que me voy a tener que quedar, ¿no?
+    voiceClip: {fileID: 8300000, guid: f8993df863dd1c340a4154d75b42f0a4, type: 3}
+  - languageCode: zh-CN
+    text: 嘿……看来我今晚是要留下来了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Haha... On dirait bien que je vais rester, alors.
+    voiceClip: {fileID: 8300000, guid: 9758b31bed106e542aabb2d9e1f3a3cd, type: 3}
+  - languageCode: pl
+    text: Heh… No to chyba zostaję.
+    voiceClip: {fileID: 8300000, guid: c5b04ebf2c3189647b85c4f04a8dedf8, type: 3}
+  - languageCode: vi
+    text: Hì… vậy chắc mình ở lại rồi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Heh... cred că voi mai sta, atunci.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Heh... kayaknya aku bakal tinggal kalau gitu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Heh... mukhang mags-stay nga ako.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Heh... sanırım o zaman biraz daha kalacağım.
+    voiceClip: {fileID: 8300000, guid: c5e5e7ae92bdcce4ba32f77258f953a7, type: 3}
+  - languageCode: it
+    text: Eh… a quanto pare resto, allora.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Heh… tak tu asi zostanem.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Heh... dann werde ich wohl noch ein bisschen bleiben.
+    voiceClip: {fileID: 8300000, guid: 813a1a7204497ee498c3e882f4abc899, type: 3}
+  - languageCode: pt-BR
+    text: Heh... Acho que vou ficar, então.
+    voiceClip: {fileID: 8300000, guid: 79266b8ac20e9ad4d8031b6c7cf122b7, type: 3}
+  - languageCode: nl
+    text: Heh… dan blijf ik dus nog even.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …はは。どうやら今日は帰れそうにないな
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хех... схоже, тоді я залишуся. ~
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හෙහ්… එහෙනම් මම ඉන්නම් වගේ.
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 0778b478f409ac94d8fd2d2d99fafa4b, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

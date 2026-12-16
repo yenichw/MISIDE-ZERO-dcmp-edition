@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option4 4 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Hey, I'm the one who asked. If anything, it's my fault for bringing it up.
+  localizedText:
+  - languageCode: ru
+    text: Эй, это я спросил. Если уж на то пошло, то это моя вина, что я поднял этот вопрос.
+    voiceClip: {fileID: 8300000, guid: ffe5033a4e5fc4842bd3292a282ef239, type: 3}
+  - languageCode: pt-PT
+    text: Ei, fui eu quem perguntou. Qualquer coisa, a culpa é minha por falar disso.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: A ver, que soy yo quien ha preguntado. Si acaso, es culpa mía por sacar el tema.
+    voiceClip: {fileID: 8300000, guid: 95a4070c3c41ff044afebaa9d10b66c2, type: 3}
+  - languageCode: es-MX
+    text: Ey, yo fui quien preguntó. Si tienes que culpar a alguien que sea a mí.
+    voiceClip: {fileID: 8300000, guid: cdf8349bcc7f24f448b1490c8b5b63f5, type: 3}
+  - languageCode: zh-CN
+    text: 是我主动问的。真要说的话，也是我不该提起这个话题。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Hé, c'est moi qui ai posé la question. Si quelqu'un est à blâmer, c'est moi.
+    voiceClip: {fileID: 8300000, guid: 096b409d11aa64049ac603ee649cd94a, type: 3}
+  - languageCode: pl
+    text: Ej, to ja pytałem. Jak coś, będzie na mnie.
+    voiceClip: {fileID: 8300000, guid: 04b087db178fdf7489da816b36b9418e, type: 3}
+  - languageCode: vi
+    text: Này, tôi là người đã hỏi. Nếu có thì đó là lỗi của tôi khi đưa nó ra.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Hei, eu am întrebat. Dacă e ceva, e vina mea că am adus vorba.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Hei, aku yang tanya. Kalau ada yang salah, itu salahku karena nanya hal ini.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Uy, ako tong nagtanong. Kung meron mang may kasalanan, ako na 'to.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hey, soruyu soran benim. Bir suçlu aranacaksa, konuyu açtığım için benim suçum.
+    voiceClip: {fileID: 8300000, guid: dbed28a2ff9302a4baf1b63cc6fa6d8b, type: 3}
+  - languageCode: it
+    text: Hey, sono che te l'ho chiesto. Semmai, è colpa mia per aver tirato fuori l’argomento.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Hej, pýtal som sa ja. Ak som to vytiahol v zlej chvíli, je to moja chyba.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hey, ich bin diejenige, die gefragt hat. Wenn überhaupt, bin ich selbst schuld, dass ich das Thema angesprochen habe.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Ei, fui eu quem perguntei. se alguém tem culpa, sou eu.
+    voiceClip: {fileID: 8300000, guid: 915eba4c22d5d79439af5225edcf974a, type: 3}
+  - languageCode: nl
+    text: Hé, ik vroeg er zelf om. Als iemand de sfeer verpestte, was ik het.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いや、聞いたのは俺だし…話題を出したのも俺だから…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Гей, це ж я спитав. Якщо вже на те пішло, це моя вина, що я підняв цю тему.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේක ඇහුවේ මමනේ. කාගේ හරි වැරැද්දක් නම් ඒක මගේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4ed8d938df8de9641abc6c8e17f9891d, type: 2}
+  voiceClip: {fileID: 8300000, guid: d609cbb2567d8bb428f5e2a3a73f6f59, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Love
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: -0.04, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0.4
+    eyeWeight: 0.4
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

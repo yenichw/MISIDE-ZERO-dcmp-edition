@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Apple 4 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: These ones look quite appetizing too.
+  localizedText:
+  - languageCode: ru
+    text: А эти выглядят довольно аппетитно.
+    voiceClip: {fileID: 8300000, guid: 633723a12f67f29409c5f98a9da1a1fc, type: 3}
+  - languageCode: pt-PT
+    text: E estas parecem apetitosas.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Estas también tienen una pinta brutal.
+    voiceClip: {fileID: 8300000, guid: 846d48f85caa2204882bd5c58bae5fea, type: 3}
+  - languageCode: es-MX
+    text: Y estás se ven muy bien, seguro están deliciosas.
+    voiceClip: {fileID: 8300000, guid: 513981cf4cabaef4da1e483ca40af47e, type: 3}
+  - languageCode: zh-CN
+    text: 这些看起来也挺诱人的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et celles-là ont l'air vraiment appétissantes.
+    voiceClip: {fileID: 8300000, guid: 49cc79f4d8807934f827be676eb5a704, type: 3}
+  - languageCode: pl
+    text: A te wyglądają naprawdę apetycznie.
+    voiceClip: {fileID: 8300000, guid: 93a5c747c78a3ff4db11463fbc22988e, type: 3}
+  - languageCode: vi
+    text: Mà mấy quả này trông cũng ngon đấy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Și astea arată chiar apetisant.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Yang ini juga kelihatan enak banget.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Tsaka mukhang masarap din yung mga 'to.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bunlar baya güzel gibi duruyor.
+    voiceClip: {fileID: 8300000, guid: 9e220550dc6833c449237a932755e76e, type: 3}
+  - languageCode: it
+    text: E queste sembrano pure belle invitanti.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: A tieto vyzerajú fakt chutne.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Die hier sehen aber auch ziemlich lecker aus.
+    voiceClip: {fileID: 8300000, guid: cc4b2f0c42d8db843a727d7848aa9148, type: 3}
+  - languageCode: pt-BR
+    text: E essas aqui estão com uma cara muito boa.
+    voiceClip: {fileID: 8300000, guid: 56067428f88512d489aace7598c12c45, type: 3}
+  - languageCode: nl
+    text: En deze zien er ook nog eens heerlijk uit.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: これ、かなり美味しそうだし。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ці теж виглядають доволі апетитно.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේවාත් හරි රස පාටයිනේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f34894f830554844285190aba05550bf, type: 2}
+  voiceClip: {fileID: 8300000, guid: 37952db7aac51704c9133a722829fd21, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

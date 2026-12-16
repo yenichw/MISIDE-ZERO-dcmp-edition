@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 LivingTV 4 17
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You good, Mita?
+  localizedText:
+  - languageCode: ru
+    text: Ты в порядке, Мита?
+    voiceClip: {fileID: 8300000, guid: 2efb58950a5023f47bde0dbee2603e1e, type: 3}
+  - languageCode: pt-PT
+    text: Estás bem, Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Estás bien, Mita?
+    voiceClip: {fileID: 8300000, guid: 04d94eed4b0d3fc49b22b4a2aacfaa53, type: 3}
+  - languageCode: es-MX
+    text: ¿Todo bien, Mita?
+    voiceClip: {fileID: 8300000, guid: e1ee71996533f3b4e86b2d69ed32ac55, type: 3}
+  - languageCode: zh-CN
+    text: 你没事吧，米塔？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Euh, ça va Mita ?
+    voiceClip: {fileID: 8300000, guid: 6f8bf5b99c8d9954192d7770bcac958a, type: 3}
+  - languageCode: pl
+    text: Wszystko gra, Mita?
+    voiceClip: {fileID: 8300000, guid: 27e14b22138fadc4b9d4932c860958f6, type: 3}
+  - languageCode: vi
+    text: Cậu ổn chứ, Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ești bine, Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu nggak apa-apa, Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Okay ka lang ba, Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Mita iyi misin?
+    voiceClip: {fileID: 8300000, guid: 5499bce46668a7c4ba56abd4a8e61e77, type: 3}
+  - languageCode: it
+    text: Tutto bene, Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Si v poriadku, Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Alles okay, Mita?
+    voiceClip: {fileID: 8300000, guid: 09d3ca0f6ad414f42956f287597d6388, type: 3}
+  - languageCode: pt-BR
+    text: Tudo bem, Mita?
+    voiceClip: {fileID: 8300000, guid: 1aa7b2c6cdc71ff4ca10f8ab933189d7, type: 3}
+  - languageCode: nl
+    text: Gaat het, Mita?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 大丈夫？ミタ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти в порядку, Міто?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා හොඳින්ද, මීටා?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d19d5f52fe9244941b78662985741f48, type: 2}
+  voiceClip: {fileID: 8300000, guid: dff61382acb9bd245ad75904f4a088d6, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

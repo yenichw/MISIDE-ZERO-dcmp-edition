@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 DiningTV 3 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I was just saying that it looks...
+  localizedText:
+  - languageCode: ru
+    text: Я просто имел в виду, что он выглядит...
+    voiceClip: {fileID: 8300000, guid: e3416678366fd4544bc50a18b6c20b9a, type: 3}
+  - languageCode: pt-PT
+    text: Estou só a dizer que parece...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Solo decía que parece un poco...
+    voiceClip: {fileID: 8300000, guid: c192063ea6804fb4e8c9e95614d0c13f, type: 3}
+  - languageCode: es-MX
+    text: Solo mencionaba su aspecto...
+    voiceClip: {fileID: 8300000, guid: 5ccf5460498e8e442b5c4045156697f6, type: 3}
+  - languageCode: zh-CN
+    text: 我只是说它看起来……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je disais juste qu’elle a l’air...
+    voiceClip: {fileID: 8300000, guid: daf11a7f69ae1fc4d92f8026c3216509, type: 3}
+  - languageCode: pl
+    text: Miałem tylko na myśli, że jest...
+    voiceClip: {fileID: 8300000, guid: b301cac99f4c0f145b5f9fa1c2eaddc1, type: 3}
+  - languageCode: vi
+    text: Tôi chỉ nói là nó trông...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Doar ziceam că arată...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku cuma mau bilang kalau TV ini kelihatan...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sinasabi ko lang na muka siyang...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sadece biraz...
+    voiceClip: {fileID: 8300000, guid: 256193ca3f9989246b62e2dc804a7499, type: 3}
+  - languageCode: it
+    text: Volevo solo dire che sembra un po'...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Len som chcel povedať, že vyzerá…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich wollte nur sagen, dass er...
+    voiceClip: {fileID: 8300000, guid: b64a254bbbbd3c949ba46ab916d37e5d, type: 3}
+  - languageCode: pt-BR
+    text: Eu só estava dizendo que ela parece...
+    voiceClip: {fileID: 8300000, guid: 5ba0295dbcdc33a498306195e1d3cf90, type: 3}
+  - languageCode: nl
+    text: Ik wilde alleen zeggen dat hij er…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ただ、見た目がそう見えるって言っただけで…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я просто хотів сказати, що він виглядає...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම කිව්වේ ඒක ටිකක්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2dce83b42564cbb4b93917718edd8b7a, type: 2}
+  voiceClip: {fileID: 8300000, guid: 99a499928f2d75440aea43d674a43c34, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

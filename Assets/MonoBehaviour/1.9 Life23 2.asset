@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You okay?
+  localizedText:
+  - languageCode: ru
+    text: Ты в порядке?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Estás bem?
+    voiceClip: {fileID: 8300000, guid: 7d89381ad375ae646b02f3a651357bfd, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Estás bien?
+    voiceClip: {fileID: 8300000, guid: 1dc97908ea2409744a98b8cf2cf62884, type: 3}
+  - languageCode: es-MX
+    text: ¿Estás bien?
+    voiceClip: {fileID: 8300000, guid: 8db5a6d9bac219c40b149cf0f6b245c2, type: 3}
+  - languageCode: zh-CN
+    text: 你还好吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Est-ce que tout va bien ?
+    voiceClip: {fileID: 8300000, guid: baec3f5294f5642439d354948129e7c9, type: 3}
+  - languageCode: pl
+    text: Wszystko okej?
+    voiceClip: {fileID: 8300000, guid: cbad04bb262bd8444a0cb892194ded91, type: 3}
+  - languageCode: vi
+    text: Bạn ổn chứ?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ești bine?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu nggak apa-apa?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ayos ka lang?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: İyi misin?
+    voiceClip: {fileID: 8300000, guid: eb57e4ceb255b09409136294c52664d9, type: 3}
+  - languageCode: it
+    text: Stai bene?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Si v poriadku?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Geht es dir gut?
+    voiceClip: {fileID: 8300000, guid: 01905aa7310722f4ca5cc6a32a783c24, type: 3}
+  - languageCode: pt-BR
+    text: Você está bem?
+    voiceClip: {fileID: 8300000, guid: 79c229149cf03e34aaf710769f64f7c9, type: 3}
+  - languageCode: nl
+    text: Gaat het wel?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 大丈夫ですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти як?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා හොඳින්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: fa0d33150f0377e41a1d99fa177b4d81, type: 2}
+  voiceClip: {fileID: 8300000, guid: d569604015bc72d4e9d910cdc7ac1436, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

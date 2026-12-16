@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 19
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: With more imperfections, more stress, and too much to do with to little time to do it.
+  localizedText:
+  - languageCode: ru
+    text: В нём больше недостатков, больше стресса, слишком многими делами и недостатком времени на них
+    voiceClip: {fileID: 8300000, guid: bd98dfecedc5c6540a3c69358d321d55, type: 3}
+  - languageCode: pt-PT
+    text: Com mais imperfeições, stress, e tanto para fazer em tão pouco tempo.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Con más imperfecciones, más estrés y demasiadas cosas que hacer con muy poco tiempo.
+    voiceClip: {fileID: 8300000, guid: 190cf4a5e995bb345838d5c58cd8f667, type: 3}
+  - languageCode: es-MX
+    text: Con más imperfecciones, más estrés y demasiadas cosas que hacer con tan poco tiempo.
+    voiceClip: {fileID: 8300000, guid: fed9d42599188d14bbbd564e6155f4fe, type: 3}
+  - languageCode: zh-CN
+    text: 有更多的不完美、更多的压力，还有做不完的事，时间却总是不够用。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C’est plein de défauts. On court après le temps, on s'angoisse pour rien... On n’a jamais une minute pour soi.
+    voiceClip: {fileID: 8300000, guid: cd43fdd63bf685149816204f0817497c, type: 3}
+  - languageCode: pl
+    text: Masa niedoskonałości, więcej stresu i wieczna robota, a czasu brak.
+    voiceClip: {fileID: 8300000, guid: 844f41f9ce10c234ab727f765b005079, type: 3}
+  - languageCode: vi
+    text: Với nhiều điểm không hoàn hảo hơn, nhiều căng thẳng hơn và có quá nhiều việc phải làm nhưng lại có rất ít thời gian để làm việc đó.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Cu mai multe imperfecțiuni, mai mult stres și prea multe de făcut cu prea puțin timp.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Lebih banyak kekurangan, lebih banyak stres, dan terlalu banyak hal yang harus dilakuin dalam waktu yang singkat.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Puno ng mga imperfections, mas maraming stress, at ang daming gagawin pero laging kapos sa oras.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Kafaya takacağın bir sürü şey var tabii ama bu kadar vakit yok.
+    voiceClip: {fileID: 8300000, guid: 58a3547b4a199424eaee472cbb2a30a4, type: 3}
+  - languageCode: it
+    text: Più imperfezioni, più stress, troppe cose da fare e troppo poco tempo.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Viac nedostatkov, viac stresu, priveľa povinností a primálo času.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Mit mehr Unvollkommenheiten, mehr Stress und zu viel zu tun bei zu wenig Zeit.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Com mais defeitos, mais estresse e claro coisas para fazer sem ter tempo.
+    voiceClip: {fileID: 8300000, guid: 329f58f8dee2b464fa5bd935b93c19b4, type: 3}
+  - languageCode: nl
+    text: Meer dingen die misgaan, meer stress, en te veel te doen in te weinig tijd.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: もっと不完全で、ストレスも多くて、やることが多すぎて時間が足りないんだ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: У ньому більше вад, більше стресу, забагато справ і замало часу на них.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අඩුපාඩු වැඩියි, හිතේ බර වැඩියි. කරන්න වැඩ ගොඩයි, ඒත් වෙලාව නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 0782ce52bb3b44540a81300849733b0f, type: 2}
+  voiceClip: {fileID: 8300000, guid: 100bbb47ca378fb4a9995af033b549c3, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Angry
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

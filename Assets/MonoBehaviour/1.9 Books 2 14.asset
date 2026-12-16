@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Did you at least get to read interesting books from time to time?
+  localizedText:
+  - languageCode: ru
+    text: У тебя хоть получалось читать интересные книги время от времени?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Conseguiste pelo menos ler algo interessante de vez em quando?
+    voiceClip: {fileID: 8300000, guid: cd5540e64e5c66e4facc3c61e19df199, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Al menos llegaste a leer algo que te enganchara en algún punto?
+    voiceClip: {fileID: 8300000, guid: c6e6925700579c34e8d32c630a0a6efe, type: 3}
+  - languageCode: es-MX
+    text: ¿Nunca has leído nada bueno? ¿Que hayas disfrutado?
+    voiceClip: {fileID: 8300000, guid: ed7ee11cae239184cb874a888bb1e13a, type: 3}
+  - languageCode: zh-CN
+    text: 那你偶尔也能读到一些有意思的书吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu as quand même pu lire des livres intéressants, de temps à autre ?
+    voiceClip: {fileID: 8300000, guid: 8a6e55b6704c09846b3c19eceebf9e8c, type: 3}
+  - languageCode: pl
+    text: Czy chociaż od czasu do czasu wpadła jakaś interesująca książka?
+    voiceClip: {fileID: 8300000, guid: f6ca967a84e4b804e97a214843ae95cf, type: 3}
+  - languageCode: vi
+    text: Ít nhất thì anh có thỉnh thoảng được đọc qua những cuốn sách thú vị không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ai apucat măcar să citești cărți interesante din când în când?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apa setidaknya kamu sempat baca buku yang menarik sesekali?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero nakakabasa ka naman ng mga libro na interesado para sa'yo?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: En azından arada sırada biraz eğlenceli kitaplar okudun mu?
+    voiceClip: {fileID: 8300000, guid: 7902022f6faa7f740a738f400732c419, type: 3}
+  - languageCode: it
+    text: Almeno ogni tanto ti capitava di leggere qualche libro interessante?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Dostali ste sa aspoň občas k zaujímavým knihám?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Durfest du wenigstens ab und zu interessante Bücher lesen?
+    voiceClip: {fileID: 8300000, guid: e4109bf5b0160f647b77ecc423c7bcf5, type: 3}
+  - languageCode: pt-BR
+    text: Você pelo menos conseguia ler coisas que gostava de vez em quando?
+    voiceClip: {fileID: 8300000, guid: 721760729daa4844eab5c85d9ef57655, type: 3}
+  - languageCode: nl
+    text: Mocht je op zijn minst tussendoor een leuk boek lezen?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でも、たまには面白い本も読めたりしたんですよね？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти хоч іноді читав цікаві книжки?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අඩු ගානේ ඉඳලා හිටලා හරි රසවත් පොතක් කියවන්න ලැබුණද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7aeaa1fa51d56ab419d01f620fe33b00, type: 2}
+  voiceClip: {fileID: 8300000, guid: 930c98384813618479a1e9870847c027, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 4
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

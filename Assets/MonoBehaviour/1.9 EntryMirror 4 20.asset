@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 EntryMirror 4 20
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Of course, of course.
+  localizedText:
+  - languageCode: ru
+    text: Конечно, конечно.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Claro, claro.
+    voiceClip: {fileID: 8300000, guid: 3653afcb952586146869ee85f95876a4, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Claro, claro.
+    voiceClip: {fileID: 8300000, guid: 1dc87857b5b262f4997aeabd4ad05d24, type: 3}
+  - languageCode: es-MX
+    text: Claro, tranquilo, Zero.
+    voiceClip: {fileID: 8300000, guid: 62797b5807112354d8f945d84faa55e3, type: 3}
+  - languageCode: zh-CN
+    text: 当然，当然。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oui, t'en fais pas.
+    voiceClip: {fileID: 8300000, guid: a0dbeb98d48aeef46b4ef839a77ef0f9, type: 3}
+  - languageCode: pl
+    text: Oczywiście, oczywiście.
+    voiceClip: {fileID: 8300000, guid: 4e1d980f35502124cb59a69e604a773e, type: 3}
+  - languageCode: vi
+    text: Được chứ, tất nhiên rồi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Desigur, desigur.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tentu, tentu saja.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Siyempre, siyempre.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tabii, tabii.
+    voiceClip: {fileID: 8300000, guid: 3323762d06519024e96006d930bd5a99, type: 3}
+  - languageCode: it
+    text: Certo, certo.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Samozrejme, samozrejme.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Natürlich, natürlich.
+    voiceClip: {fileID: 8300000, guid: ebec5ef30ba79944eae699290c262e99, type: 3}
+  - languageCode: pt-BR
+    text: Claro, claro.
+    voiceClip: {fileID: 8300000, guid: fdf0c8d00aedc8d4ab792bc7161b48e7, type: 3}
+  - languageCode: nl
+    text: Natuurlijk, natuurlijk.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: もちろんです
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Звісно, звісно.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: පුළුවන්, පුළුවන්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 5f43c5c8fa7f93e42b506343be95dca2, type: 2}
+  voiceClip: {fileID: 8300000, guid: c082908ddb4a7e9458906a3e6ee03dac, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

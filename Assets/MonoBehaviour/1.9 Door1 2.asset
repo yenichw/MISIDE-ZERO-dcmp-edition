@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Door1 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Oh you've gotta be kidding me!
+  localizedText:
+  - languageCode: ru
+    text: Да вы шутите!
+    voiceClip: {fileID: 8300000, guid: ad39ffbc29dce7b409eeadf40ff0f037, type: 3}
+  - languageCode: pt-PT
+    text: Só podem estar a gozar!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Esto tiene que ser una broma!
+    voiceClip: {fileID: 8300000, guid: b5e8db985f5ffcf44aa979f8c4fcc9c0, type: 3}
+  - languageCode: es-MX
+    text: ¡Tienes que estar bromeando!
+    voiceClip: {fileID: 8300000, guid: 849bf353f32a7de4c9f8d2226b43d748, type: 3}
+  - languageCode: zh-CN
+    text: 不是吧，开什么玩笑！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oh, tu te fous de moi !
+    voiceClip: {fileID: 8300000, guid: 7d614c5b69f2d57468ad8f47e4b0ab66, type: 3}
+  - languageCode: pl
+    text: To chyba jakieś jaja!
+    voiceClip: {fileID: 8300000, guid: d08fc74c4a3572748936c39cd99dd366, type: 3}
+  - languageCode: vi
+    text: Đang đùa tôi đấy à?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Oh, trebuie să fie o glumă!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Duh, yang benar aja!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oh pambihira naman oh!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Oh, şaka mı yapıyorsun!
+    voiceClip: {fileID: 8300000, guid: eb9bc8258fbe5464abede2c8e7738012, type: 3}
+  - languageCode: it
+    text: Stai scherzando, vero?!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To si asi robíš srandu!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das kann doch nicht dein Ernst sein!      *
+    voiceClip: {fileID: 8300000, guid: 61ec7c92a85cb8649adafa8b91ee7e1b, type: 3}
+  - languageCode: pt-BR
+    text: Você só pode estar de sacanagem!
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Oh je maakt een GRAPJE!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: まさか冗談だろ！？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Та ви знущаєтеся?!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: විහිළු කරනවද මන්දා!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 70210996080e1624999a823c9066886d, type: 2}
+  voiceClip: {fileID: 8300000, guid: 91166847a1e14e5438e57e1fb1b7e7c8, type: 3}
+  speakerName: Kiri
+  delay: 1.75
+  expression:
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: Kiri Idle 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: '*sigh...* your poor PC...'
+  localizedText:
+  - languageCode: ru
+    text: '*вздох*, твой бедный комп...'
+    voiceClip: {fileID: 8300000, guid: 900b01af52bd3614f8898466b58456b0, type: 3}
+  - languageCode: pt-PT
+    text: '*suspira*, o teu pobre computador...'
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: '*suspiro*, pobre ordenador...'
+    voiceClip: {fileID: 8300000, guid: c03d8a31c68654b4992857fe79776b7e, type: 3}
+  - languageCode: es-MX
+    text: '*suspiro*, tu pobre computadora...'
+    voiceClip: {fileID: 8300000, guid: d5be516c5b292414e834386066b59af2, type: 3}
+  - languageCode: zh-CN
+    text: 唉，你可怜的电脑……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: '*soupir*, ton pauvre PC...'
+    voiceClip: {fileID: 8300000, guid: 04b52d9fdc3b6384eb5d123de9e29cdf, type: 3}
+  - languageCode: pl
+    text: '*ehh*, biedny komputer...'
+    voiceClip: {fileID: 8300000, guid: 2292f8fb6cd496340a4a69ee75ac43bf, type: 3}
+  - languageCode: vi
+    text: '*thở dài*, chiếc máy tính tệ hại này...'
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: '*oftat*, sărmanul tău PC...'
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Huft, kasihan PC-mu...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: '*sigh*,  Kawawang PC...'
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: '*off*, zavallı bilgisayar...'
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: '*sigh*, povero il tuo PC...'
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: '*ahh* tvoj úbohý počítač...'
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: '*Seufz...* dein armer PC...'
+    voiceClip: {fileID: 8300000, guid: d051bab282edbf749abcc0213d680939, type: 3}
+  - languageCode: pt-BR
+    text: '*suspiro*, pobre pc...'
+    voiceClip: {fileID: 8300000, guid: 6f1dc3f0022ce9542a01498bbf063a1e, type: 3}
+  - languageCode: nl
+    text: '*zucht*, jouw arme PC...'
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: はぁ、かわいそうなPC…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: '*зітхає*, бідний твій комп’ютер...'
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අනේ… පව් ඔයාගේ කොම්පියුටරේ.
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: e13c830132d61974b87bf58c3fcc9651, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Sad
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Vent 4 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Does your house come with a ventilation system too?
+  localizedText:
+  - languageCode: ru
+    text: А твой дом тоже шёл с вентиляционной системой?
+    voiceClip: {fileID: 8300000, guid: 1d9d1f668f5454344844068f89092748, type: 3}
+  - languageCode: pt-PT
+    text: A tua casa também tem sistema de ventilação?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Tu casa también viene con sistema de ventilación?
+    voiceClip: {fileID: 8300000, guid: 85da5ee964b32c34584aa34cb4e085be, type: 3}
+  - languageCode: es-MX
+    text: ¿Tu casa también tiene un sistema de ventilacion o qué?
+    voiceClip: {fileID: 8300000, guid: 7602808fa6f79774f8b102791ed27887, type: 3}
+  - languageCode: zh-CN
+    text: 你家还有通风系统啊？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Toute ta maison a un système de ventilation pareil ?
+    voiceClip: {fileID: 8300000, guid: 82b8a64fe69ade44b87715452381f62a, type: 3}
+  - languageCode: pl
+    text: Twój dom ma nawet wentylację?
+    voiceClip: {fileID: 8300000, guid: 05aec30f930b4a341a1ffb2caddebda2, type: 3}
+  - languageCode: vi
+    text: Nhà cậu còn có cả hệ thống thông gió à?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Casa ta are și sistem de ventilare?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Rumahmu punya sistem ventilasi juga?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: May ventilation system din ba ang bahay mo?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evinde de havalandırma sistemi mi var?
+    voiceClip: {fileID: 8300000, guid: cf8399f33ea04914ca8f1df88358394a, type: 3}
+  - languageCode: it
+    text: Casa tua ha anche un impianto di ventilazione?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tvoj dom má aj vetrací systém?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hat dein Haus auch eine Lüftungsanlage?
+    voiceClip: {fileID: 8300000, guid: 8be381286ce21f9438c21976a923b03d, type: 3}
+  - languageCode: pt-BR
+    text: A sua casa também tem um sistema de ventilação?
+    voiceClip: {fileID: 8300000, guid: 014a0a46f9cde5b42964f6da4eacbe58, type: 3}
+  - languageCode: nl
+    text: Heeft je huis ook een heel ventilatiesysteem?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: この家、換気システムとかあるの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Твій будинок ще й із вентиляційною системою йде?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාගේ ගෙදරට වාතාශ්‍රය සඳහා පද්ධතියකුත් තියෙනවද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: daaf33344c6099d488c4a976d8861ba5, type: 2}
+  voiceClip: {fileID: 8300000, guid: af6471a2d6c862f4480cf38957a8f509, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

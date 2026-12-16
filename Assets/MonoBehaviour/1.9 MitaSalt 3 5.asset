@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 MitaSalt 3 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Find the salt for her already...
+  localizedText:
+  - languageCode: ru
+    text: Ну найди ты уже соль для неё...
+    voiceClip: {fileID: 8300000, guid: 8a04ba5fcf73f6d46b1ee35faef19634, type: 3}
+  - languageCode: pt-PT
+    text: Encontra lá o sal...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Encuentra ya la sal para dársela a ella...
+    voiceClip: {fileID: 8300000, guid: 6a8e7f2109dd68b4fb16f64194d655c2, type: 3}
+  - languageCode: es-MX
+    text: Encuentra la sal ya... por ella...
+    voiceClip: {fileID: 8300000, guid: 0a376f9ecda73a94da15320b12d463e0, type: 3}
+  - languageCode: zh-CN
+    text: 赶紧把盐找来……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Roh, trouve-lui ce sel une bonne fois pour toutes...
+    voiceClip: {fileID: 8300000, guid: 93f8e65cb5fff5042bad61cdb405b21c, type: 3}
+  - languageCode: pl
+    text: Znajdź jej w końcu tę sól...
+    voiceClip: {fileID: 8300000, guid: 23aac46dc77f3df45be88e675f9b34c2, type: 3}
+  - languageCode: vi
+    text: Hãy tìm muối cho cô ấy rồi...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Găsește-i sarea odată...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Cepat cari garamnya buat dia...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hanapin mo na yung salt para sa kanya...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tuzluğu al artık.
+    voiceClip: {fileID: 8300000, guid: a7b42db49be99304191265249125fed3, type: 3}
+  - languageCode: it
+    text: Trova il sale per lei a questo punto...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tak jej už konečne nájdi tú soľ…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hol endlich den Salzstreuer...
+    voiceClip: {fileID: 8300000, guid: 52fe8809b5674164c9b098711b138d06, type: 3}
+  - languageCode: pt-BR
+    text: Acha logo o sal para ela...
+    voiceClip: {fileID: 8300000, guid: 6440bb2bf8e05e147b7cd41de1d2eac1, type: 3}
+  - languageCode: nl
+    text: Zoek dat zout nou eens voor haar…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 早く彼女のために塩を探してきてくれ…。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Та знайди вже для неї ту сіль...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: දැන්වත් එයාට ලුණු ටික හොයලා දෙන්න…
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 708cacbf194506d4c9f9dac3e3878a7d, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

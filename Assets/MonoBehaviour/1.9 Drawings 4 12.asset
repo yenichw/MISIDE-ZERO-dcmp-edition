@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Drawings 4 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Plus, even if you do take your time, it shows dedication!
+  localizedText:
+  - languageCode: ru
+    text: И вообще, раз ты уделила им столько времени, значит, тебе не всё равно!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: E o tempo que lhes dedicaste só mostra o quanto te importas!
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Además, tomarte tu tiempo demuestra lo mucho que te importa.
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: Y si te tomaste tu tiempo, es porque de veras te importa.
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et y passer du temps, ça montre à quel point t’y tiens !
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: A to, że tyle nad nimi siedziałaś, pokazuje, jak ci zależy!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Și faptul că ți-ai luat timp arată cât suflet ai pus în ele!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Justru kelihatan kamu niat banget karena mau meluangkan waktu!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kitang-kita ngang pinagtiyagaan mo talaga ang bawat isa!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hem bu kadar vakit ayırman ne kadar emek verdiğini gösteriyor!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Und dass du dir Zeit genommen hast, zeigt doch, wie viel dir daran liegt!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: E ter feito tudo com calma só mostra o quanto você se dedicou!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 時間をかけたってことは、それだけ本気で描いたってことだろ？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: А те, що ти приділила їм стільки часу, показує, як тобі це небайдуже!
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 再说，你肯花这么多时间，就说明你真的很用心！
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Với lại, bỏ thời gian ra như thế mới thấy cậu tâm huyết đến đâu!
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: E se ci hai messo tanto, si vede quanto ci tieni!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: A to, že si si na tom dala záležať, vidno aj na čase, ktorý si tomu venovala!
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: En dat je er de tijd voor neemt, laat juist zien hoeveel het voor je betekent!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අනික, ඔයා මේ තරම් කාලයක් ගත්ත එකෙන්ම පේනවා කොච්චර කැප වුණාද කියලා!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 6649bfda1d9ea9c4d9ec270edd57ea36, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

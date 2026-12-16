@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 23
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Sure, but all things considered, your place is in the upper echelon.
+  localizedText:
+  - languageCode: ru
+    text: Конечно, но, учитывая всё это, твой дом просто высший класс.
+    voiceClip: {fileID: 8300000, guid: 69a6691e7f2bdce4e88c36d0bd875f69, type: 3}
+  - languageCode: pt-PT
+    text: Claro, mas em comparação, a tua casa tá no topo da cadeia.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Claro, pero teniendo todo en cuenta, tu casa está en el top.
+    voiceClip: {fileID: 8300000, guid: 67ff4a77698323a4daa5d9f74884697e, type: 3}
+  - languageCode: es-MX
+    text: Entiendo, pero aún teniendo todo en cuenta, tu casa es maravillosa.
+    voiceClip: {fileID: 8300000, guid: 5c7a8110769991f488e18ce3b2cbddce, type: 3}
+  - languageCode: zh-CN
+    text: 话虽如此，但综合来看，你这里绝对算得上顶尖。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C'est sûr, mais crois-moi, ton « chez-toi » est de loin ce qu'il y a de mieux.
+    voiceClip: {fileID: 8300000, guid: 62b962f77b9ac1542bddd74ec0a86226, type: 3}
+  - languageCode: pl
+    text: No tak, ale podsumowując, twoje mieszkanie należy do ścisłej czołówki.
+    voiceClip: {fileID: 8300000, guid: fc3309a140346b642812c39814f5f6c2, type: 3}
+  - languageCode: vi
+    text: Chắc chắn rồi, nhưng xét trên mọi khía cạnh, vị trí của bạn là ở cấp trên.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sigur, dar, per total, locul tău e în liga de sus.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tentu, tapi dengan segala pertimbangan, tempatmu ini termasuk kelas atas.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo naman, pero kung iisipin, nasa tuktok ang lugar mo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evet ama benim açımdan burası heryerden daha iyi.
+    voiceClip: {fileID: 8300000, guid: dd241cf07075206419b309a0b00780da, type: 3}
+  - languageCode: it
+    text: Certo, ma considerato tutto, il tuo posto è su tutt'altro livello.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To hej, ale aj tak je u teba fakt výnimočne.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Schon, aber alles in allem ist dein Ort absolute Spitzenklasse.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: É, mas, analisando tudo, aqui é um lugar cinco estrelas.
+    voiceClip: {fileID: 8300000, guid: df1f48829834f5849a11f53a98a157c5, type: 3}
+  - languageCode: nl
+    text: Klopt, maar alles bij elkaar is het hier echt geweldig.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でもさ、全体的に見ても君の場所はすごくいいところだよ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Звісно, але з огляду на все, твій дім — найвищий клас.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්, ඒත් හැමදේම හිතලා බැලුවම මෙහෙ නම් හොඳම තැන්වලින් එකක්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 883a67b5a96438140a77aee783935366, type: 2}
+  voiceClip: {fileID: 8300000, guid: 40539deae636acd4aa85bfae8c2b5e92, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e10192b5f2cb592ffc62303c55409cc, type: 3}
+  m_Name: Kiri
+  m_EditorClassIdentifier:
+  characterName: Kiri
+  mainColor: {r: 0.19274472, g: 0.9547169, b: 0.24674273, a: 1}
+  mainColorAlpha: {r: 0, g: 0, b: 0, a: 0}
+  secondaryColor: {r: 0.12941176, g: 0.85490197, b: 0.7842637, a: 1}
+  secondaryColorAlpha: {r: 0, g: 0, b: 0, a: 0}
+  tertiaryColor: {r: 0.047870368, g: 0.19245279, b: 0.025781414, a: 1}
+  textColor: {r: 0.51944077, g: 0.90188676, b: 0.46115336, a: 1}
+  highlight: {r: 0, g: 0, b: 0, a: 0}
+  highlight2: {r: 0, g: 0, b: 0, a: 0}
+  primaryGradientColor: {r: 0.9732301, g: 1, b: 0.0039215684, a: 1}
+  secondaryGradientColor: {r: 0.12941176, g: 0.85490197, b: 0.6887155, a: 1}
+  tertiaryGradientColor: {r: 0.024362564, g: 1, b: 0, a: 1}
+  quaterniaryGradientColor: {r: 0.035848916, g: 1, b: 0.9360042, a: 1}
+  backingColor: {r: 0.86415094, g: 0.86415094, b: 0.86415094, a: 1}
+  backingColor2: {r: 0.8627451, g: 0.8627451, b: 0.8627451, a: 0.29411766}
+  tmpGradient: {fileID: 11400000, guid: a3f90d32404063246a98a5c198baf87b, type: 2}
+  material: {fileID: 2100000, guid: 3d43739f003b9b44290450530e50a0ea, type: 2}

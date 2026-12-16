@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Apple 1 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'll have to ask Mita if I can have one later~
+  localizedText:
+  - languageCode: ru
+    text: Позже спрошу у Миты, если можно будет взять одно~
+    voiceClip: {fileID: 8300000, guid: 94525e40b9e031a4ca6632fbfc39db40, type: 3}
+  - languageCode: pt-PT
+    text: Vou perguntar à Mita se posso comer uma mais tarde~
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Tendré que preguntar luego a Mita si puedo pillar una~
+    voiceClip: {fileID: 8300000, guid: 4d2c6bb9f8d58ea4fa4e6ccc25e41d1a, type: 3}
+  - languageCode: es-MX
+    text: Le preguntaré a Mita si puedo comer una~
+    voiceClip: {fileID: 8300000, guid: 87b342c13791de240b4aebb6f2444771, type: 3}
+  - languageCode: zh-CN
+    text: 待会儿得问问米塔，能不能给我一个~
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Il faudra que je demande à Mita si je peux en prendre une plus tard~
+    voiceClip: {fileID: 8300000, guid: c5a806a42e8d09f4c83129767a76523c, type: 3}
+  - languageCode: pl
+    text: Muszę spytać Mity, czy będę mógł się później poczęstować.
+    voiceClip: {fileID: 8300000, guid: ab68fd344406cc546bfd6692b4359bef, type: 3}
+  - languageCode: vi
+    text: Tôi phải hỏi Mita sau, để xem có xin được một cái không~
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Va trebui să o întreb pe Mita dacă pot lua unul mai târziu~
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nanti aku tanya Mita deh boleh minta satu atau nggak~
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Tatanungin ko si Mita kung pwede akong humingi ng isa mamaya~
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Daha sonra bir tane almak için Mitadan izin alayım.
+    voiceClip: {fileID: 8300000, guid: edf29999a6f74444b8a7baba7389ba56, type: 3}
+  - languageCode: it
+    text: Dopo chiederò a Mita se posso prenderne una~
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Neskôr sa spýtam Mity, či si môžem jedno dať~
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich sollte Mita später fragen, ob ich einen haben darf~
+    voiceClip: {fileID: 8300000, guid: 09a1755b413bf9c46bbcd4dd654a05d5, type: 3}
+  - languageCode: pt-BR
+    text: Vou ter que perguntar para a Mita se posso pegar uma mais tarde~
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Ik zal aan Mita moeten vragen of ik er later een mag hebben~
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あとでミタに一個もらっていいか聞いてみよう
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Пізніше спитаю в Міти, чи можна взяти одне~
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: පස්සේ එකක් ගන්නද කියලා මීටාගෙන් අහමුකෝ~
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 0}
+  voiceClip: {fileID: 8300000, guid: 35cecd987821e7842bb1771f003be38f, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

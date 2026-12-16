@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life1 4 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: How is my place? Now that you've gotten a chance to stay a bit, I mean.
+  localizedText:
+  - languageCode: ru
+    text: И как тебе мой дом? Ну, теперь, когда ты успел тут немного осмотреться, скажем так.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: O que achas da minha casa? Agora que já estás aqui há algum tempo.
+    voiceClip: {fileID: 8300000, guid: f7bd41c6d04ec0b458260a0e7e8c4efb, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Qué te parece mi casa? Ahora que has podido quedarte un rato, quiero decir.
+    voiceClip: {fileID: 8300000, guid: fac4839d0ffd5714aa936467f70e3fb1, type: 3}
+  - languageCode: es-MX
+    text: ¿Que te parece mi casa? Ahora que ya has pasado un rato aquí.
+    voiceClip: {fileID: 8300000, guid: 85814a18779505b4fb8b832ada3b903d, type: 3}
+  - languageCode: zh-CN
+    text: 你觉得我这里怎么样？我是说，你已经在这里待了一阵子了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu trouves ma maison comment ? Maintenant que tu as pu y passer un peu de temps.
+    voiceClip: {fileID: 8300000, guid: c339980c047de5743a3c3a849fd18ace, type: 3}
+  - languageCode: pl
+    text: Jak ci się u mnie podoba? Teraz, kiedy już trochę tu posiedziałeś.
+    voiceClip: {fileID: 8300000, guid: 3fd381dc947beaa4599d1b3715491407, type: 3}
+  - languageCode: vi
+    text: Cậu thấy nhà mình thế nào? Ý mình là, giờ cậu cũng ở đây được một lúc rồi ấy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Cum ți se pare locul meu? Acum că ai apucat să stai puțin, adică.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Gimana tempatku? Maksudku, setelah kamu sempat tinggal sebentar di sini.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kumusta ang lugar ko? Ngayong medyo tumagal-tagal ka na rito, ibig kong sabihin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Göz ucuyla evimi gezme fırsatın oldu, nasıl buldun?
+    voiceClip: {fileID: 8300000, guid: 14002820ab05e4945a08553e90819bb6, type: 3}
+  - languageCode: it
+    text: Che ne pensi di casa mia, ora che hai avuto modo di starci un po’?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ako sa ti u mňa páči? Teraz, keď si tu už nejaký čas pobudol.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wie findest du meinen Ort? Jetzt, wo du ein bisschen hierbleiben konntest, meine ich.
+    voiceClip: {fileID: 8300000, guid: eb713b09134df154394e16cd82562f0d, type: 3}
+  - languageCode: pt-BR
+    text: Agora que você está aqui há um tempo, o que você achou da casa?
+    voiceClip: {fileID: 8300000, guid: eb044c7bffb392d49b40dc553964af9c, type: 3}
+  - languageCode: nl
+    text: Hoe vind je het hier? Nu je hier al een tijdje bent, bedoel ik.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ここはどうですか？少し過ごしてみての感想、というか…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну як тобі в мене? Тепер, коли ти вже трохи тут побув.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මෙහෙ කොහොමද? දැන් ඔයා මෙහෙ ටික වෙලාවක් හිටියනේ, ඒකයි ඇහුවේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 622d9f14d7dec764895f6414e9e47dce, type: 2}
+  voiceClip: {fileID: 8300000, guid: d16a420c4be929443ba0d65156576086, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

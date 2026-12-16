@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 ExitDoor 2 19
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Heh... alright, if you say so.
+  localizedText:
+  - languageCode: ru
+    text: Хех... ладно, если ты так говоришь.
+    voiceClip: {fileID: 8300000, guid: 05d94b37e9288db4b970ae7708d68be9, type: 3}
+  - languageCode: pt-PT
+    text: Heh... 'Tá bem, se assim o dizes.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bueno... está bien, si tu lo dices.
+    voiceClip: {fileID: 8300000, guid: aebcf7e09126d864282408ca17825036, type: 3}
+  - languageCode: es-MX
+    text: Bueno... está bien, si tu lo dices.
+    voiceClip: {fileID: 8300000, guid: 2ab17ffcc3ec7bb4cbda315c232e4dcb, type: 3}
+  - languageCode: zh-CN
+    text: 嘿……好吧，既然你这么说。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oh euh…Hé hé... Je vois… Bon bah si tu le dis.
+    voiceClip: {fileID: 8300000, guid: 98e3f3198ce57834fb5a061cc9a3d207, type: 3}
+  - languageCode: pl
+    text: Heh... no dobra, skoro tak mówisz...
+    voiceClip: {fileID: 8300000, guid: c9f3708a9c90cd44684dc86f3cba829c, type: 3}
+  - languageCode: vi
+    text: Heh... được rồi, nếu em đã nói vậy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Heh... bine, dacă așa spui.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Heh... oke deh kalau kamu bilang begitu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Heh... sige, sabi mo yan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Heh... madem öyle.
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Heh... Va bene, se lo dici tu.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Heh... dobre, ak to hovoríš.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Heh... na gut, wenn du das sagst.
+    voiceClip: {fileID: 8300000, guid: 81aab24bf45610f44a7efc38e29456a7, type: 3}
+  - languageCode: pt-BR
+    text: Heh... tudo bem, se você diz.
+    voiceClip: {fileID: 8300000, guid: c9b5a010d320b094cb5a89ba45180f77, type: 3}
+  - languageCode: nl
+    text: Heh... Oke, als jij het zegt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: はは…そっか。じゃあ安心した。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хех... ну гаразд, якщо ти так кажеш.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හෙහ්… ඔයා එහෙම කියනවා නම් හරි.
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: dbcbb09b2363cb24da3672d73d350d5a, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

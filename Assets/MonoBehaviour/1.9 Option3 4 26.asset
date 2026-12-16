@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 26
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Says a lot about my world, doesn't it~?
+  localizedText:
+  - languageCode: ru
+    text: Многое говорит о моём мире, не правда ли~?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Isso diz muito sobre o meu mundo, não é?~
+    voiceClip: {fileID: 8300000, guid: b483a1e4d5622db4d9cc2b9f05aa078f, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Eso dice mucho de mi mundo, ¿verdad~?
+    voiceClip: {fileID: 8300000, guid: 1b3310a1da656034e9cc172fb7c95676, type: 3}
+  - languageCode: es-MX
+    text: Dice mucho de mi mundo, ¿verdad que sí~?
+    voiceClip: {fileID: 0}
+  - languageCode: zh-CN
+    text: 这倒是挺能说明我的世界有多糟糕，不是吗～？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ça en dit long sur mon monde, tu ne trouves pas~ ?
+    voiceClip: {fileID: 8300000, guid: 93a81a29f26d8304a8f9f3f09c1d9b5c, type: 3}
+  - languageCode: pl
+    text: To chyba sporo mówi o moim świecie, co?
+    voiceClip: {fileID: 8300000, guid: bf08c25f2d95ce24b9f503aa66af7480, type: 3}
+  - languageCode: vi
+    text: Cũng đủ hiểu thế giới của mình ra sao rồi nhỉ?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Spune multe despre lumea mea, nu-i așa~?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Itu menjelaskan banyak hal tentang duniaku, kan~?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Marami ngang sinasabi tungkol sa mundo ko, 'di ba~?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: u, benim dünyam hakkında çok şey söylüyor, değil mi~?
+    voiceClip: {fileID: 8300000, guid: aead6697ff974ec4e9d03b460c0ecd57, type: 3}
+  - languageCode: it
+    text: Questo la dice lunga sul mio mondo, no?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To o mojom svete hovorí dosť, čo?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Sagt einiges über meine Welt aus, oder~?
+    voiceClip: {fileID: 8300000, guid: 1724bcbb550172446a64cf9650b3eb34, type: 3}
+  - languageCode: pt-BR
+    text: Diz muito sobre o meu mundo, não é?
+    voiceClip: {fileID: 8300000, guid: bd60a6b9dd1e0454aa1314e8d7dc4be3, type: 3}
+  - languageCode: nl
+    text: Dat zegt wel wat over mijn wereld, hè?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それって、私の世界のことをよく表してるでしょ？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Багато що говорить про мій світ, чи не так~?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒකෙන් මගේ ලෝකේ ගැන සෑහෙන දෙයක් කියවෙනවා නේද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b60b4ab43503a564e8705bfdee82a5ee, type: 2}
+  voiceClip: {fileID: 8300000, guid: b0486b2f2244ce742b164f7ad9b2401f, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smug
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

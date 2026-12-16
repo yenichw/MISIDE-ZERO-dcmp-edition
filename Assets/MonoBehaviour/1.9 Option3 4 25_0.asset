@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 25
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: and other times? It goes away completely.
+  localizedText:
+  - languageCode: ru
+    text: А в других случаях? Она полностью исчезает.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: E noutros? Vai mesmo embora.
+    voiceClip: {fileID: 8300000, guid: 7effc8beb70da774bad466e0369aa8bc, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...y otras veces... desaparece.
+    voiceClip: {fileID: 8300000, guid: def9f9ad2003bb04eadea84183421aef, type: 3}
+  - languageCode: es-MX
+    text: ...y otras veces... desaparece.
+    voiceClip: {fileID: 8300000, guid: ca4e95d1fe248744a9a34d1b3a11a666, type: 3}
+  - languageCode: zh-CN
+    text: 还有些时候，它会彻底消失。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et d'autres fois ? Plus rien. Elle s'arrête net.
+    voiceClip: {fileID: 8300000, guid: 45cf675559205a8488af6a5e973ebb6a, type: 3}
+  - languageCode: pl
+    text: a innymi razy? Całkowicie znika.
+    voiceClip: {fileID: 8300000, guid: 9274de7c93ca5294a89806d5a478396b, type: 3}
+  - languageCode: vi
+    text: và những lúc khác? Nó biến mất hoàn toàn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Și alteori? Dispare de tot.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Dan di waktu lain? Musiknya hilang sama sekali.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Tapos may times pa na nawawala siya nang tuluyan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Peki ya diğer zamanlarda? Tamamen ortadan kayboluyor.
+    voiceClip: {fileID: 8300000, guid: 7eaec3398bfe3de4ca08f909e9163de9, type: 3}
+  - languageCode: it
+    text: E in altre ancora? Scompare completamente.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: A inokedy? Zmizne úplne.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Und manchmal? Verschwindet es einfach vollständig.
+    voiceClip: {fileID: 8300000, guid: 82871564135e7c24386b8cdc720fc396, type: 3}
+  - languageCode: pt-BR
+    text: E outras vezes? Ela desaparece por completo.
+    voiceClip: {fileID: 8300000, guid: 96f6815c48ccfe547b36f7dcd7c69e99, type: 3}
+  - languageCode: nl
+    text: En soms valt het helemaal weg.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それから、完全に消えてしまうことも…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: а іноді? Вона зникає зовсім.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: තවත් වෙලාවට? ඒක නැත්තටම නැති වෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 5a9a9bd69425a5043a333620dd304587, type: 2}
+  voiceClip: {fileID: 8300000, guid: d3ef96954051cc14dbd346dab639125b, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

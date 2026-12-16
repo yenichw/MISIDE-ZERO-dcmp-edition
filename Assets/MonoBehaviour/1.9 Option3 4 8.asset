@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I know it sounds weird, probably because it's normal to you...
+  localizedText:
+  - languageCode: ru
+    text: Знаю, звучит странно, ведь для тебя это наверняка норма...
+    voiceClip: {fileID: 8300000, guid: 39db559ff643da84aa33e0fe4f73917d, type: 3}
+  - languageCode: pt-PT
+    text: Eu sei que parece estranho, provavelmente é normal para ti…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sé que suena raro, probablemente porque para tí es normal...
+    voiceClip: {fileID: 8300000, guid: b9c086ed2058a2d46998dc1bf2fcaea3, type: 3}
+  - languageCode: es-MX
+    text: Sé que suena raro, probablemente para tí no porque estás acostumbrada...
+    voiceClip: {fileID: 8300000, guid: bf3d5eec1567ea044baa06d4ac601bf0, type: 3}
+  - languageCode: zh-CN
+    text: 我知道这听起来很奇怪，毕竟对你来说这些都很平常……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je sais que ça paraît bizarre, sûrement parce que c'est normal pour toi...
+    voiceClip: {fileID: 8300000, guid: 45c388eaa9e0f7745a56df6ab9c554f4, type: 3}
+  - languageCode: pl
+    text: Wiem, że to brzmi dziwnie. Dla ciebie to pewnie normalne…
+    voiceClip: {fileID: 8300000, guid: 94b7c277569e6fe4a94c569f8a5f8cf8, type: 3}
+  - languageCode: vi
+    text: Mình biết nghe hơi lạ. Với cậu chắc chuyện này bình thường…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Știu că sună ciudat, probabil pentru că pentru tine e normal...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku tahu kedengarannya aneh, mungkin karena ini hal biasa buatmu...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Alam kong kakaiba pakinggan, malamang normal lang sa'yo 'to...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Kulağa garip geldiğini biliyorum, muhtemelen senin için normal olduğu içindir...
+    voiceClip: {fileID: 8300000, guid: ea24713f13ed34044a3764e0cf64d1df, type: 3}
+  - languageCode: it
+    text: Lo so che suona strano. Per te sarà normale…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Viem, znie to divne. Pre te je to asi normálne…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich weiß, es klingt wahrscheinlich komisch, gerade weil das für dich ganz normal ist...
+    voiceClip: {fileID: 8300000, guid: 48df2c014cc6c9f4baa190ec285b762f, type: 3}
+  - languageCode: pt-BR
+    text: Pode parecer estranho, porque talvez para você é algo normal...
+    voiceClip: {fileID: 8300000, guid: d65b35a350288a3498c6d60b0e16f797, type: 3}
+  - languageCode: nl
+    text: Ik weet dat het raar klinkt. Voor jou is het vast heel normaal…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 変に聞こえるかもしれないけどさ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Знаю, звучить дивно, мабуть, тому що для тебе це звичайна річ...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේක ටිකක් අමුතුයි කියලා දන්නවා. ඔයාට නම් මේක සාමාන්‍ය දෙයක් වෙන්න ඇති…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e8fdc5b822e4c7e42ab47df89e9243e8, type: 2}
+  voiceClip: {fileID: 8300000, guid: 8d5c3d7b266f9224b928855a53756d01, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

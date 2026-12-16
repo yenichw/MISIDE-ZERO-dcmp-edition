@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Drawings 4 19
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: No problem at all. If you ever make more, or if you have any more, you should show me!
+  localizedText:
+  - languageCode: ru
+    text: Да не за что. Если у тебя есть ещё рисунки или нарисуешь что-то новое, покажи мне!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: Ora essa. Se tiveres mais desenhos ou fizeres outros, tens de mos mostrar!
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: De nada. Si tienes más dibujos o haces otros, ¡enséñamelos!
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: De nada. Si tienes más dibujos o haces otros, ¡enséñamelos!
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: De rien. Si t’en as d’autres ou que t’en fais de nouveaux, montre-les-moi !
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Nie ma za co. Jak masz jeszcze jakieś rysunki albo zrobisz nowe, pokaż mi je!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Cu drag. Dacă mai ai desene sau mai faci altele, să mi le arăți și mie!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Sama-sama. Kalau masih punya gambar lain atau nanti bikin lagi, tunjukin ke aku, ya!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Walang anuman. Kung may iba ka pang guhit o gagawa ka pa, ipakita mo sa ’kin!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ne demek. Başka çizimlerin varsa ya da yenilerini çizersen, bana da göster!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Gern doch. Wenn du noch mehr hast oder mal wieder was zeichnest, zeig’s mir unbedingt!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: De nada. Se tiver mais desenhos ou fizer outros depois, me mostra!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: どういたしまして。他にも描いた絵があったら、今度見せてよ。新作でも大歓迎！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Та нема за що. Якщо маєш ще малюнки або намалюєш нові, покажи мені!
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 别客气。还有别的画，或者以后画了新的，记得给我看啊！
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Không có gì. Nếu còn tranh khác hay vẽ thêm bức mới, nhớ cho mình xem nhé!
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Figurati. Se ne hai altri o ne fai di nuovi, fammeli vedere!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Niet za čo. Ak máš ďalšie kresby alebo nakreslíš niečo nové, ukáž mi ich!
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Graag gedaan. Als je nog meer tekeningen hebt of nieuwe maakt, laat ze me dan zien!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඕක මොකක්ද. තව චිත්‍ර තියෙනවා නම්, නැත්නම් අලුතෙන් අඳිනවා නම්, මටත් පෙන්නන්න!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4e29d4b309a45d440a02f68368484c76, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

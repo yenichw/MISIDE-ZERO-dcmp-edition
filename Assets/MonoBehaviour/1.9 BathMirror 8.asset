@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 BathMirror 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: No complaints here.
+  localizedText:
+  - languageCode: ru
+    text: Никаких претензий с моей стороны.
+    voiceClip: {fileID: 8300000, guid: fa2bb8ef9937d1447897b2ed3d4968ab, type: 3}
+  - languageCode: pt-PT
+    text: Não me importo nada.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sin problema.
+    voiceClip: {fileID: 8300000, guid: c99efa5a08de0174cab2bbb00eec91f9, type: 3}
+  - languageCode: es-MX
+    text: No, para nada.
+    voiceClip: {fileID: 8300000, guid: 225c44b459abdc64c8996723a49fe039, type: 3}
+  - languageCode: zh-CN
+    text: 我可没什么好抱怨的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Absolument pas !
+    voiceClip: {fileID: 8300000, guid: 61949f846c75ff64fb2c81ff373307b4, type: 3}
+  - languageCode: pl
+    text: Ja nie narzekam.
+    voiceClip: {fileID: 8300000, guid: 5d0e098f032e3504588b03999099d965, type: 3}
+  - languageCode: vi
+    text: Không hề phàn nàn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nicio plângere din partea mea.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nggak ada komplain deh kalau gitu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Wala akong reklamo dito.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Haklısın şikayetçi değilim tabii.
+    voiceClip: {fileID: 8300000, guid: a97236818c560d94eb796ccfb77faa9c, type: 3}
+  - languageCode: it
+    text: Assolutamente no.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nie sú tu žiadne sťažnosti.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich hab nichts dagegen
+    voiceClip: {fileID: 8300000, guid: 8e883be1b0c31f94381231b8b2398c72, type: 3}
+  - languageCode: pt-BR
+    text: Eu que não vou reclamar.
+    voiceClip: {fileID: 8300000, guid: af253555f49c1664c9525f05c2d4b68e, type: 3}
+  - languageCode: nl
+    text: Ik klaag niet.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: うん、全然気にしないかな。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Жодних претензій з мого боку.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මට නම් කිසි ප්‍රශ්නයක් නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 240aeb413f14cd14589c7d1b3940fcc5, type: 2}
+  voiceClip: {fileID: 8300000, guid: 99fcf5e2e261eb34ebca449c7a2b9823, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I mean... aren't you?
+  localizedText:
+  - languageCode: ru
+    text: Ну... А разве нет?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Quer dizer... E não és um?
+    voiceClip: {fileID: 8300000, guid: 679d0a4e060d5bd4ba5b5a023726a26c, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: A ver... ¿no lo eres?
+    voiceClip: {fileID: 8300000, guid: 57ecac46b1056944ba357029c2d6effd, type: 3}
+  - languageCode: es-MX
+    text: ¿Qué pasa?... ¿no lo eres?
+    voiceClip: {fileID: 8300000, guid: 5a88fdd33cf79034b955638eeecf79ec, type: 3}
+  - languageCode: zh-CN
+    text: 我是说……你不就是玩家吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je veux dire... tu n'en es pas un ?
+    voiceClip: {fileID: 8300000, guid: 936ebffe4e2c2ed4480ee1a27e21735d, type: 3}
+  - languageCode: pl
+    text: Znaczy... a nie jesteś nim?
+    voiceClip: {fileID: 8300000, guid: 2a73ae1f3b9311d4fb5dadbe7e0dd04f, type: 3}
+  - languageCode: vi
+    text: Ý tôi là... phải không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Adică... nu ești?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Maksudku... emangnya bukan?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ibig kong sabihin... di ba't ikaw nga?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani... değil misin?
+    voiceClip: {fileID: 8300000, guid: 807d273e9a3c46448bb688f48b77d92f, type: 3}
+  - languageCode: it
+    text: Beh... non lo saresti?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Teda… nie si?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich meine... bist du das nicht?
+    voiceClip: {fileID: 8300000, guid: f947e7cfc035e044f961bcc5ab8b5de5, type: 3}
+  - languageCode: pt-BR
+    text: Mas... você é um, não é?
+    voiceClip: {fileID: 8300000, guid: 334fe2d3eaed7c24f83fed0523c69872, type: 3}
+  - languageCode: nl
+    text: Nou… ben je dat dan niet?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えっと…違うんですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: А що, ні?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඉතින්… ඔයා එහෙම නෙවෙයිද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: ea148c9c087372944aaddce9607401e4, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3107f97424d66234fa0e44ca29e83560, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

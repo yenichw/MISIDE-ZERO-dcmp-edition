@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 5 End 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: STOP-!
+  localizedText:
+  - languageCode: ru
+    text: ПРЕКРАТИ-!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: PARA-!
+    voiceClip: {fileID: 8300000, guid: 71e70c751b646f04f9258b98eaf07d0e, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡PARA-!
+    voiceClip: {fileID: 0}
+  - languageCode: es-MX
+    text: ¡ESPERA-!
+    voiceClip: {fileID: 8300000, guid: d78c05bb2a427324c88d28b6bedf6117, type: 3}
+  - languageCode: zh-CN
+    text: 住手——！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ARRÊTE-!
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Przestań…!
+    voiceClip: {fileID: 8300000, guid: 666e993e6f51f114a8703315a9b52ebd, type: 3}
+  - languageCode: vi
+    text: Dừng lại—!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: OPREȘTE-TE!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: BERHENTI-!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: TUMIGIL KA-!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: DUR-!
+    voiceClip: {fileID: 8300000, guid: d275030b31dec294eae0bd57646f5db3, type: 3}
+  - languageCode: it
+    text: Smettila—!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Prestaň—!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: HÖR AUF-!
+    voiceClip: {fileID: 8300000, guid: 74da59d6444db2744bfd558f3318be1e, type: 3}
+  - languageCode: pt-BR
+    text: PARA...!
+    voiceClip: {fileID: 8300000, guid: fac2b7d1e3c97a84f831bca55ab89fa9, type: 3}
+  - languageCode: nl
+    text: Stop—!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: やめて――！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ПРИПИНИ-!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: නවත්තන්න—!
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 58b4d758301b6be44be338255b9455c3, type: 3}
+  speakerName: Kind
+  delay: 1.5
+  expression: Scared
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

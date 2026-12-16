@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 15
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Oh yeah! I liked reading stories, especially as a kid.
+  localizedText:
+  - languageCode: ru
+    text: О, да! Мне нравилось читать рассказы, особенно в детстве.
+    voiceClip: {fileID: 8300000, guid: dd11ad368e9ac3240b745333fc36a0fa, type: 3}
+  - languageCode: pt-PT
+    text: Oh, sim! Eu gostava de ler histórias em miúdo.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Claro! Me encantaba leer historias, sobre todo cuando era un niño.
+    voiceClip: {fileID: 8300000, guid: a26c885ec238a0d4f981a63acb987efa, type: 3}
+  - languageCode: es-MX
+    text: ¡Obvio! De niño me encantaban los cuentos.
+    voiceClip: {fileID: 8300000, guid: be9a36929e145fb47ab4e285f6fefabc, type: 3}
+  - languageCode: zh-CN
+    text: 当然！我喜欢读故事，尤其是小时候。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bien sûr ! J'adorais les contes quand j'étais gosse.
+    voiceClip: {fileID: 8300000, guid: ebd63c6cf4c115f48a25fc83313e6deb, type: 3}
+  - languageCode: pl
+    text: Pewnie! Uwielbiałem czytać powieści. Zwłaszcza za dzieciaka.
+    voiceClip: {fileID: 8300000, guid: 138886b46b780f94fbce099b7520b8f6, type: 3}
+  - languageCode: vi
+    text: À có chứ! Tôi thích đọc truyện, nhất là khi còn bé.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Oh, da! Îmi plăcea să citesc povești, mai ales când eram mic.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Oh iya! Aku suka baca cerita, apalagi waktu kecil.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ah oo! Mahilig ako magbasa ng kuwento, lalo na noong bata pa ako.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Oh evet! Hikaye kitaplarını okumayı çok severdim, özellikle çocuk iken.
+    voiceClip: {fileID: 8300000, guid: 7e53bb825b8aa9449b5c3a3f7014fcad, type: 3}
+  - languageCode: it
+    text: Oh, sì! Specialmente da bambino.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ach áno! Rád som čítal príbehy, najmä ako malý.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Oh ja! Geschichten habe ich gerne gelesen, besonders als Kind.
+    voiceClip: {fileID: 8300000, guid: 0ab29699665258142a35f9065d0b1745, type: 3}
+  - languageCode: pt-BR
+    text: Ah, sim! Eu gostava de ler, principalmente quando era criança.
+    voiceClip: {fileID: 8300000, guid: 78a3ca5212ae6ab4f80cd7c0f3a25e86, type: 3}
+  - languageCode: nl
+    text: Oh ja, als kind las ik veel verhalen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あぁ、もちろん！子どもの頃は物語を読むのが好きだったよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: О так! Я любив читати історії, особливо в дитинстві.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්! පොඩි කාලේ මම කතා පොත් කියවන්න හරි ආසයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 95e614a74717cc54f99f7289d074fc70, type: 2}
+  voiceClip: {fileID: 8300000, guid: b2445f34bcc6fe24ebf17581006737f7, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 4
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

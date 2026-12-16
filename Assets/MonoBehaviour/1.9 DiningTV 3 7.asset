@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 DiningTV 3 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Oh, I see.
+  localizedText:
+  - languageCode: ru
+    text: Вот так.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Ah, estou a ver.
+    voiceClip: {fileID: 8300000, guid: 2a0c3411d0af4fc45997c914581895ca, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ah, ya veo.
+    voiceClip: {fileID: 8300000, guid: 346a441cef7eae1478ea155ba1e2dcca, type: 3}
+  - languageCode: es-MX
+    text: Oh, entiendo.
+    voiceClip: {fileID: 8300000, guid: a27cd69899dcf794d901b49acf085bc9, type: 3}
+  - languageCode: zh-CN
+    text: 哦，我明白了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mh, je vois.
+    voiceClip: {fileID: 8300000, guid: 6a06a9e2e2c32da499c695aa17ed9a08, type: 3}
+  - languageCode: pl
+    text: O, rozumiem...
+    voiceClip: {fileID: 8300000, guid: ea594d76b9562934da2a6886d4c9b661, type: 3}
+  - languageCode: vi
+    text: Ồ, tôi hiểu rồi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Oh, înțeleg.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Oh, begitu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ahh.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Oh, anladım.
+    voiceClip: {fileID: 8300000, guid: e044138c6a974f34596831418fcdcd7b, type: 3}
+  - languageCode: it
+    text: Oh, capisco.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Aha, už chápem.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Oh, verstehe.
+    voiceClip: {fileID: 8300000, guid: bbd69724fa586b54093915be42bea272, type: 3}
+  - languageCode: pt-BR
+    text: Ah, entendi.
+    voiceClip: {fileID: 8300000, guid: 257b970b366fda846b5eaf9acb3b7e5c, type: 3}
+  - languageCode: nl
+    text: O, zo.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: なるほど。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: А, зрозуміло.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ආ, තේරුණා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 5595cae13c2afcf49954f1ccde791bf2, type: 2}
+  voiceClip: {fileID: 8300000, guid: cd6b5fd4712e4b843a1fd3a1b22ad6f6, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

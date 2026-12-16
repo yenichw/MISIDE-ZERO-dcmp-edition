@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: What about it?
+  localizedText:
+  - languageCode: ru
+    text: А что не так?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: E então?
+    voiceClip: {fileID: 8300000, guid: 7cf52a6c948084444ae58703557cc672, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Y qué pasa con eso?
+    voiceClip: {fileID: 8300000, guid: 21b0a4508be828c488e45b3b974ea339, type: 3}
+  - languageCode: es-MX
+    text: ¿Que tiene?
+    voiceClip: {fileID: 8300000, guid: 515aaf88aece92247a4a630563240999, type: 3}
+  - languageCode: zh-CN
+    text: 怎么了？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oh euh d'accord ?
+    voiceClip: {fileID: 8300000, guid: e9aa131e96064e04bbf3922ff52ef1af, type: 3}
+  - languageCode: pl
+    text: A co z nim?
+    voiceClip: {fileID: 8300000, guid: dc9b5fe36f0639541bed5665afbe0dad, type: 3}
+  - languageCode: vi
+    text: Thì sao?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Și?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Emangnya kenapa?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ano naman?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Eee, yani?
+    voiceClip: {fileID: 8300000, guid: b3966080531fdcd42b74214b4a0f81b5, type: 3}
+  - languageCode: it
+    text: E quindi?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: A čo s tým?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Und?
+    voiceClip: {fileID: 8300000, guid: eec46474032d9d543a8194e6e375a9b6, type: 3}
+  - languageCode: pt-BR
+    text: E daí?
+    voiceClip: {fileID: 8300000, guid: df08cabea40b8384e82db2a5eac71021, type: 3}
+  - languageCode: nl
+    text: Hoezo?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それがどうかしたの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: І що з того?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඉතින්?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 0}
+  voiceClip: {fileID: 8300000, guid: 8e5617d0071635f41aa92afe8dc11251, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

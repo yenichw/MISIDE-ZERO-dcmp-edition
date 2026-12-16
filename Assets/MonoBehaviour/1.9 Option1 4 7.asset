@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Sodium is the label for salt in food. To be specific, it's a chemical found inside of salt.
+  localizedText:
+  - languageCode: ru
+    text: Натрий - это обозначение соли в еде. Точнее, это химическое вещество, содержащееся в соли.
+    voiceClip: {fileID: 8300000, guid: 5d7765a9fb9bbf64ba9f0f228f6c5b2f, type: 3}
+  - languageCode: pt-PT
+    text: O sódio é o nome do sal da comida. Para ser mais específicio, é um químico que se encontra no sal.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: El sodio es el nombre que se le da a la sal en la comida. Concretamente, es un componente químico que tiene la sal.
+    voiceClip: {fileID: 8300000, guid: 8f09fb4d8e2ac5e418e53cc4e521168c, type: 3}
+  - languageCode: es-MX
+    text: El sodio es la sal en la comida. Para ser precisos, es el químico que está dentro de la sal.
+    voiceClip: {fileID: 8300000, guid: b9928ad513510774a8395bca22301180, type: 3}
+  - languageCode: zh-CN
+    text: 钠就是食物中盐分所含的成分。准确来说，它是盐里的一种化学元素。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: En gros, le sodium, c’est ce qu’il y a dans le sel des aliments. Pour être précis, c'est un composant chimique du sel.
+    voiceClip: {fileID: 8300000, guid: 28b3cd00768d1744caf997d64953f71c, type: 3}
+  - languageCode: pl
+    text: Sód to nazwa soli w żywności. Mówiąc dokładniej, jest to substancja chemiczna znajdująca się w soli.
+    voiceClip: {fileID: 8300000, guid: 0472323486ffd0d4aa560b1b0ada5d35, type: 3}
+  - languageCode: vi
+    text: Natri là nhãn hiệu cho muối trong thực phẩm. Cụ thể hơn, đó là một chất hóa học được tìm thấy bên trong muối.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sodiul este eticheta pentru sare din alimente. Pentru a fi specific, este o substanță chimică găsită în interiorul sării.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Natrium itu label buat garam di makanan. Spesifiknya, itu zat kimia yang ada di dalam garam.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Isang label para sa asin yung sodium. In short, isa siyang chemical na mahahanap sa asin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sodyum tuzun içerisinde bulunan bir maddedir, daha doğrusu bir kimyasal madde.
+    voiceClip: {fileID: 8300000, guid: bae8416e95c052149a2e9a3b624de0e5, type: 3}
+  - languageCode: it
+    text: Il sodio è il termine usato sulle etichette alimentari per indicare il sale. Per essere più precisi, è un elemento chimico contenuto nel sale.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Na obaloch jedla sa uvádza sodík. Presnejšie je to jeden z prvkov, ktoré tvoria soľ.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Natrium ist im Grunde die Bezeichnung für den Salzgehalt in Lebensmitteln. Genauer gesagt ist es ein chemischer Stoff, der im Salz enthalten ist.
+    voiceClip: {fileID: 8300000, guid: 570edda1171e4ea43aa53e380ed0b345, type: 3}
+  - languageCode: pt-BR
+    text: Cloreto de sódio é o nome quimico do sal de cozinha. Mais especificamente, é uma substância química encontrada no sal.
+    voiceClip: {fileID: 8300000, guid: 3128d475c9008214d9ee8889bbabffcd, type: 3}
+  - languageCode: nl
+    text: Op voedingsetiketten staat vaak natrium. Dat is een van de elementen waar zout uit bestaat.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 塩分は食べ物の中の塩のこと。具体的に言うと、塩の中に含まれる化学物質だよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Натрій — це позначка солі в їжі. Точніше, це хімічна речовина, що міститься в солі.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: කෑම පැකට්වල ලුණු ගැන කියද්දි සෝඩියම් කියලා දානවා. හරියටම කිව්වොත්, සෝඩියම් කියන්නේ ලුණුවල තියෙන මූලද්‍රව්‍යයක්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: df768c0971a8a9b4283198573201e244, type: 2}
+  voiceClip: {fileID: 8300000, guid: 4abc26aaf2e221a4b92f53dcea332425, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

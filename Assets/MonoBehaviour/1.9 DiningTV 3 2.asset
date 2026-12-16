@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 DiningTV 3 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Do you not like it?
+  localizedText:
+  - languageCode: ru
+    text: Тебе не нравится?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Não gostas dela?
+    voiceClip: {fileID: 8300000, guid: 8462c3037db73c64fa01539310607d18, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿No te gusta?
+    voiceClip: {fileID: 8300000, guid: af9d869f5fb7534489e07cad5684d6fb, type: 3}
+  - languageCode: es-MX
+    text: ¿No te gusta?
+    voiceClip: {fileID: 8300000, guid: 95798e94c1217b94fa57025088815b67, type: 3}
+  - languageCode: zh-CN
+    text: 你不喜欢吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Elle ne te plaît pas ?
+    voiceClip: {fileID: 8300000, guid: f4ea9f1fea02bcb4382984fd501b9e03, type: 3}
+  - languageCode: pl
+    text: Nie podoba ci się?
+    voiceClip: {fileID: 8300000, guid: 9be0811f69743ea49b02df24c54cbef9, type: 3}
+  - languageCode: vi
+    text: Bạn không thích nó à?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu-ți place?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu nggak suka?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi mo ba nagustuhan?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Beğenmedin mi?
+    voiceClip: {fileID: 8300000, guid: 5f267956b6dbcc24f90c1e728d814ecc, type: 3}
+  - languageCode: it
+    text: Non ti piace?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nepáči sa ti?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Gefällt er dir nicht?
+    voiceClip: {fileID: 8300000, guid: 6bdef097c234e6e4dbbe1c61393ac9fd, type: 3}
+  - languageCode: pt-BR
+    text: Você não gosta?
+    voiceClip: {fileID: 8300000, guid: a4ad2b48729db0948aba5538d81beaa2, type: 3}
+  - languageCode: nl
+    text: Vind je hem niet mooi?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 気に入りませんでしたか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тобі не подобається?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා ඒකට කැමති නැද්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 8999e14f5f2a5d445b20301e4af46608, type: 2}
+  voiceClip: {fileID: 8300000, guid: d2b1a18f6d05a064490b45fde1fc23b4, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

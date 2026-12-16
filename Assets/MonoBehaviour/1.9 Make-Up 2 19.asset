@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Make-Up 2 19
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Nope... it'd just be a normal makeup table.
+  localizedText:
+  - languageCode: ru
+    text: Нет... это будет обычный туалетный столик.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Noppe... Seria só uma mesa de maquilhagem.
+    voiceClip: {fileID: 8300000, guid: 68448cb116ff1a649bac272dbad948fd, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No... solo sería el típico maquillaje.
+    voiceClip: {fileID: 8300000, guid: acf1d73f536cf844bbe1a8e540100c6a, type: 3}
+  - languageCode: es-MX
+    text: No... no pasaría nada, sería maquillaje normal.
+    voiceClip: {fileID: 8300000, guid: 5dcd858e63f08874f80b7e10be5ab2bd, type: 3}
+  - languageCode: zh-CN
+    text: 没错……它就只是张普通的梳妆台。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Absolument... Ce serait une simple coiffeuse ordinaire.
+    voiceClip: {fileID: 8300000, guid: 975b9474eff52904f8e976a236113a0e, type: 3}
+  - languageCode: pl
+    text: Nie… to byłaby po prostu najzwyklejsza toaletka do makijażu.
+    voiceClip: {fileID: 8300000, guid: 27815dfa12d7a4c4498b0d4100e81875, type: 3}
+  - languageCode: vi
+    text: Không... nó chỉ là một chiếc bàn trang điểm bình thường thôi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu... ar fi doar o masă obișnuită de machiaj.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nggak... itu cuma bakal jadi meja rias biasa.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi... normal makeup table lang si'ya.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hayır. O zaman dümdüz bi makyaj masası olurdu.
+    voiceClip: {fileID: 8300000, guid: 28a6571dc1dd04a468ab6800f9cdef2c, type: 3}
+  - languageCode: it
+    text: No... per te sarebbe solo semplice trucco.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nie... bol by to len obyčajný kozmetický stolík.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nein... es wäre einfach nur ein ganz normaler Schminktisch.
+    voiceClip: {fileID: 8300000, guid: 8644b3b0e26412247999c4c636f97d6e, type: 3}
+  - languageCode: pt-BR
+    text: Não... seria só uma mesa de maquiagem normal.
+    voiceClip: {fileID: 8300000, guid: eb87e74d642c94e4e93f8c871edf1f73, type: 3}
+  - languageCode: nl
+    text: Nope... het zou gewoon een normale makeuptafel zijn.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いいえ、普通のメイク台としてしか使えませんよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ні... це був би звичайний туалетний столик.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: බෑ… ඒක සාමාන්‍ය මේක්අප් මේසයක් විතරයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b8bb620d77330214c8a5360c969a8d02, type: 2}
+  voiceClip: {fileID: 8300000, guid: 4fad1cb2cd2d3ac4d88766dc96529d39, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloMita 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Yeah! That.
+  localizedText:
+  - languageCode: ru
+    text: Ага! Именно так.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Sim! Isso.
+    voiceClip: {fileID: 8300000, guid: 5406a8f70c88c4f4fbd7bc51d0068ce3, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Si! Lo has clavado.
+    voiceClip: {fileID: 8300000, guid: 10f369ffe2c86cf4a9d52cc13f05efec, type: 3}
+  - languageCode: es-MX
+    text: ¡Si! Exacto
+    voiceClip: {fileID: 8300000, guid: 779da2813fb98304d91f2c53502b7fcf, type: 3}
+  - languageCode: zh-CN
+    text: 对！就是这个意思。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oui ! Très monotone.
+    voiceClip: {fileID: 8300000, guid: 8ec2a70972547ae49ab9e85f901e7275, type: 3}
+  - languageCode: pl
+    text: Tak! Dokładnie.
+    voiceClip: {fileID: 8300000, guid: 32821b108bb5fe34cb2f9badd694c108, type: 3}
+  - languageCode: vi
+    text: Vâng! Nó đó.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Da! Asta.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Iya! Itu maksudku.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo tama!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Aynen!
+    voiceClip: {fileID: 8300000, guid: efaddb6630f4b9947a4d6b1c451704b0, type: 3}
+  - languageCode: it
+    text: Esatto!.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Áno! To.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ja! Genau das.
+    voiceClip: {fileID: 8300000, guid: 46a620b6d6979e745a8ad5c250903979, type: 3}
+  - languageCode: pt-BR
+    text: É! Isso.
+    voiceClip: {fileID: 8300000, guid: 14dd460aa19b381439e1aecc0d177d3d, type: 3}
+  - languageCode: nl
+    text: Ja! Dat.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: はい、まさにそれです！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ага! Саме так.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්! ඒක තමයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 26e1b1acba05c1043acf184f927458db, type: 2}
+  voiceClip: {fileID: 8300000, guid: a804cccb22a40bf44a2a41ff12c2178f, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

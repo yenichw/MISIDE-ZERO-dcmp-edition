@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 22
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Not... willingly. Not in the way you're probably thinking of.
+  localizedText:
+  - languageCode: ru
+    text: Не... по своей воле. Не в том смысле, что ты мог подумать.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Não... Quando quero. Não da forma que deves estar a pensar.
+    voiceClip: {fileID: 8300000, guid: 652da7ee93d6626419fa5b49c1b0b3b4, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: A mi voluntad... no. No de la forma que seguramente estás pensando.
+    voiceClip: {fileID: 8300000, guid: e398ecda00ca026428774290d3796fd2, type: 3}
+  - languageCode: es-MX
+    text: No... a voluntad. No de la forma en la que seguro estás pensando.
+    voiceClip: {fileID: 8300000, guid: bd9ccc5ba8e9fda4cbae1426db561744, type: 3}
+  - languageCode: zh-CN
+    text: 不能……至少不能像你想的那样随心所欲地改变。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Pas... volontairement. En tout cas, pas de la manière dont tu l'imagines.
+    voiceClip: {fileID: 8300000, guid: 87821c6b5cf4e584ba4059a1d94b8889, type: 3}
+  - languageCode: pl
+    text: Nie z własnej woli... i nie w taki sposób, jak możesz sobie wyobrażać.
+    voiceClip: {fileID: 8300000, guid: 970e4152a10485d4c825083618825ee6, type: 3}
+  - languageCode: vi
+    text: Không... tự nguyện. Không phải theo cách mà bạn có thể đang nghĩ tới.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu... de bunăvoie. Nu în felul în care probabil te gândești.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nggak secara sengaja. Nggak seperti yang kamu bayangin.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi... hindi naman kusa. Hindi sa paraan na iniisip mo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hayır... istem dışı oluyor. Muhtemelen senin düşündüğün şekilde çalışmıyor.
+    voiceClip: {fileID: 8300000, guid: 1c08571aa8c6d6d4aa33003fbb092fce, type: 3}
+  - languageCode: it
+    text: Non... a mio piacimento. Non nel modo che pensi tu.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nie… na povel. Aspoň nie tak, ako si asi predstavuješ.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nicht... freiwillig. Zumindest nicht so, wie du wahrscheinlich denkst.
+    voiceClip: {fileID: 8300000, guid: 8da637245109f494e838874dddf4318e, type: 3}
+  - languageCode: pt-BR
+    text: Não... por livre e espontânea vontade. Não da maneira que você provavelmente está pensando.
+    voiceClip: {fileID: 8300000, guid: 3f7748dda5ed68a43a0788de61f846ce, type: 3}
+  - languageCode: nl
+    text: Niet… op commando. Niet zoals jij waarschijnlijk bedoelt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 自分の意思では…できません。多分あなたの想像している通りのやり方ではないんです
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Не... за власним бажанням. Не так, як ти, мабуть, думаєш.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මට ඕනැ වුණ ගමන් නම්… බෑ. ඔයා හිතන විදිහට නම් නෙවෙයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 3e123f457f529c643b92ebcd3bd11047, type: 2}
+  voiceClip: {fileID: 8300000, guid: d05188c3f337a8841b2a509b7ca58206, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

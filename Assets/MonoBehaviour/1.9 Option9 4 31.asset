@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 31
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Yeah. Especially because you're here.
+  localizedText:
+  - languageCode: ru
+    text: Да. Тем более что ты здесь.
+    voiceClip: {fileID: 8300000, guid: 17f20ceb8900cda49935e4e73e07cb8a, type: 3}
+  - languageCode: pt-PT
+    text: Sim. Especialmente porque estás aqui.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sí. Y especialmente porque estás tú aquí.
+    voiceClip: {fileID: 8300000, guid: 36b5063f54f6a914cbede3917cf08b7f, type: 3}
+  - languageCode: es-MX
+    text: Sí. Y especialmente porque tú estas aquí.
+    voiceClip: {fileID: 8300000, guid: 79217bdddff6777488493e14bc729e7b, type: 3}
+  - languageCode: zh-CN
+    text: 没错。尤其是因为你也在这里。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Y a pas photo. Et puis, t'es là, donc ça change tout.
+    voiceClip: {fileID: 8300000, guid: 4e4d2b28bbd88bd49aa6bb68fd39026c, type: 3}
+  - languageCode: pl
+    text: Tak. Zwłaszcza, że ty tu jesteś.
+    voiceClip: {fileID: 8300000, guid: b414e4318e569634f8fc0ce4e4173a18, type: 3}
+  - languageCode: vi
+    text: Vâng. Đặc biệt là vì bạn đang ở đây.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Da. Mai ales pentru că ești tu aici.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Iya. Apalagi karena ada kamu di sini.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo. Lalo na't nandito ka.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evet. Özellikle de sen burada olduğun için.
+    voiceClip: {fileID: 8300000, guid: 1843a485ff5f8db4db6627de1a167ca0, type: 3}
+  - languageCode: it
+    text: Sì, specialmente perché tu sei qui.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Hej. Hlavne preto, že si tu ty.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ja. Vor allem, weil du hier bist.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: É sim. Principalmente porque você está aqui.
+    voiceClip: {fileID: 8300000, guid: 8f34586c8ce2edf44ba9c1c773bca458, type: 3}
+  - languageCode: nl
+    text: Ja. Vooral omdat jij hier bent.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 特に…君がここにいるから
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Так. Тим паче що ти тут.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්. විශේෂයෙන්ම ඔයා මෙහෙ ඉන්න නිසා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 5b00dca15bef3d2418eab64f126ccaed, type: 2}
+  voiceClip: {fileID: 8300000, guid: e7e726547cb6632409e297ea71c81215, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Love
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stereo22 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It's only natural you'd want to get acquainted with an unfamiliar environment.
+  localizedText:
+  - languageCode: ru
+    text: Вполне естественно, что ты хочешь познакомиться с незнакомой обстановкой.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: É natural que queiras conhecer um ambiente em que nunca estiveste.
+    voiceClip: {fileID: 8300000, guid: 5f1f60072db7e82418d32d440acce258, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Es normal que quieras explorar un entorno desconocido.
+    voiceClip: {fileID: 8300000, guid: 7c385eeb39f21d44682d6fdcb73c2672, type: 3}
+  - languageCode: es-MX
+    text: Es normal volverse curioso en un entorno tan desconocido para ti.
+    voiceClip: {fileID: 8300000, guid: 205d4a1632a7dee4ba81f7def4b3559e, type: 3}
+  - languageCode: zh-CN
+    text: 想要熟悉一个陌生的环境，这是很自然的事。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C’est tout à fait normal de vouloir explorer un endroit qu'on ne connaît pas.
+    voiceClip: {fileID: 8300000, guid: 6bf7ceb0e2586544491986ee9740e642, type: 3}
+  - languageCode: pl
+    text: To normalne, że chcesz się zapoznać z nieznanym ci terenem.
+    voiceClip: {fileID: 8300000, guid: e95957a8aca69d645944dd845412dd22, type: 3}
+  - languageCode: vi
+    text: Việc bạn muốn làm quen với một môi trường xa lạ là điều tự nhiên.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: E firesc să vrei să te familiarizezi cu un mediu necunoscut.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Wajar aja kalau kamu ingin tahu soal lingkungan yang asing.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Natural lang na gusto mong alamin ang mga bagay na hindi pamilyar.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yabancı bir ortama alışmak istemen çok doğal.
+    voiceClip: {fileID: 8300000, guid: 47e3afb4ccdcf7f4f8867920e2e123f5, type: 3}
+  - languageCode: it
+    text: Volevi solo abituarti ad un ambiente estraneo.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Je úplne prirodzené, že sa chcete zoznámiť s neznámym prostredím.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Es ist ganz natürlich, dass du dich in einer fremden Umgebung erst einmal umsiehst.
+    voiceClip: {fileID: 8300000, guid: 3320da6125adbad42b7efd83f5e25bd9, type: 3}
+  - languageCode: pt-BR
+    text: É natural querer se sentir em casa em um ambiente desconhecido.
+    voiceClip: {fileID: 8300000, guid: 57e186979b108d240bd087653a0747c7, type: 3}
+  - languageCode: nl
+    text: Het is begrijpelijk dat je bekend wil worden met een onbekende omgeving.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 見知らぬ場所なら、いろいろ触ってみたくなるのは当然ですから！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Цілком природно, що ти хочеш освоїтися в незнайомій обстановці.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: නුහුරු තැනකට ආවම වටපිටේ බලන්න හිතෙන එක සාමාන්‍යයිනේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: ecd00fba688923943bd2278e63966f90, type: 2}
+  voiceClip: {fileID: 8300000, guid: 797077041d202de4a81c1e36388a6401, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

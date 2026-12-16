@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 21
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Then again, I don't really have other places to reference, do I...?
+  localizedText:
+  - languageCode: ru
+    text: С другой стороны, мне ведь больше не с чем сравнить, верно...?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Mas pronto, não tenho referências de outros lugares, não é?
+    voiceClip: {fileID: 8300000, guid: 1c377931431112d4dac797d631c1a698, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aunque, claro, tampoco tengo otros sitios con los que compararlo, ¿verdad...?
+    voiceClip: {fileID: 8300000, guid: bff3b5544e4530a4ab73f04b34c64bac, type: 3}
+  - languageCode: es-MX
+    text: Pero como ya dije, no conozco otros sitios para comparar, ¿o si...?
+    voiceClip: {fileID: 8300000, guid: ad7c874e1e011854b8198c964c5994ce, type: 3}
+  - languageCode: zh-CN
+    text: 话又说回来，我也没什么其他地方可以拿来比较，不是吗……？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Après, je n'ai pas vraiment d'autres points de comparaison, pas vrai... ?
+    voiceClip: {fileID: 8300000, guid: e4dfea6c413c31745a20d00c1af4a050, type: 3}
+  - languageCode: pl
+    text: Ale też nie bardzo mam inne mieszkania do porównania, nie?
+    voiceClip: {fileID: 8300000, guid: fe8ac67ddc3f4024a9b68eddb865694a, type: 3}
+  - languageCode: vi
+    text: Một lần nữa, tôi thực sự không có nơi nào khác để tham khảo, phải không...?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Pe de altă parte, nu prea am cu ce să compar, nu-i așa...?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi ya sekali lagi, aku nggak punya tempat lain buat dibandingin, kan...?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero wala naman akong ibang lugar na pwedeng pag-reference-an, 'di ba?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Gerçi kıyas yapabielceğim başka bir yer de yok zaten..
+    voiceClip: {fileID: 8300000, guid: 7cbff3356e7ecdb408dd4783333349b7, type: 3}
+  - languageCode: it
+    text: D’altra parte, non è che abbia altri posti con cui fare un confronto...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Lenže ja to vlastne nemám s čím porovnať, však…?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Andererseits habe ich auch keine anderen Orte, mit denen ich ihn vergleichen könnte, oder...?
+    voiceClip: {fileID: 8300000, guid: 0d743d8259d232a41aadb9475f068b7f, type: 3}
+  - languageCode: pt-BR
+    text: Mas eu meio que não tenho referência de outros lugares, tenho...?
+    voiceClip: {fileID: 8300000, guid: 2fd5d8120eddf4d47bd9c00b6ec7eecd, type: 3}
+  - languageCode: nl
+    text: Al heb ik natuurlijk geen andere plek om het mee te vergelijken…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: とはいえ、比べられる場所が他にあるわけでもないんですが…。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хоча мені ж, по суті, нема з чим порівнювати, правда...?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හැබැයි මට මේක සසඳන්න වෙන තැනක් නෑනේ…?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 3c687489fda81b24a8de101896719063, type: 2}
+  voiceClip: {fileID: 8300000, guid: 042bb3bcfad1fe944be53d5670b40a81, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

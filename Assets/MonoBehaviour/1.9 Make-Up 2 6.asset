@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Make-Up 2 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'm glad you asked, actually.
+  localizedText:
+  - languageCode: ru
+    text: Я рада, что ты спросил, честно.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Por acaso, ainda bem que perguntaste.
+    voiceClip: {fileID: 8300000, guid: 9e490065def44f9458dd3ebf70d85b39, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: De hecho, me alegra que preguntes.
+    voiceClip: {fileID: 8300000, guid: 34ff93e3a1da61f4d873bafc2dfdb735, type: 3}
+  - languageCode: es-MX
+    text: Me alegra que preguntes.
+    voiceClip: {fileID: 8300000, guid: 1dcf77d8a4484e64e8a1168fc3095380, type: 3}
+  - languageCode: zh-CN
+    text: 你问得正好。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je suis contente que tu poses la question, justement !
+    voiceClip: {fileID: 8300000, guid: d755ce9acd8e1974a9214c5a6caad656, type: 3}
+  - languageCode: pl
+    text: W sumie, cieszę się że zapytałeś.
+    voiceClip: {fileID: 8300000, guid: 990632e7b87655944a8736baad00e99d, type: 3}
+  - languageCode: vi
+    text: Thật mừng vì anh đã hỏi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mă bucur că ai întrebat.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku senang kamu tanya itu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Buti nalang nagtanong ka.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sorman güzel oldu aslında.
+    voiceClip: {fileID: 8300000, guid: 2c1d085f1f5d483408f145438315c2ac, type: 3}
+  - languageCode: it
+    text: Grazie per la domanda.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Som rád, že si sa vlastne spýtal.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ganz ehrlich, ich bin froh, dass du fragst.
+    voiceClip: {fileID: 8300000, guid: 89e20284e6eb7a641a406e0870bbe3d7, type: 3}
+  - languageCode: pt-BR
+    text: Na verdade, fico feliz que tenha perguntado.
+    voiceClip: {fileID: 8300000, guid: 5f650a73db1b9e740ad018aea6b745e6, type: 3}
+  - languageCode: nl
+    text: Wat fijn dat je dat vraagt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いい質問ですね。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я рада, що ти спитав, насправді.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා ඒක ඇහුව එක හොඳයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 592d3f5ba5a9f5747b5a011bffe9547e, type: 2}
+  voiceClip: {fileID: 8300000, guid: d4ac63670074378418ffd94803359c72, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

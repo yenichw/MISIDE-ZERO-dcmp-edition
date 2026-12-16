@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Vent 4 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Still, that's a kind of vent you see in stealth or horror games.
+  localizedText:
+  - languageCode: ru
+    text: И всё же такую решётку обычно видишь в стелс или хоррор играх.
+    voiceClip: {fileID: 8300000, guid: 3d8d48f24e056ff4caeb93dee52e1e94, type: 3}
+  - languageCode: pt-PT
+    text: Este é o tipo de ventilação que vês em jogos de ação ou terror.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aun así, es el típico conducto que ves en juegos de sigilo o de terror.
+    voiceClip: {fileID: 8300000, guid: 4af9b49fb840bcc45beb67f3f50bd982, type: 3}
+  - languageCode: es-MX
+    text: Igual, ese tipo de ventilación parece sacada de un juego de sigilo o terror.
+    voiceClip: {fileID: 8300000, guid: 7d0e7042182c3474c993479d84b313a5, type: 3}
+  - languageCode: zh-CN
+    text: 不过，这种通风口通常只会出现在潜行游戏或恐怖游戏里。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: N'empêche, c'est le genre de conduit qu'on voit dans les jeux d'infiltration ou d'horreur.
+    voiceClip: {fileID: 8300000, guid: 539ca729820804b40b52d82f61815607, type: 3}
+  - languageCode: pl
+    text: Mimo wszystko takie otwory widuje się w skradankach albo horrorach.
+    voiceClip: {fileID: 8300000, guid: 892f536dcd7be1a428ee495f77623998, type: 3}
+  - languageCode: vi
+    text: Mà loại lỗ thông gió này hay thấy trong game lén lút hoặc kinh dị ấy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Totuși, e genul de ventilație pe care o vezi în jocuri de stealth sau horror.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi tetap saja, itu jenis ventilasi yang biasa ada di game stealth atau horor.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero, pang-stealth o horror games yung ganyang vent.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yinede bu tarz havalandırmaları genelde gerilim ve korku oyunlarında görüyorum.
+    voiceClip: {fileID: 8300000, guid: 467cd568dffce6845ab7ebf6191fe783, type: 3}
+  - languageCode: it
+    text: Comunque una presa così la vedi nei giochi stealth o horror.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale také šachty bývajú v stealth hrách alebo hororoch.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Trotzdem ist das genau die Art von Lüftung, die man in Stealth oder Horrorspielen sieht.
+    voiceClip: {fileID: 8300000, guid: 7adbf7a66986c2842b2f25b32a3d3447, type: 3}
+  - languageCode: pt-BR
+    text: Ainda assim, é o tipo de saída de ventilação de jogo de terror de furtividade.
+    voiceClip: {fileID: 8300000, guid: e577a0a8a1c549143ab97e3aaed53743, type: 3}
+  - languageCode: nl
+    text: Zo’n opening zie je normaal alleen in sluipgames of horrorgames.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でもさ…こういう換気口ってステルスゲームとかホラーゲームで見るやつだよな。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хоча такі вентиляційні проходи зазвичай бувають у стелс- або хорор-іграх.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මොනවා වුණත් මේ වගේ වා කවුළු තියෙන්නේ හොරෙන් යන ගේම්වල හරි හොරර් ගේම්වල හරි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 223321d87a73f8244b004e597cbc680a, type: 2}
+  voiceClip: {fileID: 8300000, guid: 0342497839f87554d8f0ca2d25b2246e, type: 3}
+  speakerName: Kiri
+  delay: 0.5
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

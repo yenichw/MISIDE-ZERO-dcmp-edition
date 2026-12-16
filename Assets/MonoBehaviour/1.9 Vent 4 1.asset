@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Vent 4 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Pretty large vent for a bathroom, don't you think?
+  localizedText:
+  - languageCode: ru
+    text: Довольно крупная вентиляционная решётка для ванной, тебе не кажется?
+    voiceClip: {fileID: 8300000, guid: c0ecba65fe7dea541b7f61b0705a07a1, type: 3}
+  - languageCode: pt-PT
+    text: Ventilação grande para uma casa de banho, não?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Menuda rejilla de ventilación más grande para un baño, ¿no crees?
+    voiceClip: {fileID: 8300000, guid: 498101ece62f8d6479263a8662072cae, type: 3}
+  - languageCode: es-MX
+    text: La ventilación del baño es muy grande, ¿no crees?
+    voiceClip: {fileID: 8300000, guid: 49f907d911edf9c458a7f98419765d8a, type: 3}
+  - languageCode: zh-CN
+    text: 浴室的通风口也太大了吧，你不觉得吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Elle est pas un peu énorme pour une salle de bain ?
+    voiceClip: {fileID: 8300000, guid: 119d94d3e1fcb9047bac5c80571d4e08, type: 3}
+  - languageCode: pl
+    text: Spory ten otwór wentylacyjny jak na łazienkę, nie sądzisz?
+    voiceClip: {fileID: 8300000, guid: 7fef5e1965b59564ebdcc0b1e90109ac, type: 3}
+  - languageCode: vi
+    text: Lỗ thông gió trong phòng tắm to thật, cậu không thấy thế à?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ventilație cam mare pentru o baie, nu crezi?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ventilasinya lumayan gede buat ukuran kamar mandi ya?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Medyo malaking vent para sa banyo, 'di ba?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Banyo için epey büyük bir havalandırma, sence?
+    voiceClip: {fileID: 8300000, guid: 685aa01a520eb9143808a4e68d012ec3, type: 3}
+  - languageCode: it
+    text: Bella grande questa presa d’aria per un bagno, non trovi?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Na kúpeľňu je to dosť veľká vetracia šachta, nemyslíš?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ziemlich große Lüftung für ein Badezimmer, findest du nicht?
+    voiceClip: {fileID: 8300000, guid: 4b438221b8fd8ac45be0d90e47a7bdb4, type: 3}
+  - languageCode: pt-BR
+    text: Uma saída de ventilação bem grande para um banheiro, não acha?
+    voiceClip: {fileID: 8300000, guid: f1d762e3059e1204680f72eb73de35b2, type: 3}
+  - languageCode: nl
+    text: Best groot ventilatiegat voor een badkamer, vind je niet?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 浴室にしてはずいぶん大きい換気口だね。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Як на ванну, вентиляція тут доволі велика, тобі не здається?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: නාන කාමරේකට මේ වා කවුළුව ටිකක් ලොකුයි නේද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c24ad8740ad889a49bfd720052d6e550, type: 2}
+  voiceClip: {fileID: 8300000, guid: 7876cc6a17173ec498baae7587b70752, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

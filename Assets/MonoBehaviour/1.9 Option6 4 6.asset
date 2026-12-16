@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option6 4 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Ask away then.
+  localizedText:
+  - languageCode: ru
+    text: Ну давай.
+    voiceClip: {fileID: 8300000, guid: 00521e7cecfc5214ba7b2edae19aeba0, type: 3}
+  - languageCode: pt-PT
+    text: Força, pergunta.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Pues pregunta lo que quieras.
+    voiceClip: {fileID: 8300000, guid: edb5d47f9c5af944eb082f55ccf9e38d, type: 3}
+  - languageCode: es-MX
+    text: Pregunta, sin miedo.
+    voiceClip: {fileID: 8300000, guid: 100c85f6466372e46bb543eae1c1a1a8, type: 3}
+  - languageCode: zh-CN
+    text: 那就尽管问吧。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je t'écoute, alors. Vas-y.
+    voiceClip: {fileID: 8300000, guid: 9a33814059135a94286d130964ef0b7c, type: 3}
+  - languageCode: pl
+    text: Pytaj śmiało.
+    voiceClip: {fileID: 8300000, guid: 2a7223e39dbe5ce4392ff1ed72634926, type: 3}
+  - languageCode: vi
+    text: Hỏi đi rồi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Întreabă-mă atunci.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tanyakan saja.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sige, tanong ka lang.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tamam sor o zaman.
+    voiceClip: {fileID: 8300000, guid: 6904633b81fb76e4c818229b8887f3dc, type: 3}
+  - languageCode: it
+    text: Allora, chiedi pure.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tak sa pýtaj.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Dann frag ruhig.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Pode falar.
+    voiceClip: {fileID: 8300000, guid: 040e67feaa65af0438bc4b63bb350b0c, type: 3}
+  - languageCode: nl
+    text: Vraag maar raak.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いいよ、なんでも聞いて。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну питай.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එහෙනම් අහන්නකෝ.
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 60e3bf5b7f843044aadf344ca42244b1, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

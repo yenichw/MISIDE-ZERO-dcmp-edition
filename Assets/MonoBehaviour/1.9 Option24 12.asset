@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option24 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: That's the best time to leave.
+  localizedText:
+  - languageCode: ru
+    text: Это самый подходящий момент, чтобы уйти.
+    voiceClip: {fileID: 8300000, guid: 5e5d0c4df17731549b4ac1393293e0c5, type: 3}
+  - languageCode: pt-PT
+    text: que é hora de ir embora.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: es el mejor momento para marcharme.
+    voiceClip: {fileID: 8300000, guid: 658185fcf85412b4fbc1fbeedb8ab5b9, type: 3}
+  - languageCode: es-MX
+    text: Es el momento justo para despedirse.
+    voiceClip: {fileID: 8300000, guid: 75c22ab99e33fe6458acf12a4bee3cf9, type: 3}
+  - languageCode: zh-CN
+    text: 就是最适合离开的时机。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: c'est le moment idéal pour s'éclipser.
+    voiceClip: {fileID: 8300000, guid: bb803294bc23344488e4e4eaa242ad56, type: 3}
+  - languageCode: pl
+    text: to najlepiej się zbierać.
+    voiceClip: {fileID: 8300000, guid: 33618260ec8eb45438f7c69e9c2bd493, type: 3}
+  - languageCode: vi
+    text: …thì đó là lúc nên về.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ăla e cel mai bun moment să plec.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: itu waktu terbaik buat pamit.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: yun na yung best time umalis.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Gitmenin en uygun zaman olduğunu düşündüm.
+    voiceClip: {fileID: 8300000, guid: f9cdcdc091c6ccf4b8ead3b982ddfda4, type: 3}
+  - languageCode: it
+    text: …sia il momento migliore per andare.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …je najvyšší čas ísť.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: am besten geht.
+    voiceClip: {fileID: 8300000, guid: 9bd042a297902e749b76c6ed46ad1675, type: 3}
+  - languageCode: pt-BR
+    text: Seja a hora de ir embora.
+    voiceClip: {fileID: 8300000, guid: 4d347800cf4b2734ba4367a6878e398a, type: 3}
+  - languageCode: nl
+    text: …het tijd is om te gaan.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 帰るのが一番自然かなって思うんだよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: найкраще вже йти.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …යන්න හොඳම වෙලාව ඒක කියලා මම හිතනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 1b509f1ad52ec644296f3270a9288726, type: 2}
+  voiceClip: {fileID: 8300000, guid: dd5cfe6b24cf8b64388de96ee4bebf1c, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

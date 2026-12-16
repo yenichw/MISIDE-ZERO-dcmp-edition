@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 2 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Outside the house... there is stuff, but it's not tangeable.
+  localizedText:
+  - languageCode: ru
+    text: Вне дома... есть вещи, но они не материальны.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Fora de casa... Há coisas, mas não tangíveis.
+    voiceClip: {fileID: 8300000, guid: 9d13d1258905e6748877d2f7c4f86758, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Fuera de la casa... hay cosas, pero no son tangibles.
+    voiceClip: {fileID: 8300000, guid: 1855adefa3a46dd4e88956a3963d8f2d, type: 3}
+  - languageCode: es-MX
+    text: Afuera de la casa... hay cosas, pero no son tangibles.
+    voiceClip: {fileID: 8300000, guid: 10718648faa7b914db915b041d60a387, type: 3}
+  - languageCode: zh-CN
+    text: 房子外面……虽然也有东西，但它们并不能被触碰。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Disons qu'à l’extérieur de la maison... Il y a des choses, mais... elles ne sont pas tangibles.
+    voiceClip: {fileID: 8300000, guid: c627d37a259087d49894170dcc55ea0b, type: 3}
+  - languageCode: pl
+    text: Na zewnątrz... też są różne rzeczy, ale są nienamacalne.
+    voiceClip: {fileID: 8300000, guid: 5743068a817132b478581d2268bca038, type: 3}
+  - languageCode: vi
+    text: Bên ngoài nhà... có đồ đạc, nhưng không thể nắm bắt được.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: În afara casei... există ceva, dar nu e tangibil.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Di luar rumah... ada sesuatu, tapi nggak nyata.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sa labas ng bahay... may mga bagay din, pero hindi sila nahahawakan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evin dışarısında da... bir cisim var, ama onunla etkileşime geçemiyorsun.
+    voiceClip: {fileID: 8300000, guid: 394b5dca77dbd5d46961bd2713095748, type: 3}
+  - languageCode: it
+    text: Fuori questa casa... è pieno di roba, ma non è tangibile.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Mimo domu... sú veci, ale nie sú hmatateľné.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Außerhalb des Hauses... gibt es auch etwas. Aber es ist nicht greifbar.
+    voiceClip: {fileID: 8300000, guid: 29995ffd5929ae947b526c80697b585a, type: 3}
+  - languageCode: pt-BR
+    text: Fora da casa tem... algumas coisas, mas elas não são tangíveis.
+    voiceClip: {fileID: 8300000, guid: eadb9be0d505c0f439a75bc1b78718d8, type: 3}
+  - languageCode: nl
+    text: Buiten het huis is ook van alles, maar dat kun je niet aanraken.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 家の外には物はあるけど、触れることはできません。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Поза будинком... дещо є, але воно невідчутне.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ගෙදරෙන් එළියෙත් දේවල් තියෙනවා… ඒත් ඒවා අල්ලන්න බෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 6ad97aeef9a9ce246abf7614a4e68f8f, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3fb57ff2b7fa52245a8542b0db41722f, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 23
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Speaking of water, I frequently get thirsty, and-
+  localizedText:
+  - languageCode: ru
+    text: 'Говоря о воде: меня часто мучает жажда, и...'
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Falando em água, fico muitas vezes com sede, e-
+    voiceClip: {fileID: 8300000, guid: b53e70c38d482b646b380379c2b3c4f6, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Hablando de agua, siempre tengo sed y-
+    voiceClip: {fileID: 8300000, guid: 3bd2cd8e837c9a74fa3a671f3d7dd618, type: 3}
+  - languageCode: es-MX
+    text: De hecho, suelo tener sed muy seguido y—
+    voiceClip: {fileID: 8300000, guid: 747ef57209220e34b8aef9c28cc4be5b, type: 3}
+  - languageCode: zh-CN
+    text: 说到喝水，我经常会觉得口渴，而且——
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et en parlant d’eau, j’ai souvent soif, et-
+    voiceClip: {fileID: 8300000, guid: fee7fb0e1d8873746a7092dadb6c1310, type: 3}
+  - languageCode: pl
+    text: Apropos wody, często chce mi się pić, i-
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Nhắc đến nước, tôi thường xuyên cảm thấy khát nước, và-
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Apropo de apă, mi se face des sete, și-
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ngomong-ngomong soal air, aku juga sering merasa haus, dan-
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pagdating sa tubig, palagi akong nauuhaw, at
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hazır su demişken, bayağı susadım ve-
+    voiceClip: {fileID: 8300000, guid: 7ab3e8289a778cf4fba34f21fb24874e, type: 3}
+  - languageCode: it
+    text: Parlando di acqua, sono spesso assetata-
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Keď už sme pri vode, bývam dosť často smädná a…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: 'Und wo wir gerade von Wasser sprechen: Ich habe auch oft Durst, und-'
+    voiceClip: {fileID: 8300000, guid: 4d1002f489b993146bec2e36247fd5f6, type: 3}
+  - languageCode: pt-BR
+    text: Falando em água, eu sinto muita sede e...
+    voiceClip: {fileID: 8300000, guid: 1bed38636607c3144b02a265d7814230, type: 3}
+  - languageCode: nl
+    text: Over water gesproken, ik heb vaak dorst, en—
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そういえば、私はよく喉が渇いてそれで…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: 'До речі про воду: мене часто мучить спрага, і...'
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: වතුර ගැන කිව්වම, මට නිතරම තිබහ එනවා, ඒ වගේම—
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: fa5b4651c7c793b429aad24ec3481824, type: 2}
+  voiceClip: {fileID: 8300000, guid: a4f5b30673c8ead48a9bb9294d1854fe, type: 3}
+  speakerName: Kind
+  delay: 0.25
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

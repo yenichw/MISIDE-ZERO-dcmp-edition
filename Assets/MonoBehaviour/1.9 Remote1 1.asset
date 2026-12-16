@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Remote1 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Mmm...
+  localizedText:
+  - languageCode: ru
+    text: Ммм...
+    voiceClip: {fileID: 8300000, guid: 53f95dec6f058224fa71c33c1253111f, type: 3}
+  - languageCode: pt-PT
+    text: Hmmm...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Mmm...
+    voiceClip: {fileID: 8300000, guid: bc0cdfa04a7aa6d498c310a10011485e, type: 3}
+  - languageCode: es-MX
+    text: Mmm...
+    voiceClip: {fileID: 8300000, guid: df1e6a13761812147839b6f6259794ea, type: 3}
+  - languageCode: zh-CN
+    text: 嗯……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mmh...
+    voiceClip: {fileID: 8300000, guid: 6bdf712e1e95f844c885fc6be26104e0, type: 3}
+  - languageCode: pl
+    text: Mmm...
+    voiceClip: {fileID: 8300000, guid: c830a908687adb040affc9a905c8f26f, type: 3}
+  - languageCode: vi
+    text: Mmm...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mmm...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Mmm...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Mmm...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Mmm...
+    voiceClip: {fileID: 8300000, guid: 509f9ef29ee0ce84fafd1c642ae98b7d, type: 3}
+  - languageCode: it
+    text: Mmm...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Mmm...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Mmm...
+    voiceClip: {fileID: 8300000, guid: 202bc7e5d9bc05c4f9305563a0bca162, type: 3}
+  - languageCode: pt-BR
+    text: Hmm....
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Mmm...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: うーん…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: М-м...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හ්ම්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 966203ca6773d4c42b7a592fa0d7517e, type: 2}
+  voiceClip: {fileID: 8300000, guid: 08a9308e7e98dd444afd69b5354eeaae, type: 3}
+  speakerName: Kiri
+  delay: 1.25
+  expression:
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

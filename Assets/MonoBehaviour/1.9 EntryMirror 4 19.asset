@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 EntryMirror 4 19
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...could you maybe do it without me in the house?
+  localizedText:
+  - languageCode: ru
+    text: ...может, ты могла бы сделать это, когда меня не будет тут?
+    voiceClip: {fileID: 8300000, guid: b21f712b9c439d344861e4b42cf58758, type: 3}
+  - languageCode: pt-PT
+    text: … Podes testá-la quando eu não estiver cá?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...¿podrías hacerlo sin que yo esté aquí?
+    voiceClip: {fileID: 8300000, guid: ca61024404bc1aa44af2e24d1e693e9c, type: 3}
+  - languageCode: es-MX
+    text: …¿podrías hacerlo cuando yo no esté en la casa?
+    voiceClip: {fileID: 8300000, guid: 2b01af9f36f106a4eb41644964b17576, type: 3}
+  - languageCode: zh-CN
+    text: ……你能不能等我不在家时再做实验？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ... Tu pourrais peut-être faire ça quand je ne serai pas là ?
+    voiceClip: {fileID: 8300000, guid: ccdeb45cb8c6a7141a4513e8395ab6c3, type: 3}
+  - languageCode: pl
+    text: …a mogłabyś to zrobić wtedy, kiedy mnie tu nie będzie?
+    voiceClip: {fileID: 8300000, guid: e86dde5f8992e904fa47e7257c1e14bf, type: 3}
+  - languageCode: vi
+    text: …cậu thử lúc mình không có trong nhà được không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...ai putea, poate, s-o faci fără mine în casă?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...bisa nggak lakuin itu pas aku lagi nggak di rumah?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...pwede bang gawin mo yun na wala ako sa bahay?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ...bunu ben yokken yapsan daha mı iyi olur?
+    voiceClip: {fileID: 8300000, guid: e721d65401c6e2446b6a3739d9eefc90, type: 3}
+  - languageCode: it
+    text: …potresti farlo quando non sono in casa?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …mohla by si to skúsiť, keď tu nebudem?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...könntest du das vielleicht machen, wenn ich nicht im Haus bin?
+    voiceClip: {fileID: 8300000, guid: c7e207703b2aab7488ea1962b61e0356, type: 3}
+  - languageCode: pt-BR
+    text: ...será que você poderia fazer isso sem eu estar em casa?
+    voiceClip: {fileID: 8300000, guid: bd33221ad33cef646a9d869e0e05f500, type: 3}
+  - languageCode: nl
+    text: …zou je dat misschien kunnen doen als ik hier niet ben?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …できれば俺が家にいない時にやってよ？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...можеш тільки зробити це, коли мене не буде вдома?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …මම ගෙදර නැති වෙලාවක ඒක කරන්න පුළුවන්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d2018642b0b42c748a39b00b69f29391, type: 2}
+  voiceClip: {fileID: 8300000, guid: 88c98fd6cbfe57247b81faa142638d94, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

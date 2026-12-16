@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 PC 2 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Huh... that's cool.
+  localizedText:
+  - languageCode: ru
+    text: Хм... прикольно.
+    voiceClip: {fileID: 8300000, guid: c84a450960fcb7e48b1524849b83b052, type: 3}
+  - languageCode: pt-PT
+    text: Huh… Isso é fixe.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ah... qué guay.
+    voiceClip: {fileID: 8300000, guid: b6f1fa0ae3715fb48ba1d644fdf04338, type: 3}
+  - languageCode: es-MX
+    text: Ah… qué envidia.
+    voiceClip: {fileID: 8300000, guid: eb8b7d936d4227a4194041c92b1d7165, type: 3}
+  - languageCode: zh-CN
+    text: 哦……挺酷的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ah... euh ok, stylé.
+    voiceClip: {fileID: 8300000, guid: c60b4a20bddc5644a997592a0f22c5a6, type: 3}
+  - languageCode: pl
+    text: O… niezłe.
+    voiceClip: {fileID: 8300000, guid: e6e7079d63e674743b8879f2c7d87b8e, type: 3}
+  - languageCode: vi
+    text: Ồ… hay đấy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Hm... tare.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Wah... keren tuh.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Huh... astig yun.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Vay... bu havalıymış.
+    voiceClip: {fileID: 8300000, guid: 7a5dce93d52a62d469b7eb570d2e9b77, type: 3}
+  - languageCode: it
+    text: Ah… niente male.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Aha… to je super.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hm... das ist cool.
+    voiceClip: {fileID: 8300000, guid: 7d96a2106d3421142893e1bfcc937743, type: 3}
+  - languageCode: pt-BR
+    text: Hum... que legal.
+    voiceClip: {fileID: 8300000, guid: 63c358fd90b163144be2de0b4d008535, type: 3}
+  - languageCode: nl
+    text: O… best slim.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: へえ…それは面白いな。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хм... прикольно.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ආ… මරුනේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 40210f6cc9f49ce4397e7d40a872e97a, type: 2}
+  voiceClip: {fileID: 8300000, guid: e693b519004e40a4e86cf87a8a23b1c0, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

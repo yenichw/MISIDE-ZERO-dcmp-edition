@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fb4563a6cfb0f67a808627acf3841a3, type: 3}
+  m_Name: KiriTile
+  m_EditorClassIdentifier:
+  stepInterval: 0.65
+  volume: 0.15
+  pitchMin: 0.8
+  pitchMax: 1
+  footstepClips:
+  - {fileID: 8300000, guid: e7a506006a84a6c45b6a8a6b6f499ad8, type: 3}
+  - {fileID: 8300000, guid: 3e2212162fee1584e9735c76351bdaf4, type: 3}
+  - {fileID: 8300000, guid: 81608b2475da06740877952987273958, type: 3}
+  - {fileID: 8300000, guid: a78ad008b972abd4281c41ed62ded835, type: 3}
+  - {fileID: 8300000, guid: 493ee0008160f4c41822dba84c431d0a, type: 3}

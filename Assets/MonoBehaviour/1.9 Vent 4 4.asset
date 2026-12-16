@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Vent 4 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Are bathroom vents not supposed to be this large?
+  localizedText:
+  - languageCode: ru
+    text: А разве решётка не должна быть такой большой?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: A ventilação não costuma ser assim tão grande?
+    voiceClip: {fileID: 8300000, guid: abadee61f18079c4caa87d2bd8050bc6, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿No se supone que las rejillas de baño no son tan grandes?
+    voiceClip: {fileID: 8300000, guid: 067f3794e4622744fbca50e232953ea3, type: 3}
+  - languageCode: es-MX
+    text: ¿Se supone que la ventilación de baño sea más pequeña?
+    voiceClip: {fileID: 8300000, guid: 37bd76705c66f6d4ab06d0266d77d36d, type: 3}
+  - languageCode: zh-CN
+    text: 浴室的通风口不应该这么大吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Les bouches d'aération ne sont pas censées être comme ça, d'habitude ?
+    voiceClip: {fileID: 8300000, guid: a829c068eb15c8648b271b10155a0656, type: 3}
+  - languageCode: pl
+    text: A otwory wentylacyjne w łazienkach nie powinny być takie duże?
+    voiceClip: {fileID: 8300000, guid: 273233df26376aa4d90e4da55b62f7de, type: 3}
+  - languageCode: vi
+    text: Lỗ thông gió trong phòng tắm không thường to thế này à?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Gurile de aerisire din baie nu ar trebui să fie atât de mari?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Memangnya ventilasi kamar mandi nggak boleh segede ini?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi ba dapat ganyan kalaki ang vent sa banyo?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Banyo havalandırmaları bu kadar büyük olmuyor mu?
+    voiceClip: {fileID: 8300000, guid: 3c114faab41f2954ab65461cb6c1319c, type: 3}
+  - languageCode: it
+    text: Le prese d’aria in bagno di solito non sono così grandi?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nemá byť vetrací otvor v kúpeľni taký veľký?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Sind Badezimmerlüftungen nicht normalerweise so groß?
+    voiceClip: {fileID: 8300000, guid: 257f25eb7d0fefa4987e9a12cdfc68a5, type: 3}
+  - languageCode: pt-BR
+    text: Saídas de ventilação de banheiro não deveriam ser tão grandes assim?
+    voiceClip: {fileID: 8300000, guid: 08a0c0562886e5a4dbaa6f1f22e05cb3, type: 3}
+  - languageCode: nl
+    text: Zijn ventilatiegaten in badkamers meestal kleiner dan?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: え？浴室の換気口ってこんなものじゃないんですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: А хіба вентиляційні решітки у ванній не мають бути такими великими?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: නාන කාමරවල වා කවුළු මෙච්චර ලොකු නැද්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 73e18200e52e62648aecf6265611f09b, type: 2}
+  voiceClip: {fileID: 8300000, guid: a72964e45bff59a43840307cf89d9c22, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

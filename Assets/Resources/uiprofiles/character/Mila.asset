@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e10192b5f2cb592ffc62303c55409cc, type: 3}
+  m_Name: Mila
+  m_EditorClassIdentifier:
+  characterName: Mila
+  mainColor: {r: 0.48235297, g: 0.60447425, b: 1, a: 1}
+  mainColorAlpha: {r: 0.7647059, g: 0.48235294, b: 1, a: 0.60784316}
+  secondaryColor: {r: 0.25882354, g: 0.87058824, b: 0.9607843, a: 1}
+  secondaryColorAlpha: {r: 0.25882354, g: 0.87058824, b: 0.9607843, a: 0.60784316}
+  tertiaryColor: {r: 0.13868885, g: 0.041060843, b: 0.2754717, a: 0.60784316}
+  textColor: {r: 0.71018255, g: 0.5672125, b: 0.8867924, a: 1}
+  highlight: {r: 0, g: 0, b: 0, a: 0}
+  highlight2: {r: 0, g: 0, b: 0, a: 0}
+  primaryGradientColor: {r: 0.78335786, g: 0.6094339, b: 1, a: 1}
+  secondaryGradientColor: {r: 0.5566037, g: 1, b: 0.98918545, a: 1}
+  tertiaryGradientColor: {r: 0.78431374, g: 0.60784316, b: 1, a: 1}
+  quaterniaryGradientColor: {r: 0.6039216, g: 0.99215686, b: 0.9843137, a: 1}
+  backingColor: {r: 1, g: 1, b: 1, a: 1}
+  backingColor2: {r: 1, g: 1, b: 1, a: 0.29411766}
+  tmpGradient: {fileID: 0}
+  material: {fileID: 0}

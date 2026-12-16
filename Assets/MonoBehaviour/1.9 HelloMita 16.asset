@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloMita 16
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'm Mita.
+  localizedText:
+  - languageCode: ru
+    text: Я Мита.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Sou a Mita.
+    voiceClip: {fileID: 8300000, guid: b8333bd3454f52045b60cc0718a03985, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Soy Mita.
+    voiceClip: {fileID: 8300000, guid: 291dfe819a4f43f4595a7dd7ab9a7ecf, type: 3}
+  - languageCode: es-MX
+    text: Soy Mita.
+    voiceClip: {fileID: 8300000, guid: de39b607916784648b6a05066f35d85b, type: 3}
+  - languageCode: zh-CN
+    text: 我叫米塔。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Moi, c’est Mita.
+    voiceClip: {fileID: 8300000, guid: 35f99fc657b7b824c86984e60f69106c, type: 3}
+  - languageCode: pl
+    text: Jestem Mita.
+    voiceClip: {fileID: 8300000, guid: f333045dbf4f47042826f9935c90f20d, type: 3}
+  - languageCode: vi
+    text: Em là Mita
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Eu sunt Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ako si Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ben Mita.
+    voiceClip: {fileID: 8300000, guid: 5efd13a83d1b463458e98ec0690b33a5, type: 3}
+  - languageCode: it
+    text: Io sono Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ja som Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich bin Mita.
+    voiceClip: {fileID: 8300000, guid: 05f7041c522197646bd34d32fac9ba1e, type: 3}
+  - languageCode: pt-BR
+    text: Eu sou a Mita.
+    voiceClip: {fileID: 8300000, guid: 1e91732b24ad4bd42af32f2c09a89837, type: 3}
+  - languageCode: nl
+    text: Ik ben Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 私はミタです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я - Міта.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම මීටා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 24a4263e877db1d40b22b4400382db9a, type: 2}
+  voiceClip: {fileID: 8300000, guid: ab07729a6435a6a4884dc0eb95cb3347, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

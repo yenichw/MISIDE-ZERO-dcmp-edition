@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Wardrobe 4 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I just meant like... what if there's a dungeon or something behind it?
+  localizedText:
+  - languageCode: ru
+    text: Я просто имел в виду... вдруг за ним скрывается какое-нибудь подземелье или что-то ещё?
+    voiceClip: {fileID: 8300000, guid: e90cae205c016624c83e55b92f14089e, type: 3}
+  - languageCode: pt-PT
+    text: Só queria, tipo… E se houver uma masmorra atrás dele ou algo assim?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Solo pensaba... ¿y si hay un calabozo o algo detrás?
+    voiceClip: {fileID: 8300000, guid: 5d91aa999cc7ec54d84ae00dbec94e0b, type: 3}
+  - languageCode: es-MX
+    text: Solo digo... ¿y si hay una mazmorra o algo detrás?
+    voiceClip: {fileID: 8300000, guid: d77655b1356dbfe45ac84132a4e68be6, type: 3}
+  - languageCode: zh-CN
+    text: 我只是想……万一衣柜后面藏着什么地下室之类的呢？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je me disais juste... et s'il y avait un genre de donjon caché derrière.
+    voiceClip: {fileID: 8300000, guid: 4f885fbd806faeb4e871fb1869e1df19, type: 3}
+  - languageCode: pl
+    text: Chodziło mi o to, że… a co, jeśli za nią jest jakiś loch?
+    voiceClip: {fileID: 8300000, guid: 66dbbad344648ca439eaf3a3f53956ec, type: 3}
+  - languageCode: vi
+    text: Ý mình chỉ là… lỡ sau tủ có hầm ngục gì thì sao?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mă refeream, gen... dacă e un dungeon sau ceva în spatele lui?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Maksudku itu... gimana kalau ada penjara bawah tanah atau semacamnya di balik ini?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ibig ko lang sabihin... paano kung may dungeoon sa likod nun?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani.. Arkasında zindana açılan bir kapı olduğu ihtimalini düşündüm..
+    voiceClip: {fileID: 8300000, guid: 3e741b37f5523cc49b474a30b93f7f27, type: 3}
+  - languageCode: it
+    text: Intendevo solo… e se dietro ci fosse un sotterraneo o qualcosa del genere?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Len mi napadlo… čo ak je za ňou nejaké podzemie alebo čosi podobné?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich meine nur... was, wenn sich dahinter ein Dungeon oder so befindet?
+    voiceClip: {fileID: 8300000, guid: dc657c3318a8dac4eb980bc0a4da0d97, type: 3}
+  - languageCode: pt-BR
+    text: Eu só pensei, tipo... e se tiver uma masmorra ou algo assim atrás dele?
+    voiceClip: {fileID: 8300000, guid: 3dbd87e011b810743808d1d9a158eca9, type: 3}
+  - languageCode: nl
+    text: Ik bedoelde gewoon… stel dat er een kerker achter zit of zo?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あの「ナルニア国物語」みたいに
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я просто подумав... а раптом за ним якесь підземелля чи щось таке?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම කිව්වේ… ඕක පිටිපස්සේ හිරගෙයක් වගේ දෙයක් තිබුණොත් කියලා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 9040d559ee869c64e91bccb943120377, type: 2}
+  voiceClip: {fileID: 8300000, guid: 27f805c32ac96624a9936bb140462f34, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Nervous
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

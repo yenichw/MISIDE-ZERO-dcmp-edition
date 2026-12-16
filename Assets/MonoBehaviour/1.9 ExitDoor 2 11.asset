@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 ExitDoor 2 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: As a player, I'm sure I can leave.
+  localizedText:
+  - languageCode: ru
+    text: Как игрок, я уверен, что могу уйти.
+    voiceClip: {fileID: 8300000, guid: 643faddf338a643439fe4bb42b5156f5, type: 3}
+  - languageCode: pt-PT
+    text: Como jogador, devo conseguir sair daqui.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Como jugador, supongo que por poder, puedo irme.
+    voiceClip: {fileID: 8300000, guid: 257159e99e21c9f438f59ab3b2460e8e, type: 3}
+  - languageCode: es-MX
+    text: Como jugador, estoy seguro que puedo irme.
+    voiceClip: {fileID: 8300000, guid: 9b150502ac54b60429693919edd98c7d, type: 3}
+  - languageCode: zh-CN
+    text: 作为玩家，我肯定能离开这里。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: En tant que joueur, je peux sortir quand je veux.
+    voiceClip: {fileID: 8300000, guid: 1a65bc9b570f3ca4cb254d99f27b4d30, type: 3}
+  - languageCode: pl
+    text: Jako gracz, jestem pewny, że mogę stąd wyjść.
+    voiceClip: {fileID: 8300000, guid: d07005b4fb64ac143baac2e53fbdf011, type: 3}
+  - languageCode: vi
+    text: Là một người chơi, tôi chắc chắn rằng tôi có thể rời.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ca jucător, sunt sigur că pot pleca.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Sebagai pemain, aku yakin aku bisa pergi.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Bilang player, Sigurado ako na makakaalis ako.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bir oyuncu olarak buradan çıkabileceğime eminim.
+    voiceClip: {fileID: 8300000, guid: eabcb9b69d874e445a4eafb6fca9776f, type: 3}
+  - languageCode: it
+    text: Come giocatore, io posso andarmene quando voglio.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ako hráč som si istý, že môžem odísť.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Als Spieler kann ich bestimmt einfach gehen.
+    voiceClip: {fileID: 8300000, guid: 596f407137bf7c44693dcee04063a058, type: 3}
+  - languageCode: pt-BR
+    text: Como jogador, tenho certeza de que consigo sair.
+    voiceClip: {fileID: 8300000, guid: 778f8afc7abc73f469a8653bcb060120, type: 3}
+  - languageCode: nl
+    text: Ik kan altijd het spel verlaten.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: プレイヤーとしては、外に出ても問題ないはずだし
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Як гравець, я певен, що можу піти.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම ක්‍රීඩකයෙක්නේ. මට නම් මෙතනින් යන්න පුළුවන් ඇති.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 3dbe472f40449cb469f0c03e6f898f9e, type: 2}
+  - {fileID: 11400000, guid: 3dbe472f40449cb469f0c03e6f898f9e, type: 2}
+  voiceClip: {fileID: 8300000, guid: b9c79cf495a7f2a4f9673b344d6caedf, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Neutral
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Cooking 3 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Although... I just realized my mistake.
+  localizedText:
+  - languageCode: ru
+    text: Но... я только что осознала свою ошибку.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Embora... Tenha percebido agora uma falha minha.
+    voiceClip: {fileID: 8300000, guid: 49482b6131b358248b549244f1b8b01a, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aunque... acabo de darme cuenta de mi error.
+    voiceClip: {fileID: 8300000, guid: c98f971350d2ad243a8a69a0177caa5e, type: 3}
+  - languageCode: es-MX
+    text: Dios... Ahora que me acuerdo.
+    voiceClip: {fileID: 8300000, guid: 8f950a155cb47914ca2136de6357be6f, type: 3}
+  - languageCode: zh-CN
+    text: 不过……我刚刚才发现自己犯了个错。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Quoique... je viens de me rendre compte d'un truc...
+    voiceClip: {fileID: 8300000, guid: 511a6b64b02cda54f82c9fb825780fa8, type: 3}
+  - languageCode: pl
+    text: Chociaż... właśnie zauważyłam swoją pomyłkę.
+    voiceClip: {fileID: 8300000, guid: 8983e34168746bd4a9aed196f4c218de, type: 3}
+  - languageCode: vi
+    text: Mặc dù... tôi vừa nhận ra sai lầm của mình.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Deși... tocmai mi-am dat seama de greșeala mea.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi... aku baru sadar ada yang salah.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kaso... Ngayon ko lang naalala ulit.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama bir şey eksik.
+    voiceClip: {fileID: 8300000, guid: b53d1236c9c3ecc4dbba46f16faa4ec5, type: 3}
+  - languageCode: it
+    text: Anche se... mi sono appena ricordata di una cosa.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale… práve mi došlo, na čo som zabudla.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Obwohl... mir ist gerade mein Fehler aufgefallen.
+    voiceClip: {fileID: 8300000, guid: 87601db0adcb2fb4aab261cb818c82bd, type: 3}
+  - languageCode: pt-BR
+    text: Mas... acho que eu fiz besteira.
+    voiceClip: {fileID: 8300000, guid: 94332b980e43fad49918cc05ab41654d, type: 3}
+  - languageCode: nl
+    text: Al bedenk ik net wat ik vergeten ben…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あっ…今自分のミスに気づきました。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: От тільки... я щойно зрозуміла свою помилку.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හැබැයි… මට අමතක වුණ දේ දැන් මතක් වුණා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 6e02337aae0d687448e64c7b792b1fa3, type: 2}
+  voiceClip: {fileID: 8300000, guid: 79460721296bda0469bdc6f28996534a, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

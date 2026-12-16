@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I put salt on everything, really!
+  localizedText:
+  - languageCode: ru
+    text: Я вообще всё солю!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Ponho sal em tudo, na verdade!
+    voiceClip: {fileID: 8300000, guid: 49165f111b1b56245adc873873a0f02d, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Le echo sal a todo, la verdad!
+    voiceClip: {fileID: 8300000, guid: e818664e0fd9cbb4eaf685d8d1a9ba9c, type: 3}
+  - languageCode: es-MX
+    text: ¡Le pongo sal a todo, enserio!
+    voiceClip: {fileID: 8300000, guid: ecce85400612e0942b8d76312c153f45, type: 3}
+  - languageCode: zh-CN
+    text: 说真的，我什么东西都喜欢加盐！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: En réalité, j’en mets dans tous mes plats !
+    voiceClip: {fileID: 8300000, guid: d7e279ae342637f43824eb1f356c242e, type: 3}
+  - languageCode: pl
+    text: Dodaję soli do wszystkiego.
+    voiceClip: {fileID: 8300000, guid: a06fb15cd3a511f409a3260e6471dbb8, type: 3}
+  - languageCode: vi
+    text: Tôi thực sự đã bỏ muối vào mọi thứ!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Pun sare pe orice, sincer!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Semua makananku aku kasih garam, beneran!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Puro asin nilalagay ko!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Gerçekten, her şeye tuz koyabilirim.
+    voiceClip: {fileID: 8300000, guid: 671001f8323d5334f864a941fe3e1a70, type: 3}
+  - languageCode: it
+    text: Metto già il sale dappertutto!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Sypem soľ vlastne na všetko!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich mache auf alles Salz drauf! Wirklich auf alles!
+    voiceClip: {fileID: 8300000, guid: dacf8b94b1d076c4dbe4cc2a16bc1821, type: 3}
+  - languageCode: pt-BR
+    text: Eu coloco sal em quase tudo, sério!
+    voiceClip: {fileID: 8300000, guid: b90a2e221a3e3ea41bd643d5f5ac7713, type: 3}
+  - languageCode: nl
+    text: Ik doe eigenlijk overal zout op!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 本当に、なんにでも塩をかけちゃうんです！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я взагалі все солю!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඇත්තටම මම හැමදේටම ලුණු දානවා!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 116f9e85c23afbe4a854618b5f294b14, type: 2}
+  voiceClip: {fileID: 8300000, guid: a838c066a582d884790d7e8f7ff6f030, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: BigSmile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 28
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Heh, pretty interesting, honestly.
+  localizedText:
+  - languageCode: ru
+    text: Хех, честно говоря, довольно интересно.
+    voiceClip: {fileID: 8300000, guid: c47f14ce736bf194aa1c47e686840c20, type: 3}
+  - languageCode: pt-PT
+    text: Heh, isso até é interessante, honestamente.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Je, la verdad es que es bastante interesante si te soy honesto.
+    voiceClip: {fileID: 8300000, guid: ce7c245681b7d394d8eb174e85480f76, type: 3}
+  - languageCode: es-MX
+    text: Je, es bastante interesante, honestamente.
+    voiceClip: {fileID: 8300000, guid: 43cda2761d7fbce49abf569a58c99fbc, type: 3}
+  - languageCode: zh-CN
+    text: 哈，说真的，还挺有意思的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Hé, c’est plutôt fascinant, en vrai.
+    voiceClip: {fileID: 8300000, guid: 17bfee9c6d5d73a4caa1ac9205a641fc, type: 3}
+  - languageCode: pl
+    text: Heh, ciekawe, tak szczerze mówiąc.
+    voiceClip: {fileID: 8300000, guid: 210f9bdd0804c0a4a969af8a12bffcd1, type: 3}
+  - languageCode: vi
+    text: Heh, khá thú vị, thành thật mà nói.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Heh, chiar interesant, sincer.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Heh, menarik juga ya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Heh, napaka interesting naman 'yan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Heh... açıkçası oldukça ilginç...
+    voiceClip: {fileID: 8300000, guid: e4e048f5633ac2e45bbe28befae28b51, type: 3}
+  - languageCode: it
+    text: Heh, davvero interessante, a dirla tutta.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Heh, to je úprimne celkom zaujímavé.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Heh, ziemlich interessant, ehrlich gesagt.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Heh, bem interessante, sinceramente.
+    voiceClip: {fileID: 8300000, guid: 22644f65df84c914a829ec0812e9d4bb, type: 3}
+  - languageCode: nl
+    text: Heh, eigenlijk best interessant.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: へえ、正直ちょっと面白いね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хех, чесно кажучи, досить цікаво.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හෙහ්, ඇත්තටම ඒක හරි රසවත්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f4301a268d9eed94a8493affa598d999, type: 2}
+  voiceClip: {fileID: 8300000, guid: 568b104485d967e4b8ba663009414fad, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

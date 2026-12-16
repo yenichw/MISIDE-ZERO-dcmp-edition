@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: AOOB 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Wh-What's going on?!
+  localizedText:
+  - languageCode: ru
+    text: Чт-Что просходит?!
+    voiceClip: {fileID: 8300000, guid: 725a8844d49b44d4581230c37c68d57b, type: 3}
+  - languageCode: pt-PT
+    text: O-O que se passa?!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡¿Qu-Qué es esto?!
+    voiceClip: {fileID: 8300000, guid: 25f57f21493b9be4aaf5205fe14dc2c1, type: 3}
+  - languageCode: es-MX
+    text: ¡¿Qu-Qué sucede?!
+    voiceClip: {fileID: 8300000, guid: 1fd566baaab00d0479536332379693f3, type: 3}
+  - languageCode: zh-CN
+    text: 怎、怎么回事？！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Qu-Qu’est-ce qui se passe?!
+    voiceClip: {fileID: 8300000, guid: a0b8a0eeaf163f947be07afc2e92ce2f, type: 3}
+  - languageCode: pl
+    text: C-Co się dzieje?!
+    voiceClip: {fileID: 8300000, guid: 7efc0b893a2eb3f4ab583df39ff94dd8, type: 3}
+  - languageCode: vi
+    text: Ch-Chuyện gì đang xảy ra vậy?!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: C-Ce se întâmplă?!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: A-Ada apa ini?!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: A-anong nangyayari?!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: N-Ne oluyor?!
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: C-Che succede?!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Č-Čo sa deje?!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: W-Was passiert hier?!
+    voiceClip: {fileID: 8300000, guid: a6cc88231aafbfc47989ce64d06ca530, type: 3}
+  - languageCode: pt-BR
+    text: O-O que está acontecendo?!
+    voiceClip: {fileID: 8300000, guid: 653af25388e30b14e83e7f33f91a435b, type: 3}
+  - languageCode: nl
+    text: w-wat is er aan de hand?!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: な、なにがおきたの！？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Щ-Що відбувається?!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මො-මොකක්ද මේ වෙන්නේ?!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 1623254246d736045a58e3e0fcf4cd3b, type: 2}
+  voiceClip: {fileID: 8300000, guid: 4ee87a34e236421468517fa499eb1191, type: 3}
+  speakerName: Kiri
+  delay: 1.5
+  expression: Terror
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

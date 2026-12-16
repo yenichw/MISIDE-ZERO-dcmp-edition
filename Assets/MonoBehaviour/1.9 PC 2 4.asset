@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 PC 2 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Yep! The desk doubles as one.
+  localizedText:
+  - languageCode: ru
+    text: Ага! У меня стол "два в одном".
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Yup! E secretárias duplas.
+    voiceClip: {fileID: 8300000, guid: d750ecd329c80b04984fc08112f240e0, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Sí! Vino con el escritorio.
+    voiceClip: {fileID: 8300000, guid: 0b16434cf91b9ca46b1bd8b943580138, type: 3}
+  - languageCode: es-MX
+    text: ¡Si! Y la silla es muy cómoda.
+    voiceClip: {fileID: 8300000, guid: 321dc70826589604dac6070cf16587c0, type: 3}
+  - languageCode: zh-CN
+    text: 有啊！这张桌子本身就能当鼠标垫用。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ouaip ! Le bureau fait office de tapis
+    voiceClip: {fileID: 8300000, guid: b0fa82ddf26ba404faa3f4eeb525ecd2, type: 3}
+  - languageCode: pl
+    text: Tak! Całe biurko robi za podkładkę.
+    voiceClip: {fileID: 8300000, guid: 2f5f885e0c67cd74e9f258ae24cfd6ca, type: 3}
+  - languageCode: vi
+    text: Có! Mặt bàn làm lót chuột luôn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Da! Biroul ține loc și de mousepad.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Punya! Mejanya merangkap jadi mousepad juga.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo! Yung desk na mismo yung mousepad.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tabii, hatta masa ikiye bile katlanabiliyor.
+    voiceClip: {fileID: 8300000, guid: 67e2f3917e61b544f8c941f598c3f18c, type: 3}
+  - languageCode: it
+    text: Sì! Uso tutta la scrivania come tappetino.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Hej! Celý stôl funguje ako podložka.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Jep! Der Schreibtisch übernimmt die Aufgabe.
+    voiceClip: {fileID: 8300000, guid: 4beaaea9709ded341bb5888bcd32a2c4, type: 3}
+  - languageCode: pt-BR
+    text: Uhu! A mesa funciona como um.
+    voiceClip: {fileID: 8300000, guid: 7ce404f51f794024fadd718df02f79a8, type: 3}
+  - languageCode: nl
+    text: Jazeker! Het hele bureau is één grote muismat.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ありますよ！この机がそのままマウスパッドなんです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ага! Столом користуюся замість нього.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්! මේසෙම මවුස් පෑඩ් එක තමයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 936b9f1a04df06543aaf9c2029210c6e, type: 2}
+  voiceClip: {fileID: 8300000, guid: 754ace3c8feb4984f8bde58f1e3a5d4f, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

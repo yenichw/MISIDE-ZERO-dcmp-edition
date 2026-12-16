@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 StartMeal 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Thanks, Mita.
+  localizedText:
+  - languageCode: ru
+    text: Спасибо, Мита.
+    voiceClip: {fileID: 8300000, guid: 14e7c9f961cc4df4f94b0a89aa2f1622, type: 3}
+  - languageCode: pt-PT
+    text: Obrigado, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Gracias, Mita.
+    voiceClip: {fileID: 8300000, guid: 8eb03223f2de2444989c8fa2304f7d6b, type: 3}
+  - languageCode: es-MX
+    text: Gracias, Mita.
+    voiceClip: {fileID: 8300000, guid: cf881f8295fd10c4da1802adab2d6099, type: 3}
+  - languageCode: zh-CN
+    text: 谢啦，米塔。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Merci, Mita.
+    voiceClip: {fileID: 8300000, guid: c8fe2dcb9ffe351499db3f4af5459809, type: 3}
+  - languageCode: pl
+    text: Dziękuję, Mita.
+    voiceClip: {fileID: 8300000, guid: a5fa482272ed9d844854b899a8a201b1, type: 3}
+  - languageCode: vi
+    text: Cảm ơn, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mulțumesc, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Makasih, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Salamat, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Teşekkür ederim, Mita.
+    voiceClip: {fileID: 8300000, guid: ceeaed0f59920604ab92ff4709e4584d, type: 3}
+  - languageCode: it
+    text: Grazie, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: /
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Danke, Mita!
+    voiceClip: {fileID: 8300000, guid: 7d64708d35814ed438e831b583213404, type: 3}
+  - languageCode: pt-BR
+    text: Obrigado, Mita.
+    voiceClip: {fileID: 8300000, guid: b3779ef3cd404154286b36bae60fd492, type: 3}
+  - languageCode: nl
+    text: Bedankt, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ありがとう、ミタ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Дякую, Міто.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ස්තූතියි, මීටා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d715cd8a9188eab45b39fee00520b4fb, type: 2}
+  voiceClip: {fileID: 8300000, guid: 02f2c1e4ea1a67a42bf7d396bd18303d, type: 3}
+  speakerName: Kiri
+  delay: 1.25
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

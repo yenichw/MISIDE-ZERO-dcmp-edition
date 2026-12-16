@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e10192b5f2cb592ffc62303c55409cc, type: 3}
+  m_Name: Crazy
+  m_EditorClassIdentifier:
+  characterName: Crazy
+  mainColor: {r: 1, g: 0.34528297, b: 0.66458845, a: 1}
+  mainColorAlpha: {r: 1, g: 0.34509805, b: 0.6627451, a: 0.60784316}
+  secondaryColor: {r: 0.97735846, g: 0.10142388, b: 0.20226476, a: 1}
+  secondaryColorAlpha: {r: 0.9764706, g: 0.101960786, b: 0.20392157, a: 0.60784316}
+  tertiaryColor: {r: 0.381132, g: 0, b: 0.2215534, a: 1}
+  textColor: {r: 1, g: 0.5264151, b: 0.5264151, a: 1}
+  highlight: {r: 0, g: 0, b: 0, a: 0}
+  highlight2: {r: 0, g: 0, b: 0, a: 0}
+  primaryGradientColor: {r: 0.93333334, g: 0.31764707, b: 0.9843137, a: 1}
+  secondaryGradientColor: {r: 0.84313726, g: 0.24705882, b: 0.32941177, a: 1}
+  tertiaryGradientColor: {r: 0.8377618, g: 0.33676746, b: 0.8792453, a: 1}
+  quaterniaryGradientColor: {r: 0.6830188, g: 0.08634387, b: 0.1687792, a: 1}
+  backingColor: {r: 1, g: 1, b: 1, a: 1}
+  backingColor2: {r: 1, g: 1, b: 1, a: 0.29411766}
+  tmpGradient: {fileID: 11400000, guid: bbe0ac4cade7d2943b8bf7ed388761ad, type: 2}
+  material: {fileID: 2100000, guid: 340878ce1bc8fb143965edac01a81fdf, type: 2}

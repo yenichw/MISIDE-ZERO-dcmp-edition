@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 2 16
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'Ahh... just some science stuff. '
+  localizedText:
+  - languageCode: ru
+    text: А-а-а... просто кое-какие научные приколы.
+    voiceClip: {fileID: 8300000, guid: f342a31d6426fa54fb5c7ee2429a4581, type: 3}
+  - languageCode: pt-PT
+    text: Ahh... Coisas de ciências.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ehh... cosas científicas aburridas.
+    voiceClip: {fileID: 8300000, guid: b94c2ec61dd7add4e8a8fdf9873c9a37, type: 3}
+  - languageCode: es-MX
+    text: Ehh... solo... cosas de ciencia.
+    voiceClip: {fileID: 8300000, guid: 7dc9cba88c83c144bb841b9a31540fb9, type: 3}
+  - languageCode: zh-CN
+    text: 啊……只是一些科学知识。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oh euh, c’est juste... de la science.
+    voiceClip: {fileID: 8300000, guid: f9e2eaf6e4514754f94cb7ab8094d260, type: 3}
+  - languageCode: pl
+    text: Ahh... to takie naukowe bzdury.
+    voiceClip: {fileID: 8300000, guid: 4adb4f0cc18f97e4192aec55891f87c9, type: 3}
+  - languageCode: vi
+    text: À... chỉ là một số thứ khoa học thôi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ahh... chestii de știință.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ahh... cuma urusan sains gitu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ahh... basta mga science stuff.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ahh, boşver. Boş kimya şeyleri.
+    voiceClip: {fileID: 8300000, guid: 85e88760504cf6d42af9375fcb196289, type: 3}
+  - languageCode: it
+    text: Ahh... solo roba di scienza .
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ahh... len nejaké vedecké veci.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ach... nur etwas wissenschafliches Zeug.
+    voiceClip: {fileID: 8300000, guid: 2706db8f19257434facd72b4e6d50874, type: 3}
+  - languageCode: pt-BR
+    text: Ah... é só ciência.
+    voiceClip: {fileID: 8300000, guid: cbaa22ae998f15f4bbe8365d8bec5bd9, type: 3}
+  - languageCode: nl
+    text: Ah… gewoon iets uit de natuurkunde.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ああ…ちょっとした科学の話だよ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: А-а... просто якісь наукові штуки.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ආ… ඔය විද්‍යාවේ තියෙන දෙයක්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 9be69c2d18630674ea87b74b94f7d2c1, type: 2}
+  voiceClip: {fileID: 8300000, guid: ee0d2f9e9590e824cbfbbdbb08857fac, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

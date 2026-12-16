@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life2 4 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I can feel myself getting there...
+  localizedText:
+  - languageCode: ru
+    text: Чувствую, что уже близко...
+    voiceClip: {fileID: 8300000, guid: 44021e8fed6fb7f44a772b86bd331812, type: 3}
+  - languageCode: pt-PT
+    text: Sinto que estou a chegar lá…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Yo ya noto que me estoy durmiendo...
+    voiceClip: {fileID: 8300000, guid: 03c8b87c435e3694aa735a17681c5891, type: 3}
+  - languageCode: es-MX
+    text: Ya me estoy quedando dormido...
+    voiceClip: {fileID: 8300000, guid: 2efd941b4b8596b4d9ca9f7192139bd2, type: 3}
+  - languageCode: zh-CN
+    text: 我能感觉到自己有点困了……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: '*baille* Je sens que ça vient, ouais...'
+    voiceClip: {fileID: 8300000, guid: 301bea67b28c3f243a4417122b104d1c, type: 3}
+  - languageCode: pl
+    text: Powoli zaczyna mnie brać…
+    voiceClip: {fileID: 8300000, guid: 682e7997ce59c75419f31484f9884712, type: 3}
+  - languageCode: vi
+    text: Mình bắt đầu thấy hơi mệt rồi…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Încep și eu să simt...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku mulai ngerasa capek sih...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Parang paunti-unti, oo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yavaş yavaş yorulduğumu hissediyorum...
+    voiceClip: {fileID: 8300000, guid: e939c2d0f782ef2409d16eadadedd79b, type: 3}
+  - languageCode: it
+    text: Comincio a sentire un po’ di stanchezza…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Začínam to trochu cítiť…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ja... irgendwie schon.
+    voiceClip: {fileID: 8300000, guid: 6eb716bd7183f854dbe7b244dd4cd0cf, type: 3}
+  - languageCode: pt-BR
+    text: Eu acho que estou começando...
+    voiceClip: {fileID: 8300000, guid: e2d0542c2e377ea4988d6fa2f6eef171, type: 3}
+  - languageCode: nl
+    text: Ik begin het wel te merken…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 少しだけ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Відчуваю, що вже починаю втомлюватися...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: දැන් ටික ටික දැනෙනවා…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: a4e72c4da9459494f8a34fa9f2a73dc4, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

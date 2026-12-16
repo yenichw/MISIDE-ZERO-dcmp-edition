@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Not the most pleasant look I've seen from you...
+  localizedText:
+  - languageCode: ru
+    text: Выглядишь не очень...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Pela tua cara, acho que posso imaginar…
+    voiceClip: {fileID: 8300000, guid: 557448927a36fb945a3aba4ad7272717, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...No es la mejor cara que te he visto poner...
+    voiceClip: {fileID: 8300000, guid: 24cc2b800563aef4a931da766d1043e5, type: 3}
+  - languageCode: es-MX
+    text: ...Esa cara... ¿Estás bien? ¿Pregunté algo malo?
+    voiceClip: {fileID: 8300000, guid: 0b46b73164f0505489cf9f7476f027dc, type: 3}
+  - languageCode: zh-CN
+    text: 我好像很少见你露出这么难过的表情……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Wow, c’est l’expression la plus sombre que j’aie jamais vue sur ton visage...
+    voiceClip: {fileID: 8300000, guid: 6a670886b71949c43a8fcca8afe150a8, type: 3}
+  - languageCode: pl
+    text: Oho, poznaję ten grymas...
+    voiceClip: {fileID: 8300000, guid: 1a7d7383a76ecae46817e066736b8018, type: 3}
+  - languageCode: vi
+    text: Không phải cái nhìn dễ chịu nhất mà tôi từng thấy từ bạn...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu e cea mai plăcută expresie pe care am văzut-o la tine...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Itu bukan ekspresi paling menyenangkan yang pernah aku lihat dari kamu...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi maganda ang itsura mo dun ah...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: İfaden pek iç açıcı durmuyor.
+    voiceClip: {fileID: 8300000, guid: c3ae4f14320592d4ba5dce423e11c2a8, type: 3}
+  - languageCode: it
+    text: Non mi sembra una delle tue espressioni più serene…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Takú zachmúrenú tvár u teba často nevidím…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das ist nicht gerade der angenehmste Gesichtsausdruck, den ich von dir gesehen habe...
+    voiceClip: {fileID: 8300000, guid: 50ca2aaf1d816504cabf2e0367ff600f, type: 3}
+  - languageCode: pt-BR
+    text: Essa não é a sua melhor expressão...
+    voiceClip: {fileID: 8300000, guid: 6d8b0a31f6d8a784d91513dd3d13237c, type: 3}
+  - languageCode: nl
+    text: Zo somber heb ik je nog niet vaak zien kijken…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あまりいい表情じゃないですね…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Не найприємніший вираз, який я в тебе бачила...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා ඔච්චර දුකෙන් මූණ හදාගෙන ඉන්නවා මම වැඩිය දැකලා නෑ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: ca3a402a3d27a17428d860a8551930ee, type: 2}
+  voiceClip: {fileID: 8300000, guid: a672f2b3232764b468eb16284df857ce, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Worried
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

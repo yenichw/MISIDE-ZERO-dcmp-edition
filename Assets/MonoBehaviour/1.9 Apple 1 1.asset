@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Apple 1 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Oh hey, apples!
+  localizedText:
+  - languageCode: ru
+    text: О, яблоки!
+    voiceClip: {fileID: 8300000, guid: 9df225046db674f4bb5db7da48f03591, type: 3}
+  - languageCode: pt-PT
+    text: Oh yay, maçãs!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Vaya! ¡Manzanas!
+    voiceClip: {fileID: 8300000, guid: 8307a70c802dfa445bf1627d452b89c3, type: 3}
+  - languageCode: es-MX
+    text: ¡Vaya! ¡Manzanas!
+    voiceClip: {fileID: 8300000, guid: a1375e2e32b62dd4d87143862ed6a543, type: 3}
+  - languageCode: zh-CN
+    text: 哇，苹果！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oh, tiens, des pommes
+    voiceClip: {fileID: 8300000, guid: 0fc5307875555c44cabde6476f2a88f6, type: 3}
+  - languageCode: pl
+    text: No hej, jabłuszka!
+    voiceClip: {fileID: 8300000, guid: fdd3b290f4b26274f91fe6e5496b8f49, type: 3}
+  - languageCode: vi
+    text: Này, là quả táo!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Oh, hei, mere!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Oh hei, apel!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Aba, mga mansanas!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Oh, elmalar!
+    voiceClip: {fileID: 8300000, guid: 49534193a4792c640b87281c3d6e9443, type: 3}
+  - languageCode: it
+    text: Oh, delle mele!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Aha, jablká!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Oh hey, Äpfel!
+    voiceClip: {fileID: 8300000, guid: 40fbb9d0dfce03a46a988e46c3895fad, type: 3}
+  - languageCode: pt-BR
+    text: Ah, olha só, maçãs!
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Oh hey, appels!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: お、りんごだ！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: О, яблука!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ආ, ඇපල් තියෙනවා!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e2e555cfc198a0c4d9c5d28c60936ed4, type: 2}
+  voiceClip: {fileID: 8300000, guid: 97266b57cb375ac44aa7ba7491f2e2a1, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

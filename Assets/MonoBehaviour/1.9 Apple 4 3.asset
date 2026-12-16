@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Apple 4 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Nah, I'm not hungry...
+  localizedText:
+  - languageCode: ru
+    text: Неа, я не голоден...
+    voiceClip: {fileID: 8300000, guid: 7dab0bc50ba83e9448af0c0d7a9f3fd6, type: 3}
+  - languageCode: pt-PT
+    text: Nah, eu não estou com fome…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Nah, no tengo hambre.
+    voiceClip: {fileID: 8300000, guid: 9cb857fa6b04d674d9bc77819f031421, type: 3}
+  - languageCode: es-MX
+    text: Nah, no tengo hambre...
+    voiceClip: {fileID: 8300000, guid: 9afa892c195d23046b80276a532a557e, type: 3}
+  - languageCode: zh-CN
+    text: 不了，我不饿……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Non, ça va, ne t'en fais pas...
+    voiceClip: {fileID: 8300000, guid: ce6e03ddd01b3bd4090aaa770175b3bc, type: 3}
+  - languageCode: pl
+    text: Nie, nie jestem głodny…
+    voiceClip: {fileID: 8300000, guid: b1c348f1fc2c72442829d03427ff9a44, type: 3}
+  - languageCode: vi
+    text: Không, mình không đói…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu, nu mi-e foame...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nggak kok, aku nggak lapar...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi, 'di naman ako gutom...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yok ya aç olduğumdan değil...
+    voiceClip: {fileID: 8300000, guid: 1cec3ec828f5509418550816fa440767, type: 3}
+  - languageCode: it
+    text: No, non ho fame…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nie, nie som hladný…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nee, ich hab keinen Hunger...
+    voiceClip: {fileID: 8300000, guid: a9964400cfa995241961f691a43d92c6, type: 3}
+  - languageCode: pt-BR
+    text: Não, não, eu não estou com fome...
+    voiceClip: {fileID: 8300000, guid: 208aff5c8d0c43f439c02ac93a3601f8, type: 3}
+  - languageCode: nl
+    text: Nee, ik heb geen trek…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いや、別に空いてないけど…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Та ні, я не голодний...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: නෑ, මට බඩගිනි නෑ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: a6d76d40457a6b14fa979e16017f1ec8, type: 2}
+  voiceClip: {fileID: 8300000, guid: 7bf55049b2d8f6b48834f040b9e87a3d, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

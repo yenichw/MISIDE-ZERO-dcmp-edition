@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life2 4 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: That's because your food has a salt content to rival instant ramen...
+  localizedText:
+  - languageCode: ru
+    text: Это всё потому, что в твоей еде столько соли, что никакая быстрая лапша не сравнится...
+    voiceClip: {fileID: 8300000, guid: f158b5acd99ab5e47ae24a9da6b1198f, type: 3}
+  - languageCode: pt-PT
+    text: Isso é porque a tua comida tem tanto sal como noodles instantâneos, quase…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Eso es porque tu comida tiene tanta sal como los ramen instantáneos...
+    voiceClip: {fileID: 8300000, guid: 13d42f54576a19f4b870e0ed64ce6b83, type: 3}
+  - languageCode: es-MX
+    text: Eso es porque tu comida tiene tanta sal que hasta podría compararse con fideos instantáneos…
+    voiceClip: {fileID: 8300000, guid: a5a19570c6c450841b66be57d1428580, type: 3}
+  - languageCode: zh-CN
+    text: 那是因为你吃进去的盐，含量都快赶上方便面了……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C’est normal, vu que tes plats sont aussi chargés en sel que des nouilles instantanées...
+    voiceClip: {fileID: 8300000, guid: d165f4821d8fc9e49bb1b157dc3c7534, type: 3}
+  - languageCode: pl
+    text: Bo twoje jedzenie ma tyle soli, co ramen z paczki…
+    voiceClip: {fileID: 8300000, guid: be95f044d6da0c34f870b5d1ae3c57d2, type: 3}
+  - languageCode: vi
+    text: Tại đồ cậu nấu mặn ngang mì ăn liền ấy mà…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Asta pentru că mâncarea ta are atâta sare că întrece ramenul instant...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Itu karena kandungan garam di makananmu nyaingin mie instan...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kasi yung pagkain mo ay may salt content na kasingtaas ng instant ramen...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Muhtemelen günlük olarak van gölünün yüzde 0,01 i kadar tuz yediğin içindir.
+    voiceClip: {fileID: 8300000, guid: 24091685256b731498829ac1184bab80, type: 3}
+  - languageCode: it
+    text: È perché metti quasi più sale tu che in una confezione di ramen istantaneo…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Lebo v tvojom jedle je asi toľko soli ako v instantných rezancoch…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das liegt daran, dass dein Essen einen Salzgehalt hat, der es mit Instant Ramen aufnehmen kann...
+    voiceClip: {fileID: 8300000, guid: f8b8b2a342187ca4e9c087cf63964291, type: 3}
+  - languageCode: pt-BR
+    text: Isso é porque a comida tem tanto sal que rivaliza com miojo...
+    voiceClip: {fileID: 8300000, guid: dcf43bfefd6014b489bb89d08a924a90, type: 3}
+  - languageCode: nl
+    text: Dat komt omdat er in jouw eten net zoveel zout zit als in instantnoedels…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あれインスタントラーメン並みに塩分すごかったしな。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Це тому, що у твоїй їжі стільки солі, що навіть локшина швидкого приготування позаздрить...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාගේ කෑමවල ලුණු ක්ෂණික නූඩ්ල්ස්වලටත් වඩා තියෙන නිසානේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b6d8c3ccce476ab4ca12e5db7d29a7c2, type: 2}
+  voiceClip: {fileID: 8300000, guid: 0faf34b9802d53744b620187516f5b27, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

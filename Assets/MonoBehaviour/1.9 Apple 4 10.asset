@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Apple 4 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: There's always next time, right?
+  localizedText:
+  - languageCode: ru
+    text: Всегда есть следующий раз, верно?
+    voiceClip: {fileID: 8300000, guid: 28ffbce8ec9147e4d8ef50018327037b, type: 3}
+  - languageCode: pt-PT
+    text: Há sempre uma próxima, não é?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Siempre hay una próxima vez, ¿verdad?
+    voiceClip: {fileID: 8300000, guid: 673bae0df11b7c5438bbef7df7a344f9, type: 3}
+  - languageCode: es-MX
+    text: Siempre puede ser la próxima vez, ¿verdad?
+    voiceClip: {fileID: 8300000, guid: 9aeae25b20d95cf428710ca13b399bba, type: 3}
+  - languageCode: zh-CN
+    text: 下次还有机会，对吧？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Pourquoi pas la prochaine fois, dans ce cas ?
+    voiceClip: {fileID: 8300000, guid: 7c20bf88ef872c04b8e425091a23ea44, type: 3}
+  - languageCode: pl
+    text: Zawsze możemy następnym razem, co?
+    voiceClip: {fileID: 8300000, guid: 5003eed27af4017499bb127764a1b7f7, type: 3}
+  - languageCode: vi
+    text: Để lần sau cũng được mà, nhỉ?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Data viitoare, nu?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Masih ada lain kali, kan?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: May next time naman, diba?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bir dahaki sefere artık.
+    voiceClip: {fileID: 8300000, guid: a23d1891f7a0421458fe32cd3b50f2e2, type: 3}
+  - languageCode: it
+    text: Ci sarà sempre una prossima volta, no?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tak nabudúce, čo povieš?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das können wir ja beim nächsten Mal machen, oder?
+    voiceClip: {fileID: 8300000, guid: 2390bcb2c64cd6e4c9d5cd1ecd8ecb1a, type: 3}
+  - languageCode: pt-BR
+    text: Sempre tem uma próxima vez, né?
+    voiceClip: {fileID: 8300000, guid: 16de28cab5d5f2d428038a0d5d88f28b, type: 3}
+  - languageCode: nl
+    text: Volgende keer dan, toch?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: まあ、また今度ってことでいいだろ？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Завжди ж є наступний раз, правда?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඊළඟ පාර කමු, හරිද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 5a3525b44a25b96498aaf80ff498e150, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3ac487c2bd15c2d47a3942bbd6af016a, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Chibi 2 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Funnily enough, in this world, we can create these small avatars of ourselves.
+  localizedText:
+  - languageCode: ru
+    text: Забавно, что в этом мире мы можем создавать маленькие аватары самих себя.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Uma coisa engraçada deste mundo é que podes criar estes pequenos avatares.
+    voiceClip: {fileID: 8300000, guid: b5932660b1e363f498772494482deec8, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Lo más gracioso es que, en este mundo, podemos crear estas pequeñas estatuas nosotros mismos.
+    voiceClip: {fileID: 8300000, guid: c0e9ad553b021204ebc64e7740a59fdb, type: 3}
+  - languageCode: es-MX
+    text: Lo más gracioso es que, en este mundo, podemos crear estos pequeños avatares de nosotras mismas.
+    voiceClip: {fileID: 8300000, guid: 9beb67b8c7c9cb14b8791f4ea0a10d6a, type: 3}
+  - languageCode: zh-CN
+    text: 说来也有趣，在这个世界里，我们可以创造自己的迷你化身。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: D’ailleurs, ce qui est drôle, c'est qu'on peut créer nos propres petits avatars ici.
+    voiceClip: {fileID: 8300000, guid: 096ca2dad058bfe45a367c242497c103, type: 3}
+  - languageCode: pl
+    text: Co ciekawe, w tym świecie możemy tworzyć małe awatary samych siebie.
+    voiceClip: {fileID: 8300000, guid: 07bfc6c91a348274590a85bf738ba7f7, type: 3}
+  - languageCode: vi
+    text: Buồn cười thay, ở trong thế giới này, chúng em có thể tạo ra bản thể tí hon của mình.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Interesant e că, în lumea asta, putem crea versiuni mici ale noastre.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Lucunya, di dunia ini, kita bisa buat avatar kecil dari diri kita sendiri.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nakakatawa nga eh, sa mundong ito, puwede tayong gumawa ng small avatars tungkol sa sarili natin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Biraz komik ama bu dünyada kendi küçük versiyonlarımı yaratabiliyorum.
+    voiceClip: {fileID: 8300000, guid: d0b7c1c78a41d564cb51a89c55ce226e, type: 3}
+  - languageCode: it
+    text: Sorprendentemente, in questo mondo possiamo creare questi piccoli avatar che ci rappresentano.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Je zábavné, že v tomto svete si týchto malých avatarov môžeme vytvoriť sami.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Lustigerweise können wir in dieser Welt kleine Avatare von uns selbst erstelllen.
+    voiceClip: {fileID: 8300000, guid: c24cee2fc461db84f940d31002204007, type: 3}
+  - languageCode: pt-BR
+    text: Curiosamente nesse mundo a gente pode criar pequenos avatares de nós mesmas
+    voiceClip: {fileID: 8300000, guid: 96c6b424b3528bf48b33892731d6b65e, type: 3}
+  - languageCode: nl
+    text: In deze wereld kan ik er zo veel van mezelf maken als ik maar wil!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 面白いことに、この世界では自分の小さな分身を作ることができるんです！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Кумедно, але в цьому світі ми можемо створювати такі маленькі аватари самих себе.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: වැඩේ කියන්නේ මෙහෙදි අපිට අපේම චූටි රූප හදාගන්න පුළුවන්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 3cc444b859076dc45a660e363ee94f2c, type: 2}
+  voiceClip: {fileID: 8300000, guid: 6eb387019941c94489c65e3eb5028ef3, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

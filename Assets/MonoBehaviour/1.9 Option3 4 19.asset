@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 19
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Yes, the house does indeed have an electrical grid.
+  localizedText:
+  - languageCode: ru
+    text: Да, в этом доме действительно есть электросеть.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Sim, a casa tem, de facto, rede elétrica.
+    voiceClip: {fileID: 8300000, guid: d9840f1a93b0ee34eb412dffa021950f, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Pues si, la casa tiene una red eléctrica.
+    voiceClip: {fileID: 8300000, guid: 64bada8f650e79d40a0d2e51091ef59a, type: 3}
+  - languageCode: es-MX
+    text: Sí, la casa tiene red eléctrica.
+    voiceClip: {fileID: 8300000, guid: f9767cd0b5f0eb748adf12dd8a9c0b59, type: 3}
+  - languageCode: zh-CN
+    text: 没错，这栋房子确实有自己的供电系统。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais oui, la maison possède bel et bien son propre réseau.
+    voiceClip: {fileID: 8300000, guid: e51b8f22f16e92c4382d06dba0a4b258, type: 3}
+  - languageCode: pl
+    text: Tak, dom ma instalację elektryczną.
+    voiceClip: {fileID: 8300000, guid: 627dfa6debd59ed42b67457f3c0620ed, type: 3}
+  - languageCode: vi
+    text: Có chứ. Nhà mình có mạng điện đàng hoàng.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Da, casa are într-adevăr o rețea electrică.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Iya, rumah ini emang punya jaringan listrik kok.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo, may electrical grid nga ang bahay.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evet, evin gerçekten de bir elektrik şebekesi var.
+    voiceClip: {fileID: 8300000, guid: d35165de86ce72e44b7e883f98555cd7, type: 3}
+  - languageCode: it
+    text: Sì, in casa c’è davvero un impianto elettrico.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Áno, dom má naozaj elektrické rozvody.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ja, das Haus hat tatsächlich ein Stromnetz.
+    voiceClip: {fileID: 8300000, guid: 5825634ff82e6764bbd3bab0c5220695, type: 3}
+  - languageCode: pt-BR
+    text: Sim, a casa tem, uma rede elétrica.
+    voiceClip: {fileID: 8300000, guid: 44048c498c5b7b341b22350870e19674, type: 3}
+  - languageCode: nl
+    text: Ja, het huis heeft gewoon een elektrische installatie.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 答えは「ある」。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Так, у будинку справді є електромережа.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්, මේ ගෙදරට ඇත්තටම විදුලි පද්ධතියක් තියෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c8e40d4273a3b3140bb0a683fd551b9b, type: 2}
+  voiceClip: {fileID: 8300000, guid: c1703943f70fd9740b7c48a0d92a5286, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

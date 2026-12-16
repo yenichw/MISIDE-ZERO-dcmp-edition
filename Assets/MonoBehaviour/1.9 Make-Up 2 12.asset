@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Make-Up 2 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It isn't some one and done process, but all I really do are my eyelashes.
+  localizedText:
+  - languageCode: ru
+    text: Это не одноразовый процесс, но все, что я действительно делаю, это мои ресницы.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Não é algo que faça e fica feito, mas só costumo mesmo tratar das pestanas.
+    voiceClip: {fileID: 8300000, guid: a3017b136fd9ffe42af5b56f88882c16, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No lo hago a la velocidad de un chasquido, pero lo que si suelo hacer son mis pestañas.
+    voiceClip: {fileID: 8300000, guid: 877680c8d9910d64f941e17e74871800, type: 3}
+  - languageCode: es-MX
+    text: No es algo que sea un abrir y cerrar de ojos, pero lo que me gusta hacerme son las pestañas.
+    voiceClip: {fileID: 8300000, guid: 8fc90cc09469fde41a33b56a327235ec, type: 3}
+  - languageCode: zh-CN
+    text: 倒不是什么复杂的全套妆容，我基本只会处理睫毛。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ce n'est pas un réglage automatique, tu sais ? Même si, au final, je ne m'occupe que de mes cils.
+    voiceClip: {fileID: 8300000, guid: 453d32ccd3a828c46b9ba4f5a6357a95, type: 3}
+  - languageCode: pl
+    text: To nie jest tak, że robi się to raz i koniec, ale w sumie ogarniam tylko rzęsy.
+    voiceClip: {fileID: 8300000, guid: a35692f4cbaf39c49956b9976b14b741, type: 3}
+  - languageCode: vi
+    text: Đó không phải là một quá trình được thực hiện một lần, nhưng tất cả những gì tôi thực sự làm là lông mi của mình.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu e ceva ce faci o dată și gata, dar în principal îmi aranjez genele.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Bukan proses yang langsung jadi, tapi yang aku lakuin cuma bagian bulu mata.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi lang siya yung basta-basta, pero ang ginagawa ko talaga ay ayusin yung mga pilikmata ko.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Özellikle kirpiklerime makyaj uyguluyorum.
+    voiceClip: {fileID: 8300000, guid: 089e98090c50da44484d17d7bac2e776, type: 3}
+  - languageCode: it
+    text: Non è un processo che si ripete una sola volta, ma l'unica cosa che faccio davvero sono le ciglia.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nie je to nejaký hotový proces, ale všetko, čo naozaj robím, sú moje mihalnice.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Es ist kein einmal-drauf-und-fertig-Prozess, aber eigentlich mache ich nur meine Wimpern.
+    voiceClip: {fileID: 8300000, guid: a4fb04fb5182b044595d8e787f4800fe, type: 3}
+  - languageCode: pt-BR
+    text: Não é algo que se faz de uma vez só, mas, eu só cuido dos cílios.
+    voiceClip: {fileID: 8300000, guid: 6368b52785a011142baa2a80585ed85e, type: 3}
+  - languageCode: nl
+    text: Het is niet echt een kant en klaar proces, maar het enige wat ik echt zelf doe zijn mijn wenkbrouwen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: やったら終わりって訳じゃないんですけど…基本はまつ毛だけですね。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Це не одноразова справа, але насправді я фарбую лише вії.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක එක පාරක් කරලා ඉවර වෙන වැඩක් නෙවෙයි. හැබැයි මම කරන්නේ ඇහිපිහාටු ටික විතරයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 632f0005c5286824f9ddceced0214ff8, type: 2}
+  voiceClip: {fileID: 8300000, guid: f6257cf32b1ea894f81d42162a05e73a, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

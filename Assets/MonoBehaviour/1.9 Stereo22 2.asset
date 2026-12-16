@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stereo22 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Mhm.
+  localizedText:
+  - languageCode: ru
+    text: Ага...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Mhm.
+    voiceClip: {fileID: 8300000, guid: 0fef2c3f58576a140a6c0fb3d3d1be60, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Mhm.
+    voiceClip: {fileID: 8300000, guid: 713af7527f49a2443ad4c501ec013662, type: 3}
+  - languageCode: es-MX
+    text: Mhm.
+    voiceClip: {fileID: 8300000, guid: 4e35792914f956c42bb284c171fd3a3b, type: 3}
+  - languageCode: zh-CN
+    text: 嗯哼。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Hmm-hmm ?
+    voiceClip: {fileID: 8300000, guid: 02a6e3bde62e74e42a3f1194fd627995, type: 3}
+  - languageCode: pl
+    text: Mhm.
+    voiceClip: {fileID: 8300000, guid: a1e28bd1058d1cd49a920228109bbc9e, type: 3}
+  - languageCode: vi
+    text: Ừm.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mhm.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Mhm.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Mhm.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Mhm.
+    voiceClip: {fileID: 8300000, guid: 070fb30dabc9ec84bb2c5b5be12e1db8, type: 3}
+  - languageCode: it
+    text: Mhm.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Mhm.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Mhm.
+    voiceClip: {fileID: 8300000, guid: 3b89616a4ec669040a7a7415da0e42ec, type: 3}
+  - languageCode: pt-BR
+    text: Hmm.
+    voiceClip: {fileID: 8300000, guid: 5f67991d6113a3a46b940400944f7e26, type: 3}
+  - languageCode: nl
+    text: Mhm.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えぇ…。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Угу.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හ්ම්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7ae1bb1b46eb0e84184c5ea46e8769f3, type: 2}
+  voiceClip: {fileID: 8300000, guid: c324a4408957b3f4d9f722447370916c, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

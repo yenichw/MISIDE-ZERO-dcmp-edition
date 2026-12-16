@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 30
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Do you meet with other players or like...?
+  localizedText:
+  - languageCode: ru
+    text: Ты будешь встречать других игроков или...?
+    voiceClip: {fileID: 8300000, guid: 0f2945e4e92ac6e4384d2b743a6d85a9, type: 3}
+  - languageCode: pt-PT
+    text: Conheces outros jogadores, ou tipo…?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Te encontrarás con otros jugadores o...?
+    voiceClip: {fileID: 8300000, guid: d4a735d123472df4f9f383c0c17c5ab7, type: 3}
+  - languageCode: es-MX
+    text: ¿Te juntarás con otros jugadores o... algo así?
+    voiceClip: {fileID: 8300000, guid: c624ccf62a1f1ef498f2c44c353be965, type: 3}
+  - languageCode: zh-CN
+    text: 你会和其他玩家见面吗，还是说……？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: tu vois d'autres joueurs, ou un truc dans le genre ?
+    voiceClip: {fileID: 8300000, guid: b2c096271055dcd4e8b52f4f4f1d9320, type: 3}
+  - languageCode: pl
+    text: Spotykasz się z innymi graczamy czy...?
+    voiceClip: {fileID: 8300000, guid: 217f3b9c266187143a91730bf62d20c1, type: 3}
+  - languageCode: vi
+    text: Bạn có gặp gỡ những người chơi khác hay thích...?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Te întâlnești cu alți jucători sau, gen...?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apa kamu bakal ketemu pemain lain atau gimana?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nakikipagkita ka ba sa ibang players o parang...?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Başka oyuncularla da buluşuyor musun yani?
+    voiceClip: {fileID: 8300000, guid: ec8b1731a4d653a439cfcb941e1f5e7c, type: 3}
+  - languageCode: it
+    text: Incontrerai altri giocatori...?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Stretávaš sa potom s inými hráčmi, alebo…?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Triffst du dich dann mit anderen Spielern oder so?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Você vai encontrar outros jogadores ou algo assim...?
+    voiceClip: {fileID: 8300000, guid: 9e89a8516832e0444b248ac5c08d5312, type: 3}
+  - languageCode: nl
+    text: Ontmoet je dan andere spelers, of…?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 他のプレイヤーに会ったりするの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти зустрічатимеш інших гравців чи як...?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා වෙන ක්‍රීඩකයන්ව හම්බ වෙනවද, නැත්නම්…?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 64356e2102c6c254e8be460c38df3a12, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3c912176740e2464e91e7bd6e7c234af, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

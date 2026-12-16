@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 2 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'I mean like... glitches. '
+  localizedText:
+  - languageCode: ru
+    text: Я имею в виду... глюки.
+    voiceClip: {fileID: 8300000, guid: 34358c28dd937ac4397b303b5825923c, type: 3}
+  - languageCode: pt-PT
+    text: Tipo... Glitches.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Me refiero a... bugs.
+    voiceClip: {fileID: 8300000, guid: c299ea151ef28f64e81585180944f26e, type: 3}
+  - languageCode: es-MX
+    text: Me refiero a... glitches.
+    voiceClip: {fileID: 8300000, guid: b1457277444de1548a4159951c2f9b06, type: 3}
+  - languageCode: zh-CN
+    text: 我是说那种……程序故障。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je te parle de... bugs.
+    voiceClip: {fileID: 8300000, guid: 7678ee1f2a6af36418fe7746c83e3539, type: 3}
+  - languageCode: pl
+    text: Miałem na myśli... usterki.
+    voiceClip: {fileID: 8300000, guid: aeb234fd0bd176c4db5ca7e0d9cb85f4, type: 3}
+  - languageCode: vi
+    text: Ý tôi là như... trục trặc.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mă refer la... erori.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Maksudku kayak... glitch.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ibig kong sabihin katulad ng... glitch.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Demek istediğim şey hatalar.
+    voiceClip: {fileID: 8300000, guid: 6cc77fd07c459674eb98540e7cca33b9, type: 3}
+  - languageCode: it
+    text: Volevo dire... glitch.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Myslím ako... závady.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich meine eher... Glitches.
+    voiceClip: {fileID: 8300000, guid: 5d9d40669919e6145b9c387211aa300d, type: 3}
+  - languageCode: pt-BR
+    text: Quero dizer, tipo... falhas.
+    voiceClip: {fileID: 8300000, guid: c987aed6507b98c4a90740fb1d34d630, type: 3}
+  - languageCode: nl
+    text: Ik bedoel meer… glitches.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: こういう…システム的な不具合のことだよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я маю на увазі... глюки.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම අදහස් කළේ… ග්ලිච් වගේ දේවල්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e765d5ef581ee6548b495712e8638682, type: 2}
+  voiceClip: {fileID: 8300000, guid: 5b86e3c263c450647a2e4e6990d5e89d, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Nervous
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

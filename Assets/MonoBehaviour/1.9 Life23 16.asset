@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 16
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Sorry...
+  localizedText:
+  - languageCode: ru
+    text: Извини...
+    voiceClip: {fileID: 8300000, guid: 2e57f9d796d57eb4fb16b1e8279bcce5, type: 3}
+  - languageCode: pt-PT
+    text: Desculpa…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Perdona...
+    voiceClip: {fileID: 8300000, guid: e3415758160bf594dabf5d68e04e0dc4, type: 3}
+  - languageCode: es-MX
+    text: Perdona...
+    voiceClip: {fileID: 8300000, guid: e5fdcc0e7be7d1f43a28d7c242e23e8d, type: 3}
+  - languageCode: zh-CN
+    text: 抱歉……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Désolé...
+    voiceClip: {fileID: 8300000, guid: a371d71b4f8598f44850c3266e6df093, type: 3}
+  - languageCode: pl
+    text: Przepraszam...
+    voiceClip: {fileID: 8300000, guid: e9d8f5a5d22af7849b832beda78b5efa, type: 3}
+  - languageCode: vi
+    text: Lấy làm tiếc...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Scuze...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Maaf...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pasensya na...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Üzgünüm..
+    voiceClip: {fileID: 8300000, guid: 5532a147582b7ee42bb8858d4426d2e9, type: 3}
+  - languageCode: it
+    text: Sorry...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Prepáč…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Tut mir leid...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Foi mal...
+    voiceClip: {fileID: 8300000, guid: c7a1e3b7788673e489ab7fb69c2cf1a2, type: 3}
+  - languageCode: nl
+    text: Sorry…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ごめん…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Вибач...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: සමාවෙන්න…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 1c02a386ec8e7e24db268c3a1d4226f4, type: 2}
+  voiceClip: {fileID: 8300000, guid: 0cd9979d79931c84d83516fa2082b6c7, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Nervous
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

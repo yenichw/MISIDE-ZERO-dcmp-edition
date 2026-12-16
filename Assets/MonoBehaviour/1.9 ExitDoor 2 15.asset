@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 ExitDoor 2 15
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You don't have to worry about me though.
+  localizedText:
+  - languageCode: ru
+    text: Но тебе не нужно беспокоиться за меня.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Mas não tens que te preocupar comigo.
+    voiceClip: {fileID: 8300000, guid: c4fe49b02d8a07540a6a10fb737cb2be, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No tienes por qué preocuparte por mi.
+    voiceClip: {fileID: 8300000, guid: 78f2d03badcf7b24fb1c1e3b1eece148, type: 3}
+  - languageCode: es-MX
+    text: No tienes por qué preocuparte por mi.
+    voiceClip: {fileID: 8300000, guid: 8aa0f4267d04c1c46a281345fbe239b5, type: 3}
+  - languageCode: zh-CN
+    text: 不过你不用担心我。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais ne t'en fais pas, tu n'as pas à te soucier de moi.
+    voiceClip: {fileID: 8300000, guid: aaeba040a8ba2f440bd11ab676b9ca20, type: 3}
+  - languageCode: pl
+    text: Ale nie musisz się o mnie martwić.
+    voiceClip: {fileID: 8300000, guid: f990b6445619880498d79858954f5821, type: 3}
+  - languageCode: vi
+    text: Dù sao thì anh cũng không cần lo lắng cho em đâu.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dar nu trebuie să-ți faci griji pentru mine.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi kamu nggak perlu khawatirkan aku.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero hindi mo kailangang magalala sa akin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama endişelenmene gerek yok.
+    voiceClip: {fileID: 8300000, guid: 3aa0a88f01a4a3146981b9d9adc7463e, type: 3}
+  - languageCode: it
+    text: Ma non devi preoccuparti per me.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: O mňa sa však báť nemusíš.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Aber du musst dir keine Sorgen um mich machen.
+    voiceClip: {fileID: 8300000, guid: c716fa6dd537804488a839ee4817d8a1, type: 3}
+  - languageCode: pt-BR
+    text: Não precisa se preocupar comigo.
+    voiceClip: {fileID: 8300000, guid: b8ee0313222f4e942ac6b6d26cd5052a, type: 3}
+  - languageCode: nl
+    text: Je hoeft je echt geen zorgen om mij te maken hoor.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でも、私のことは心配しなくて大丈夫ですよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Але за мене тобі хвилюватися не треба.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හැබැයි ඔයා මං ගැන කරදර වෙන්න ඕනෙ නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 0b895e9a2542f2f478892c9f20ce7299, type: 2}
+  - {fileID: 11400000, guid: 0b895e9a2542f2f478892c9f20ce7299, type: 2}
+  voiceClip: {fileID: 8300000, guid: 0ceae02036ed66a42918d2c66bb32350, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 MealFinish 3 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: That was just what I needed...
+  localizedText:
+  - languageCode: ru
+    text: Вот это мне и было нужно…
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: Era mesmo disto que eu precisava…
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Justo lo que necesitaba…
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: Justo lo que necesitaba…
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C’est pile ce qu’il me fallait…
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Tego mi było trzeba…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Exact de asta aveam nevoie...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ini nih yang aku butuhin…
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ’Yan mismo ang kailangan ko…
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tam da ihtiyacım olan şeydi…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Genau das hab ich gebraucht …
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: Era tudo o que eu precisava…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ああ、ちょうどこういうのが欲しかったんだ…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Саме цього мені й бракувало…
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 这顿饭来得正好……
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Đúng thứ mình đang cần…
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Ci voleva proprio…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Presne toto som potreboval…
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Dat had ik echt even nodig…
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මට ඕන වෙලා තිබුණේ හරියටම මේකයි…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f72d48311e0d9f14fb98c7606262ca08, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

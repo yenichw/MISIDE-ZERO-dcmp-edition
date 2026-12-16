@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life22 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'll gladly prepare some food for us.
+  localizedText:
+  - languageCode: ru
+    text: Я с удовольствием приготовлю нам что-нибудь поесть.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Preparo comidinha para nós, com gosto.
+    voiceClip: {fileID: 8300000, guid: 9e28d724a13b2914798732da245a0e4c, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Prepararé algo para los dos.
+    voiceClip: {fileID: 8300000, guid: bc80b49aeaf3d9744a5650dfd2467e75, type: 3}
+  - languageCode: es-MX
+    text: Prepararé algo rico para los dos.
+    voiceClip: {fileID: 8300000, guid: 7da2291d1beb26741a5935dc2e8d4460, type: 3}
+  - languageCode: zh-CN
+    text: 我很乐意给我们做点吃的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et puis, ça me ferait plaisir de nous préparer un petit truc à manger.
+    voiceClip: {fileID: 8300000, guid: 8e9ea4016a9b80d4d9992ba3506be29c, type: 3}
+  - languageCode: pl
+    text: Chętnie coś dla nas przygotuję.
+    voiceClip: {fileID: 8300000, guid: 54406658f3b2ee740b66d40e9fe9769a, type: 3}
+  - languageCode: vi
+    text: Tôi sẽ sẵn lòng chuẩn bị một ít thức ăn cho chúng ta.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Pregătesc ceva pentru noi.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Dengan senang hati aku bakal masakin makanan buat kita.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Matutuwa akong ihanda ang mga pagkain para sa atin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yemek hazırlarım.
+    voiceClip: {fileID: 8300000, guid: 7992239c5c8914243b74771a50e4a236, type: 3}
+  - languageCode: it
+    text: Ti preparerò volentieri qualcosa.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Rád pre nás pripravím nejaké jedlo.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich bereite uns gern etwas zu essen zu.
+    voiceClip: {fileID: 8300000, guid: 98fcd7b67e370c94e9ab1eb355e051fd, type: 3}
+  - languageCode: pt-BR
+    text: Daí eu faço uma comida para a gente.
+    voiceClip: {fileID: 8300000, guid: ab73855f541e9784196a4f09b3808ae3, type: 3}
+  - languageCode: nl
+    text: Ik maak graag iets voor ons klaar.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 喜んで食事を用意しますよ！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я із задоволенням приготую нам щось поїсти.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම කැමැත්තෙන් අපි දෙන්නට කන්න මොනවහරි හදන්නම්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 6708497c24ccbae4382d25b5ce0a4045, type: 2}
+  voiceClip: {fileID: 8300000, guid: d66514ddb9c6f274eaf701feace4ce71, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 MitaSalt 3 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Can you grab the salt shaker?
+  localizedText:
+  - languageCode: ru
+    text: Ты можешь пойти взять солонку?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Podes ir buscar o sal?
+    voiceClip: {fileID: 8300000, guid: 33fd84ba0f95d604fa8bba79723485b3, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Puedes pillar el salero?
+    voiceClip: {fileID: 8300000, guid: b805d16e353ed604b919bc435f959bf3, type: 3}
+  - languageCode: es-MX
+    text: ¿Puedes traerme la sal?
+    voiceClip: {fileID: 8300000, guid: 6ab3d66e782181246ba717966fc0cd84, type: 3}
+  - languageCode: zh-CN
+    text: 能帮我拿一下盐罐吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu peux m'apporter le sel ?
+    voiceClip: {fileID: 8300000, guid: b99b6e13a52c2e24d81c831b38be0127, type: 3}
+  - languageCode: pl
+    text: Czy możesz przynieść solniczkę?
+    voiceClip: {fileID: 8300000, guid: deb8e710614b3104f87ff220e3e1d6b6, type: 3}
+  - languageCode: vi
+    text: Bạn có thể lấy máy lắc muối không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Poți să iei solnița?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Bisa tolong ambilkan tempat garam?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Puwede mo bang hawakin yung salt shaker?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tuzluğu alır mısın?
+    voiceClip: {fileID: 8300000, guid: fe15f2f9b741f7540b667d5cfff837df, type: 3}
+  - languageCode: it
+    text: Puoi prendere il sale?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Podáš mi soľničku?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Kannst du den Salzstreuer holen?
+    voiceClip: {fileID: 8300000, guid: 71753b1a301fd824b8e6ee96bc543f45, type: 3}
+  - languageCode: pt-BR
+    text: Você pode pegar o saleiro?
+    voiceClip: {fileID: 8300000, guid: fd3f0f56094e26f4f94118a3d38bd528, type: 3}
+  - languageCode: nl
+    text: Wil je het zoutvaatje even pakken?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 塩の入れ物、取ってきてくれますか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Можеш піти взяти сільничку?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ලුණු බෝතලේ ගේන්න පුළුවන්ද?
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 124b228442cfdf849a384df2f6a63da5, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

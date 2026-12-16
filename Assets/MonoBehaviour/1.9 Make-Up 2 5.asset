@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Make-Up 2 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: So... does the makeup have function? Does it work?
+  localizedText:
+  - languageCode: ru
+    text: Итак... имеет ли макияж функцию? Работает ли он?
+    voiceClip: {fileID: 8300000, guid: b6753960e75c6ac44953080548259954, type: 3}
+  - languageCode: pt-PT
+    text: A maquilhagem tem alguma utilidade? Funciona?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿El maquillaje tiene alguna función? ¿Funciona de verdad?
+    voiceClip: {fileID: 8300000, guid: 2b0fec20d6a455644b0205e0903e075c, type: 3}
+  - languageCode: es-MX
+    text: Así que... ¿El maquillaje hace algo? ¿Funciona de verdad?
+    voiceClip: {fileID: 8300000, guid: 9434fc3952fcc6b4781ec9f3eb8d594e, type: 3}
+  - languageCode: zh-CN
+    text: 所以……化妆品还有什么作用吗？真的能起效？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Du coup… Est-ce que le maquillage a vraiment une utilité ici ? Fin- ça fonctionne comment ?
+    voiceClip: {fileID: 8300000, guid: 26f6bd66d1092064491da810c24178e6, type: 3}
+  - languageCode: pl
+    text: Więc... czy kosmetyki mają jakąkolwiek funkcję? Czy w ogóle działają?
+    voiceClip: {fileID: 8300000, guid: 177e29725195e3048a54d5a766a4cf32, type: 3}
+  - languageCode: vi
+    text: Vậy... có trang điểm được không? Nó có tác dụng không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Deci... machiajul are vreo funcție? Chiar funcționează?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Jadi... apa makeup ini ada fungsinya? Bisa dipakai?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: So... may function ba yung make up? Gumana ba?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu makyajlara bir işlevlik kazandırıyor mu?
+    voiceClip: {fileID: 8300000, guid: 222e13cd0cf702447a3b51a98ced699d, type: 3}
+  - languageCode: it
+    text: Quindi... a cosa serve il trucco? Funzionerebbe lo stesso?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Takže... má make-up funkciu? funguje to?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Also... hat das Make-up überhaupt eine Funktion? Funktioniert es?
+    voiceClip: {fileID: 8300000, guid: c78c05bb4d70f0c4f9a4e29de16c098b, type: 3}
+  - languageCode: pt-BR
+    text: Então... a maquiagem tem alguma função? Ela funciona de verdade?
+    voiceClip: {fileID: 8300000, guid: 0bce065d932b7654db695e4710dbba21, type: 3}
+  - languageCode: nl
+    text: Dus... wordt je makeup ooit gebruikt? werkt het überhaupt?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: で…その化粧って意味あるの？使えるの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тож... чи має макіяж якусь функцію? Він працює?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඉතින්… මේ මේක්අප් බඩු ඇත්තටම පාවිච්චි කරන්න පුළුවන්ද? ඒවා වැඩද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 303daf5a159c7c749bf85202d4349c76, type: 2}
+  voiceClip: {fileID: 8300000, guid: 5025ff56fc7fb8942afc0779ac6857d4, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

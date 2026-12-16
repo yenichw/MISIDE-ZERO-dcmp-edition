@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life2 4 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I don't think it's the meal that's done us in.
+  localizedText:
+  - languageCode: ru
+    text: Я не думаю, что дело именно в нашей еде.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Acho que não é a comida que nos esgotou.
+    voiceClip: {fileID: 8300000, guid: c9f64bf3fb019af4b8636da2822635d1, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No creo que haya sido la comida lo que nos ha dejado así.
+    voiceClip: {fileID: 8300000, guid: 061b1acda14bdde44ac6e389831bfa91, type: 3}
+  - languageCode: es-MX
+    text: No creo que la comida nos haya dejado así de cansados.
+    voiceClip: {fileID: 8300000, guid: 70d2c813bd8fe3e4098261d96f436f6e, type: 3}
+  - languageCode: zh-CN
+    text: 我觉得让我们累的应该不是这顿饭。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais je ne pense pas que ce soit le repas qui nous ait achevés.
+    voiceClip: {fileID: 8300000, guid: 837c6bd67d676ca48bc4f5c9a1710339, type: 3}
+  - languageCode: pl
+    text: Nie sądzę, żeby to jedzenie nas tak rozłożyło.
+    voiceClip: {fileID: 8300000, guid: a288aa3227bb2b348a55400ac611cd64, type: 3}
+  - languageCode: vi
+    text: Mình không nghĩ bữa ăn là thứ làm hai đứa mệt thế này.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu cred că masa e de vină.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku nggak rasa itu gara-gara makanannya deh.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sa tingin ko hindi yung pagkain ang dahilan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bizi bu kadar yoran şeyin yemek olduğunu sanmıyorum.
+    voiceClip: {fileID: 8300000, guid: fa28ea8725dd0954abb7920abe37868a, type: 3}
+  - languageCode: it
+    text: Non credo che sia stato il cibo a metterci KO.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nemyslím si, že nás odrovnalo práve jedlo.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich glaube nicht, dass es am Essen liegt.
+    voiceClip: {fileID: 8300000, guid: 2008255053d0e714f99cb54de9c42940, type: 3}
+  - languageCode: pt-BR
+    text: Não acho que tenha sido a comida que tenha deixado a gente tão cansado.
+    voiceClip: {fileID: 8300000, guid: 3d3fad58c3e0e5a498d1fe1fce6a9303, type: 3}
+  - languageCode: nl
+    text: Ik denk niet dat het eten ons zo moe heeft gemaakt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でも、本当の理由は別かもしれないわ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Не думаю, що справа в їжі.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අපිට මෙච්චර මහන්සි කෑම හින්දා කියලා මට හිතෙන්නේ නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: ea3d7815faafcc6478a2e39bcf23156c, type: 2}
+  voiceClip: {fileID: 8300000, guid: 64661de8b8a6f0b4d87e6f6d48ba24af, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.75
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

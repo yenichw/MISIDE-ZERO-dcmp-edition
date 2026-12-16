@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 End1 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Doesn't help your place is comfy...
+  localizedText:
+  - languageCode: ru
+    text: Совсем не помогает то, что у тебя довольно уютно...
+    voiceClip: {fileID: 8300000, guid: e0e782d894c9f73428d62ed6c40b7b47, type: 3}
+  - languageCode: pt-PT
+    text: E a tua casa é confortável, o que não ajuda…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No ayuda que tu casa sea tan cómoda...
+    voiceClip: {fileID: 8300000, guid: 473914399f64c384fb974423af98289f, type: 3}
+  - languageCode: es-MX
+    text: Y más con lo cómoda que es tu casa...
+    voiceClip: {fileID: 8300000, guid: 599d51748a3214f43bbc7b5a15a07718, type: 3}
+  - languageCode: zh-CN
+    text: 而且你这里又这么舒服……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Faut dire que c'est super confortable chez toi...
+    voiceClip: {fileID: 8300000, guid: 9b149a48485c75844a6c451d6e7906d0, type: 3}
+  - languageCode: pl
+    text: I jeszcze jest u ciebie tak przytulnie…
+    voiceClip: {fileID: 8300000, guid: 6c3803a4e3138d1429feb472372a68fa, type: 3}
+  - languageCode: vi
+    text: Nhà cậu ấm cúng thế này thì khó mà không buồn ngủ…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu ajută că la tine e atât de confortabil...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tempatmu nyaman banget...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Tsaka ang comfy pa ng lugar mo...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evinin bu kadar rahat olması da pek yardımcı olmuyor...
+    voiceClip: {fileID: 8300000, guid: b78aae455206fca4988cc7af6c3a6235, type: 3}
+  - languageCode: it
+    text: E non aiuta che casa tua sia così accogliente…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: A u teba je tak útulne, že to veľmi nepomáha…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hilft auch nicht gerade, dass es bei dir so gemütlich ist...
+    voiceClip: {fileID: 8300000, guid: 7c2d80d8afca6e44bb9baa29c64313c1, type: 3}
+  - languageCode: pt-BR
+    text: E não ajuda aqui ser confortável...
+    voiceClip: {fileID: 8300000, guid: 9beba46a47627cf4984e0406405249cf, type: 3}
+  - languageCode: nl
+    text: Het helpt ook niet dat het hier zo knus is…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それにここは居心地いいし
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ще й у тебе тут так затишно...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාගේ ගේ මෙච්චර සුවපහසු වෙද්දි නිදිමත එනවනේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 9a66cbf26291c0b46a1614d0a4dc2d96, type: 2}
+  voiceClip: {fileID: 8300000, guid: bc438482ff64301459889b17e2518633, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

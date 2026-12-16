@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 24
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I am curious as to how you spend your free time.
+  localizedText:
+  - languageCode: ru
+    text: Мне интересно, как ты проводишь свободное время.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Estou com curiosidade de como passas o teu tempo livre.
+    voiceClip: {fileID: 8300000, guid: 7e2a2b9346144b74ea4e52b211998453, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Tengo curiosidad por saber cómo pasas tu tiempo libre.
+    voiceClip: {fileID: 8300000, guid: b5932ba691530a542b371f0b6c75598e, type: 3}
+  - languageCode: es-MX
+    text: Tengo curiosidad por saber cómo pasas tu tiempo libre.
+    voiceClip: {fileID: 8300000, guid: ffcfa90c8ad48c74c856db857ed65c4f, type: 3}
+  - languageCode: zh-CN
+    text: 我也很好奇，你平时空闲的时候都做些什么。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je suis curieuse de savoir comment tu occupes ton temps libre.
+    voiceClip: {fileID: 8300000, guid: e643ac5a8cafd4244a9a7eb1346762a7, type: 3}
+  - languageCode: pl
+    text: Jestem ciekawa jak spędzasz swój wolny czas.
+    voiceClip: {fileID: 8300000, guid: f8d4a27575a65f240807e61577eb3ec9, type: 3}
+  - languageCode: vi
+    text: Tôi tò mò về cách bạn sử dụng thời gian rảnh rỗi của mình.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sunt curioasă cum îți petreci timpul liber.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku jadi penasaran gimana kamu ngabisin waktu luangmu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Na-curious naman ako kung paano mo ginugugol ang libre mong oras.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Boş zamanlarını nasıl geçirdiğini merak ediyorum.
+    voiceClip: {fileID: 8300000, guid: 185d7a4b90854b14797a593b1ae3a812, type: 3}
+  - languageCode: it
+    text: 'Perciò mi chiedevo: che fai nel tempo libero?'
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tak ma zaujíma, ako tráviš voľný čas.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich frage mich, wie du deine Freizeit verbringst.
+    voiceClip: {fileID: 8300000, guid: 128fbe39dd8b3c84ebb676684acb2e6d, type: 3}
+  - languageCode: pt-BR
+    text: Eu tô muito curiosa para saber, o que você faz quando tá livre.
+    voiceClip: {fileID: 8300000, guid: c0154599daa3fa94d89d257adf49204d, type: 3}
+  - languageCode: nl
+    text: Nu ben ik benieuwd hoe je je vrije tijd doorbrengt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: お時間があるときは、普段どんなことをしているんですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Мені цікаво, як ти проводиш вільний час.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒ නිසා නිදහස් වෙලාවට ඔයා මොනවද කරන්නේ කියලා දැනගන්න ආසයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 3d889c5d632785240906aaf6fbc0ca66, type: 2}
+  voiceClip: {fileID: 8300000, guid: a15e3418e7563fe4fa47a8a2866fef19, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

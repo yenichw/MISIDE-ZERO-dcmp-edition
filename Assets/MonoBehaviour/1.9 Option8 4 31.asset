@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 31
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I... don't have many friends at the moment.
+  localizedText:
+  - languageCode: ru
+    text: У меня... не так много друзей в данный момент.
+    voiceClip: {fileID: 8300000, guid: b6cf5435e9e492e468f8649cee1d844f, type: 3}
+  - languageCode: pt-PT
+    text: Eu… Não tenho amigos, neste momento.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Es que... no tengo muchos amigos ahora mismo.
+    voiceClip: {fileID: 8300000, guid: 1a0f7e375662d444294d3c5aa014eaf8, type: 3}
+  - languageCode: es-MX
+    text: Yo... no tengo muchos amigos ahora mismo.
+    voiceClip: {fileID: 8300000, guid: 2982a6295c5dc354ea40c8b96607a805, type: 3}
+  - languageCode: zh-CN
+    text: 我……现在没什么朋友。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Eum... Comment dire... Je... Je n’ai pas beaucoup d’amis, à vrai dire.
+    voiceClip: {fileID: 8300000, guid: 3520494feff95c840b470fbfe5dd3fe3, type: 3}
+  - languageCode: pl
+    text: Chwilowo... nie bardzo mam zbyt wielu znajomych.
+    voiceClip: {fileID: 8300000, guid: 5abf9ead16a627d4291628f841c8636d, type: 3}
+  - languageCode: vi
+    text: Hiện tại tôi... không có nhiều bạn bè.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Eu... nu am prea mulți prieteni în momentul ăsta.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku... nggak punya banyak teman saat ini.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Wala... ganung karaming kaibigan sa ngayon.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Benim... şu sıralar pek arkadaşım yok.
+    voiceClip: {fileID: 8300000, guid: 2aed22ec7dc119f4eb1e8791132e53a9, type: 3}
+  - languageCode: it
+    text: Al momento… non ho molti amici.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Momentálne… nemám veľa kamarátov.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich... habe momentan nicht viele Freunde.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Eu... não tenho amigos no momento.
+    voiceClip: {fileID: 8300000, guid: a04b009b7e620794db889f153801b54a, type: 3}
+  - languageCode: nl
+    text: Ik heb… op het moment niet veel vrienden.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 今は…あまり友達がいないんだよね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: У мене... зараз небагато друзів.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මට… දැන් යාළුවෝ වැඩිය නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: cb3131818b4d1db4f97306c86b7c74c1, type: 2}
+  voiceClip: {fileID: 8300000, guid: f6f60ca34a9d1a849ac9bf9e4d240b31, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Sad
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

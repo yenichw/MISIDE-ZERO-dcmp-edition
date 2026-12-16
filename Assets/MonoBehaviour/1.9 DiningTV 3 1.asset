@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 DiningTV 3 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Well, isn't this TV a lil' retro.
+  localizedText:
+  - languageCode: ru
+    text: А телевизор то малёха ретро.
+    voiceClip: {fileID: 8300000, guid: 645d30f1be2476649ab77884e8f88c60, type: 3}
+  - languageCode: pt-PT
+    text: Olha, olha. Uma televisão toda retro.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bueno, esta tele es un poco retro, ¿no?
+    voiceClip: {fileID: 8300000, guid: f6e7f3e60da22b5429c03b80d3236495, type: 3}
+  - languageCode: es-MX
+    text: Bueno, ésta TV es un poco retro, ¿no?
+    voiceClip: {fileID: 8300000, guid: 0c4c318e1e5e8d24aa38f9024d29213b, type: 3}
+  - languageCode: zh-CN
+    text: 哎呀，这电视还真有点复古呢。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Dis donc, elle est pas un peu rétro, cette télé ?
+    voiceClip: {fileID: 8300000, guid: 5c0ad5a1024f95545aabae59e1afbf12, type: 3}
+  - languageCode: pl
+    text: Telewizor w stylu retro...
+    voiceClip: {fileID: 8300000, guid: 19fa617b36f90c241b7c26929e77cc52, type: 3}
+  - languageCode: vi
+    text: Chà, chẳng phải chiếc TV này hơi cổ điển sao?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ei bine, televizorul ăsta e cam retro.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Wah, TV ini agak retro juga ya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Well, hindi ba mukhang may pagkaluma na itong TV mo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Eski bir televizyon...
+    voiceClip: {fileID: 8300000, guid: d369bcc6845f122478a406a6f9999e10, type: 3}
+  - languageCode: it
+    text: Questa TV sembra un po' vecchia.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ten televízor je teda poriadne retro.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Also, dieser Fernseher hat schon etwas Retrohaftes an sich.
+    voiceClip: {fileID: 8300000, guid: f431c7651b4b04145be473fe1956ae67, type: 3}
+  - languageCode: pt-BR
+    text: Puxa, essa TV é meio retrô.
+    voiceClip: {fileID: 8300000, guid: 204ad1d63ea56794c8a63f2c9e0210ea, type: 3}
+  - languageCode: nl
+    text: Nou, die tv is behoorlijk retro.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: このテレビ、ちょっとレトロだね？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: А телевізор у тебе трохи ретро.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ෂා, මේ ටීවී එක ටිකක් රෙට්‍රෝ නේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: a9927f928f205ca46b71f95a4aa97d35, type: 2}
+  voiceClip: {fileID: 8300000, guid: f91f86f6abc09df439634778b2f8a451, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

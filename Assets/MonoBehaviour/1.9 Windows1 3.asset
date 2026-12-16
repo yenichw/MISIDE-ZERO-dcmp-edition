@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Windows1 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I should probably ask Mita...
+  localizedText:
+  - languageCode: ru
+    text: Наверно стоит спросить Миту...
+    voiceClip: {fileID: 8300000, guid: 63f9c82ff5df63744b6b88a09cdb8a95, type: 3}
+  - languageCode: pt-PT
+    text: Devia perguntar à Mita talvez...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Debería preguntarle a Mita...
+    voiceClip: {fileID: 8300000, guid: a88f8ac9767530c40994e6f1acb8b074, type: 3}
+  - languageCode: es-MX
+    text: Debería preguntarle a Mita...
+    voiceClip: {fileID: 8300000, guid: b875b14966c5e36499b19d8747a01a12, type: 3}
+  - languageCode: zh-CN
+    text: 我还是问问米塔吧……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Hm… Je devrais probablement demander à Mita...
+    voiceClip: {fileID: 8300000, guid: 5a011016a900fe84f83f864aa07573c1, type: 3}
+  - languageCode: pl
+    text: Chyba powinienem spytać Mity...
+    voiceClip: {fileID: 8300000, guid: 259826c45ec8a1c4f9b1239d02a3e819, type: 3}
+  - languageCode: vi
+    text: Tôi phải nên hỏi Mita...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Probabil ar trebui să o întreb pe Mita...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kayaknya aku harus tanya Mita...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Siguro tanungin ko si Mita...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bunu Mita'ya sormalıyım
+    voiceClip: {fileID: 8300000, guid: db9f3a4682a38ee408d5055cc515065b, type: 3}
+  - languageCode: it
+    text: Dovrei chiederlo a Mita...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Asi by som sa mal opýtať Mita...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich sollte Mita wohl fragen...                     *
+    voiceClip: {fileID: 8300000, guid: 957c32f030d0be34da377626be9428fa, type: 3}
+  - languageCode: pt-BR
+    text: Acho que devia perguntar à Mita...
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Dat zal ik waarschijnlijk aan Mita moeten vragen...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: これはミタに聞いたほうがいいかも…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Треба буде спитати Міту...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මීටාගෙන් ඇහුවා නම් හරි…
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 9fab9ae88fd58634fb20409424056cb6, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

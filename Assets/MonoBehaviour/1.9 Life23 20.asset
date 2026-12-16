@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 20
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You have to worry about payments, about school, about work...
+  localizedText:
+  - languageCode: ru
+    text: Тебе приходится беспокоиться о платежах, об учёбе, о работе...
+    voiceClip: {fileID: 8300000, guid: 53ed50ecad8df9644a7177db29362870, type: 3}
+  - languageCode: pt-PT
+    text: Tens que preocupar-te com pagamentos, escola, trabalho…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Tienes que preocuparte por las facturas, los estudios, el trabajo...
+    voiceClip: {fileID: 8300000, guid: 90ba0bfad39feaf4c86d35047a49ddf8, type: 3}
+  - languageCode: es-MX
+    text: Tienes que preocuparte de los recibos, los estudios, el trabajo...
+    voiceClip: {fileID: 8300000, guid: 4793d68d397742444a6e59224874624e, type: 3}
+  - languageCode: zh-CN
+    text: 你得操心各种账单、学业和工作……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: On passe notre temps sous pression pour tout et rien, que ce soit l’argent, les cours, le boulot...
+    voiceClip: {fileID: 8300000, guid: 1fbcd45886108f74096a09b5abe77aca, type: 3}
+  - languageCode: pl
+    text: Musisz martwić się o opłaty, szkołę, pracę...
+    voiceClip: {fileID: 8300000, guid: ff9a04a679e07d042814dea864fdf0cb, type: 3}
+  - languageCode: vi
+    text: Bạn phải lo lắng về tiền lương, về trường học, về công việc...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Trebuie să-ți faci griji pentru plăți, pentru școală, pentru muncă...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu harus pusing mikirin tagihan, kuliah, kerja...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kailangan mong mag-alala sa bayarin, sa eskwelahan, sa trabaho...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ödemeleri, okulu, işi düşünmek zorundasın..
+    voiceClip: {fileID: 8300000, guid: 0a9ff97b543895a46a2348628bbc1cd6, type: 3}
+  - languageCode: it
+    text: Devi pensare alle bollette, allo studio, al lavoro…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Musíš riešiť účty, školu, prácu…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Man muss sich um Zahlungen kümmern, um die Schule, um die Arbeit...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Você tem que se preocupar com contas, com a escola, com o trabalho...
+    voiceClip: {fileID: 8300000, guid: 6e67a34f73e29c944930be63e9d474c9, type: 3}
+  - languageCode: nl
+    text: Je moet denken aan rekeningen, aan je studie, aan werk…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 支払いの心配。学校、仕事…心配事が山ほどあるんだ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Доводиться перейматися платежами, навчанням, роботою...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: බිල් ගෙවන්න, ඉගෙනීම, රස්සාව ගැන හිතන්න ඕනේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 1a7eeab63e3e95e4cae1d12d0f283d8b, type: 2}
+  voiceClip: {fileID: 8300000, guid: b5e88ba557e83a24aaaaebb59fdec2e3, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Angry
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

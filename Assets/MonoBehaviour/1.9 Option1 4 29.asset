@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 29
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Maybe you've got a higher sodium tolerance, but even you have a limit.
+  localizedText:
+  - languageCode: ru
+    text: Возможно, у тебя повышенная толерантность к натрию, но даже у тебя есть предел.
+    voiceClip: {fileID: 8300000, guid: 24ee76d9c50a7fc4e969b2e5ea39676a, type: 3}
+  - languageCode: pt-PT
+    text: Talvez tenhas uma tolerância maior ao sódio, mas até tu tens um limite.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Puede que tengas más tolerancia al sodio, pero incluso tú tienes un límite.
+    voiceClip: {fileID: 8300000, guid: c7588d00e09177344bd4616b14bc660f, type: 3}
+  - languageCode: es-MX
+    text: Quizás tienes una gran tolerancia al sodio, pero todos tenemos un límite.
+    voiceClip: {fileID: 8300000, guid: af3ce89b80614c242828b73160c0c90a, type: 3}
+  - languageCode: zh-CN
+    text: 也许你对钠的耐受程度比较高，但再怎么说也有个限度。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu as peut-être une grande tolérance au sel, mais même toi, tu as des limites.
+    voiceClip: {fileID: 8300000, guid: 8f82716db5d332d4f8ffb456e9fef5c8, type: 3}
+  - languageCode: pl
+    text: Może i masz wysoką tolerancję na sód, ale nawet ty masz swój limit.
+    voiceClip: {fileID: 8300000, guid: 666b50e8b6a2ba0429625964f8c13033, type: 3}
+  - languageCode: vi
+    text: Có thể bạn có khả năng dung nạp natri cao hơn, nhưng ngay cả bạn cũng có giới hạn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Poate ai o toleranță mai mare la sodiu, dar chiar și tu ai o limită.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Mungkin toleransi natriummu tinggi, tapi kamu tetap punya batas.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Siguro mataas sodium tolerence mo pero meron kang limitado.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Belki sodyuma karşı yüksek toleransın olabilir ama kesinlikle senin de bir sınırın var.
+    voiceClip: {fileID: 8300000, guid: 1b983bcfe90fa2c44becafb7ff2751ff, type: 3}
+  - languageCode: it
+    text: Forse avrai una tolleranza al sodio, ma anche tu hai un limite.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Možno znesieš viac sodíka než iní, ale aj ty máš svoje hranice.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Vielleicht verträgst du mehr Natrium als andere, aber selbst du hast deine Grenzen.
+    voiceClip: {fileID: 8300000, guid: 992c01e965566534a90b53ed40b0def2, type: 3}
+  - languageCode: pt-BR
+    text: Você pode até aguentar mais sal que o normal, mas até você tem limites.
+    voiceClip: {fileID: 8300000, guid: 430b7e126a3201f45a5cd61c477ddd53, type: 3}
+  - languageCode: nl
+    text: Misschien kun jij beter tegen natrium, maar ook jij hebt een grens.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 多分、君は塩が好きなんだろうけど、それでも限界はあるよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Можливо, у тебе вища стійкість до натрію, але навіть у тебе є межа.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාට සෝඩියම් වැඩිපුර දරාගන්න පුළුවන් ඇති. ඒත් ඔයාටත් සීමාවක් තියෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 9617f1c9b79ebab4f9129d6dfbb31327, type: 2}
+  voiceClip: {fileID: 8300000, guid: feb4d2ad6520ad64484592f29414f2a9, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

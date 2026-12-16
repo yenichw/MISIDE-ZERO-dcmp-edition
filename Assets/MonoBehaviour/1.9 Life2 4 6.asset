@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life2 4 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Whenever I eat things, I typically feel the need to put my head down.
+  localizedText:
+  - languageCode: ru
+    text: Обычно, когда я поем, меня всегда тянет прилечь.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Cada vez que como algo, normalmente fico com uma soneira.
+    voiceClip: {fileID: 8300000, guid: a0194d54ba053524ab102b768966584a, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Cada vez que como, normalmente me entra sueño.
+    voiceClip: {fileID: 8300000, guid: d295f5ccc2412284fb2b8e2f7dacb22e, type: 3}
+  - languageCode: es-MX
+    text: Cada vez que como algo, me dan ganas de echarme un rato.
+    voiceClip: {fileID: 8300000, guid: 8eaf9bef8a5e6174ba224fc019ccc1a6, type: 3}
+  - languageCode: zh-CN
+    text: 我每次吃完东西，通常都会想趴下来休息一会儿。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: D’habitude, dès que je mange, j’ai tout de suite envie de piquer du nez.
+    voiceClip: {fileID: 8300000, guid: cf66f8c5ec934e4429adc3568bbbbffd, type: 3}
+  - languageCode: pl
+    text: Po jedzeniu zwykle mam ochotę się położyć.
+    voiceClip: {fileID: 8300000, guid: 345b4d821430f6148aa6465ce9163522, type: 3}
+  - languageCode: vi
+    text: Mình ăn xong là thường muốn nằm xuống một lát.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: De fiecare dată când mănânc, simt nevoia să-mi pun capul jos.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Setiap kali aku makan sesuatu, biasanya aku ngerasa pengen merem sebentar.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Tuwing kumakain ako, parang gusto ko na lang ibaba ang ulo ko.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ne zaman bir şeyler yesem, genelde bir yorgunluk çöküyor üsyüme.
+    voiceClip: {fileID: 8300000, guid: fd764197b6611114fbd169738dad1284, type: 3}
+  - languageCode: it
+    text: Di solito dopo mangiato mi viene voglia di sdraiarmi un po’.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Po jedle si väčšinou potrebujem na chvíľu ľahnúť.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wann immer ich etwas esse, bekomme ich normalerweise das Bedürfnis, den Kopf hinzulegen.
+    voiceClip: {fileID: 8300000, guid: 2f85dd64faa2cbe4891b043c1b4aa99e, type: 3}
+  - languageCode: pt-BR
+    text: Sempre que como, costumo sentir vontade de deitar.
+    voiceClip: {fileID: 8300000, guid: 31447e956edfbc647a705cb8889f4255, type: 3}
+  - languageCode: nl
+    text: Na het eten wil ik meestal even m’n hoofd neerleggen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 食べたあとって、少し眠くなるんです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Після їжі мені зазвичай хочеться прилягти.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම කෑවට පස්සේ සාමාන්‍යයෙන් ටිකක් ඇලවෙන්න හිතෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 3332c3982df06844fb17ba59c73ad242, type: 2}
+  voiceClip: {fileID: 8300000, guid: 98a19401b60f41143a374773b00a502d, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

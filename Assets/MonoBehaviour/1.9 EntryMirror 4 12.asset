@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 EntryMirror 4 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Exactly.
+  localizedText:
+  - languageCode: ru
+    text: Именно.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Exatamente.
+    voiceClip: {fileID: 8300000, guid: e37258cd7fdd9d74d914b26683e7feea, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Exacto.
+    voiceClip: {fileID: 8300000, guid: 337cf171b2fddc5448f8f74d7d4c88e7, type: 3}
+  - languageCode: es-MX
+    text: Correcto.
+    voiceClip: {fileID: 8300000, guid: 871fe7c4c0f5d7d4f9a3c888210db16d, type: 3}
+  - languageCode: zh-CN
+    text: 正是如此。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Exactement.
+    voiceClip: {fileID: 8300000, guid: 40f1c785255a850408ac7dd23db697fa, type: 3}
+  - languageCode: pl
+    text: Exactly.
+    voiceClip: {fileID: 8300000, guid: c37e57c52ac5d5e4f9b45fb42744fef3, type: 3}
+  - languageCode: vi
+    text: Đúng rồi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Exact.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tepat sekali.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Eksakto.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Aynen öyle.
+    voiceClip: {fileID: 8300000, guid: 600178fa02af8e94ea8229519e9dfe81, type: 3}
+  - languageCode: it
+    text: Esatto.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Presne tak.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Genau.
+    voiceClip: {fileID: 8300000, guid: 3f0d0b1e551210244b5bd30061d0fa8b, type: 3}
+  - languageCode: pt-BR
+    text: Exatamente.
+    voiceClip: {fileID: 8300000, guid: 29735ab8718dfab46bbea6779798356b, type: 3}
+  - languageCode: nl
+    text: Precies.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そういうことです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Саме так.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරියටම හරි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7832c524e73dea14ca98f5ad59657761, type: 2}
+  voiceClip: {fileID: 8300000, guid: c26224f0fd608324a8ac202d7ee06fb9, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

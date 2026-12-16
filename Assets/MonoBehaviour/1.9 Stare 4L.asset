@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stare 4L
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: W-What are you looking at?!
+  localizedText:
+  - languageCode: ru
+    text: Н-на что ты смотришь?!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: E-Estás a olhar para o quê?
+    voiceClip: {fileID: 8300000, guid: 839e00706a5528242a05152f1612c4a9, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡¿Q-qué estás mirando?!
+    voiceClip: {fileID: 8300000, guid: d34003e6b14225c4e90b84b8e6fb40cd, type: 3}
+  - languageCode: es-MX
+    text: ¡¿P-Por qué me estás mirando?!
+    voiceClip: {fileID: 8300000, guid: cbc0928a37e14a0479abbf616e9b2ae8, type: 3}
+  - languageCode: zh-CN
+    text: 你、你在看什么？！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Q-Qu’est-ce que tu regardes comme ça ?!
+    voiceClip: {fileID: 8300000, guid: 298dd0fa72c2d1b40b3b0a0e61a786fb, type: 3}
+  - languageCode: pl
+    text: N-Na co się gapisz?!
+    voiceClip: {fileID: 8300000, guid: a7ed7029cdad7f44fa7182a8aa2b2ad7, type: 3}
+  - languageCode: vi
+    text: C-Cậu đang nhìn cái gì vậy?!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: L-La ce te uiți?!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: A-Apa yang kamu lihat?!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: A-Ano'ng tinitingin-tingin mo?!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: N-Neye bakıyorsun?!
+    voiceClip: {fileID: 8300000, guid: 5b264c2c48500af4e832771bf4964b52, type: 3}
+  - languageCode: it
+    text: C-Che cosa stai guardando?!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: N-Na čo sa pozeráš?!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: W-Was starrst du mich so an?!
+    voiceClip: {fileID: 8300000, guid: 29e74db1f70190847ad5369dd19450f7, type: 3}
+  - languageCode: pt-BR
+    text: O-O que você está olhando?!
+    voiceClip: {fileID: 8300000, guid: 4c52c02237fb5154b856d2e8d1bf93e2, type: 3}
+  - languageCode: nl
+    text: W-Waar kijk je naar?!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ……私の顔に、何かついてますか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Н-на що ти дивишся?!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔ-ඔයා මොනවද බලන්නේ?!
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 89d7d38cb4fc7084ca40ac148498a8c1, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Flustered
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

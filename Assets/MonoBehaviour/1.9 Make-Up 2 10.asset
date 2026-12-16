@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Make-Up 2 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: With all that said though...
+  localizedText:
+  - languageCode: ru
+    text: Однако, несмотря на всё упомянутое...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Dito isto...
+    voiceClip: {fileID: 8300000, guid: a5ecc4edcdb95704abd473859cc60497, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Dicho esto...
+    voiceClip: {fileID: 8300000, guid: cd08ea1a53ec5e7418b8e29243504b24, type: 3}
+  - languageCode: es-MX
+    text: Con esto dicho...
+    voiceClip: {fileID: 8300000, guid: ea4929865af811d46ad1f29659a66ac8, type: 3}
+  - languageCode: zh-CN
+    text: 话虽如此……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Cela étant dit...
+    voiceClip: {fileID: 8300000, guid: 4a9773199afb6674caf7b5b4fc8a5de2, type: 3}
+  - languageCode: pl
+    text: Biorąc to wszystko pod uwagę...
+    voiceClip: {fileID: 8300000, guid: f209455a55c8ab745b09a71eb103a446, type: 3}
+  - languageCode: vi
+    text: Tuy nhiên, với tất cả những gì đã nói...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Totuși...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Meskipun begitu...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Bukod sa mga sinabi ko...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tüm bunlara rağmen.
+    voiceClip: {fileID: 8300000, guid: fa966c8d72ad20846bf2a97175c6a95b, type: 3}
+  - languageCode: it
+    text: Detto questo...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: So všetkým, čo bolo povedané...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Aber trotz allem...
+    voiceClip: {fileID: 8300000, guid: f6854c36ca6701c4fbb3523ab14a3d19, type: 3}
+  - languageCode: pt-BR
+    text: Dito isso...
+    voiceClip: {fileID: 8300000, guid: 62397abe6fe4db5439b34ec0674ed33d, type: 3}
+  - languageCode: nl
+    text: Dat gezegd hebbende...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ただ…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Проте, попри все сказане...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒ මොනවා වුණත්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: ce0561601a18857448afda74fe98128b, type: 2}
+  voiceClip: {fileID: 8300000, guid: c8f0689cc779b9a40bdc6734e810e7c8, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

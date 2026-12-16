@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 30
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I feel more at ease, like everything's gonna be alright.
+  localizedText:
+  - languageCode: ru
+    text: Мне стало спокойнее, как будто всё будет хорошо.
+    voiceClip: {fileID: 8300000, guid: 92c12405c9340484cbaa94360489657f, type: 3}
+  - languageCode: pt-PT
+    text: Sinto-me mais calmo, como se tudo fosse ficar bem.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Me siento más tranquilo, como si todo fuera a salir bien.
+    voiceClip: {fileID: 8300000, guid: c9df6446f12fc134d94f8ea0d6465ace, type: 3}
+  - languageCode: es-MX
+    text: Se siente más ligero y positivo, muy acogedor.
+    voiceClip: {fileID: 8300000, guid: 87325984cdff42944b8e1973dc138bb5, type: 3}
+  - languageCode: zh-CN
+    text: 在这里，我感觉轻松多了，好像一切都会慢慢好起来。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je me sens apaisé. Comme si, pour une fois, tout se passait vraiment bien.
+    voiceClip: {fileID: 8300000, guid: 505617f995314934e86856a7c2c5f173, type: 3}
+  - languageCode: pl
+    text: Czuję się tu spokojniej, tak jakby wszystko było dobrze.
+    voiceClip: {fileID: 8300000, guid: d2a62b3653b7caf44a16fd6c144a3175, type: 3}
+  - languageCode: vi
+    text: Tôi cảm thấy thoải mái hơn, như thể mọi chuyện sẽ ổn thôi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mă simt mai liniștit, ca și cum totul o să fie bine.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku merasa lebih tenang, kayak semuanya bakal baik-baik saja.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Mas komportable ako, parang magiging maayos ang lahat.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Burada kendimi daha huzurlu hissediyorum, sanki her şey yoluna girecekmiş gibi.
+    voiceClip: {fileID: 8300000, guid: fc101aa97eab97b4eafe8aacb0c7dc1f, type: 3}
+  - languageCode: it
+    text: Mi sento più tranquillo, come se andasse tutto bene.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Cítim sa tu pokojnejšie. Akoby všetko malo dobre dopadnúť.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich fühle mich entspannter, als würde alles gut werden.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Sinto-me mais tranquilo, como se tudo fosse ficar bem.
+    voiceClip: {fileID: 8300000, guid: 589a6f50675541d4e9a05948872774b0, type: 3}
+  - languageCode: nl
+    text: Ik voel me hier rustiger. Alsof het allemaal wel goed komt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 落ち着くし、なんだか全部うまくいきそうな気がするんだ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Мені спокійніше, ніби все буде гаразд.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මෙහෙදි මට හිතට නිදහසක් දැනෙනවා. හැමදේම හරි යයි වගේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 01b965b449ec5104e90823508dbe1667, type: 2}
+  voiceClip: {fileID: 8300000, guid: c7d1e5066dcf2c24da36b0b6fa5ae2ca, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

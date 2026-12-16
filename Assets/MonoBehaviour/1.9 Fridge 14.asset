@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Fridge 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You've been more than a good host, it's the least I can do to repay your hospitality.
+  localizedText:
+  - languageCode: ru
+    text: Ты была очень гостеприимна ко мне, это меньшее, что я могу сделать, чтобы отплатить за твою заботу.
+    voiceClip: {fileID: 8300000, guid: 09ec8f2ccc900584a8f04d32f3407afc, type: 3}
+  - languageCode: pt-PT
+    text: Tens sido uma mais que boa anfitriã, é o mínimo que eu posso fazer para retribuir.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Has sido una anfitriona increíble, es lo mínimo que puedo hacer para compensarte.
+    voiceClip: {fileID: 8300000, guid: a9d20268567ff6544b9d0c34b6a42932, type: 3}
+  - languageCode: es-MX
+    text: Has sido una anfitriona asombrosa, es lo mínimo que puedo hacer para compensarte.
+    voiceClip: {fileID: 8300000, guid: a70a5920668bcc14c9e1ee7d5e5d6cab, type: 3}
+  - languageCode: zh-CN
+    text: 你已经招待得够周到了，这点小事就让我报答一下你的好意吧。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: En plus, tu as été vraiment adorable avec moi depuis que je suis arrivé, c’est la moindre des choses pour te remercier.
+    voiceClip: {fileID: 8300000, guid: f2c564a0faacd4c40bfddf7b7fe5e22a, type: 3}
+  - languageCode: pl
+    text: Jesteś świetnym gospodarzem, zrobię przynajmniej tyle, żeby odwdzięczyć się za twoją gościnność.
+    voiceClip: {fileID: 8300000, guid: d141dac7ec4794b49ac602c0569af82c, type: 3}
+  - languageCode: vi
+    text: Bạn còn hơn cả một người chủ nhà tốt, đó là điều tối thiểu tôi có thể làm để đáp lại lòng hiếu khách của bạn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ai fost o gazdă minunată, e măcar puținul pe care îl pot face.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu sudah jadi tuan rumah yang baik banget, ini hal kecil yang bisa aku lakuin buat balas kebaikanmu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Higit pa sa pagiging good host ang ginawa mo, ang magagawa ko lang ngayon ay bumawi sa mga ginawa mo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yeterince iyi bir ev sahibisin, bunu bir geri ödeme olarak düşün.
+    voiceClip: {fileID: 8300000, guid: 88a9ead496b0b2b4c8ff904fcdf3f509, type: 3}
+  - languageCode: it
+    text: E tu mi hai accolto alla grande, quindi è il minimo che posso fare per la tua ospitalità.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Boli ste viac než len dobrý hostiteľ, je to to najmenej, čo môžem urobiť, aby som vám oplatil vašu pohostinnosť.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du warst ein großartiger Gastgeber. Das Mindeste, was ich tun kann, ist mich dafür zu revanchieren.
+    voiceClip: {fileID: 8300000, guid: 89b648c2eda85234dbaf5f7ef3d03f9d, type: 3}
+  - languageCode: pt-BR
+    text: Você tem sido ótima para mim, deixa eu retribuir o favor.
+    voiceClip: {fileID: 8300000, guid: 232c7a9047b0e6d48966f4f9f656950e, type: 3}
+  - languageCode: nl
+    text: Je hebt me zo gastvrij ontvangen. Dit is het minste wat ik terug kan doen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ここまで良くしてもらってるんだから、少しはお礼させてよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти була більш ніж чудовою господинею, це найменше, що я можу зробити у відповідь на твою гостинність.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා මාව මෙච්චර හොඳට පිළිගත්තනේ. මට අඩු ගානේ උදව් කරන්නවත් පුළුවන්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: cfe27000c297ed048b8143365a4a1f85, type: 2}
+  voiceClip: {fileID: 8300000, guid: 2b2c2c6ef224b7d4487e8ebd414a8d5c, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

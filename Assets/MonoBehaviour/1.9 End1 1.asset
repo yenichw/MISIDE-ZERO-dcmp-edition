@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 End1 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Getting tired, Zero?
+  localizedText:
+  - languageCode: ru
+    text: Накатывает усталость, Зеро?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Estás a ficar cansado, Zero?
+    voiceClip: {fileID: 8300000, guid: 46db9bc50bf153f4c9e35f9d5e82314f, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Te estás cansando, Zero?
+    voiceClip: {fileID: 8300000, guid: 963088d4c1fdd8445a1c6d4de0c0cf2e, type: 3}
+  - languageCode: es-MX
+    text: ¿Ya te sientes cansado, Zero?
+    voiceClip: {fileID: 8300000, guid: 766c4f2e0d7df1149bbb0e6bec57390d, type: 3}
+  - languageCode: zh-CN
+    text: Zero，你困了吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu commences à fatiguer, Zéro ?
+    voiceClip: {fileID: 8300000, guid: 24b8be7aca5191546a77a0fcc63c4f32, type: 3}
+  - languageCode: pl
+    text: Robisz się senny, Zero?
+    voiceClip: {fileID: 8300000, guid: 889ccbebbf44a7d4f9137544e13bda9a, type: 3}
+  - languageCode: vi
+    text: Bắt đầu thấy mệt rồi à, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Obosești, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Sudah ngantuk, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Inaantok ka na ba, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yoruldun mu zero?
+    voiceClip: {fileID: 8300000, guid: c052758d5a3722d46b61ebd4ffc2a47f, type: 3}
+  - languageCode: it
+    text: Cominci a essere stanco, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Už si unavený, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wirst du müde, Zero?
+    voiceClip: {fileID: 8300000, guid: 0b2a3cbf63764894c8680173b03e4137, type: 3}
+  - languageCode: pt-BR
+    text: Está ficando cansado, Zero?
+    voiceClip: {fileID: 8300000, guid: b9bb04abe1df78c47b41559751b433f4, type: 3}
+  - languageCode: nl
+    text: Word je moe, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: Zero、眠くなってきた？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Втомився, Зеро?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මහන්සි දැනෙන්න පටන් අරන්ද, සීරෝ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 1de7f572bcd99b047830ea4fb1f0e12c, type: 2}
+  voiceClip: {fileID: 8300000, guid: db78058831dd3064b89b15c8238f8ded, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

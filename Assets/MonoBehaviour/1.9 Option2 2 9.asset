@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 2 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Right. I think I'm getting it...
+  localizedText:
+  - languageCode: ru
+    text: Да. Кажется, я начинаю понимать...
+    voiceClip: {fileID: 8300000, guid: 284951ac1a6252d49a9cf4de675b1bdd, type: 3}
+  - languageCode: pt-PT
+    text: Okay. Estou a acompanhar...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Vale. Creo que ya lo pillo...
+    voiceClip: {fileID: 8300000, guid: eee8b1970219ce543a7ed0834cfcf828, type: 3}
+  - languageCode: es-MX
+    text: Creo que empiezo a entenderlo...
+    voiceClip: {fileID: 8300000, guid: 2a8bf507cb3031c4a85076b0925d7dec, type: 3}
+  - languageCode: zh-CN
+    text: 好，我想我明白了……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je vois.
+    voiceClip: {fileID: 8300000, guid: 17af515fca4451d4e9b99e8db1cc9e4d, type: 3}
+  - languageCode: pl
+    text: Okej. Chyba zaczynam rozumieć.
+    voiceClip: {fileID: 8300000, guid: 4743c65a4f2785b4ba62c21d488551bf, type: 3}
+  - languageCode: vi
+    text: Phải. Tôi nghĩ tôi hiểu rồi...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Corect. Cred că încep să înțeleg...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Oke. Kayaknya aku mulai paham...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ah. Siguro nakukuha ko na...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evet, sanırım anlıyorum.
+    voiceClip: {fileID: 8300000, guid: 4bb71f1542d8e194981bee52dc81e307, type: 3}
+  - languageCode: it
+    text: Giusto. Credo di star capendo...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Správne. Myslím, že to chápem...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ja... ich glaube, ich verstehe langsam.
+    voiceClip: {fileID: 8300000, guid: e0a9882689ef9604e8d6fb50f161e75b, type: 3}
+  - languageCode: pt-BR
+    text: Certo. Eu acho que entendi...
+    voiceClip: {fileID: 8300000, guid: 85a246a6fdae34849bc23751e21c70d0, type: 3}
+  - languageCode: nl
+    text: Oké. Volgens mij snap ik ’m…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: なるほど。ちょっと分かってきたかも…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ага. Здається, я починаю розуміти...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි. මට තේරෙනවා වගේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 27c9d259b7184704b904f3f9d85b61fb, type: 2}
+  voiceClip: {fileID: 8300000, guid: 410cb32dea16d734e9cc4eda0bf2be31, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

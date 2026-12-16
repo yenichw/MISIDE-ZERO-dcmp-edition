@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 2 21
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'll take you up on that offer sometime, then.
+  localizedText:
+  - languageCode: ru
+    text: Ловлю тебя на слове.
+    voiceClip: {fileID: 8300000, guid: 9cfc98548b41d8546b7082bda3529b98, type: 3}
+  - languageCode: pt-PT
+    text: Fica combinado então, um dia destes.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: En algún momento te lo explicaré.
+    voiceClip: {fileID: 8300000, guid: 63a432f4ed93d1342ac9ec7524e38e99, type: 3}
+  - languageCode: es-MX
+    text: Te lo explicaré con detalles otro día.
+    voiceClip: {fileID: 8300000, guid: a73c76b430f67f644be8a641bec5bd58, type: 3}
+  - languageCode: zh-CN
+    text: 那我以后可就接受你的邀请了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je te prends au mot. On en reparlera plus tard.
+    voiceClip: {fileID: 8300000, guid: d9e8d5c022bc1e84f928dd7659a6444a, type: 3}
+  - languageCode: pl
+    text: W takim razie skorzystam kiedyś z tej propozycji.
+    voiceClip: {fileID: 8300000, guid: e6eb5a0180bb57f41b48d03c79312caa, type: 3}
+  - languageCode: vi
+    text: Vậy thì lúc nào đó tôi sẽ chấp nhận lời đề nghị đó của bạn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: O să te țin de cuvânt atunci.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku terima tawaranmu itu nanti ya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Tatanggapin ko yung alok mo na 'yan, kung ganoon.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bir ara sana bunu anlatırım.
+    voiceClip: {fileID: 8300000, guid: 2588a86c8fc38d34681349812dea72d1, type: 3}
+  - languageCode: it
+    text: Qualche volta ne parleremo, allora.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tak ti tú ponuku niekedy prijmem.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Darauf komme ich irgendwann zurück.
+    voiceClip: {fileID: 8300000, guid: 025d3728e08859f438f3405940d86830, type: 3}
+  - languageCode: pt-BR
+    text: Então vou aceitar essa oferta algum dia.
+    voiceClip: {fileID: 8300000, guid: 4e48d97ee7acefe4390e4025e2838539, type: 3}
+  - languageCode: nl
+    text: Dan vertel ik je er een andere keer over.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: じゃあ今度、ちゃんと話すよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ловлю тебе на слові.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: වෙලාවක මම ඒ ගැන කියන්නම්කෝ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 0}
+  voiceClip: {fileID: 8300000, guid: c0f229c3a932a79489993e8d863ea5b7, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

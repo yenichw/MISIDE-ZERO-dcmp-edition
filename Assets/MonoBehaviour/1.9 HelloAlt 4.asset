@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloAlt 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Erm... maybe..?
+  localizedText:
+  - languageCode: ru
+    text: Эммм.... возможно?
+    voiceClip: {fileID: 8300000, guid: 3d5e9a0e0c00b444496dcb42ee03cc56, type: 3}
+  - languageCode: pt-PT
+    text: Erm... talvez...?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ehm... ¿supongo?
+    voiceClip: {fileID: 8300000, guid: da7ad8c94a2d1ab4f8cb6fd1a6720354, type: 3}
+  - languageCode: es-MX
+    text: Puede ser... Sí...
+    voiceClip: {fileID: 8300000, guid: 74bb8b78a336134438a2f3252c202b2b, type: 3}
+  - languageCode: zh-CN
+    text: 呃……可能吧……？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Euh... peut-être bien, oui...
+    voiceClip: {fileID: 8300000, guid: 990330182f0a76a43814c771009ec587, type: 3}
+  - languageCode: pl
+    text: Em... może..?
+    voiceClip: {fileID: 8300000, guid: 7d09363b32b12d7499e8dca234e48c3b, type: 3}
+  - languageCode: vi
+    text: À... chắc vậy...?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ămm... poate..?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Erm... mungkin..?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Erm... siguro..?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Eh, sanırım.
+    voiceClip: {fileID: 8300000, guid: e0c0f2b007078e1438628887407967d0, type: 3}
+  - languageCode: it
+    text: Erm... forse..?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ehm... možno...?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ähm... vielleicht..?
+    voiceClip: {fileID: 8300000, guid: b7a7b29e41bf14044988ef1fde79f5af, type: 3}
+  - languageCode: pt-BR
+    text: É... talvez...?
+    voiceClip: {fileID: 8300000, guid: 234f9d7bdf761104db76b9ca6d048f3d, type: 3}
+  - languageCode: nl
+    text: Erm... misschien..?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: その…多分…？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну... можливо..?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ම්… සමහරවිට?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b0121563f7b766d44b68b77c3766b0d9, type: 2}
+  voiceClip: {fileID: 8300000, guid: 5236c0a826d55a04c8fc0dca89dd4479, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

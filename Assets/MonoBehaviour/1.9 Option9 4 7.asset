@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: While I don't have direct conversational experience...
+  localizedText:
+  - languageCode: ru
+    text: Хотя у меня нет непосредственного опыта общения на эту тему...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: E mesmo não tendo experiência com conversas cara a cara…
+    voiceClip: {fileID: 8300000, guid: 14e4a30d6956cf141918161ad2bc4ae8, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aunque no tengo mucha experiencia charlando directamente...
+    voiceClip: {fileID: 8300000, guid: 1b1ff8ca1cf207146983f44f3b4d2320, type: 3}
+  - languageCode: es-MX
+    text: Aunque, no tengo mucha experiencia socializando...
+    voiceClip: {fileID: 8300000, guid: 8394204556a3062448cfbefbd8cfb513, type: 3}
+  - languageCode: zh-CN
+    text: 虽然我没有真正与人交谈的实际经验……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bon, j'ai pas une grande expérience en conversation, c'est vrai…
+    voiceClip: {fileID: 8300000, guid: de4c3769f692ce8418551504a518ebb4, type: 3}
+  - languageCode: pl
+    text: Nie umiem zbytnio rozmawiać na takie tematy...
+    voiceClip: {fileID: 8300000, guid: c3f50ac9b018e7349aaf03e1c5ee41e0, type: 3}
+  - languageCode: vi
+    text: Mặc dù tôi không có kinh nghiệm trò chuyện trực tiếp...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Deși nu am experiență directă în conversații...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Walaupun aku nggak punya banyak pengalaman ngobrol langsung...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kahit wala akong direktang karanasan sa pakikipag-usap...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Her ne kadar insanlarla doğrudan etkileşim kurmamış olsam da..
+    voiceClip: {fileID: 8300000, guid: 44813fa78c29a4c44a917b5f555046a1, type: 3}
+  - languageCode: it
+    text: Anche se non ho esperienza diretta nelle conversazioni...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Síce nemám skúsenosti zo skutočných rozhovorov…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Auch wenn ich keine direkte Erfahrung mit Gesprächen habe...
+    voiceClip: {fileID: 8300000, guid: dc1c89c1734354d4d805b0ed02ce5daf, type: 3}
+  - languageCode: pt-BR
+    text: Por mais que eu não tenha experiência direta em conversas...
+    voiceClip: {fileID: 8300000, guid: 61c34cd9d22102642a08726938fe298a, type: 3}
+  - languageCode: nl
+    text: Ik heb zelf nauwelijks ervaring met echte gesprekken…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 私は実際に誰かと会話した経験はあまりありませんが…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хоч у мене й немає безпосереднього досвіду спілкування на цю тему...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මට ඇත්තටම මිනිස්සු එක්ක කතා කරලා අත්දැකීම් නැති වුණත්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 88bc2d0dadbef944d9959728982afafe, type: 2}
+  voiceClip: {fileID: 8300000, guid: 0c0016212c9e6c8459e6ded429dde9e5, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

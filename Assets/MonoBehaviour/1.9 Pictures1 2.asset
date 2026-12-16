@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Pictures1 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Did she draw these? Or are they built into the house?
+  localizedText:
+  - languageCode: ru
+    text: Это она их нарисовала? Или они встроены в дом?
+    voiceClip: {fileID: 8300000, guid: 2e1f6b14731f27b44906c753234f2fb6, type: 3}
+  - languageCode: pt-PT
+    text: Foi ela que desenhou? Ou vieram com a casa?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Ella dibujó esto? ¿O vinieron incluidas con la casa?
+    voiceClip: {fileID: 8300000, guid: 64957701aa8176648a65ee7d64d7c3a5, type: 3}
+  - languageCode: es-MX
+    text: ¿Ella lo dibujó? ¿O ya estaban en la casa?
+    voiceClip: {fileID: 8300000, guid: e1d09b3c374e25a4aabd6e2cb5485c1b, type: 3}
+  - languageCode: zh-CN
+    text: 这些是她画的吗？还是房子本来就有的装饰？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Est-ce que ce sont des photos d’elle, ou des dessins ? Ou est-ce que ça fait partie de la déco de la maison ?
+    voiceClip: {fileID: 8300000, guid: d321e4544701e244db9643892dfbe7db, type: 3}
+  - languageCode: pl
+    text: Ciekawe, czy ona to narysowała, czy są wbudowane w dom?...
+    voiceClip: {fileID: 8300000, guid: 63128331496e6f842ab7dbd419da5298, type: 3}
+  - languageCode: vi
+    text: Cô ấy đã vẽ những thứ này sao? Hay là chúng được xây cùng căn nhà?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Le-a desenat ea? Sau sunt integrate în casă?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apa dia yang gambar ini ya? Atau memang sudah ada di rumah ini?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Drinawing niya ba ito o ginawa ito sa bahay?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bunları Mita mı çizdi? Yoksa evle beraber mi belirdiler?
+    voiceClip: {fileID: 8300000, guid: 359c94cf63da27a448c393dd352f24f5, type: 3}
+  - languageCode: it
+    text: Li ha disegnati lei? O sono già pre-compilati con la casa?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nakreslila tieto? Alebo sú zabudované v dome?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hat sie die gezeichnet? Oder gehören die einfach zum Haus?
+    voiceClip: {fileID: 8300000, guid: 0e97892c7f7cc284c963a514acc7b940, type: 3}
+  - languageCode: pt-BR
+    text: Foi ela quem desenhou isso? Ou faz parte da estrutura da casa?
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Heeft zij deze getekend? of kwamen ze met het huis?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: これ、ミタが描いたのかな？それとも家に元からあった？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Вона це намалювала? Чи вони вже були частиною будинку?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේවා ඇන්දේ එයාද? නැත්නම් ගේත් එක්කම ආවද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 5b3500c8750b0d1428600eb5484ed0dc, type: 2}
+  voiceClip: {fileID: 8300000, guid: 4f8ecd71e15a3d7488d5653c4c44ab8b, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

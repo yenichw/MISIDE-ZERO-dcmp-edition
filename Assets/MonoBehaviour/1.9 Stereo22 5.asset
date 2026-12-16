@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stereo22 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Though, like I said before...
+  localizedText:
+  - languageCode: ru
+    text: Хотя, как я уже говорила...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Mas, como eu disse antes...
+    voiceClip: {fileID: 8300000, guid: 245ea0b1a6d66834e9071a680277879e, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aunque, como te dije antes...
+    voiceClip: {fileID: 8300000, guid: c6b67ed09c7352a48b7957c550fed690, type: 3}
+  - languageCode: es-MX
+    text: Aunque, como ya dije...
+    voiceClip: {fileID: 8300000, guid: 77f8e81e3d5b8b14db1a028d4fb360f8, type: 3}
+  - languageCode: zh-CN
+    text: 不过，就像我之前说的……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais, comme je te l’ai déjà dit...
+    voiceClip: {fileID: 8300000, guid: b5547ffe959501648bab5f26abf767d7, type: 3}
+  - languageCode: pl
+    text: Ale, tak jak mówiłam...
+    voiceClip: {fileID: 8300000, guid: 3318755f2f2c1ae42aad59a4639d68dd, type: 3}
+  - languageCode: vi
+    text: Mặc dù, như tôi đã nói trước đây...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dar, cum am spus și înainte...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi seperti yang kubilang tadi...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero, gaya ng sinabi ko...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama dediğim gibi...
+    voiceClip: {fileID: 8300000, guid: b14b2d77399011c4290833d455af39b8, type: 3}
+  - languageCode: it
+    text: Però, come ho detto prima...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Aj keď, ako som už povedal...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Aber wie ich schon gesagt habe...
+    voiceClip: {fileID: 8300000, guid: 7c276cfd58460b643957c66858fb77f5, type: 3}
+  - languageCode: pt-BR
+    text: Mas, como eu disse antes...
+    voiceClip: {fileID: 8300000, guid: 6531e5206f9407244bf53a69189f61f4, type: 3}
+  - languageCode: nl
+    text: Alhoewel, hoewel ik het eerder al gezegd heb.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でも前にも言った通り…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хоча, як я вже казала...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒත් මම කලින් කිව්වා වගේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 169e6a076a928c242b97439328b75741, type: 2}
+  voiceClip: {fileID: 8300000, guid: bc6f1f1c23147a543a01817f91e89938, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

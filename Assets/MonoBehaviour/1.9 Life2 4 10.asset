@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life2 4 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Think it might be the socialization?
+  localizedText:
+  - languageCode: ru
+    text: Думаешь, дело в общении?
+    voiceClip: {fileID: 8300000, guid: ca91d966f66eab04283af8feaec99c30, type: 3}
+  - languageCode: pt-PT
+    text: Achas que pode ser a socialização?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Crees que puede ser que hayamos socializado?
+    voiceClip: {fileID: 8300000, guid: c37ca60c94413074e957f3d656876790, type: 3}
+  - languageCode: es-MX
+    text: ¿Será por todo el rato que pasamos juntos?
+    voiceClip: {fileID: 8300000, guid: 8c68cb0110ca8474e9b0dc807d378953, type: 3}
+  - languageCode: zh-CN
+    text: 会不会是社交活动消耗了精力？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu crois que c’est le fait de discuter ?
+    voiceClip: {fileID: 8300000, guid: 050382f753d5b4547928b5800bf05307, type: 3}
+  - languageCode: pl
+    text: Myślisz, że zmęczyło nas to całe gadanie?
+    voiceClip: {fileID: 8300000, guid: 3016a6335c32aec42b27a424c5ead085, type: 3}
+  - languageCode: vi
+    text: Hay tại nãy giờ mình nói chuyện nhiều quá?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Crezi că e socializarea?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Mungkin karena kita habis ngobrol banyak?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Baka yung pakikipag-socialize?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Belki de sosyalleşmektir?
+    voiceClip: {fileID: 8300000, guid: 4c199300f02d7f94188b588d6fed65b6, type: 3}
+  - languageCode: it
+    text: Sarà perché abbiamo parlato così tanto?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Myslíš, že je to tým, že sme sa toľko rozprávali?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Glaubst du, dass es daran liegen könnte, dass wir so viel miteinander reden?
+    voiceClip: {fileID: 8300000, guid: 94499b0d7b001fb488f137e6545eed76, type: 3}
+  - languageCode: pt-BR
+    text: Acha que pode ser a interação social?
+    voiceClip: {fileID: 8300000, guid: e01a1f3c18e24d04fb2aaffbcd9e6c9d, type: 3}
+  - languageCode: nl
+    text: Denk je dat het komt doordat we zo veel gekletst hebben?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 人と話していたから？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Думаєш, справа в спілкуванні?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අපි මෙච්චර වෙලා කතා කරපු නිසාද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 6e19ea974e5cf57499290c50a1b357e0, type: 2}
+  voiceClip: {fileID: 8300000, guid: ef9372f0414160c418cee44d0fc98690, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.75
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

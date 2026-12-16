@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'Whenever I can feel it start to get annoying, it quiets down substantially. '
+  localizedText:
+  - languageCode: ru
+    text: Всякий раз, когда я чувствую, что он начинает раздражать, он значительно утихает.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Sempre que começo a ficar irritada, ela acalma muito.
+    voiceClip: {fileID: 8300000, guid: 1979ae98061a2d34aabe853ba92ec0cb, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Cuando empieza a molestarme, el volumen se baja solo.
+    voiceClip: {fileID: 8300000, guid: 86cdc88313d78844fa6bbc30bc2447a7, type: 3}
+  - languageCode: es-MX
+    text: Cuando empieza a molestarme, el volumen se baja solo.
+    voiceClip: {fileID: 8300000, guid: 1a82a5f4603d3aa43a7fb7519d0916a6, type: 3}
+  - languageCode: zh-CN
+    text: 每当我开始觉得它烦的时候，音乐就会明显变小声。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Dès que je sens que ça devient agaçant, le volume baisse tout seul.
+    voiceClip: {fileID: 8300000, guid: be68bbb8422c8b1418534e770cc6a20c, type: 3}
+  - languageCode: pl
+    text: Kiedy tylko zaczyna mnie irytować, muzyka mocno się ścisza i uspokaja.
+    voiceClip: {fileID: 8300000, guid: ea7c2f522bc153d41a046c6e489b4788, type: 3}
+  - languageCode: vi
+    text: Bất cứ khi nào tôi có thể cảm thấy nó bắt đầu trở nên khó chịu, nó sẽ dịu đi đáng kể.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Când simt că începe să mă enerveze, se dă mult mai încet.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Setiap kali aku mulai ngerasa terganggu, suaranya bakal mengecil sendiri.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kapagka randam ko yung banas ko, tumatahimik naman siya biglaan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Çoğu zaman ortam oldukça hoş
+    voiceClip: {fileID: 8300000, guid: ee492d7c5aae69845aed7d58154d444e, type: 3}
+  - languageCode: it
+    text: Ogni volta che inizia a darmi fastidio, si calma parecchio.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Keď mi začne liezť na nervy, poriadne stíchne.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wann immer ich merke, dass er langsam nervig wird, wird er deutlich leiser.
+    voiceClip: {fileID: 8300000, guid: 619dad438215ec740abba63f3943431a, type: 3}
+  - languageCode: pt-BR
+    text: Sempre que sinto que ela começa a ficar irritante, o volume diminui bastante.
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Zodra ik me eraan begin te ergeren, wordt het een stuk zachter.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 少しうるさく感じ始めると、かなり音が小さくなるんです
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Щоразу, коли я відчуваю, що він починає дратувати, він помітно стихає.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මට ඒක එපා වෙන්න පටන් ගන්නකොටම සද්දේ ගොඩක් අඩු වෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 322bd870b1a36d8479e448a5d4ab0b22, type: 2}
+  voiceClip: {fileID: 8300000, guid: fdaa5bf21d1274e4faf53fc9c22b37be, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

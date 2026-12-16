@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 32
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Mmm... okay, I'll try and cut back a bit.
+  localizedText:
+  - languageCode: ru
+    text: Ммм... хорошо, я попробую немного уменьшить её количество.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Mmm... Okay. Vou tentar cortar um pouco no sal.
+    voiceClip: {fileID: 8300000, guid: b89c31532c6e2d74a84452e9af167e61, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Mmm... vale, intentaré reducir un poco.
+    voiceClip: {fileID: 8300000, guid: 3f6e27121dc8aa0479a480c05db6c033, type: 3}
+  - languageCode: es-MX
+    text: Mmm... okey, me controlaré un poco.
+    voiceClip: {fileID: 8300000, guid: 308847d4a8a4fbf4b980d611e46ce0b9, type: 3}
+  - languageCode: zh-CN
+    text: 嗯……好吧，我会试着少吃一点。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mmmh... d'accord, je vais essayer d'en mettre un peu moins.
+    voiceClip: {fileID: 8300000, guid: f08a613ab2bfe244fbb93e2960fde155, type: 3}
+  - languageCode: pl
+    text: Mmm... dobrze, spróbuję się troche ograniczyć.
+    voiceClip: {fileID: 8300000, guid: 2915bc6ce8640a740b2bd778c56427fe, type: 3}
+  - languageCode: vi
+    text: Mmm... được rồi, tôi sẽ cố gắng cắt giảm một chút.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mmm... bine, o să încerc să reduc puțin.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Mmm... oke, aku bakal coba kurangi sedikit.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Mmm... sige, susubukan kong magbawas kaunti.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Mmm... tamam, biraz kısmayı deneyebilirim.
+    voiceClip: {fileID: 8300000, guid: e954ac98d80cfdd45a3a49f3b80de61e, type: 3}
+  - languageCode: it
+    text: Mmm... okay, proverò a mangiarne di meno
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Hmm… dobre, skúsim trochu ubrať.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Mmm... okay. Ich werde versuchen, etwas weniger davon zu essen.
+    voiceClip: {fileID: 8300000, guid: 1af67983ff6017143b46caf004f635a8, type: 3}
+  - languageCode: pt-BR
+    text: Mmm... tá bom, vou tentar cortar um pouco do sal então.
+    voiceClip: {fileID: 8300000, guid: 2c430881bfd84714d80517efb2456198, type: 3}
+  - languageCode: nl
+    text: Hmm… oké, ik zal proberen wat minder te nemen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: うーん…わかりました、少し控えてみます。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: М-м... добре, спробую трохи зменшити її кількість.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හ්ම්… හරි, මම ටිකක් අඩු කරන්න බලන්නම්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: af409b413ebb518408720a284db300a5, type: 2}
+  voiceClip: {fileID: 8300000, guid: 84c39a3d2ee601b4e8a11fdc8cd0b43f, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

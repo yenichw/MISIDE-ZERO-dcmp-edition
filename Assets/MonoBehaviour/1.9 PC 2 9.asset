@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 PC 2 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Oh c'mon. Don't tell me you're like, a secret gamer girl or somethin'.
+  localizedText:
+  - languageCode: ru
+    text: Ой, да ладно. Только не говори мне, что ты какая-нибудь тайная геймерша.
+    voiceClip: {fileID: 8300000, guid: e0928e9fddbbfad43a2daa9671871a82, type: 3}
+  - languageCode: pt-PT
+    text: Oh, vá lá. Não me digas que és uma gamer secreta ou assim.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Venga ya. No me digas que eres una gamer en secreto o algo así.
+    voiceClip: {fileID: 8300000, guid: 0b0dfccfbbf260a449a1960e2230433a, type: 3}
+  - languageCode: es-MX
+    text: Ay, vamos. No me digas que a escondidas eres una chica gamer o algo así.
+    voiceClip: {fileID: 8300000, guid: 2ef63d8fe9f303c409c26c441d8e3897, type: 3}
+  - languageCode: zh-CN
+    text: 拜托，别告诉我你其实是个隐藏的游戏宅女什么的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Roh, ça va... Ne me dis pas que tu caches tes talents de gameuse derrière ce petit air tranquille,
+    voiceClip: {fileID: 8300000, guid: 17e8e9a827aae28449210d0f1938db28, type: 3}
+  - languageCode: pl
+    text: No weź. Nie mów, że po kryjomu jesteś zapaloną graczką czy coś.
+    voiceClip: {fileID: 8300000, guid: 9f1bec29d5cac8c48b197b35112f36f0, type: 3}
+  - languageCode: vi
+    text: Thôi nào. Đừng bảo cậu là game thủ giấu nghề đấy nhé.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Hai, nu-mi spune că ești vreo gamer-iță secretă sau ceva.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ayolah. Jangan bilang kamu itu aslinya diam-diam cewek gamer gitu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oh, ano ba. 'Wag mong sabihin na parang, secret gamer girl ka o something.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: O hayır! bana sakın gizli bir gamer girl olduğunu söyleme.
+    voiceClip: {fileID: 8300000, guid: ad2ca1954be606843b829b20c45fb2da, type: 3}
+  - languageCode: it
+    text: Ma dai. Non dirmi che sei una gamer in incognito o roba del genere.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale no tak. Nehovor, že si tajná hráčka alebo čo.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ach komm schon. Sag bloß nicht, dass du heimlich ein Gamer Girl bist oder so.
+    voiceClip: {fileID: 8300000, guid: 3e0b5d6c06f6e6c4fa16077e9f54d1bd, type: 3}
+  - languageCode: pt-BR
+    text: Ah, qual é. Não me diga que você é, tipo, uma gamer secreta suprema de nível escolar ou algo assim.
+    voiceClip: {fileID: 8300000, guid: 1036268687bb74645aa8eeac18aae8ed, type: 3}
+  - languageCode: nl
+    text: Kom nou. Zeg niet dat je stiekem een gamemeid bent of zo.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いいじゃん。まさか“隠れゲーマー女子”とかじゃないよな？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Та ну. Тільки не кажи, що ти, типу, таємна геймерка чи щось таке.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අනේ නිකං ඉන්න. ඔයා හොරෙන් ගේම් ගහන කෙල්ලෙක් නෙවෙයි නේද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: bdff87cf914cb024392e1a9fe88cd58c, type: 2}
+  voiceClip: {fileID: 8300000, guid: ff58d2b0cf77a274e856921ad7ac3266, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 5 Start 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Oof-!
+  localizedText:
+  - languageCode: de
+    text: Uff!
+    voiceClip: {fileID: 8300000, guid: 7c516d739e350d54191439e9d9872c9d, type: 3}
+  - languageCode: pt-br
+    text: Uf!
+    voiceClip: {fileID: 8300000, guid: a211ef58b000c58498a04b8404c4c0f2, type: 3}
+  - languageCode: pt-pt
+    text: Uf!
+    voiceClip: {fileID: 8300000, guid: e27ec400c57ac904aaee8cada03b03d2, type: 3}
+  - languageCode: tr
+    text: Of!
+    voiceClip: {fileID: 8300000, guid: 8eaac14522554d94ba85cba5e4f33a8b, type: 3}
+  - languageCode: es-mx
+    text: ¡Uf!
+    voiceClip: {fileID: 8300000, guid: 608f038d92ab82f43b73edf5d7171d80, type: 3}
+  - languageCode: ru
+    text: Ух!
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Uf!
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 呃啊——！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ouf !
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Uff!
+    voiceClip: {fileID: 8300000, guid: b75cbd73d58cb49448a0b3d7a68c0fd6, type: 3}
+  - languageCode: vi
+    text: Ui!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Uf!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aduh!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Aray!
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Uff!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Uf!
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Oef!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: うっ！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ух!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඌහ්!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 270da51bf9c73ae4c87c483930df4a4d, type: 2}
+  voiceClip: {fileID: 8300000, guid: 23c06bc0e792a4e44a5d70c496968317, type: 3}
+  speakerName: Kind
+  delay: 1.25
+  expression: Oof
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

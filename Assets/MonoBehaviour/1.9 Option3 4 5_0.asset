@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: -and if you're wondering, yes. I can hear it.
+  localizedText:
+  - languageCode: ru
+    text: -и если тебе интересно, то да. Я слышу его.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: E caso te estejas a perguntar, sim. Consigo ouvi-la.
+    voiceClip: {fileID: 8300000, guid: 341ca613514823143af104bbef732f23, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Y por si estás dudando, sí. Puedo oírla.
+    voiceClip: {fileID: 8300000, guid: 4c9abf91f370fdb48a931c4ec56e6524, type: 3}
+  - languageCode: es-MX
+    text: Y si te lo preguntas, sí. Puedo escucharlo.
+    voiceClip: {fileID: 8300000, guid: 7464c76e314ac25459a67970d815db07, type: 3}
+  - languageCode: zh-CN
+    text: ——而且，如果你想问的话，没错，我自己也听得到。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: 'Et si tu te poses la question : oui, je l''entends aussi.'
+    voiceClip: {fileID: 8300000, guid: 8654115b9ca73d64fb97a4d64098e6f8, type: 3}
+  - languageCode: pl
+    text: -i jeśli się zastanawiasz, tak. Też ją słyszę.
+    voiceClip: {fileID: 8300000, guid: cebe455a877061e42933fb86dd649e67, type: 3}
+  - languageCode: vi
+    text: -và nếu bạn đang thắc mắc, vâng. Tôi có thể nghe thấy nó.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: -și, dacă te întrebi, da. O aud și eu.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: '- dan kalau kamu penasaran, iya. Aku bisa dengar musiknya.'
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: -at kung nagtataka ka, oo. naririnig ko.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: -ve eğer merak ediyorsan, evet, onu duyabiliyorum.
+    voiceClip: {fileID: 8300000, guid: e00ff582756201e4f82e3d84214a3caa, type: 3}
+  - languageCode: it
+    text: '-e se te lo stavi già chiedendo: sì, la sento anch''io.'
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: A ak ťa to zaujíma, áno, aj ja ju počujem.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: '-und falls du dich fragst: Ja. Ich kann ihn hören.'
+    voiceClip: {fileID: 8300000, guid: afaaf297bf8ee314ba4e19235eb32d63, type: 3}
+  - languageCode: pt-BR
+    text: '— e se você estiver se perguntando: eu também consigo ouvir.'
+    voiceClip: {fileID: 8300000, guid: d8d2b9e74f94e5c4496ad2f7692403c2, type: 3}
+  - languageCode: nl
+    text: En voor je het vraagt, ja, ik kan hem ook horen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それと、気になっているかもしれませんが、私にも聞こえています。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: -і якщо тобі цікаво, то так. Я його чую.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අහන්න හිතුවා නම්, ඔව්. මටත් ඒක ඇහෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 1184be413e8b7934abf2f00fcfd4d727, type: 2}
+  voiceClip: {fileID: 8300000, guid: c865da195ac28be48bb133229012f04d, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smug
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 BathMirror 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It would seem so, yes.
+  localizedText:
+  - languageCode: ru
+    text: Похоже на то, да.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Aparentemente, sim, não há.
+    voiceClip: {fileID: 8300000, guid: 243233e6bf024b447a04b04e34f1e1d9, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Eso parece.
+    voiceClip: {fileID: 8300000, guid: 35627d75fc19df04c88a7e99bcafab64, type: 3}
+  - languageCode: es-MX
+    text: Parece que no.
+    voiceClip: {fileID: 8300000, guid: 1b0e2664b565e2645801d67213e0f676, type: 3}
+  - languageCode: zh-CN
+    text: 看起来确实如此。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: On dirait bien, oui.
+    voiceClip: {fileID: 8300000, guid: e4a1f815299a17b4e9fafdd6075cc7c3, type: 3}
+  - languageCode: pl
+    text: Tak, na to wygląda.
+    voiceClip: {fileID: 8300000, guid: 7db38e8c057b59a4ba0fbb80abb6bebb, type: 3}
+  - languageCode: vi
+    text: Có vẻ là vậy, phải đấy.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Se pare că nu, într-adevăr.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Sepertinya begitu, iya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Mukhang ganoon na nga, oo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Öyle görünüyor, yani evet.
+    voiceClip: {fileID: 8300000, guid: 06ecfee8fcb305a4fbded47432aff17f, type: 3}
+  - languageCode: it
+    text: Sembrerebbe di sì
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Zdalo by sa, že áno.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: So scheint es, ja.
+    voiceClip: {fileID: 8300000, guid: 296a19ecc2207784094ac82b9655e25c, type: 3}
+  - languageCode: pt-BR
+    text: Pelo visto, não.
+    voiceClip: {fileID: 8300000, guid: bc6c61c3bd938ed47a8aba412d1e9a2e, type: 3}
+  - languageCode: nl
+    text: Daar lijkt het wel op ja.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そうみたいですね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Схоже, що так.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්, පේන හැටියට එහෙමයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 244dcf281605c124fa5efa9b2810273b, type: 2}
+  voiceClip: {fileID: 8300000, guid: f2f8d288f37d354458f394144411862e, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

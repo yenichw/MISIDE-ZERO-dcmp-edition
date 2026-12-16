@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stare 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: C-Can I help you?
+  localizedText:
+  - languageCode: ru
+    text: М-могу я тебе помочь чем-либо?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: P-Posso ajudar?
+    voiceClip: {fileID: 8300000, guid: adcf154caa64b8644bfd4b59b378012d, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿P-puedo ayudarte en algo?
+    voiceClip: {fileID: 8300000, guid: edb59d639e35cde4a9f2f675ff7455f7, type: 3}
+  - languageCode: es-MX
+    text: ¿N-Necesitas algo?
+    voiceClip: {fileID: 8300000, guid: 46d2bd46291357241997b89dd89460d8, type: 3}
+  - languageCode: zh-CN
+    text: 有、有事吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: J-Je peux t'aider ?
+    voiceClip: {fileID: 8300000, guid: e0571b99b26bb9746a4b3d9bbabf4118, type: 3}
+  - languageCode: pl
+    text: M-Mogę ci w czymś pomóc?
+    voiceClip: {fileID: 8300000, guid: 673a11bf19533954c8b03f80823eb93c, type: 3}
+  - languageCode: vi
+    text: M-Mình giúp được gì cho cậu không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: P-Pot să te ajut cu ceva?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: A-Ada yang bisa aku bantu?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: M-May maitutulong ba ako?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: B-Bir şey mi oldu?
+    voiceClip: {fileID: 8300000, guid: d8f7676818a8f614d858da1e03eedfe7, type: 3}
+  - languageCode: it
+    text: P-Posso aiutarti?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: M-Môžem ti nejako pomôcť?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: K-Kann ich dir helfen?
+    voiceClip: {fileID: 8300000, guid: fd357fa276b105545bc76a86799b78f6, type: 3}
+  - languageCode: pt-BR
+    text: P-Precisa de alguma coisa?
+    voiceClip: {fileID: 8300000, guid: 654ed6aee11986048a69e2ed6c0facc7, type: 3}
+  - languageCode: nl
+    text: K-Kan ik je ergens mee helpen?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: え、えっと…Zeroさんそんなに見つめられると…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: М-можу я тобі чимось допомогти?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ම-මගෙන් උදව්වක් ඕනෙද?
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 1772f0b582cd9194d840f781de5ab3cd, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Blushing
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

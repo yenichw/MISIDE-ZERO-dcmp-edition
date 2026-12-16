@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Make-Up 2 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: While I do have a set appearance, I can alter it through various means.
+  localizedText:
+  - languageCode: ru
+    text: Хотя у меня есть определенный внешний вид, я могу изменять его различными способами.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Mesmo tendo uma aparência padrão, posso alterá-la de várias formas.
+    voiceClip: {fileID: 8300000, guid: f97b18fd2951bfb4b91be30e8560449e, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aunque tenga una aparencia definida, tengo varios métodos para alterarla.
+    voiceClip: {fileID: 8300000, guid: d36d881c28a7da6419d2c7a02a07f768, type: 3}
+  - languageCode: es-MX
+    text: Aunque tenga una apariencia definida, puedo modificarla con algunas cosas.
+    voiceClip: {fileID: 8300000, guid: fbbd23c89aaef004dabaa892bc09cc9e, type: 3}
+  - languageCode: zh-CN
+    text: 虽然我的外貌是固定的，但我也能通过各种方式进行调整。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Même si mon apparence est prédéfinie, je peux la modifier de plein de façons.
+    voiceClip: {fileID: 8300000, guid: 6ca2f3ade95200d4fb56951bcbbd716d, type: 3}
+  - languageCode: pl
+    text: Mimo, że mój wygląd jest odgórnie ustalony, to mogę zmieniać go różnymi sposobami.
+    voiceClip: {fileID: 8300000, guid: 99005a2ca7ee446438a882a964868344, type: 3}
+  - languageCode: vi
+    text: Mặc dù tôi có ngoại hình cố định nhưng tôi có thể thay đổi nó bằng nhiều cách khác nhau.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Deși am un aspect stabilit, îl pot modifica prin diverse metode.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Walaupun penampilanku sudah diatur, aku bisa mengubahnya lewat berbagai cara.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Samantalang may set appearance ako, pwede kong baguhin yan sa iba't ibang paraan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Benim her ne kadar tek bir tane dış görünüşüm olsa da, onu istediğim zaman değiştirebilirim.
+    voiceClip: {fileID: 8300000, guid: 470542d311bb05e42980136481bf7018, type: 3}
+  - languageCode: it
+    text: Nonostante io abbia una specifica apparenza, posso comunque alterarla a mio piacimento.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Aj keď mám nastavený vzhľad, môžem ho zmeniť rôznymi spôsobmi.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Auch wenn ich ein festes Aussehen habe, kann ich es auf verschiedene Arten verändern.
+    voiceClip: {fileID: 8300000, guid: 150bc2d10c8154c4ebcead98b7a887f4, type: 3}
+  - languageCode: pt-BR
+    text: Embora eu tenha uma aparência definida, posso alterá-la de várias maneiras.
+    voiceClip: {fileID: 8300000, guid: e6f8b27865949984bad64436c05bfdb4, type: 3}
+  - languageCode: nl
+    text: Hoewel ik een standaard uiterlijk heb, kan ik deze op meerdere manieren aanpassen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 私には基本の見た目がありますが、いろんな方法で変えることもできるんです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хоч у мене й є певна незмінна зовнішність, я можу змінювати її різними способами.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මට නියම කරපු පෙනුමක් තියෙනවා. ඒත් ඒක වෙනස් කරන්න ක්‍රම කීපයක් තියෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 798afd8e5454c5843a0cfaa6bc56cbc1, type: 2}
+  voiceClip: {fileID: 8300000, guid: 2ed0515d553ee2844b66ffc4d1453e79, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

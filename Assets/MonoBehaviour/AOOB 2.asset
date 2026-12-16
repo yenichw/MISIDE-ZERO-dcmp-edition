@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: AOOB 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: WH@T'5 H@PP3NIN9?..?
+  localizedText:
+  - languageCode: ru
+    text: 4ТO ТУ7 ПР0NС}{0Д|/|Т?..!
+    voiceClip: {fileID: 8300000, guid: 02d35c55b5bb78e44839d8ab0ab41b8f, type: 3}
+  - languageCode: pt-PT
+    text: O QU3 S3 P4SS4?...!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡¿Q#3 3ST# P@S#N}0?!
+    voiceClip: {fileID: 8300000, guid: 1d1bf5d547ca2c44b923c78a020cf8d5, type: 3}
+  - languageCode: es-MX
+    text: ¡¿Q#3 3ST4 P@S4N)0?!
+    voiceClip: {fileID: 8300000, guid: 8d6aee9cfe5a24c40b2d879816cf344c, type: 3}
+  - languageCode: zh-CN
+    text: 这到＄底@怎§回@事!..？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Qu- QU'35T-C1 QU1 53 P@553 ?..!
+    voiceClip: {fileID: 8300000, guid: 28c2335ce432cec478d653a56af6cb03, type: 3}
+  - languageCode: pl
+    text: C0 S!Ę DZ!3JE?..!
+    voiceClip: {fileID: 8300000, guid: b935ee72f4a1c3344af7983bfc584540, type: 3}
+  - languageCode: vi
+    text: CHUY3N G1 Đ@N9 X4Y R4 V@Y?...!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: C3 S3 ÎNT@MPLĂ?..!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: '4P@ Y@N9 T3RJ@DI?..!'
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: 4N0'NG N@NGY@Y@R1?...!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: N3 0LUÝOЯ?...!
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: CH3 ST/\ SùCC3D£ND@?..!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: 'Č0 S@ D3J3?..!'
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: W@S P@S$!ER7?..!
+    voiceClip: {fileID: 8300000, guid: 076ca91d2dec6334c9d6a0a1bf8ddac8, type: 3}
+  - languageCode: pt-BR
+    text: '0 QU3 35T@ AC0NT3C3ND0?..!'
+    voiceClip: {fileID: 8300000, guid: 53b2482fe4bc5b44b8353027dd2ceefd, type: 3}
+  - languageCode: nl
+    text: W@t G3B3URT 3R?..!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: なﾚﾆｶゞぉきﾅﾆ@？！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Щ0} = ЩО В.1Д[БУ.В@Є}ТЬ.СЯ[?..!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මොක%ක්ද මේ වෙ@න්නේ?!?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 1f081e0a490b6e34dbe08498b699ffea, type: 2}
+  voiceClip: {fileID: 8300000, guid: f80a3c41f8cac294d8ecc4a1cca3a490, type: 3}
+  speakerName: Kiri
+  delay: 1.5
+  expression: Terror
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

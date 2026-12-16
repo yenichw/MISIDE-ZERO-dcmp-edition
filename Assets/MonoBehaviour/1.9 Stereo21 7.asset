@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stereo21 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Yeah... I'm not keen on getting my eardrums ruptured, thanks.
+  localizedText:
+  - languageCode: ru
+    text: Да... Как-то не хочется, чтобы у меня лопнули барабанные перепонки, спасибо.
+    voiceClip: {fileID: 8300000, guid: bc02cab785ca4f74789c3dda54fc9c1c, type: 3}
+  - languageCode: pt-PT
+    text: Ya... Não me apetece estourar os tímpanos, obrigado.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ya... no soy fan de que me peten los tímpanos, gracias.
+    voiceClip: {fileID: 8300000, guid: d7666ed0d6baf6d44b1ad42077a5da23, type: 3}
+  - languageCode: es-MX
+    text: Si... no me gusta mucho que se me rompan los timpanos, gracias.
+    voiceClip: {fileID: 8300000, guid: de8ebb5d7683f3740840550c00254940, type: 3}
+  - languageCode: zh-CN
+    text: 是啊……我可不想把耳膜震破，谢谢。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ouais... Je n'ai pas spécialement envie de me faire exploser les tympans, merci.
+    voiceClip: {fileID: 8300000, guid: b07a461c011f3104da77dbee2eb0e658, type: 3}
+  - languageCode: pl
+    text: Ta... wolę nie stracić słuchu.
+    voiceClip: {fileID: 8300000, guid: 77790edac9342c14e95c6e4322fffa95, type: 3}
+  - languageCode: vi
+    text: Ừ... Tôi không muốn thủng màng nhĩ đâu, cảm ơn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Da... nici eu nu vreau să-mi sparg timpanele, mulțumesc.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Iya... aku juga nggak mau gendang telingaku pecah, makasih.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo... mas di ko gugustuhing masira eardrums ko, salamat.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bende, kulak zarımın patlamasını hiç istemiyorum.
+    voiceClip: {fileID: 8300000, guid: afe443e40883f0a44a8eccbe199c7e9c, type: 3}
+  - languageCode: it
+    text: Sì... non ho voglia di rompermi i timpani, grazie.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Áno... Nechcem, aby mi praskli ušné bubienky, ďakujem.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ja... ich habe auch keine Lust, dass mir dir Trommelfelle platzen, danke.
+    voiceClip: {fileID: 8300000, guid: 42dd83851d8c76645855aa3d2d7686ec, type: 3}
+  - languageCode: pt-BR
+    text: É... não estou nem um pouco a fim de ficar surdo, valeu.
+    voiceClip: {fileID: 8300000, guid: 56bb8ac5495b451459a788623b2157e4, type: 3}
+  - languageCode: nl
+    text: Ja... ik hou mijn trommelvliezen liever heel.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: うん…鼓膜破れるのちゃうのは勘弁したいね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ага... Мені не дуже хочеться, щоб у мене луснули барабанні перетинки, дякую.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්… කන් බෙර පුපුරවාගන්න මටත් ඕනෙ නෑ. ස්තූතියි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2616767787b94a24091e5c3b1fb29748, type: 2}
+  voiceClip: {fileID: 8300000, guid: 770bd4f95c28307498e755f352004e80, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Sad
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

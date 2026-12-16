@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Cooking 3 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Next, meat in the pan...
+  localizedText:
+  - languageCode: ru
+    text: Дальше, мясо в сковороду...
+    voiceClip: {fileID: 8300000, guid: 15026efe85a92ab4dbda92a0a59a4c0e, type: 3}
+  - languageCode: pt-PT
+    text: Próximo, carne na frigideira...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ahora, la carne en la sartén...
+    voiceClip: {fileID: 8300000, guid: b8a085a5f68caaa45bf8fe4c1a51f415, type: 3}
+  - languageCode: es-MX
+    text: Seguimos con la carne en la sartén...
+    voiceClip: {fileID: 8300000, guid: 0a18d7b4719525d4a9e212e0b2f21d93, type: 3}
+  - languageCode: zh-CN
+    text: 接下来，把肉放进锅里……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ensuite, la viande dans la poêle...
+    voiceClip: {fileID: 8300000, guid: 3dcdbc35276272a41a62e29a7ce37574, type: 3}
+  - languageCode: pl
+    text: Teraz, mięsko do patelni...
+    voiceClip: {fileID: 8300000, guid: 2eb42641567d02249b4dc1e04bb42010, type: 3}
+  - languageCode: vi
+    text: Tiếp theo, cho thịt vào chảo...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: 'Următorul: carnea în tigaie...'
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Lanjut, masukin daging ke wajan...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Karne naman sunod...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sırada eti tavaya koymak var.
+    voiceClip: {fileID: 8300000, guid: c6c2adc2e8fabbe46a5697435746f582, type: 3}
+  - languageCode: it
+    text: E dopo, la carne nella padella...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Teraz dať mäso na panvicu…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Als Nächstes das Fleisch in die Pfanne...
+    voiceClip: {fileID: 8300000, guid: 327961f93120b8e478a678fdde82b91d, type: 3}
+  - languageCode: pt-BR
+    text: Agora, a carne na panela...
+    voiceClip: {fileID: 8300000, guid: 0eee5a40bf9d42d44a9e1c05fecdeb63, type: 3}
+  - languageCode: nl
+    text: Nu het vlees in de pan…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 次は、肉をフライパンへ…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Далі м'ясо на сковорідку...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඊට පස්සේ මස් ටික පෑන් එකට…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e37199a377247f34ba5751dc8d81514f, type: 2}
+  voiceClip: {fileID: 8300000, guid: 36d3ee32b2b765d4c8eaaa613f8a8996, type: 3}
+  speakerName: Kiri
+  delay: 2.5
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

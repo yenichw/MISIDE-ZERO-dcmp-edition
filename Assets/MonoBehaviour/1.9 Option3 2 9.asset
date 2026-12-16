@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 2 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You don't have to worry about those.
+  localizedText:
+  - languageCode: ru
+    text: Тебе не нужно об этом беспокоиться.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Não precisas de te preocupar com isso!
+    voiceClip: {fileID: 8300000, guid: 333a370916f6fe648bc71947191a4234, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No tienes por qué preocuparte.
+    voiceClip: {fileID: 8300000, guid: 6078b8fed51fdd44bae7f743b8ceffa6, type: 3}
+  - languageCode: es-MX
+    text: No tienes por qué preocuparte.
+    voiceClip: {fileID: 8300000, guid: 1b95018e35f7b7e4bbc7f9404d9496a7, type: 3}
+  - languageCode: zh-CN
+    text: 你完全不用担心这个。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu n'as pas à t'en faire pour ça.
+    voiceClip: {fileID: 8300000, guid: d7dd9393419f63b4c8fc77ed8fe6294c, type: 3}
+  - languageCode: pl
+    text: Nie musisz się o nie martwić.
+    voiceClip: {fileID: 8300000, guid: 778f305c2984de04ab0936738b93fec5, type: 3}
+  - languageCode: vi
+    text: Bạn không cần phải lo lắng về những điều đó.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu trebuie să-ți faci griji pentru asta.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu nggak perlu khawatir soal itu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi mo na kailangang magalala doon.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Onlar hakkında endişelenmene gerek yok
+    voiceClip: {fileID: 8300000, guid: 384663f3e77c7b2428c4e8e4922f7464, type: 3}
+  - languageCode: it
+    text: Non devi preoccupartene.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: O tých sa báť nemusíte.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Darüber musst du dir keine Sorgen machen.
+    voiceClip: {fileID: 8300000, guid: 03c4aea635c78fe44951a6e5f5b25795, type: 3}
+  - languageCode: pt-BR
+    text: Você não precisa se preocupar com isso.
+    voiceClip: {fileID: 8300000, guid: 9e5c688ee39a18c4f9106e94b61c01d9, type: 3}
+  - languageCode: nl
+    text: Daar hoef je je geen zorgen over te maken.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それは心配しなくて大丈夫ですよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тобі не варто про це хвилюватися.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒ ගැන ඔයා බය වෙන්න ඕනෙ නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 5a755d9d2489aea4787571825e130807, type: 2}
+  voiceClip: {fileID: 8300000, guid: 10c5266451f30ad44b1d96fe31b28b24, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

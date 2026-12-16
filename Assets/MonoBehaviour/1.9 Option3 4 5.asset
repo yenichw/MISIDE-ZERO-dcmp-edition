@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Something on your mind, Zero?
+  localizedText:
+  - languageCode: ru
+    text: У тебя что-то на уме, Зеро?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: A pensar em algo, Zero?
+    voiceClip: {fileID: 8300000, guid: 20b7668cd08d76146a67caeb17500f58, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Tienes algo en mente, Zero?
+    voiceClip: {fileID: 8300000, guid: 10cf8b0d43b86cc42b3bacf67e9e49f2, type: 3}
+  - languageCode: es-MX
+    text: ¿Pasa algo, Zero?
+    voiceClip: {fileID: 8300000, guid: b3e121dbb44560e4eab64e08ccf86540, type: 3}
+  - languageCode: zh-CN
+    text: Zero，你在想什么吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Quelque chose te tracasse, Zéro ?
+    voiceClip: {fileID: 8300000, guid: 72ec223177f7b8e40843574002e66aee, type: 3}
+  - languageCode: pl
+    text: Co ci chodzi po głowie, Zero?
+    voiceClip: {fileID: 8300000, guid: 857af880b2d1418488c76cd3ea0f87cf, type: 3}
+  - languageCode: vi
+    text: Cậu đang nghĩ gì thế, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ai ceva pe suflet, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ada yang lagi kamu pikirin, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: May iniisip ka ba, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Aklını kurcalayan bir şey mi var, Zero?
+    voiceClip: {fileID: 8300000, guid: a00fb0e856062bb40a31acc7b8506589, type: 3}
+  - languageCode: it
+    text: Hai qualcosa per la testa, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Máš niečo na mysli, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Beschäftigt dich etwas, Zero?
+    voiceClip: {fileID: 8300000, guid: 13ba3af925a68014895e53739a9c54e7, type: 3}
+  - languageCode: pt-BR
+    text: Tem algo te incomodando, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Zit je ergens mee, Zero?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 何か考え事？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Щось тебе турбує, Зеро?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මොනවහරි හිතනවද, සීරෝ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c4fddc375700d21458ec661e1de4b2fd, type: 2}
+  voiceClip: {fileID: 8300000, guid: bfb11dd9a107b0845bf8c768c747971f, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

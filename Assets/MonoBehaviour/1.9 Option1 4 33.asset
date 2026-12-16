@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 33
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...if you promise to come back and make sure of it~
+  localizedText:
+  - languageCode: ru
+    text: ...если ты пообещаешь вернуться и это проследить за этим~
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: ... Se me prometeres que voltas para garantir isso~
+    voiceClip: {fileID: 8300000, guid: 0522f532a0059734fbd497f4a71523c4, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...solo si me prometes que volverás para comprobarlo~
+    voiceClip: {fileID: 8300000, guid: 5ac727278a5e32245afb001aef474a31, type: 3}
+  - languageCode: es-MX
+    text: ...pero solo si prometes volver para asegurarte~
+    voiceClip: {fileID: 8300000, guid: 6616fed901cbd49458b236aa0d944faa, type: 3}
+  - languageCode: zh-CN
+    text: ……前提是你答应以后还会回来监督我哦～
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...Mais seulement si tu promets de revenir vérifier ça toi-même~
+    voiceClip: {fileID: 8300000, guid: 0b75f7deb5e3bfe4482c947b0f1e815b, type: 3}
+  - languageCode: pl
+    text: ...jeśli obiecasz że wrócisz i mnie przypilnujesz~
+    voiceClip: {fileID: 8300000, guid: daa6fc8ebcd2b4e478f9ff7063f53e4d, type: 3}
+  - languageCode: vi
+    text: ...nếu bạn hứa sẽ quay lại và chắc chắn về điều đó~
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...dacă promiți că te întorci și te asiguri~
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...asal kamu janji bakal balik lagi buat mastiin aku nurut~
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...kapag nangako ka na babalik ka at siguraduhin 'yon~
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tabii, eğer sözümü tutup tutmadığımı kontrol edeceksen~
+    voiceClip: {fileID: 8300000, guid: a99e0a560ececee4ba9707aaa271e3e0, type: 3}
+  - languageCode: it
+    text: ...Solo se mi prometti che tornerai per assicurartene~
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …ak mi sľúbiš, že sa vrátiš a skontroluješ ma.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...wenn du mir versprichst, zurückzukommen und nach mir zu sehen~
+    voiceClip: {fileID: 8300000, guid: 80ff94cbc77ca1a44bff9c3b0fa7eb6d, type: 3}
+  - languageCode: pt-BR
+    text: ...Mas só se você prometer voltar para checar~
+    voiceClip: {fileID: 8300000, guid: 748485c075f18e142b68d94c4a78febd, type: 3}
+  - languageCode: nl
+    text: …als je belooft terug te komen om te kijken of het lukt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …ちゃんと確認して、見てくれるって約束してくれるなら〜
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...якщо ти пообіцяєш повернутися й простежити за цим~
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …ඔයා ආපහු ඇවිත් මම ලුණු අඩු කළාද කියලා බලනවා කියලා පොරොන්දු වුණොත්~
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4959659d63f9f5f4a869cd29c8a7c795, type: 2}
+  voiceClip: {fileID: 8300000, guid: 000326537bafa52449c840fa0906f799, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smug
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

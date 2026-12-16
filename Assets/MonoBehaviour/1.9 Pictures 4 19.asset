@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Pictures 4 19
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'll be sure to show you.
+  localizedText:
+  - languageCode: ru
+    text: То обязательно тебе покажу.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: eu mostro-te.
+    voiceClip: {fileID: 8300000, guid: 76cd4e84b29dda24682b2407e7e812df, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Te lo enseño seguro.
+    voiceClip: {fileID: 8300000, guid: 20c2d56d9fe064743827b6a672f64f03, type: 3}
+  - languageCode: es-MX
+    text: Pero hoy no, la próxima vez.
+    voiceClip: {fileID: 8300000, guid: 97a35cbc87ac065408a2aea105288d0b, type: 3}
+  - languageCode: zh-CN
+    text: 一定拿给你看。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: je te montrerai ça, promis.
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: to na pewno ci pokażę.
+    voiceClip: {fileID: 8300000, guid: 4025be7e694d3de48bcfd16ece397a9d, type: 3}
+  - languageCode: vi
+    text: mình nhất định sẽ cho cậu xem.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: îți arăt.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: aku pasti bakal tunjukin ke kamu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ipakikita ko sa'yo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sana mutlaka gösteririm.
+    voiceClip: {fileID: 8300000, guid: 153016b1e62b23a48879b59f77c72dee, type: 3}
+  - languageCode: it
+    text: te li farò vedere, promesso.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: určite ti ho ukážem.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: zeige ich es dir auf jeden Fall.
+    voiceClip: {fileID: 8300000, guid: b85a7f8bc3ab72942b29ff4cc6c71d6a, type: 3}
+  - languageCode: pt-BR
+    text: faço questão de te mostrar.
+    voiceClip: {fileID: 8300000, guid: 9e874e5f1905db94193b662e8a92662a, type: 3}
+  - languageCode: nl
+    text: laat ik het je zeker zien.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あとでスケッチブックが見つかったら見せますね。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: обов’язково тобі покажу.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම අනිවාර්යයෙන්ම ඔයාට පෙන්නන්නම්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 0}
+  voiceClip: {fileID: 8300000, guid: 038075e3c59b95f45aa11f5b5f003f71, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smug
+  lookBehavior:
+    id:
+    emotion:
+    duration: 3
+    useOffset: 0
+    offset: {x: -0.4, y: -0.4, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

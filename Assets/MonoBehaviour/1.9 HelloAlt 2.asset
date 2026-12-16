@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloAlt 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Oh goodness...
+  localizedText:
+  - languageCode: ru
+    text: О боже...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Oh, céus...
+    voiceClip: {fileID: 8300000, guid: 74e9915b0f69a1f4997b1675f6cc548a, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Madre mia...
+    voiceClip: {fileID: 8300000, guid: 9ef3e8ee7cc384a4b890cb83d1921ffa, type: 3}
+  - languageCode: es-MX
+    text: Ay Dios...
+    voiceClip: {fileID: 8300000, guid: f2196c2467290764ea0f0968484c79b8, type: 3}
+  - languageCode: zh-CN
+    text: 哎呀……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ah, là là...
+    voiceClip: {fileID: 8300000, guid: 44c39b8e751bfac45a378d763298fce0, type: 3}
+  - languageCode: pl
+    text: O matko...
+    voiceClip: {fileID: 8300000, guid: 35cfd786b59123b40a1ee4c802bad0e1, type: 3}
+  - languageCode: vi
+    text: Ôi trời...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Oh, Doamne...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ya ampun...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oh dios mio...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: oh...
+    voiceClip: {fileID: 8300000, guid: 33f9b30aefbdfe847a429d534191c859, type: 3}
+  - languageCode: it
+    text: Oh mio Dio...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ach bože...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Oh je...
+    voiceClip: {fileID: 8300000, guid: 861f2bdd44a767248b3e5b145a12d5ec, type: 3}
+  - languageCode: pt-BR
+    text: Ai nossa...
+    voiceClip: {fileID: 8300000, guid: 60c92e574f6adf44b963f75f87fa6396, type: 3}
+  - languageCode: nl
+    text: Jeetje mina...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あら…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: О боже...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අනේ දෙයියනේ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f9a3c668d7ba10e4692c15be8cbd4067, type: 2}
+  voiceClip: {fileID: 8300000, guid: fa3164f4095f5e3458157557c559d5ac, type: 3}
+  speakerName: Kind
+  delay: 2.25
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

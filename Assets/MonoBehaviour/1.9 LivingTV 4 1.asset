@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 LivingTV 4 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Alright, strange question...
+  localizedText:
+  - languageCode: ru
+    text: Итак, странный вопрос...
+    voiceClip: {fileID: 8300000, guid: c65cae752c5fa5e4b8a4cae425ed7d58, type: 3}
+  - languageCode: pt-PT
+    text: Muito bem, pergunta estranha…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Vale, pregunta rara...
+    voiceClip: {fileID: 8300000, guid: d335139d54e227b4ba480045c7fced75, type: 3}
+  - languageCode: es-MX
+    text: Esta podría ser una pregunta rara, pero...
+    voiceClip: {fileID: 8300000, guid: 2b1289087b91d6242ac67b5c97a35b6b, type: 3}
+  - languageCode: zh-CN
+    text: 好吧，问个奇怪的问题……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bon, j'ai une question un peu bizarre à te poser...
+    voiceClip: {fileID: 8300000, guid: 88a9463cd6a51b749803bddd80454814, type: 3}
+  - languageCode: pl
+    text: Dobra, mam dziwne pytanie…
+    voiceClip: {fileID: 8300000, guid: 59ec6aa9e67dd8849825ef502801170c, type: 3}
+  - languageCode: vi
+    text: Rồi, mình hỏi một câu hơi lạ nhé…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Bine, întrebare ciudată...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Oke, pertanyaan aneh nih...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sige, kakaibang tanong 'to...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tamam, garip bir soru...
+    voiceClip: {fileID: 8300000, guid: 082e6bec8e4e95c4d8425fc3a17cd4ff, type: 3}
+  - languageCode: it
+    text: Okay, domanda un po’ strana…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Dobre, trochu zvláštna otázka…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Okay, seltsame Frage...
+    voiceClip: {fileID: 8300000, guid: 4bf32261156645246894080830a57379, type: 3}
+  - languageCode: pt-BR
+    text: Bom, uma pergunta estranha...
+    voiceClip: {fileID: 8300000, guid: 3c7a4431fbaad3747b79cdf8cad08d9f, type: 3}
+  - languageCode: nl
+    text: Oké, rare vraag…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ちょっと変な質問するんだけど
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Гаразд, дивне питання...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි, මේක ටිකක් අමුතු ප්‍රශ්නයක්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 86902e11dc57b3c4bbc2e0b9ccc33354, type: 2}
+  voiceClip: {fileID: 8300000, guid: afd9826ba5bebf64ab72e5bb047ed851, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

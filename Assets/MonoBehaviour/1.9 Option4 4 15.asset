@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option4 4 15
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Plus, some people can be quite loud or intrusive...
+  localizedText:
+  - languageCode: ru
+    text: Вдобавок, некоторые люди могут быть довольно шумными или навязчивыми...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: E mais, algumas pessoas podem ser um pouco barulhentas e intrusivas…
+    voiceClip: {fileID: 8300000, guid: c122cd7d74500c44cad64c645d5f7b44, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Además, algunas personas pueden ser muy ruidosas o molestas...
+    voiceClip: {fileID: 8300000, guid: 14beba6448c830b42bbede5ce95e9f10, type: 3}
+  - languageCode: es-MX
+    text: Además, algunas personas pueden llegar a ser muy molestas...
+    voiceClip: {fileID: 8300000, guid: ad4c962ca42e8274faa0abfccc9b152e, type: 3}
+  - languageCode: zh-CN
+    text: 而且，有些人确实很吵，也很爱打扰别人……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et puis, certaines personnes peuvent être assez bruyantes ou intrusives.
+    voiceClip: {fileID: 8300000, guid: cd5466ac27a4ba04d93a4b0dcaf2ba2a, type: 3}
+  - languageCode: pl
+    text: Zresztą, wiesz jak jest. Niektórzy ludzie potrafią być głośni lub nachalni.
+    voiceClip: {fileID: 8300000, guid: 3471750cb7069f141adf3331f0a86071, type: 3}
+  - languageCode: vi
+    text: Ngoài ra, một số người có thể khá ồn ào hoặc hay xâm phạm...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: În plus, unii oameni pot fi foarte gălăgioși sau intruzivi...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Lagipula, beberapa orang bisa jadi sangat berisik atau mengganggu...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Tsaka, may ibang tao na ang iingay o makukulit...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ayrıca, bazı insanlar fazla gürültücü ve kendini bilmez oluyor..
+    voiceClip: {fileID: 8300000, guid: 4950f358f21170c49bb0e9a910493489, type: 3}
+  - languageCode: it
+    text: Inoltre, certe persone possono essere piuttosto rumorose o invadenti...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: A niektorí ľudia sú poriadne hluční alebo dotieraví…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Außerdem können manche Menschen ziemlich laut oder aufdringlich sein...
+    voiceClip: {fileID: 8300000, guid: c9310474d4b7e7447aea9ecbcabba9aa, type: 3}
+  - languageCode: pt-BR
+    text: Além disso, tem gente que pode ser bem barulhenta ou intrometidas...
+    voiceClip: {fileID: 8300000, guid: 8bdba78ffad7b254ba3daa164b83c10a, type: 3}
+  - languageCode: nl
+    text: Sommige mensen zijn ook best luid of opdringerig…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それに、人によっては少し騒がしかったり干渉してくることもあるので…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: До того ж дехто буває надто галасливим або нав'язливим...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අනික සමහර අය හරි සද්දයි, නැත්නම් ඕනෑවට වඩා ඇඟිලි ගහනවා…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: cb1b441b760cc6e4591b47b9e20279e7, type: 2}
+  voiceClip: {fileID: 8300000, guid: abb1bad46e85e7f428308ccbe9b99cec, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0.04, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.4
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

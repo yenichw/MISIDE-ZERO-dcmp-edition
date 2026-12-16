@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Apple 4 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You seem to be eyeing up those apples.
+  localizedText:
+  - languageCode: ru
+    text: Всё ещё приглядываешься к яблокам.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Pareces estar focado nessas maçãs.
+    voiceClip: {fileID: 8300000, guid: 9e4656f45d609ad45be43a1bf3e430b6, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Parece que esas manzanas tienen toda tu atención...
+    voiceClip: {fileID: 8300000, guid: 7a3440f75076d4b478ae0c083634b31f, type: 3}
+  - languageCode: es-MX
+    text: Parece que estás ojeando esas manzanas.
+    voiceClip: {fileID: 8300000, guid: c0348e3bc255c364a80dfa8f6e7d2197, type: 3}
+  - languageCode: zh-CN
+    text: 你好像一直盯着那些苹果看呢。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ah oui, tu dévores des yeux ces pommes.
+    voiceClip: {fileID: 8300000, guid: aaf34b467e1d0bc4b94cb54ad93b2e16, type: 3}
+  - languageCode: pl
+    text: Widzę, że zerkasz na te jabłka.
+    voiceClip: {fileID: 8300000, guid: 8c7b511595fba4d459a5984bd9bc889c, type: 3}
+  - languageCode: vi
+    text: Cậu cứ nhìn mấy quả táo kia nhỉ.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Se pare că te uiți cam insistent la merele alea.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kayaknya kamu lagi merhatiin apel-apel itu ya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Parang tinitingnan mo yung mga mansanas na yun ah.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Canın elma çekti galiba.
+    voiceClip: {fileID: 8300000, guid: c7ffb2a991dbce24babbbf7387bfca5c, type: 3}
+  - languageCode: it
+    text: Mi sembra che tu abbia adocchiato quelle mele.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Zdá sa, že pokukuješ po tých jablkách.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du scheinst die Äpfel gerade ziemlich interessant zu finden.
+    voiceClip: {fileID: 8300000, guid: b5485ac46d8f68b4f8eae04e2f2e0106, type: 3}
+  - languageCode: pt-BR
+    text: Você está de olho nessa maça tem um tempo...
+    voiceClip: {fileID: 8300000, guid: b566da8241ab05c4593d50b8c1973d3f, type: 3}
+  - languageCode: nl
+    text: Volgens mij heb je die appels op het oog.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そのりんご、ずっと見てますけど…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Схоже, ти задивляєшся на ті яблука.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා අර ඇපල් දිහාම බලනවා වගේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 02f59f9414c4d1b45b06fbf41b59cfbc, type: 2}
+  voiceClip: {fileID: 8300000, guid: 4c7e3d40a9de4cd4eb104d584ee70dcd, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

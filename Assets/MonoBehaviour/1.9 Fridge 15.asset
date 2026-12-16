@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Fridge 15
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You really are something else, Zero...
+  localizedText:
+  - languageCode: ru
+    text: Ты действительно что-то с чем-то, Зеро...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: És mesmo qualquer coisa, Zero...
+    voiceClip: {fileID: 8300000, guid: 7e67cb65edc4fff46913312a43617db3, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Realmente eres distinto a lo que esperaba, Zero...
+    voiceClip: {fileID: 8300000, guid: b15487ce98331e5489bf70acbfc77973, type: 3}
+  - languageCode: es-MX
+    text: Realmente eres algo más, Zero...
+    voiceClip: {fileID: 8300000, guid: 139b659661721734f89302177715077a, type: 3}
+  - languageCode: zh-CN
+    text: Zero，你还真是个特别的人……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu n'est décidément pas comme les autres, Zéro...
+    voiceClip: {fileID: 8300000, guid: 49160561c6651dd4eaf06fe6594a8a36, type: 3}
+  - languageCode: pl
+    text: Ty naprawdę jesteś wyjątkowy, Zero...
+    voiceClip: {fileID: 8300000, guid: 11fb1ddd93716664e96a45d41a9ace7c, type: 3}
+  - languageCode: vi
+    text: Cậu thực sự là một cái gì đó khác, Zero...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Chiar ești deosebit, Zero...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu benar-benar beda ya, Zero...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Iba ka talaga, Zero...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sen gerçekten bir başkasın, Zero...
+    voiceClip: {fileID: 8300000, guid: e24822f6540445346a80f73bcee839c5, type: 3}
+  - languageCode: it
+    text: Sei davvero incredibile, Zero...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Si naozaj niečo iné, Zero...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du bist wirklich etwas Besonderes, Zero...
+    voiceClip: {fileID: 8300000, guid: 2f2f5d8cc744b904b9b036d15cd6bc78, type: 3}
+  - languageCode: pt-BR
+    text: Você é realmente incrível, Zero...
+    voiceClip: {fileID: 8300000, guid: 011d70ca20043514aaaf5b11ca51d58e, type: 3}
+  - languageCode: nl
+    text: Jij bent me er eentje, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: Zeroさんは本当に優しいんですね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти справді неймовірний, Зеро...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අනේ සීරෝ, ඔයා නම් හරිම වෙනස් කෙනෙක්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f6ecc180b601c1d4393d5688198941bf, type: 2}
+  voiceClip: {fileID: 8300000, guid: 516a2e5a14105304f9817d8c89840abd, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Love
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Well, I know for one that someone's external appearance may not equal how they feel inside.
+  localizedText:
+  - languageCode: ru
+    text: Ну, я точно знаю, что внешний вид человека может не соответствовать его внутреннему состоянию.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Bem, para começar, sei que a aparência de uma pessoa não reflete como ela se sente por dentro.
+    voiceClip: {fileID: 8300000, guid: 00f3ca64617d8f54bab7a4b7facee0ef, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bueno, sé que la apariencia externa de alguien no siempre coincide con cómo se siente por dentro.
+    voiceClip: {fileID: 8300000, guid: 1f03373e72ada014c89e133340df1f4e, type: 3}
+  - languageCode: es-MX
+    text: Bueno, una persona me enseñó que a veces lo que una persona muestra no coincide con como se sienten.
+    voiceClip: {fileID: 8300000, guid: e58ab4f4c176a3d4d9fe918687a666f2, type: 3}
+  - languageCode: zh-CN
+    text: 因为我知道，一个人的外在表现不一定能反映出他内心的真实感受。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu sais, les apparences sont souvent trompeuses par rapport à ce qu'on ressent au fond de soi.
+    voiceClip: {fileID: 8300000, guid: 2519bafd823c5a34e9e5bea8795c18b9, type: 3}
+  - languageCode: pl
+    text: Cóż, wiem, że nie zawsze widać po ludziach to, co czują w środku.
+    voiceClip: {fileID: 8300000, guid: 3244e8c5c2f1e774eb8efafc1e9b874e, type: 3}
+  - languageCode: vi
+    text: Chà, tôi biết rằng vẻ bề ngoài của ai đó có thể không bằng cảm giác bên trong của họ.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ei bine, știu că, uneori, cum arată cineva pe dinafară nu reflectă cum se simte pe dinăuntru.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Yah, aku tahu kalau penampilan luar seseorang belum tentu sama dengan apa yang mereka rasakan di dalam.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kasi alam ko na hindi ibig sabihin na okay ang itsura ng isang tao ay okay na rin siya sa loob.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani insanlar içinde yaşadığı duyguları dışına yansıtmayabiliyor.
+    voiceClip: {fileID: 8300000, guid: 8255040ab2bff3a42abb0b1366f5f8e5, type: 3}
+  - languageCode: it
+    text: Beh, so per certo che l’aspetto esteriore di una persona potrebbe non corrispondere a come si sente dentro.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Viem napríklad, že podľa výrazu človeka nemusíš poznať, ako sa naozaj cíti.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nun, ich weiß, dass das äußere Erscheinungsbild einer Person nicht unbedingt widerspiegelt, wie sie sich innerlich fühlt.
+    voiceClip: {fileID: 8300000, guid: 367412d92c310d54b8eb227dff3c06ef, type: 3}
+  - languageCode: pt-BR
+    text: Bom, eu sei que o rosto das pessoas pode não dizer como elas se sentem de verdade.
+    voiceClip: {fileID: 8300000, guid: b22ba944270ae244b93f04742d2338a5, type: 3}
+  - languageCode: nl
+    text: Nou, aan iemands gezicht zie je lang niet altijd hoe die zich vanbinnen voelt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 見た目だけじゃ、気持ちはわからないこともありますから…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну, я точно знаю, що зовнішній вигляд людини може не збігатися з тим, що вона відчуває всередині.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම දන්නවා මනුස්සයෙක් පිටින් පේන විදිහයි ඇතුළෙන් දැනෙන විදිහයි හැමදාම එක වගේ නෑ කියලා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4b7f39d610ba72743ad9c1d1ff63cccd, type: 2}
+  voiceClip: {fileID: 8300000, guid: b0a9e19a446b40a4ab4dc5761e3fa1ca, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

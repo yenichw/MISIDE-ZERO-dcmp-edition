@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e10192b5f2cb592ffc62303c55409cc, type: 3}
+  m_Name: MenuZero
+  m_EditorClassIdentifier:
+  characterName: Menu (Zero)
+  mainColor: {r: 0.20784314, g: 0.7058824, b: 0.07058824, a: 1}
+  mainColorAlpha: {r: 0.20784314, g: 0.7058824, b: 0.07058824, a: 0.60784316}
+  secondaryColor: {r: 0.042185776, g: 0.2981131, b: 0.04883324, a: 1}
+  secondaryColorAlpha: {r: 0.046685614, g: 0.3132075, b: 0.05360826, a: 0.60784316}
+  tertiaryColor: {r: 0, g: 0, b: 0, a: 0.60784316}
+  textColor: {r: 0.29634258, g: 0.8415094, b: 0.18894258, a: 1}
+  highlight: {r: 0, g: 0, b: 0, a: 0}
+  highlight2: {r: 0, g: 0, b: 0, a: 0}
+  primaryGradientColor: {r: 0.085703634, g: 0.4792453, b: 0.024414344, a: 1}
+  secondaryGradientColor: {r: 0.19716962, g: 0.9169811, b: 0.025952138, a: 1}
+  tertiaryGradientColor: {r: 0.35176632, g: 0.94716984, b: 0.23411177, a: 1}
+  quaterniaryGradientColor: {r: 0.18857835, g: 0.4113207, b: 0.10787464, a: 1}
+  backingColor: {r: 1, g: 1, b: 1, a: 1}
+  backingColor2: {r: 1, g: 1, b: 1, a: 0.60784316}
+  tmpGradient: {fileID: 0}
+  material: {fileID: 0}

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I was more wondering whether or not you've encountered other players before.
+  localizedText:
+  - languageCode: ru
+    text: Мне больше интересно, встречалась ли ты с другими игроками до этого.
+    voiceClip: {fileID: 8300000, guid: 2ab3a8fe40daf95409d90b8ba92e5768, type: 3}
+  - languageCode: pt-PT
+    text: Estava mais a pensar se já conheceste outros jogadores ou não.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: En realidad me preguntaba si antes habías conocido a otros jugadores.
+    voiceClip: {fileID: 8300000, guid: 4a01991930b8a124aafd1590ff625e05, type: 3}
+  - languageCode: es-MX
+    text: Me estaba preguntando si antes habías conocido a otros jugadores.
+    voiceClip: {fileID: 8300000, guid: 5b4aca34bf0f3f64a8c6e19e58755e22, type: 3}
+  - languageCode: zh-CN
+    text: 我更想知道的是，你以前遇到过其他玩家吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je me demandais surtout si tu avais déjà rencontré d'autres joueurs avant moi.
+    voiceClip: {fileID: 8300000, guid: 95269100dca91d344bf1e9da580ab164, type: 3}
+  - languageCode: pl
+    text: Bardziej zastanawiałem się, czy spotkałaś kiedyś jeszcze innych graczy.
+    voiceClip: {fileID: 8300000, guid: 8c7b187817e10c041b25b5e4354ee446, type: 3}
+  - languageCode: vi
+    text: Tôi thắc mắc hơn là liệu bạn có từng gặp những người chơi khác trước đây hay không.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mă întrebam mai mult dacă ai întâlnit alți jucători înainte.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku cuma penasaran apa kamu pernah ketemu pemain lain sebelumnya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Naiisip ko lang kung may nakasalamuha ka na bang ibang player noon.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Peki, merak ettiğim bir şey var. Daha önce başka oyuncularla karşılaştın mı?
+    voiceClip: {fileID: 8300000, guid: 3239a310260c60c48a3b2651fe73803a, type: 3}
+  - languageCode: it
+    text: Mi stavo chiedendo se avessi mai incontrati altri giocatori prima.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Skôr ma zaujíma, či si sa už stretla s inými hráčmi.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich habe mich eher gefragt, ob du schon einmal andere Spieler getroffen hast.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Eu estava mais querendo saber se você já tinha encontrado outros jogadores antes.
+    voiceClip: {fileID: 8300000, guid: 2b348fc7cbd98a94eb8e70e12fff37fa, type: 3}
+  - languageCode: nl
+    text: Ik vroeg me vooral af of je hiervoor al andere spelers hebt ontmoet.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 今までに、ほかのプレイヤーに会ったことはあるのかなって思っててさ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Мені більше цікаво, чи зустрічала ти раніше інших гравців.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මට දැනගන්න ඕනෙ වුණේ කලින් ඔයාට වෙන ක්‍රීඩකයෝ හම්බ වෙලා තියෙනවද කියලා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 672f8eed7d5811a4bb3be713c4625a37, type: 2}
+  voiceClip: {fileID: 8300000, guid: c0c8a457291ac4346b154e45bd43efae, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

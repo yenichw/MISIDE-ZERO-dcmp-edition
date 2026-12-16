@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You big on reading?
+  localizedText:
+  - languageCode: ru
+    text: Обожаешь читать?
+    voiceClip: {fileID: 8300000, guid: 843618864dbd8ac49b790dce9ae0187c, type: 3}
+  - languageCode: pt-PT
+    text: Gostas de ler?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Tanto te encanta leer?
+    voiceClip: {fileID: 8300000, guid: eaf517b8732861b428369d7d9cb8224e, type: 3}
+  - languageCode: es-MX
+    text: ¿Te gusta la literatura?
+    voiceClip: {fileID: 8300000, guid: 5c11dcf9630fd4440b1b527de26d6062, type: 3}
+  - languageCode: zh-CN
+    text: 你很喜欢看书吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: T'es une grande mordue de lecture ?
+    voiceClip: {fileID: 8300000, guid: 81b6a58f628bc4c4c9db5988a81ebad3, type: 3}
+  - languageCode: pl
+    text: Lubisz czytać?
+    voiceClip: {fileID: 8300000, guid: 39fbeba2ba0910f41b31f9b379421215, type: 3}
+  - languageCode: vi
+    text: Cô thường đọc sách à?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Îți place mult să citești?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu suka baca?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Mahilig ka ba magbasa?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Kitap okumayı seviyor musun?
+    voiceClip: {fileID: 8300000, guid: 798fc110abc714e4499a45318a96a0e4, type: 3}
+  - languageCode: it
+    text: Ti piace leggere?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Si veľký v čítaní?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Liest du gerne?
+    voiceClip: {fileID: 8300000, guid: 9e5a025774e28d54c8f1b6ffd1e1e2cd, type: 3}
+  - languageCode: pt-BR
+    text: Você curte ler?
+    voiceClip: {fileID: 8300000, guid: 318e86de89a911f4cb931992e83b890e, type: 3}
+  - languageCode: nl
+    text: Lees je graag?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 読書好きなの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Любиш читати?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා කියවන්න ගොඩක් කැමතිද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: ac32e4c9afce5b34f8f342bfeca77755, type: 2}
+  voiceClip: {fileID: 8300000, guid: 0720b3066cad7b549a3bf110a569cde8, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

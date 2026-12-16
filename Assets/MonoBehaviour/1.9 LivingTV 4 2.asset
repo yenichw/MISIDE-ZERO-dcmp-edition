@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 LivingTV 4 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Is this TV a prop or does it work?
+  localizedText:
+  - languageCode: ru
+    text: Но этот телевизор просто декорация или он работает?
+    voiceClip: {fileID: 8300000, guid: 8549bde4b87330843a86db8f6b531a5d, type: 3}
+  - languageCode: pt-PT
+    text: Esta TV é um adereço ou funciona?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Esta tele es de decoración o funciona de verdad?
+    voiceClip: {fileID: 8300000, guid: 4f8137b5e6f7a4c45b252888e4c99551, type: 3}
+  - languageCode: es-MX
+    text: ¿Esta TV funciona o es parte de la decoración?
+    voiceClip: {fileID: 8300000, guid: 1a5e07acb26938d49bdde44f1dab0037, type: 3}
+  - languageCode: zh-CN
+    text: 这台电视只是个摆设，还是能正常使用？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Cette télé, c’est juste un model 3D ou elle marche vraiment ?
+    voiceClip: {fileID: 8300000, guid: 0d78a9b2449534444b986cfb2f667b58, type: 3}
+  - languageCode: pl
+    text: Ten telewizor jest atrapą czy działa?
+    voiceClip: {fileID: 8300000, guid: 26198c4e3e0ff9b47ba3b08a8479a46c, type: 3}
+  - languageCode: vi
+    text: TV này chỉ để làm cảnh hay bật được thật?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Televizorul ăsta e de decor sau chiar funcționează?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: TV ini cuma pajangan atau beneran nyala?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Gumagaba yung TV na yan o props lang?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Televizyon süs diye mi, yoksa çalışıyor mu?
+    voiceClip: {fileID: 8300000, guid: 8cbed6e4ff7dd4f4d9e6e19fe24cab7a, type: 3}
+  - languageCode: it
+    text: Questa TV è lì per bellezza o funziona davvero?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Je ten televízor len na okrasu, alebo funguje?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ist dieser Fernseher nur Deko oder funktioniert er?
+    voiceClip: {fileID: 8300000, guid: ee8b40d242c5632458a607a28c2dc770, type: 3}
+  - languageCode: pt-BR
+    text: Essa TV é só um objeto de cenário ou ela funciona?
+    voiceClip: {fileID: 8300000, guid: 3fc336385aa91c84e851a26572471ab7, type: 3}
+  - languageCode: nl
+    text: Staat die tv er voor de sier of doet hij het echt?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: このテレビって飾り？それともちゃんと動く？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Цей телевізор просто для декору чи він працює?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේ ටීවී එක නිකං පෙන්නන්න තියපු එකක්ද, නැත්නම් ඇත්තටම වැඩද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 51d0ec1a0faf0144496aa34d75aacaf2, type: 2}
+  voiceClip: {fileID: 8300000, guid: 14ec57cd2be880d459425f05e4b024f2, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

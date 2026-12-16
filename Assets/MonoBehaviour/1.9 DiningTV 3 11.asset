@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 DiningTV 3 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It comes from the memories or story behind it.
+  localizedText:
+  - languageCode: ru
+    text: Она исходит из воспоминаний или истории позади неё.
+    voiceClip: {fileID: 8300000, guid: f48dad2e222f68140af2727b14e4afe5, type: 3}
+  - languageCode: pt-PT
+    text: Vem das memórias e das histórias que ele traz.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sino de los recuerdos o la historia que hay detrás.
+    voiceClip: {fileID: 8300000, guid: 45077471bf69a3d49b8e446cf5a58dd9, type: 3}
+  - languageCode: es-MX
+    text: Viene de las memorias o de la historia detrás de este.
+    voiceClip: {fileID: 8300000, guid: ead063011f3cf724fbccffffbbfdebb1, type: 3}
+  - languageCode: zh-CN
+    text: 而是它背后的回忆，或者故事。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...mais de l’histoire qu’il y a derrière.
+    voiceClip: {fileID: 8300000, guid: a0bf59c81cc77384daf0d63fe4518ca9, type: 3}
+  - languageCode: pl
+    text: Bardziej ze wspomnień i historii z nim związanych.
+    voiceClip: {fileID: 8300000, guid: 87b84bb413d9bcc4797bf753987638bd, type: 3}
+  - languageCode: vi
+    text: Nó xuất phát từ những ký ức hoặc câu chuyện đằng sau nó.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ci din amintirile sau povestea din spatele lui.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi dari kenangan atau cerita di baliknya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: May kasama siyang alaala o kung anong kuwento sa likod niya.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Eşya ile yaşadığın anılardan gelir.
+    voiceClip: {fileID: 8300000, guid: cb684894cf3beec4ba723fd81c0a8101, type: 3}
+  - languageCode: it
+    text: Ma dalla storia che si porta dietro.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Skôr spomienky alebo príbeh, ktorý sa s ňou spája.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Sondern von den Erinnerungen oder Geschichten, die damit verbunden sind.
+    voiceClip: {fileID: 8300000, guid: faaa0752d85963a4488362a87f984e0a, type: 3}
+  - languageCode: pt-BR
+    text: Vem das memórias ou da história por trás dele.
+    voiceClip: {fileID: 8300000, guid: 100a461adee4168498d4b39574326ab6, type: 3}
+  - languageCode: nl
+    text: Het zijn de herinneringen of het verhaal erachter.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: それにまつわる思い出や物語から来るんだ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Вона йде від спогадів чи історії, що за нею стоять.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒකත් එක්ක බැඳුණු මතක හරි කතාව හරි තමයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2f5a0cb59ee610d4aab4b9bb1c89e3c9, type: 2}
+  voiceClip: {fileID: 8300000, guid: 0b804205b30432d4e81005b7eca70faf, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

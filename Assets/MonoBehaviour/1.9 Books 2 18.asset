@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 18
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Hehe!
+  localizedText:
+  - languageCode: ru
+    text: Хе-хе!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Hehe!
+    voiceClip: {fileID: 8300000, guid: 21993ed4ea1376944a1b04229c9515f7, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Jeje!
+    voiceClip: {fileID: 8300000, guid: 5546df0f56e19f046b7fcf685bda4100, type: 3}
+  - languageCode: es-MX
+    text: ¡Jeje!
+    voiceClip: {fileID: 8300000, guid: 84d00dc6b44b79741a387b4decdc050d, type: 3}
+  - languageCode: zh-CN
+    text: 嘿嘿！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Hé hé !
+    voiceClip: {fileID: 8300000, guid: 12d7a25993d7318408ad56c0f78fb8dc, type: 3}
+  - languageCode: pl
+    text: Hehe!
+    voiceClip: {fileID: 8300000, guid: 522d46be178389e4583aa5633439e502, type: 3}
+  - languageCode: vi
+    text: Hehe!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Hehe!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Hehe!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hehe!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hehe.
+    voiceClip: {fileID: 8300000, guid: 4005c74dd61548d43b4f407b1e64abd0, type: 3}
+  - languageCode: it
+    text: Hehe!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Hehe!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hehe!
+    voiceClip: {fileID: 8300000, guid: 949204ab80b177442a5a23733a5739ab, type: 3}
+  - languageCode: pt-BR
+    text: Hehe!
+    voiceClip: {fileID: 8300000, guid: 23c2b5f5114abc749bdb533835e36c1f, type: 3}
+  - languageCode: nl
+    text: Hehe!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ふふっ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хе-хе!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හෙහෙ!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d8f6fd250717d1745a566545bad89f5b, type: 2}
+  voiceClip: {fileID: 8300000, guid: 17ebff80a7793fb4c84c8000c969cb75, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Snicker
+  lookBehavior:
+    id:
+    emotion:
+    duration: 4
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

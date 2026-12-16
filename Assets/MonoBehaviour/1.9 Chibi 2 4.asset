@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Chibi 2 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I suppose they are quite cute, aren't they?
+  localizedText:
+  - languageCode: ru
+    text: Я думаю, они довольно милые, не так ли?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Sim, até é fofa, não é?
+    voiceClip: {fileID: 8300000, guid: 67affde9c3e86e14c9ab09df9f9a3b6d, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Supongo que estas figuras son muy lindas, ¿verdad?
+    voiceClip: {fileID: 8300000, guid: a79e5731ad3977d48a08ef3d98de72cc, type: 3}
+  - languageCode: es-MX
+    text: Supongo que si son muy lindas, ¿verdad?
+    voiceClip: {fileID: 8300000, guid: 04bb5e8ec3e43e64585b911b5aeece94, type: 3}
+  - languageCode: zh-CN
+    text: 我也觉得它们确实挺可爱的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C’est vrai qu'elles sont plutôt mignonnes.
+    voiceClip: {fileID: 8300000, guid: 24ec88277b360cd42b0c26d2861cf2d0, type: 3}
+  - languageCode: pl
+    text: Chyba są całkiem urocze, prawda?
+    voiceClip: {fileID: 8300000, guid: 755654894d1f7a144b65be6153bc769a, type: 3}
+  - languageCode: vi
+    text: Em chắc rằng chúng khá dễ thương, đúng chứ?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Presupun că sunt destul de drăguțe, nu-i așa?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Memang lumayan imut, ya?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ang cute siguro nila di'ba?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Çok tatlılar, değil mi?
+    voiceClip: {fileID: 8300000, guid: 9f259513a17c74446b7cd2f485e86d12, type: 3}
+  - languageCode: it
+    text: Sono davvero carine, vero?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Myslím, že sú celkom roztomilé, však?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich schätze, sie sind wirklich ziemlich niedlich, oder?
+    voiceClip: {fileID: 8300000, guid: 6767b1ac87ac0be489ac8ff10d78c297, type: 3}
+  - languageCode: pt-BR
+    text: Eles são bem bonitinhos, não são?
+    voiceClip: {fileID: 8300000, guid: 049e362dbe29b8442bab3d3e3a5bbba4, type: 3}
+  - languageCode: nl
+    text: Ze zijn ook echt heel schattig he.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: こうして見ると、確かに可愛いかもですね？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Гадаю, вони справді милі, чи не так?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඇත්තටම හුරතල් නේද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 8d4bc543b5abd98499962ff5724fb51c, type: 2}
+  voiceClip: {fileID: 8300000, guid: 50c7278c92b43f14c981437b77c5df3f, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

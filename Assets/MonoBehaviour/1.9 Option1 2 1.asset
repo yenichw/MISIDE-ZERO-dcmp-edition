@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 2 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Generic question, I know...
+  localizedText:
+  - languageCode: ru
+    text: Банальный вопрос, я знаю...
+    voiceClip: {fileID: 8300000, guid: 778e08f94c8eb5543aee045a10f42c26, type: 3}
+  - languageCode: pt-PT
+    text: Pergunta aleatória...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Pregunta genérica, lo sé...
+    voiceClip: {fileID: 8300000, guid: 8b1a31cbf7d0ba14d8efe12c40ba1f08, type: 3}
+  - languageCode: es-MX
+    text: Pregunta genérica, lo sé...
+    voiceClip: {fileID: 8300000, guid: be3a77bbecd3f5240838baffd8832007, type: 3}
+  - languageCode: zh-CN
+    text: 我知道这问题有点普通……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Question bête, je sais...
+    voiceClip: {fileID: 8300000, guid: 129c1213c75eece4589e648a02928fc2, type: 3}
+  - languageCode: pl
+    text: Dość... typowe pytanie...
+    voiceClip: {fileID: 8300000, guid: 3b28297536a65c846a8c486dbf851b44, type: 3}
+  - languageCode: vi
+    text: Câu hỏi chung chung, tôi biết ...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Întrebare banală, știu...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Pertanyaan umum sih...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Obvious na tanong, alam ko...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sıkıcı bir soru, biliyorum ama...
+    voiceClip: {fileID: 8300000, guid: be55bfc7847961a409eeab3cf6b3e0b7, type: 3}
+  - languageCode: it
+    text: Domanda generica, lo so...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Všeobecná otázka, ja viem...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ist vielleicht eine etwas allgemien Frage...
+    voiceClip: {fileID: 8300000, guid: f6fe3679f7c148c4b8ee016d71e55e5f, type: 3}
+  - languageCode: pt-BR
+    text: É uma pergunta genérica, eu sei...
+    voiceClip: {fileID: 8300000, guid: 579cf627205731e4ca5acc4810ccb696, type: 3}
+  - languageCode: nl
+    text: Standaardvraag, ik weet het…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ありきたりな質問だけど…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Банальне питання, я знаю...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේක හැමෝම අහන ප්‍රශ්නයක් කියලා දන්නවා…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b58a562e6a8d12749ae1ba7365995ad6, type: 2}
+  voiceClip: {fileID: 8300000, guid: 217ad3d80180c684d902ce85678a7866, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

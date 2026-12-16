@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Vent 4 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It's the kind of vent you crouch into...
+  localizedText:
+  - languageCode: ru
+    text: Та самая, через которую ты лезешь вприсяди...
+    voiceClip: {fileID: 8300000, guid: edb625b03989a8644968da1764039e55, type: 3}
+  - languageCode: pt-PT
+    text: O tipo de ventilação em que vais lá para dentro…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: De esos en los que te agachas y te metes dentro...
+    voiceClip: {fileID: 8300000, guid: a9bb97e385153d44e9d081ccada7a5c1, type: 3}
+  - languageCode: es-MX
+    text: De esos donde tienes que agacharte para entrar...
+    voiceClip: {fileID: 8300000, guid: feb3aa7efdb9da34ea457b595b31b09f, type: 3}
+  - languageCode: zh-CN
+    text: 就是那种你可以蹲着爬进去的通风口……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu sais, le genre de truc où tu te faufiles en restant accroupi
+    voiceClip: {fileID: 8300000, guid: a252616e3c1a4884e9f66082c7ecd629, type: 3}
+  - languageCode: pl
+    text: Takie, do których można się wczołgać…
+    voiceClip: {fileID: 8300000, guid: bfc0623c2edda7a40969e1629eea9df0, type: 3}
+  - languageCode: vi
+    text: Kiểu có thể cúi người chui vào ấy…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Genul în care te bagi ghemuit...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Jenis yang bisa kamu pakai buat ngerangkak masuk...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Yung tipong papasok ka ng naka-crouch...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: İçine çömelerek girebileceğin türden bir havalandırma...
+    voiceClip: {fileID: 8300000, guid: acd198fef3e1fe44da8f9bc1ef50b2e7, type: 3}
+  - languageCode: it
+    text: Di quelle in cui ti infili a carponi…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Také, do ktorých sa dá vliezť…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Die Art, in die man hineinkriecht...
+    voiceClip: {fileID: 8300000, guid: 6a1bb17d14ff91f4198fba9c6b68070c, type: 3}
+  - languageCode: pt-BR
+    text: É o tipo de saída em que você entra agachado...
+    voiceClip: {fileID: 8300000, guid: 9d20dce9f6a533a47846a4432cb00052, type: 3}
+  - languageCode: nl
+    text: Van die gaten waar je zelf in kruipt…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: しゃがんで中に入ったり…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: У такі ще можна пролізти навпочіпки...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේ වගේ එකකට ඔයාට නැමිලා රිංගන්න පුළුවන්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 30a82f1e683a30b4db14768349b49bf9, type: 2}
+  voiceClip: {fileID: 8300000, guid: 9c4b19a94cebc1d41ba3d64a4299807c, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

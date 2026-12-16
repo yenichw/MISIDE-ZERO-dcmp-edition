@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'Right... '
+  localizedText:
+  - languageCode: ru
+    text: Конечно...
+    voiceClip: {fileID: 8300000, guid: 2214560d9eab8a74292032566b1e01de, type: 3}
+  - languageCode: pt-PT
+    text: Pois...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Vale...
+    voiceClip: {fileID: 8300000, guid: a1b8828f468bf614299d80e4965bdae7, type: 3}
+  - languageCode: es-MX
+    text: Mira...
+    voiceClip: {fileID: 8300000, guid: 21b53dd0b2a76fa4c81a53900a4d8c7d, type: 3}
+  - languageCode: zh-CN
+    text: 对了……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oh, c'est vrai...
+    voiceClip: {fileID: 8300000, guid: d7c5078b906b89948970fc631ad8320d, type: 3}
+  - languageCode: pl
+    text: No tak...
+    voiceClip: {fileID: 8300000, guid: 95bb5403a4a596747bb4b72d64055f1e, type: 3}
+  - languageCode: vi
+    text: Phải...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Așa...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Benar juga...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Well...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Doğru...
+    voiceClip: {fileID: 8300000, guid: dc990c2ebd53c764da563a26eaaa2791, type: 3}
+  - languageCode: it
+    text: Giusto...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Jasné…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Genau...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: É...
+    voiceClip: {fileID: 8300000, guid: 2b1dec1c722824e4f825e108bbfc1a9e, type: 3}
+  - languageCode: nl
+    text: O ja…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: うん、そう
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну так...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ආ, හරි…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d4bd29e1e2517d24babc1dd56599fb97, type: 2}
+  voiceClip: {fileID: 8300000, guid: 29710e86ebd3616468a99ccd6a35a54d, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 21
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: About family, about friends, about social pressures as well as professional ones...!
+  localizedText:
+  - languageCode: ru
+    text: О семье, о друзьях, о социальном давлении, а также о профессиональном...!
+    voiceClip: {fileID: 8300000, guid: b2cee452fe5578f4ca9e82bba8cda69e, type: 3}
+  - languageCode: pt-PT
+    text: Com família, amigos, pressões sociais,
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Por la familia, los amigos, la presión social y también la profesional...
+    voiceClip: {fileID: 8300000, guid: 0aa7f82461276a347b4e033a9f961f3a, type: 3}
+  - languageCode: es-MX
+    text: Por la familia, amigos, la presión social y también la profesional...
+    voiceClip: {fileID: 8300000, guid: ba2c41d8d23210c48903aa4d3af97465, type: 3}
+  - languageCode: zh-CN
+    text: 还要顾及家人、朋友，以及来自社交和职场的各种压力……！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Sans oublier la famille ou les potes. On est constamment poussé à bout, que ce soit par la société ou au taf... !
+    voiceClip: {fileID: 8300000, guid: 76b15625a82fd984b965e57888419f4d, type: 3}
+  - languageCode: pl
+    text: Rodzinę, przyjaciół, ciągły nacisk społeczny i zawodowy...!
+    voiceClip: {fileID: 8300000, guid: 080c59176044bcb4fafcd8f8c3ca0f19, type: 3}
+  - languageCode: vi
+    text: Về gia đình, về bạn bè, về áp lực xã hội cũng như nghề nghiệp...!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Pentru familie, pentru prieteni, pentru presiuni sociale și profesionale...!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tentang keluarga, teman, tekanan sosial dan juga profesional...!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sa pamilya, sa kaibigan, sa pressure sa lipunan pati na rin sa propesyon...!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ileni, arkadaşlarını, sosyal baskıları, bir yandan da iş hayatındaki baskıları düşünmek zorundasın...!
+    voiceClip: {fileID: 8300000, guid: b3df3ba75a900ba408e8a27b7dcb86e7, type: 3}
+  - languageCode: it
+    text: Alla famiglia, agli amici, alle pressioni di tutti, pure sul lavoro…!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Rodinu, kamarátov, tlak od ľudí aj v práci…!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Um die Famiele, um Freunde, um sozialen Druck und auch um beruflichen Druck...!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Com a família, com os amigos, com a pressão social...
+    voiceClip: {fileID: 8300000, guid: 92f83c074f0806743aeb11f9934a6f41, type: 3}
+  - languageCode: nl
+    text: Aan familie, vrienden, aan wat mensen van je verwachten, ook op je werk…!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 家族のことに友達、社会のプレッシャーに仕事のことまで…！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Сім'єю, друзями, суспільним тиском, а також професійним...!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: පවුල, යාළුවෝ, සමාජෙන් එන පීඩන, වැඩපොළේ පීඩන… හැමදේම!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: fc119e941be33324eae87dbe970bd3d7, type: 2}
+  voiceClip: {fileID: 8300000, guid: 97fd94d8c2600b6428ebc4612cde07ea, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Angry
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

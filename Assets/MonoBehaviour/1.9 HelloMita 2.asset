@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloMita 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Hello there!
+  localizedText:
+  - languageCode: ru
+    text: Привет!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Olá, olá!
+    voiceClip: {fileID: 8300000, guid: a8de8d153c6c1634798617600ffb47d4, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Hola!
+    voiceClip: {fileID: 8300000, guid: 05bfc69aa4c91d84ea45693d217cd9af, type: 3}
+  - languageCode: es-MX
+    text: ¡Hola!
+    voiceClip: {fileID: 8300000, guid: f8acb135d27d515409fdcd5bc3f481d1, type: 3}
+  - languageCode: zh-CN
+    text: 你好呀！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oh, bonjour.
+    voiceClip: {fileID: 8300000, guid: 7aff63df05f10fe4e83e5ff8f0e5b712, type: 3}
+  - languageCode: pl
+    text: Witaj!
+    voiceClip: {fileID: 8300000, guid: 3890221c447d2ce4993940262e061ed0, type: 3}
+  - languageCode: vi
+    text: Xin chào!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Bună!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Halo!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hello!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Merhaba!
+    voiceClip: {fileID: 8300000, guid: fced03ae229a5b646b8ca437b076b7fa, type: 3}
+  - languageCode: it
+    text: Ciao!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Dobrý deň!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hallo!
+    voiceClip: {fileID: 8300000, guid: bfbadda46b7b0a04caf8df4170c1aa1b, type: 3}
+  - languageCode: pt-BR
+    text: Olá!
+    voiceClip: {fileID: 8300000, guid: 138cd5b5a518db8448331f5a07e70c16, type: 3}
+  - languageCode: nl
+    text: Hoi daar!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: こんにちは、初めまして
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Привіт!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ආ, හෙලෝ!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 60ff5fe9c9cb81a4087f82e3f0db05e3, type: 2}
+  voiceClip: {fileID: 8300000, guid: bfedef92460dbf54bae995e5436cd38f, type: 3}
+  speakerName: Kind
+  delay: 2
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

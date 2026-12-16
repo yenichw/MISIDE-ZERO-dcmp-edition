@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Pictures 4 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: That being said, I do like drawing.
+  localizedText:
+  - languageCode: ru
+    text: Но вообще-то рисовать я люблю.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Mas, eu gosto de desenhar.
+    voiceClip: {fileID: 8300000, guid: eb2c839e69b97194f908e86c97fe6036, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aunque, dicho esto, sí, me gusta dibujar.
+    voiceClip: {fileID: 8300000, guid: d5a21a2ae53a2ba44808a8d1839f5012, type: 3}
+  - languageCode: es-MX
+    text: Con esto dicho, sí que me gusta dibujar.
+    voiceClip: {fileID: 8300000, guid: e1ac51d423bb9a84db226cb79bd428f8, type: 3}
+  - languageCode: zh-CN
+    text: 话虽如此，我确实喜欢画画。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Après, c’est vrai que j’adore dessiner.
+    voiceClip: {fileID: 8300000, guid: 84d30f1dbe7049745b1741b7e66cfb99, type: 3}
+  - languageCode: pl
+    text: Ale lubię rysować.
+    voiceClip: {fileID: 8300000, guid: e75e616f26e2e794bbc74c8f74fd2258, type: 3}
+  - languageCode: vi
+    text: Mà mình cũng thích vẽ thật.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Asta fiind spus, îmi place să desenez.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Meski begitu, aku memang suka menggambar.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero sa totoo lang, gusto ko rin namang gumuhit.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama genel olarak resim çizmeyi severim.
+    voiceClip: {fileID: 8300000, guid: 56d5f81a5e349d94fa5586417d2bef5a, type: 3}
+  - languageCode: it
+    text: Comunque disegnare mi piace.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Aj keď kresliť mám naozaj rada.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Allerdings zeichne ich tatsächlich gerne.
+    voiceClip: {fileID: 8300000, guid: 9bef4a959a825554d9044c149cca6422, type: 3}
+  - languageCode: pt-BR
+    text: Dito isso, eu gosto de desenhar, sim.
+    voiceClip: {fileID: 8300000, guid: 50f73b6e6923e544b9bfc496c0803c04, type: 3}
+  - languageCode: nl
+    text: Ik teken trouwens wel graag.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でも、絵を描くのは好きですよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хоча взагалі я люблю малювати.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හැබැයි මම ඇත්තටම චිත්‍ර අඳින්න කැමතියි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b4d59d153f8f38143a5a6c2cf168c4b5, type: 2}
+  voiceClip: {fileID: 8300000, guid: f9dea5d9a5af0d841aa1c5f782f35833, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

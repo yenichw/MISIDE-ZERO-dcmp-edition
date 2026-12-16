@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...but I was wondering if you felt okay.
+  localizedText:
+  - languageCode: ru
+    text: ...но мне было интересно, в порядке ли ты.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: … Mas queria saber se te estás a sentir bem.
+    voiceClip: {fileID: 8300000, guid: f52db409955eb9b45a26eb3e59a2549c, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...pero me preguntaba si te encuentras bien.
+    voiceClip: {fileID: 8300000, guid: 3fe4b1970765b7f46a11ee3fcfdb99db, type: 3}
+  - languageCode: es-MX
+    text: ...pero quería saber si estás bien.
+    voiceClip: {fileID: 8300000, guid: a67d5e35629b63e4985747738cf075ef, type: 3}
+  - languageCode: zh-CN
+    text: ……但我还是想知道，你在这里感觉还好吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...mais je me demandais si tu te sentais bien.
+    voiceClip: {fileID: 8300000, guid: 98d5c732c1441fb45b8ce17e4fea63b6, type: 3}
+  - languageCode: pl
+    text: ...ale chciałam zapytać czy dobrze się czujesz.
+    voiceClip: {fileID: 8300000, guid: ddf628e3cdeb79e4ab5ebcf56cb5e5cd, type: 3}
+  - languageCode: vi
+    text: ...nhưng tôi đang tự hỏi liệu bạn có thấy ổn không.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...dar mă întrebam dacă te simți bine.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...tapi aku penasaran apa kamu merasa baik-baik saja.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...pero gusto ko lang malaman kung okay ka lang ba.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: ...ama kendini iyi hissedip hissetmediğini merak ediyordum.
+    voiceClip: {fileID: 8300000, guid: 998e754c9f0bc4449a51a6b6cbfa0228, type: 3}
+  - languageCode: it
+    text: ...ma mi chiedevo se stessi bene.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …ale chcela som vedieť, či sa cítiš dobre.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...aber ich wollte wissen, ob es dir gut geht.
+    voiceClip: {fileID: 8300000, guid: a6f18bd2395c11a4197dc095bbfd7a0f, type: 3}
+  - languageCode: pt-BR
+    text: ...mas queria saber se você está se sentindo bem.
+    voiceClip: {fileID: 8300000, guid: d40fb26e43db4b94f940cd0a134296cc, type: 3}
+  - languageCode: nl
+    text: …maar ik vroeg me af of je je wel goed voelt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …大丈夫かなと思いまして
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...але мені цікаво, чи ти почуваєшся добре.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …ඒත් ඔයා හොඳින්ද කියලා දැනගන්න ඕනෙ වුණා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4a9cd0992d4eaac408c557ec461ca2db, type: 2}
+  voiceClip: {fileID: 8300000, guid: 1f122b20e1f97444b9890d2070b21a92, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

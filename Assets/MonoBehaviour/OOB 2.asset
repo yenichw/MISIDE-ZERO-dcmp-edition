@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: OOB 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Note to self, NEVER do that again....
+  localizedText:
+  - languageCode: ru
+    text: Так и запишем, НИКОГДА так больше не делать...
+    voiceClip: {fileID: 8300000, guid: 8430094c49112ef40b4d7c9b807f3bb8, type: 3}
+  - languageCode: pt-PT
+    text: Nota para mim mesma, NUNCA fazer isto de novo...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: 'Nota mental: NUNCA volver a hacer eso...'
+    voiceClip: {fileID: 8300000, guid: fcb0e1cd1a8e83b43955de41e6035f39, type: 3}
+  - languageCode: es-MX
+    text: 'Nota mental: NUNCA hacer eso de nuevo...'
+    voiceClip: {fileID: 8300000, guid: bba01b45d925f59479d56813535bd5d0, type: 3}
+  - languageCode: zh-CN
+    text: 记住了：绝对、绝对不要再这么做了……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: 'Note pour plus tard : Ne plus JAMAIS refaire ça...'
+    voiceClip: {fileID: 8300000, guid: 7f7f888e3a6c55b4a982933247d54f16, type: 3}
+  - languageCode: pl
+    text: Tak na przyszłość, NIGDY więcej tego nie rób....
+    voiceClip: {fileID: 8300000, guid: 702e5dfdec9592f4f834ce8abf5604a0, type: 3}
+  - languageCode: vi
+    text: Rút kinh nghiệm, KHÔNG BAO GIỜ tái phạm nữa...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Notă pentru mine, SĂ NU mai fac asta niciodată....
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Catatan buat diri sendiri, JANGAN PERNAH lakuin itu lagi....
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Note para sa sarili, HUWAG uulitin iyon....
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bunu kendine not al, bir daha ASLA yapma...
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Promemoria, non farlo MAI più....
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Poznámka pre seba, NIKDY to už nerob...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Okay... das mache ich NIE wieder...
+    voiceClip: {fileID: 8300000, guid: 614391b425f71e642b8c145a8965e0d6, type: 3}
+  - languageCode: pt-BR
+    text: 'Nota mental: NUNCA mais fazer isso...'
+    voiceClip: {fileID: 8300000, guid: 6dabf6ba1ffa40d4288d0d5ff751ce50, type: 3}
+  - languageCode: nl
+    text: Bericht aan mezelf, doe dat NOOIT meer...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 自分用メモ、二度とあんなことをしないで…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: 'Треба запам’ятати: БІЛЬШЕ НІКОЛИ так не робити...'
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: 'මතක තියාගන්න: ආයෙ නම් කවදාවත් ඕක කරන්න එපා…'
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 1933a133060f3c74abd1d184995c6514, type: 3}
+  speakerName: Kiri
+  delay: 1.25
+  expression: Nervous
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option4 4 21
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'In any case, I''m glad you came. '
+  localizedText:
+  - languageCode: ru
+    text: В любом случае, я рада, что ты пришёл.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Em qualquer dos casos, estou feliz de teres vindo.
+    voiceClip: {fileID: 8300000, guid: df9ad7008f678284a8399ea2b58c5868, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: En cualquier caso, me alegro de que hayas venido.
+    voiceClip: {fileID: 8300000, guid: 68276634b0d945b47968dd15df1ecc72, type: 3}
+  - languageCode: es-MX
+    text: De cualquier forma, me alegra que hayas venido.
+    voiceClip: {fileID: 8300000, guid: be0f0631e2e848c408f2dfe1f314ec4c, type: 3}
+  - languageCode: zh-CN
+    text: 无论如何，我很高兴你来了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: En tout cas, je suis contente que tu sois là.
+    voiceClip: {fileID: 8300000, guid: ef709f83e16c5ae45be9cf2be78177d0, type: 3}
+  - languageCode: pl
+    text: W każdym razie, cieszę się, że tu jesteś.
+    voiceClip: {fileID: 8300000, guid: 83eb1f8225c32384eb91a40500e53228, type: 3}
+  - languageCode: vi
+    text: Dù thế nào đi nữa, tôi rất vui vì bạn đã đến.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Oricum, mă bucur că ai venit.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apapun itu, aku senang kamu datang.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero sa kabila ng lahat, natutuwa ako na pumunta ka.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Buraya geldiğin için mutluyum.
+    voiceClip: {fileID: 8300000, guid: 4957ac5148e0f384cb0a296adf451b1d, type: 3}
+  - languageCode: it
+    text: in ogni caso, sono felice che tu sia venuto.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Každopádne som rada, že si prišiel.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wie dem auch sei, ich bin froh, dass du gekommen bist.
+    voiceClip: {fileID: 8300000, guid: 217850daf82788a4d9beb73913f09fc5, type: 3}
+  - languageCode: pt-BR
+    text: De qualquer forma, fico feliz que você tenha vindo.
+    voiceClip: {fileID: 8300000, guid: 99399562d33ac14439976777e3f5fa7f, type: 3}
+  - languageCode: nl
+    text: Hoe dan ook, ik ben blij dat je gekomen bent.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あなたが来てくれてよかったなと…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: У будь-якому разі, я рада, що ти прийшов.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: කොහොම වුණත් ඔයා ආපු එක ගැන මට සතුටුයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 0}
+  voiceClip: {fileID: 8300000, guid: c3d9704494c2f8844a2cab02c7545419, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0.04, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.4
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Wardrobe 4 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Is there any... particular reason you're interested in my wardrobe?
+  localizedText:
+  - languageCode: ru
+    text: Есть какая-то... конкретная причина, почему тебя так заинтересовал мой гардероб?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Há alguma… Razão em particular pela qual estás interessado no meu guarda-roupa?
+    voiceClip: {fileID: 8300000, guid: 726304a8b3551364fa8a4dd5a9f7f461, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Hay alguna... razón concreta por la que te interesa mi armario?
+    voiceClip: {fileID: 8300000, guid: 2182bf1a0f2fd8c4ebf858ca9167db5d, type: 3}
+  - languageCode: es-MX
+    text: Hay alguna razón en particular por la que estes interesado en mi armario?
+    voiceClip: {fileID: 8300000, guid: cb2f1293084f1734f8dea8327fd0c4c2, type: 3}
+  - languageCode: zh-CN
+    text: 你对我的衣柜有什么特别的兴趣吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Est-ce qu'il y a une raison... particulière pour que tu t'intéresses autant à ma garde-robe ?
+    voiceClip: {fileID: 8300000, guid: 3f1963ee9cacd6246bc81a233e3446b1, type: 3}
+  - languageCode: pl
+    text: Jest jakiś… konkretny powód, dla którego interesuje cię moja szafa?
+    voiceClip: {fileID: 8300000, guid: d29021ea02944394a8a4e26c92a4d54f, type: 3}
+  - languageCode: vi
+    text: Cậu để ý tủ quần áo của mình vì… lý do gì đặc biệt à?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Există vreun... motiv anume pentru care te interesează dulapul meu?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ada... alasan tertentu kenapa kamu tertarik sama lemariku?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: May... particular ka bang dahilan kung bakit interesado ka sa aparador ko?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Gardırobumla... özellikle ilgilenmenin bir sebebi var mı?
+    voiceClip: {fileID: 8300000, guid: 3f97d9f1c3291d0409b7998171b43b48, type: 3}
+  - languageCode: it
+    text: C’è un motivo… particolare per cui ti interessa il mio armadio?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Máš nejaký… zvláštny dôvod, prečo ťa zaujíma moja skriňa?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Gibt es einen... bestimmten Grund, warum du dich für meinen Kleiderschrank interessierst?
+    voiceClip: {fileID: 8300000, guid: 90419fbfceac4e74a92d9f13059b0f52, type: 3}
+  - languageCode: pt-BR
+    text: Tem algum... motivo em particular para você estar interessado no meu guarda-roupa?
+    voiceClip: {fileID: 8300000, guid: bc163a1212bfc7545ae85a796b40c279, type: 3}
+  - languageCode: nl
+    text: Is er een… bijzondere reden dat je zo geïnteresseerd bent in mijn kledingkast?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 私の服に興味があるのは…何か理由があるんですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Є якась... особлива причина, чому тебе так зацікавив мій гардероб?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා මගේ ඇඳුම් අල්මාරිය ගැන ඔච්චර උනන්දු වෙන්න… විශේෂ හේතුවක් තියෙනවද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 51b0da717fee59b4b90b2416bc1c7095, type: 2}
+  voiceClip: {fileID: 8300000, guid: 1178496a08a4df144bfb7da34fc42bb8, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

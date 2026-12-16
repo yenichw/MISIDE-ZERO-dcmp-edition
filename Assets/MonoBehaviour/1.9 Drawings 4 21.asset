@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Drawings 4 21
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Be careful, Zero...
+  localizedText:
+  - languageCode: ru
+    text: Осторожнее, Зеро…
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: Tem cuidado, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Cuidado, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: Aguas, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Fais attention, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Uważaj, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ai grijă, Zero...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Hati-hati, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ingat ka, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Dikkat et, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Pass auf, Zero …
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: Cuidado, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 気をつけてね、ゼロ…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Обережніше, Зеро…
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 小心哦，零……
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Cẩn thận đấy, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Attento, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Dávaj pozor, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Pas op hoor, Zero…
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: පරිස්සමින්, සීරෝ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 017364e882d39294c9a90ba14c2a8cad, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: But with everything being so bright and joyful here...
+  localizedText:
+  - languageCode: ru
+    text: Но здесь всё такое яркое и радостное...
+    voiceClip: {fileID: 8300000, guid: 2f2a72c374f4bc44a892d6fba316c581, type: 3}
+  - languageCode: pt-PT
+    text: Mas tudo aqui é tão brilhante e alegre…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Pero como todo aquí es tan brillante y alegre...
+    voiceClip: {fileID: 8300000, guid: 8c77d10b73e5bca45b22a4cab9abddcc, type: 3}
+  - languageCode: es-MX
+    text: Pero con todo siendo tan brillante y alegre aquí...
+    voiceClip: {fileID: 8300000, guid: 8c1819987e1176841b6b634ddf6d65b2, type: 3}
+  - languageCode: zh-CN
+    text: 不过，这里的一切都这么明亮、快乐……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tout est si coloré et si joyeux ici...
+    voiceClip: {fileID: 8300000, guid: ef2a0a22044eccb40b9a4eaf767325f7, type: 3}
+  - languageCode: pl
+    text: Ale wszystko jest tu takie jasne i radosne...
+    voiceClip: {fileID: 8300000, guid: f0d73c8abc11a174596d2e746adb9535, type: 3}
+  - languageCode: vi
+    text: Nhưng với mọi thứ ở đây thật tươi sáng và vui vẻ...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dar cu totul atât de luminos și vesel aici...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi dengan semua hal yang begitu cerah dan ceria di sini...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero dahil ang bright at saya ng lahat dito...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Aslında burda her şey çok huzur verici ve aydınlıkken..
+    voiceClip: {fileID: 8300000, guid: eab4bebfcc274334d8121e411a030f14, type: 3}
+  - languageCode: it
+    text: Ma qui è tutto così luminoso e allegro…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale keď je tu všetko také svetlé a veselé…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Aber da  hier alles so hell und fröhlich ist...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Mas, com tudo sendo tão brilhante e alegre aqui...
+    voiceClip: {fileID: 8300000, guid: 979ebc8dc83ac9947b467517ea7fb0d1, type: 3}
+  - languageCode: nl
+    text: Maar hier is alles zo licht en vrolijk…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でも、こっちは何もかも明るくて楽しいし…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Але тут усе таке яскраве й радісне...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒත් මෙහෙ හැම දේම මෙච්චර දීප්තිමත්, සතුටු හිතෙන විදිහට තියෙනකොට…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: a44dd69154b09af44a05a69dc2399b67, type: 2}
+  voiceClip: {fileID: 8300000, guid: b537f5b3c12bd09499c39bb05a9286be, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 BathMirror 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: '!!!'
+  localizedText:
+  - languageCode: ru
+    text: '!!!'
+    voiceClip: {fileID: 8300000, guid: 06fbb93baf4ef5c4287c087edf64315c, type: 3}
+  - languageCode: pt-PT
+    text: '!!!'
+    voiceClip: {fileID: 8300000, guid: c2cb09c5890fb2746b1b5c0af8a3b2fa, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡¡¡...!!!
+    voiceClip: {fileID: 8300000, guid: 14dbb9e4011e30248a6bd69fc23dc7b3, type: 3}
+  - languageCode: es-MX
+    text: ¡¡¡...!!!
+    voiceClip: {fileID: 8300000, guid: 94380d0856bb6864da75587575a67452, type: 3}
+  - languageCode: zh-CN
+    text: ！！！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: '!!!'
+    voiceClip: {fileID: 8300000, guid: 78e20746da374aa4b98309dc344f4c2f, type: 3}
+  - languageCode: pl
+    text: '!!!'
+    voiceClip: {fileID: 8300000, guid: 33ba2f90384d51644ac877ced72819cf, type: 3}
+  - languageCode: vi
+    text: '!!!'
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: '!!!'
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: '!!!'
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: '!!!'
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: '!!!'
+    voiceClip: {fileID: 8300000, guid: 294e7e4a46ce0c24d990b4bdcbe07748, type: 3}
+  - languageCode: it
+    text: '!!!'
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: '!!!'
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: '!!!'
+    voiceClip: {fileID: 8300000, guid: daa5f61e9463b9d469cfd9c2e09755ae, type: 3}
+  - languageCode: pt-BR
+    text: '!!!'
+    voiceClip: {fileID: 8300000, guid: 6d6265523f18ecc4199633000ac3490a, type: 3}
+  - languageCode: nl
+    text: '!!!'
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: '!‼︎'
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: '!!!'
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: '!!!'
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: ca2e0622f2dae2548aa928012a0a930b, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kiri
+  delay: 1
+  expression: Surprised
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

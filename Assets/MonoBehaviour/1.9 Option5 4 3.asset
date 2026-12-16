@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option5 4 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Bon Appetit!
+  localizedText:
+  - languageCode: ru
+    text: Бон Аппетит!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Bon Appetit!
+    voiceClip: {fileID: 8300000, guid: 9a320100a485b4243a5ec3dedadb7c7d, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Bon Appetit!
+    voiceClip: {fileID: 8300000, guid: 5575fc93edf287747b885516441d1e7f, type: 3}
+  - languageCode: es-MX
+    text: ¡Bon Appetit!
+    voiceClip: {fileID: 8300000, guid: b1c4215ad3ba99f418d1db52ff16777d, type: 3}
+  - languageCode: zh-CN
+    text: 请慢用！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bon appétit !
+    voiceClip: {fileID: 8300000, guid: 188f26a4b4b620745a34eb0ebe35e142, type: 3}
+  - languageCode: pl
+    text: Smacznego!
+    voiceClip: {fileID: 8300000, guid: 92420276de6d7db49a0550c1e31eba1d, type: 3}
+  - languageCode: vi
+    text: Chúc ngon miệng!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Poftă bună!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Selamat makan!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kain na tayo!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Afiyet olsun!
+    voiceClip: {fileID: 8300000, guid: 6ad8ae275c5d0fb4d8c1cc90b6976ca3, type: 3}
+  - languageCode: it
+    text: Buon appetito!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Dobrú chuť!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Guten Appetit!
+    voiceClip: {fileID: 8300000, guid: ce5dacf343e183543a087d1fa52f5d46, type: 3}
+  - languageCode: pt-BR
+    text: Bom apetite!
+    voiceClip: {fileID: 8300000, guid: 4a13177c349343146be729ec70c5e378, type: 3}
+  - languageCode: nl
+    text: Eet smakelijk!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: どうぞ、召し上がれ！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Смачного!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එහෙනම් කමු!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: cd657630d7f2ff94aa8335cf6ff199f7, type: 2}
+  voiceClip: {fileID: 8300000, guid: 18f2cfaae07972b40a9fbb92591be537, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

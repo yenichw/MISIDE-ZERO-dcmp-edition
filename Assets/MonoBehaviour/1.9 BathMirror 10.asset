@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 BathMirror 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Oh please. I'm sure you look just as great in real life.
+  localizedText:
+  - languageCode: ru
+    text: Ой, да ладно. Я уверена, что в жизни ты выглядишь так же отлично.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Oh, vá lá. Aposto que estás ótimo na vida real também.
+    voiceClip: {fileID: 8300000, guid: a12f15e25f8883148a4782adfd1592fa, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Oh, por favor. Estoy segura de que te ves igualito en la vida real.
+    voiceClip: {fileID: 8300000, guid: 0ba9ae14a38d4a248a692d20390d7486, type: 3}
+  - languageCode: es-MX
+    text: Oye, enserio. Estoy segura que te ves igual de bien en la vida real.
+    voiceClip: {fileID: 8300000, guid: 42db08b2618bb8a4ba2b2e3b51c0246e, type: 3}
+  - languageCode: zh-CN
+    text: 哎呀，别这么说。我敢肯定你在现实里也一样帅气。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais non... Je suis sûre que tu es tout aussi bien en vrai.
+    voiceClip: {fileID: 8300000, guid: 74815ec815c6b8546aba30f6d22fd8b9, type: 3}
+  - languageCode: pl
+    text: Daj spokój, jestem pewna że wyglądasz równie dobrze w prawdziwym świecie.
+    voiceClip: {fileID: 8300000, guid: eda4b0849d64bc44fac8f4b2fa66cc72, type: 3}
+  - languageCode: vi
+    text: Thôi đi. Em chắc rằng anh cũng ưa nhìn như thế giới thực của anh thôi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Oh, te rog. Sunt sigură că arăți la fel de bine și în realitate.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ah, bisa aja. Aku yakin kamu juga kelihatan keren kok di dunia nyata.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Baka naman. Sigurado din ako na guwapo ka sa totoong buhay.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Gerçek dünyada olduğun kadar güzel görünüyorsun bence.
+    voiceClip: {fileID: 8300000, guid: c1e23f5470d61494888ca7c4aa7746d0, type: 3}
+  - languageCode: it
+    text: Ma per favore, sono sicuro che nella vita reale non avrai un aspetto così diverso
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Oh prosím. Som si istý, že vyzeráš rovnako skvele aj v skutočnom živote.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ach bitte. Ich bin sicher, im echten Leben siehst du genauso gut aus.
+    voiceClip: {fileID: 8300000, guid: ad7411519de53454da7b1d6ba065494f, type: 3}
+  - languageCode: pt-BR
+    text: Ah, para. Tenho certeza de que você também é bonito na vida real.
+    voiceClip: {fileID: 8300000, guid: 6fa76d29b99b37f4db35b05c32beab0d, type: 3}
+  - languageCode: nl
+    text: Och nee, ik weet zeker dat je er in het echt ook zo goed uitziet!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そんなこと言わないでください！向こうも素敵ですよ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Та годі. Певна, що в житті ти виглядаєш так само чудово.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අනේ, ඇත්ත ලෝකෙත් ඔයා ඔය තරම්ම කඩවසම් ඇති.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 1cc8edaa7f11efb4aaf5b24a4e74a0b0, type: 2}
+  voiceClip: {fileID: 8300000, guid: dbb6c7a854c1b1c43ac8fe117d6bc859, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

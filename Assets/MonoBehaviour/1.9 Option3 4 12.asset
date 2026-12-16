@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: So... TVs, computers, and whatnot work, yeah?
+  localizedText:
+  - languageCode: ru
+    text: Значит... Телевизоры, компьютеры и всякое такое тут работают, да?
+    voiceClip: {fileID: 8300000, guid: e919bc8feec2ef34bb9e0932c5d710c9, type: 3}
+  - languageCode: pt-PT
+    text: Então… Televisões, computadores, e outras coisas funcionam, não é?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Entonces... las teles, los ordenadores y demás funcionan, ¿verdad?
+    voiceClip: {fileID: 8300000, guid: 3013cf34c5a775e408ee89cb8cf76219, type: 3}
+  - languageCode: es-MX
+    text: Entonces... TVs, computadoras, y de todo funciona, ¿no?
+    voiceClip: {fileID: 8300000, guid: bb9f9df4623887942b622040d9e5efb6, type: 3}
+  - languageCode: zh-CN
+    text: 那么……电视、电脑之类的东西都能正常工作，对吧？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Alors... les télévisions, les ordinateurs, tout ça... tout marche correctement, on est d'accord ?
+    voiceClip: {fileID: 8300000, guid: 14e1c590be1988b43af414de790a4a3e, type: 3}
+  - languageCode: pl
+    text: Czyli… telewizory, komputery i takie rzeczy działają, tak?
+    voiceClip: {fileID: 8300000, guid: dfc03f77e204aa348a660befc070dbf0, type: 3}
+  - languageCode: vi
+    text: Vậy… TV, máy tính với mấy thứ đó đều chạy được, đúng không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Deci... televizoare, computere și așa mai departe funcționează, da?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Jadi... TV, komputer, dan semacamnya itu berfungsi ya?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: So... gumagana yung mga TV, computer, at kung ano-ano, tama?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani... televizyonlar, bilgisayarlar falan çalışıyor, değil mi?
+    voiceClip: {fileID: 8300000, guid: d1d7dc9640ceedb408028a235bad9409, type: 3}
+  - languageCode: it
+    text: Quindi… TV, computer e compagnia funzionano, giusto?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Takže… televízory, počítače a podobné veci fungujú, hej?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Also... Fernseher, Computer und so weiter funktionieren, ja?
+    voiceClip: {fileID: 8300000, guid: 08e6e94b0ebbf7e4fb31415d7b484c99, type: 3}
+  - languageCode: pt-BR
+    text: Então... TVs, computadores e coisas do tipo funcionam, né?
+    voiceClip: {fileID: 8300000, guid: e80dc7c344e725e4e8a21c0d311bf5d4, type: 3}
+  - languageCode: nl
+    text: Dus… tv’s, computers en dat soort dingen werken gewoon, toch?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: テレビとかPCは普通に動くんだよな？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тобто... телевізори, комп’ютери й усе таке тут працюють, так?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒ කියන්නේ… ටීවී, කොම්පියුටර් වගේ දේවල් වැඩ කරනවනේ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 228dfb94fabbab04b9a03ca2f4a89f23, type: 2}
+  voiceClip: {fileID: 8300000, guid: 7db6ef419ad6af040abac038a26be662, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

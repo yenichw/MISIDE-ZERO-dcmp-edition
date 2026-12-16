@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 27
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Thankfully, it seems to stick around when you're here.
+  localizedText:
+  - languageCode: ru
+    text: К счастью, похоже, она все ещё присутствует, пока ты здесь.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Felizmente, parece manter-se por cá quando estás aqui.
+    voiceClip: {fileID: 8300000, guid: 24fd78eb72cfc8145b5cf81cc8f115b1, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Por suerte, parece que se queda cuando estás tú aquí.
+    voiceClip: {fileID: 8300000, guid: 2e172469111169743a532cd9aa671ec2, type: 3}
+  - languageCode: es-MX
+    text: Por suerte, parece que se queda cuando tú estás aquí.
+    voiceClip: {fileID: 8300000, guid: 7dfed88fdd4773f48bf9f8f02d1db0c9, type: 3}
+  - languageCode: zh-CN
+    text: 幸好你在这里的时候，它似乎总会陪着我。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Heureusement, elle a l'air de rester quand tu es là.
+    voiceClip: {fileID: 8300000, guid: 2921681b640d51a448fdd91f818b0888, type: 3}
+  - languageCode: pl
+    text: Na szczęście zdaje się nie znikać, gdy tu jesteś.
+    voiceClip: {fileID: 8300000, guid: fa497c069dab46b4b846deeab1ac304f, type: 3}
+  - languageCode: vi
+    text: May mắn thay, nó dường như vẫn còn tồn tại khi bạn ở đây.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Din fericire, pare să rămână când ești tu aici.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Untungnya, musiknya terus ada pas kamu di sini.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Buti na lang, parang nandiyan siya pag nandito ka.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Neyse ki sen buralardayken böyle bir şey olmuyor, bu yüzden mutluyum.
+    voiceClip: {fileID: 8300000, guid: 6b7a5ad72f2d89b469d036fc2c3480fb, type: 3}
+  - languageCode: it
+    text: Per fortuna, sembra che rimanga quando sei qui.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Našťastie, keď si tu, zdá sa, že neprestáva hrať.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Zum Glück scheint es dazubleiben, wenn du hier bist.
+    voiceClip: {fileID: 8300000, guid: e3de13d11b6ed4844935cb904f197d2e, type: 3}
+  - languageCode: pt-BR
+    text: Mas felizmente parece que ela continua quando você está aqui.
+    voiceClip: {fileID: 8300000, guid: 4ff62344541b468468246e6a5702fa9c, type: 3}
+  - languageCode: nl
+    text: Gelukkig lijkt het gewoon door te spelen als jij er bent.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ですが、あなたがいるときは消えないみたいで…よかったです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: На щастя, коли ти тут, вона, схоже, нікуди не дівається.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: වාසනාවට ඔයා මෙහෙ ඉන්නකොට ඒක දිගටම ඇහෙනවා වගේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 68e3f8e509537df4c9f12131d6c3ec77, type: 2}
+  voiceClip: {fileID: 8300000, guid: fdeaa3d343fb686439341b7994e33ff8, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 EntryMirror 4 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Though, I'm not quite sure how theoretical that CPU is...
+  localizedText:
+  - languageCode: ru
+    text: Правда, я не совсем уверена, насколько этот процессор является чисто теоретическим...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Se bem que não tenho a certeza do quão hipotética essa CPU é…
+    voiceClip: {fileID: 8300000, guid: d9b8152ecb4fe114f9e6edf4ebf40097, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aunque... no estoy muy segura de qué tanto puede soportar ese procesador...
+    voiceClip: {fileID: 8300000, guid: 78beb8f1cfad82c4c9a22b3022308dde, type: 3}
+  - languageCode: es-MX
+    text: Aunque no estoy muy segura de qué tan hipotética sea esa CPU…
+    voiceClip: {fileID: 8300000, guid: aa3a8805e1f7d9a4a8df5e4304e6ab7e, type: 3}
+  - languageCode: zh-CN
+    text: 不过，我也不确定那颗 CPU 到底有多理论……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Après, je ne sais pas à quel point ce processeur est vraiment "théorique"...
+    voiceClip: {fileID: 8300000, guid: acc7d2f483c638a4c914c2d19ca6e440, type: 3}
+  - languageCode: pl
+    text: Choć nie jestem pewna, czy ten procesor naprawdę jest tylko teoretyczny…
+    voiceClip: {fileID: 8300000, guid: d80c475c302e3a548be0a2a44e448616, type: 3}
+  - languageCode: vi
+    text: Có điều mình không chắc CPU đó chỉ là giả thuyết…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Deși... nu sunt sigură cât de „teoretic” e acel CPU...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi aku nggak yakin seberapa nyata CPU itu...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero 'di ako sigurado kung gaano ka-theoretical ang CPU na yun...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama Merkezi işletme sistemi'nin ne kadar güçlü olduğunu bilmiyorum.
+    voiceClip: {fileID: 8300000, guid: 001ea0652feb67c4e809ce0fcb138d4f, type: 3}
+  - languageCode: it
+    text: Solo che non sono sicura che quella CPU sia poi così ipotetica…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Len si nie som istá, či je ten procesor naozaj len hypotetický…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wobei ich mir nicht ganz sicher bin, wie theoretisch diese CPU wirklich ist...
+    voiceClip: {fileID: 8300000, guid: b07ec50ef54422c4c82e525dc3cea66c, type: 3}
+  - languageCode: pt-BR
+    text: Embora eu não tenha certeza de quão teórica é esse processador...
+    voiceClip: {fileID: 8300000, guid: 4e1fdeb97d5705d44975dc7034fdb0fb, type: 3}
+  - languageCode: nl
+    text: Al weet ik niet zeker of die processor wel zo denkbeeldig is…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ただ、そのCPUがどれほど理論的な存在なのかは、はっきりとは分かりませんが…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Щоправда, я не впевнена, наскільки теоретичним насправді є цей процесор...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හැබැයි ඒ CPU එක ඇත්තටම තියෙනවද නැද්ද කියලා මට හරියට ෂුවර් නෑ…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 5d845b58759177f40bba916eded41eda, type: 2}
+  voiceClip: {fileID: 8300000, guid: ba1b5324b1ff60a438864bfdcaf39ad9, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 21
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: No, I saw it, I just...
+  localizedText:
+  - languageCode: ru
+    text: Нет, я видел его, я просто...
+    voiceClip: {fileID: 8300000, guid: ecaba798130c6184fa64ef9e006fc14e, type: 3}
+  - languageCode: pt-PT
+    text: Não, eu vi, é só que…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No, lo vi, solo que...
+    voiceClip: {fileID: 8300000, guid: f07383eaadcf8074a915f22f307f3cb6, type: 3}
+  - languageCode: es-MX
+    text: No, sí lo vi, solo que...
+    voiceClip: {fileID: 8300000, guid: 4a8aeea3e6e155f41956b2004b7a86fd, type: 3}
+  - languageCode: zh-CN
+    text: 不，我看到了，只是……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je l'ai vu, oui, c’est juste que...
+    voiceClip: {fileID: 8300000, guid: 41460139cddba55419f40e817f1b0f2d, type: 3}
+  - languageCode: pl
+    text: Nie, widziałem je, tylko…
+    voiceClip: {fileID: 8300000, guid: 7e007e8fe1d43f44094205b5e9735206, type: 3}
+  - languageCode: vi
+    text: Không, mình thấy rồi, chỉ là…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu, l-am văzut, doar că...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nggak, aku lihat kok, cuma...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi, nakita ko naman, naisip ko lang...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hayır, gördüm, sadece...
+    voiceClip: {fileID: 8300000, guid: a5db1d8bcff7f4942a960f166a51cb4b, type: 3}
+  - languageCode: it
+    text: No, l’ho visto, è solo che…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nie, videl som ich, len…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Doch, ich habe ihn gesehen, ich...
+    voiceClip: {fileID: 8300000, guid: 6e16650b9b2e1d24cac4f49be9692313, type: 3}
+  - languageCode: pt-BR
+    text: Não, eu vi, só que...
+    voiceClip: {fileID: 8300000, guid: 184a1a5bce482f842b73534fde64d070, type: 3}
+  - languageCode: nl
+    text: Jawel, die zag ik, maar…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いや、見たよ。ただ…停電とかないし。動くのかどうか分からない。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ні, я його бачив, просто...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: නෑ, මම දැක්කා. ඒත් ඉතින්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 775899c770ce0cb4791b4f0e6aa75656, type: 2}
+  voiceClip: {fileID: 8300000, guid: 0ad94e1cff06dbe4c95301d19a40d229, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

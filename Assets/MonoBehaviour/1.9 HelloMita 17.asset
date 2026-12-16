@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloMita 17
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Well, nice to meet you, Mita.
+  localizedText:
+  - languageCode: ru
+    text: Ну, приятно познакомиться, Мита.
+    voiceClip: {fileID: 8300000, guid: e83184bee81f1c04b8d7f0cf62c3b3f0, type: 3}
+  - languageCode: pt-PT
+    text: Bem, prazer em conhecer-te, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Bueno, encantado de conocerte, Mita.
+    voiceClip: {fileID: 8300000, guid: 4717dce1e98c895489bf106a8e767dc5, type: 3}
+  - languageCode: es-MX
+    text: Bueno, mucho gusto, Mita.
+    voiceClip: {fileID: 8300000, guid: 400f5880a584b044f98d51a25dac75d8, type: 3}
+  - languageCode: zh-CN
+    text: 嗯，很高兴认识你，米塔。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ravi de te rencontrer, Mita.
+    voiceClip: {fileID: 8300000, guid: e00ec74f0ca103c47919121cb33ba965, type: 3}
+  - languageCode: pl
+    text: Miło mi cię poznać, Mita.
+    voiceClip: {fileID: 8300000, guid: 21e2d8ade9348024892de4bdc04fb3b3, type: 3}
+  - languageCode: vi
+    text: Vậy, hân hạnh được gặp mặt, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ei bine, îmi pare bine să te cunosc, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Salam kenal ya, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Well, ikinagagalak kitang makilala, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tanıştığıma memnun oldum Mita.
+    voiceClip: {fileID: 8300000, guid: 0604def66572b7d4e850b0c56b0ea7f6, type: 3}
+  - languageCode: it
+    text: Beh, piacere di conoscerti, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Rád ťa spoznávam, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Freut mich, dich kennzulernen, Mita.
+    voiceClip: {fileID: 8300000, guid: fa23aa999beeaa14c911ac57088533fc, type: 3}
+  - languageCode: pt-BR
+    text: Bem, prazer em conhecê-la, Mita.
+    voiceClip: {fileID: 8300000, guid: a2f182860f736d741bf44450a1289bed, type: 3}
+  - languageCode: nl
+    text: Nou, leuk je te ontmoeten, Mita.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: うん、よろしくねミタ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Що ж, приємно познайомитися, Міто.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයාව හම්බවෙච්ච එක ගැන මටත් සතුටුයි, මීටා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 6e1d6e9fb09e03a468b7b545863b4c86, type: 2}
+  voiceClip: {fileID: 8300000, guid: 49b757642477dba439447e696533387c, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

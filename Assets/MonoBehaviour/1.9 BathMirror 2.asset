@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 BathMirror 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Huh? What do you mean?
+  localizedText:
+  - languageCode: ru
+    text: Что? Что ты имеешь в виду?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Huh? O que queres dizer?
+    voiceClip: {fileID: 8300000, guid: 919e7887b07e2b04abcf8855194cc576, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Eh? ¿A qué te refieres?
+    voiceClip: {fileID: 8300000, guid: ac04ac28db1eece48ab3c04fc7f909c7, type: 3}
+  - languageCode: es-MX
+    text: ¿Eh? ¿A qué te refieres?
+    voiceClip: {fileID: 8300000, guid: d3c2217d4a5aad3428fb9eeba5e37361, type: 3}
+  - languageCode: zh-CN
+    text: 嗯？你什么意思？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Hein ? Comment ça ?
+    voiceClip: {fileID: 8300000, guid: bc4c78a7b1cdd2e489165d58cc7da0bc, type: 3}
+  - languageCode: pl
+    text: Hm? Co masz na myśli?
+    voiceClip: {fileID: 8300000, guid: 99270156522cd6446a104062f3a2c5b6, type: 3}
+  - languageCode: vi
+    text: Hm? Ý anh là sao?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Hm? Ce vrei să spui?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Hm? Maksudnya?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Huh? Anong ibig mong sabihin?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ha? Ne demeye çalışıyorsun?
+    voiceClip: {fileID: 8300000, guid: bd0c5c26bc9c5f246a02824d84eb5d56, type: 3}
+  - languageCode: it
+    text: Uh? Che intendi?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Čo? čo tým myslíš?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hm? Wie meinst du das?
+    voiceClip: {fileID: 8300000, guid: ed5e4b3c6068e1043a99aa5158aef24c, type: 3}
+  - languageCode: pt-BR
+    text: Hã? Como assim?
+    voiceClip: {fileID: 8300000, guid: 789961d6c26789b4ea1f2c2dbef433fd, type: 3}
+  - languageCode: nl
+    text: Huh? Hoe bedoel je?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: え？どういうことですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Га? Що ти маєш на увазі?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඈ? ඒ මොකක්ද කිව්වේ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 6620afefd85a0774a908a1056ac1b326, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3864fd56e7a891245acab12b48ac9701, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

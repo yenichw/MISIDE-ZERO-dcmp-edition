@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option2 4 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Wait, for real?
+  localizedText:
+  - languageCode: ru
+    text: Погоди, правда?
+    voiceClip: {fileID: 8300000, guid: 40e0e76cf2ca6de4fb0f6b1b53da5f83, type: 3}
+  - languageCode: pt-PT
+    text: Calma, a sério?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Espera... ¿en serio?
+    voiceClip: {fileID: 8300000, guid: 8bc4405e2d7b02e45b88c920b5407548, type: 3}
+  - languageCode: es-MX
+    text: Espera... ¿en serio?
+    voiceClip: {fileID: 8300000, guid: d28531c95214ad74a858854225f8ca11, type: 3}
+  - languageCode: zh-CN
+    text: 等等，真的假的？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Attends, sérieux ?
+    voiceClip: {fileID: 8300000, guid: d7546b36f4a6e404d94ba55786e3d508, type: 3}
+  - languageCode: pl
+    text: Czekaj, serio?
+    voiceClip: {fileID: 8300000, guid: 76d2874f62b5dd845bdb4367cbdaf8e6, type: 3}
+  - languageCode: vi
+    text: Đợi đã, thật à?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Stai, pe bune?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tunggu, serius?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Teka, weh?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bekle, cidden mi?
+    voiceClip: {fileID: 8300000, guid: cb2457b7e44a4a7479e03c8e545e0035, type: 3}
+  - languageCode: it
+    text: Aspetta, per davvero?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Počkaj, vážne?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Warte, echt?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Espera, sério?
+    voiceClip: {fileID: 8300000, guid: ffe7f9f1f44404441a0ea5ec3c367b25, type: 3}
+  - languageCode: nl
+    text: Wacht, echt?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: え、本当に？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Стривай, серйозно?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: පොඩ්ඩක් ඉන්න, ඇත්තටමද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b7907a7c6e006904181c61180dc8bf00, type: 2}
+  voiceClip: {fileID: 8300000, guid: 21580bfb3830d324c987164cbae5315a, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

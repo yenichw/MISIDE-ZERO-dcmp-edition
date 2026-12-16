@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life2 4 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Do you think me warping to another reality can contribute?
+  localizedText:
+  - languageCode: ru
+    text: Думаешь, моё перемещение в другую реальность тоже могло повлиять?
+    voiceClip: {fileID: 8300000, guid: 39401b4517a7d934996c8a82e336fe31, type: 3}
+  - languageCode: pt-PT
+    text: Achas que ter vindo parar a outra realidade pode contribuir para isso também?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Crees que el hecho de que haya saltado a otra realidad puede influir?
+    voiceClip: {fileID: 8300000, guid: 4fe40633f312ccd4ba2502b4248f13b0, type: 3}
+  - languageCode: es-MX
+    text: ¿Crees que viajar entre dimensiones me esté pasando factura?
+    voiceClip: {fileID: 8300000, guid: c4e07c7febe62b04eaa54bdcfcc85239, type: 3}
+  - languageCode: zh-CN
+    text: 你觉得我穿越到另一个现实世界，也会造成这种影响吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et tu crois que le fait de voyager dans une autre réalité peut jouer ?
+    voiceClip: {fileID: 8300000, guid: 9f97638171998864a9b50d8cf1be3f14, type: 3}
+  - languageCode: pl
+    text: A myślisz, że skok do innej rzeczywistości też mógł się do tego przyczynić?
+    voiceClip: {fileID: 8300000, guid: aa80c01af0396ed44bfaef91e07c60a8, type: 3}
+  - languageCode: vi
+    text: Cậu nghĩ việc mình nhảy sang một thực tại khác cũng góp phần không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Crezi că faptul că am ajuns într-o altă realitate poate contribui?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apa menurutmu gara-gara aku pindah ke realitas lain juga berpengaruh?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sa tingin mo, may epekto ba yung pag-warp ko sa ibang realidad?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Başka bir gerçekliğe geçiş yapmamın da bunda payı olabilir mi sence?
+    voiceClip: {fileID: 8300000, guid: 9d9e2af0c13ecf04d91ba527deb87366, type: 3}
+  - languageCode: it
+    text: Dici che c’entra anche il fatto che sono saltato in un’altra realtà?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Myslíš, že k tomu prispelo, že som preskočil do inej reality?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Glaubst du, dass mein Sprung in eine andere Realität dazu beitragen kann?
+    voiceClip: {fileID: 8300000, guid: 81f8a8510fc3f754da1981e9bcec43d6, type: 3}
+  - languageCode: pt-BR
+    text: Você acha que o fato de eu ter ido para outra realidade pode contribuir?
+    voiceClip: {fileID: 8300000, guid: a686047c06b30a84992729f4cc36b7b6, type: 3}
+  - languageCode: nl
+    text: Denk je dat mijn sprong naar een andere wereld er ook mee te maken heeft?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 異世界ワープの影響とか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Думаєш, моє переміщення в іншу реальність теж могло на це вплинути?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම වෙන යථාර්ථයකට පැනපු එකත් හේතුවක් වෙන්න පුළුවන්ද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e3cf1989e291a5044a91d1939399aabe, type: 2}
+  voiceClip: {fileID: 8300000, guid: a10ae811d378bac44972cdea83426cfe, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.75
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

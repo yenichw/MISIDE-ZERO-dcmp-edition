@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Make-Up 2 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Sure, players can play a part in this process...
+  localizedText:
+  - languageCode: ru
+    text: Конечно, игроки могут сыграть свою роль в этом процессе...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Tá bem, os jogadores têm influência nesse processo...
+    voiceClip: {fileID: 8300000, guid: e9ebda622c6bea54aac46dc411381194, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Y claro, los jugadores pueden participar en el proceso...
+    voiceClip: {fileID: 8300000, guid: 7156878e857fcf749bef1b59ecc32c51, type: 3}
+  - languageCode: es-MX
+    text: Y los jugadores pueden participar en el proceso, claro...
+    voiceClip: {fileID: 8300000, guid: 9e99ef04852b04a4d8f7d5a00e06d26e, type: 3}
+  - languageCode: zh-CN
+    text: 当然，玩家也可以参与这个过程……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bien sûr, les joueurs peuvent participer au processus...
+    voiceClip: {fileID: 8300000, guid: 877156b83b469d8458f176e4b565ede5, type: 3}
+  - languageCode: pl
+    text: Oczywiście gracze mogą odegrać swoją rolę w tym procesie...
+    voiceClip: {fileID: 8300000, guid: 37854222bb3d1e944a2263ac242ec946, type: 3}
+  - languageCode: vi
+    text: Chắc chắn, người chơi có thể tham gia vào quá trình này...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sigur, jucătorii pot influența acest proces...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tentu, pemain bisa ikut membantu proses ini...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Sure, pwedeng gawin ito ng mga player...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Oyuncular da bu işleme dahil olabilir tabii ki.
+    voiceClip: {fileID: 8300000, guid: 34731cce2b209504a917792effd7e647, type: 3}
+  - languageCode: it
+    text: I giocatori sono direttamente coinvolti nel processo, questo è vero...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Iste, hráči môžu hrať úlohu v tomto procese...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Natürlich können Spieler dabei eine Rolle spielen...
+    voiceClip: {fileID: 8300000, guid: f3be297c01b011e469d4dba47663a458, type: 3}
+  - languageCode: pt-BR
+    text: Claro, os jogadores podem participar desse processo...
+    voiceClip: {fileID: 8300000, guid: 55304f3c53d24214d901f2d8e41bbbdd, type: 3}
+  - languageCode: nl
+    text: Spelers kunnen natuurlijk bijdragen aan dit proces...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: もちろんプレイヤーも…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Звісно, гравці можуть брати участь у цьому процесі...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ක්‍රීඩකයන්ටත් ඒකට උදව් කරන්න පුළුවන්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 697d0b0cb9ed84d4b8f01ca51d799b11, type: 2}
+  voiceClip: {fileID: 8300000, guid: c709ea37a5fba9a4581e1a053bfa340b, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You pickin' up what I'm puttin' down?
+  localizedText:
+  - languageCode: ru
+    text: Улавливаешь, что я имею в виду?
+    voiceClip: {fileID: 8300000, guid: 1d830a0c2ae9d7f418925efdd5eb92ce, type: 3}
+  - languageCode: pt-PT
+    text: Tás a entender o que tou a tentar dizer?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Me sigues el rollo?
+    voiceClip: {fileID: 8300000, guid: 9655765a3edce21498b209cb69b95744, type: 3}
+  - languageCode: es-MX
+    text: ¿Entiendes lo que quiero decir?
+    voiceClip: {fileID: 8300000, guid: d327667b1178a264788a87402a2a9f57, type: 3}
+  - languageCode: zh-CN
+    text: 明白我的意思了吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu vois où je veux en venir ?
+    voiceClip: {fileID: 8300000, guid: 4f857673e1d1f0346bec19f72a112716, type: 3}
+  - languageCode: pl
+    text: Czaisz, o co mi chodzi?
+    voiceClip: {fileID: 8300000, guid: 5e7ce36c2a72736499d7ac6613b19e73, type: 3}
+  - languageCode: vi
+    text: Bạn đang nhặt những gì tôi đang đặt xuống?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Înțelegi ce zic?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu paham maksudku, kan?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nagegets mo ba sinabi ko?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Koyduğum şeyi mi alıyorsun?
+    voiceClip: {fileID: 8300000, guid: 2ef584e0e5379bb45a44a3e9b94058b2, type: 3}
+  - languageCode: it
+    text: Capisci che intendo?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Chápeš, kam tým mierim?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Verstehst du, worauf ich hinauswill?
+    voiceClip: {fileID: 8300000, guid: 672ceb8e75c2779499d6ebc9b5b573f6, type: 3}
+  - languageCode: pt-BR
+    text: Tá entendendo onde quero chegar?
+    voiceClip: {fileID: 8300000, guid: eb9406ba67838ec4bb92215c78173bae, type: 3}
+  - languageCode: nl
+    text: Volg je me nog?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: わかってきた？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Вловлюєш, до чого я веду?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම කියන දේ තේරෙනවද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e236f7b0c3f95f54ea47d210c0516b57, type: 2}
+  voiceClip: {fileID: 8300000, guid: c002c620a37586b428e8bf4df5a00f5e, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Nervous
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

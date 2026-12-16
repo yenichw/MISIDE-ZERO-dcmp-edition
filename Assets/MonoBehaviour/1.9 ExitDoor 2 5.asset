@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 ExitDoor 2 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: There's nothing beyond this house.
+  localizedText:
+  - languageCode: ru
+    text: За этим домом ничего нет.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Não há mais nada para além desta casa.
+    voiceClip: {fileID: 8300000, guid: f9d77cb2f44196e4e96acecf3d5d6424, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No hay nada más allá de esta casa...
+    voiceClip: {fileID: 8300000, guid: 30fe262c4c84c3845bcf990264591939, type: 3}
+  - languageCode: es-MX
+    text: No hay nada más allá de esta casa.
+    voiceClip: {fileID: 8300000, guid: a658aa869aeba5f49a11aa0258afd018, type: 3}
+  - languageCode: zh-CN
+    text: 这栋房子外面什么都没有。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Il n'y a absolument rien en dehors de cette maison.
+    voiceClip: {fileID: 8300000, guid: 96f349b35720cd44db4241c0bd806525, type: 3}
+  - languageCode: pl
+    text: Poza tym domem, nie ma tu nic.
+    voiceClip: {fileID: 8300000, guid: f83e48c6fb03e064a8ed19130d12f8cf, type: 3}
+  - languageCode: vi
+    text: Chằng có thứ gì nằm ngoài căn nhà nhà cả...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dincolo de casă nu este nimic.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nggak ada apa-apa di luar rumah ini.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Wala talaga laman sa labas ng bahay na'to.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu kapının arkasında hiç birşey yok.
+    voiceClip: {fileID: 8300000, guid: c5581e3685b345c43afa22ac9d3a778c, type: 3}
+  - languageCode: it
+    text: Non c'è niente oltre questa casa.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Za týmto domom nie je nič.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Außerhalb dieses Hauses gibt es nichts.
+    voiceClip: {fileID: 8300000, guid: 7aecb6fe92216a84e8aa8ffe25e5f7ba, type: 3}
+  - languageCode: pt-BR
+    text: Não tem nada além desta casa.
+    voiceClip: {fileID: 8300000, guid: ce3f6b271af871441b78660c84f9f074, type: 3}
+  - languageCode: nl
+    text: Er is verder niks.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: この家の外には、何もないんです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: За цим будинком нічого немає.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මේ ගෙදරෙන් එළියේ කිසිම දෙයක් නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: df1e721859af8174f8f609824591a0d4, type: 2}
+  - {fileID: 11400000, guid: df1e721859af8174f8f609824591a0d4, type: 2}
+  voiceClip: {fileID: 8300000, guid: 7db161eb3abe80e43b0bb518993938f9, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

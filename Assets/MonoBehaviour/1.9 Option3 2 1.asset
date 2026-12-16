@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 2 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Another... convoluted question.
+  localizedText:
+  - languageCode: ru
+    text: Еще один... запутанный вопрос.
+    voiceClip: {fileID: 8300000, guid: cd18fed213b43d447b4fe7f341c46f63, type: 3}
+  - languageCode: pt-PT
+    text: Outra... Pergunta aleatória.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Otra... pregunta genérica.
+    voiceClip: {fileID: 8300000, guid: 769f7a393bf34f24ab408963dff28391, type: 3}
+  - languageCode: es-MX
+    text: Otra... pregunta extraña.
+    voiceClip: {fileID: 8300000, guid: a61524c6bb39a2e42a58f8bd81680a54, type: 3}
+  - languageCode: zh-CN
+    text: 还有个……比较绕的问题。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Euh encore une... question tordue.
+    voiceClip: {fileID: 8300000, guid: 39759e9c868995040a244fc700d3d28b, type: 3}
+  - languageCode: pl
+    text: Kolejne... zawiłe pytanie.
+    voiceClip: {fileID: 8300000, guid: 3cf37637dfeaf6b48a5505abe188910d, type: 3}
+  - languageCode: vi
+    text: Một... câu hỏi phức tạp khác.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Altă întrebare... mai complicată.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Satu lagi... pertanyaan yang agak membingungkan.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Isa pang... masilimuot na tanong.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bir soru daha.
+    voiceClip: {fileID: 8300000, guid: cc2926a9b1337de45aae9fe4dff422d9, type: 3}
+  - languageCode: it
+    text: Un'altra... domanda strana.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ďalšia... zamotaná otázka.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Noch eine... etwas komplizierte Frage.
+    voiceClip: {fileID: 8300000, guid: 61d33f1f768a4824cb59a9518fbd6335, type: 3}
+  - languageCode: pt-BR
+    text: Outra... pergunta complicada.
+    voiceClip: {fileID: 8300000, guid: cf9f91b9e64190b4ba6644579441a209, type: 3}
+  - languageCode: nl
+    text: Nog zo’n… ingewikkelde vraag.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ちょっと…ややこしい質問なんだけど
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ще одне... заплутане питання.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: තව… ටිකක් පැටලිලි ප්‍රශ්නයක් තියෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 97b918f2e9511e549ae127234c6dc67c, type: 2}
+  voiceClip: {fileID: 8300000, guid: fb2f89cd742799549a8cf4030cb47ed1, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life22 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: When you are ready, let's head to the kitchen.
+  localizedText:
+  - languageCode: ru
+    text: Пойдем на кухню, как будешь готов.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Quando quiseres, vamos para a cozinha então.
+    voiceClip: {fileID: 8300000, guid: 2f7e973723a88c949a1bd380cc46e99b, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Cuando estés listo, vayamos a la cocina.
+    voiceClip: {fileID: 8300000, guid: fd8441e3f7eec904c9f9647ab865ad53, type: 3}
+  - languageCode: es-MX
+    text: Cuando estés listo, vayamos a la cocina.
+    voiceClip: {fileID: 8300000, guid: dc7effda7d7222141bf03556ce93dda2, type: 3}
+  - languageCode: zh-CN
+    text: 你准备好了的话，我们就去厨房吧。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Quand tu seras prêt, on ira dans la cuisine.
+    voiceClip: {fileID: 8300000, guid: 496c4fa3ff9350545905ce939ec8b31b, type: 3}
+  - languageCode: pl
+    text: Jak będziesz gotowy, chodźmy do kuchni.
+    voiceClip: {fileID: 8300000, guid: 17ee7ef5a5ccc774bad49ecaec998705, type: 3}
+  - languageCode: vi
+    text: Khi bạn đã sẵn sàng, hãy đi vào bếp.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Când ești pregătit, hai la bucătărie.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kalau kamu sudah siap, ayo ke dapur.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kapag handa ka na, punta na tayo sa kusina.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hazır olduğunda mutfağa gidelim.
+    voiceClip: {fileID: 8300000, guid: a7b3deaa0c04fef4d9b6446ea63c0f8b, type: 3}
+  - languageCode: it
+    text: Quando vuoi, andiamo in cucina.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Keď budete pripravení, poďme do kuchyne.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Wenn du bereit bist, gehen wir in die Küche.
+    voiceClip: {fileID: 8300000, guid: d93a6eee8078c714ca96a3973763ed54, type: 3}
+  - languageCode: pt-BR
+    text: Quando você terminar, a gente vai para a cozinha então.
+    voiceClip: {fileID: 8300000, guid: 40819365fb5fea641aa506c43f035849, type: 3}
+  - languageCode: nl
+    text: Als je klaar bent, gaan we naar de keuken.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 準備ができたら、キッチンに行きましょう。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Коли будеш готовий, ходімо на кухню.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා ලෑස්ති වුණාම කුස්සියට යමු.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: fc6e7dec36b83bf4fb817ee983c39e54, type: 2}
+  voiceClip: {fileID: 8300000, guid: 536de32ae7cde994ca045533aa5ab4c1, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

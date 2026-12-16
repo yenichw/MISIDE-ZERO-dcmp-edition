@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 24
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...sometimes it changes all together during certain moments.
+  localizedText:
+  - languageCode: ru
+    text: ..в определенные моменты всё меняется само собой.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: ... Às vezes muda por completo em certos momentos.
+    voiceClip: {fileID: 8300000, guid: 913a167d520cdbb4585d9c5301f3591c, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...y en algunos casos cambia completamente...
+    voiceClip: {fileID: 8300000, guid: e9704406ca68a4747982c65d0c406154, type: 3}
+  - languageCode: es-MX
+    text: ...a veces cambia en ciertos momentos sin motivo alguno.
+    voiceClip: {fileID: 8300000, guid: 4bd36af64f9fd174192425172a21ba7a, type: 3}
+  - languageCode: zh-CN
+    text: ……有时候，在某些特定时刻，它甚至会完全换成另一首。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...et parfois, la musique se transforme complètement à certains moments.
+    voiceClip: {fileID: 8300000, guid: 50b72a03a2cfd7a4cac4892f56a6f58f, type: 3}
+  - languageCode: pl
+    text: ...czasem, w niektórych momentach zmienia się całkowicie.
+    voiceClip: {fileID: 8300000, guid: 2b15de9c986809747809bd115c87de24, type: 3}
+  - languageCode: vi
+    text: ...đôi khi nó thay đổi hoàn toàn trong những thời điểm nhất định.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...uneori se schimbă complet în anumite momente.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...kadang berubah total di momen-momen tertentu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...minsan bigla na lang siyang nagbabago.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ki bazı anlarda kendiliğinden değişebiliyor...
+    voiceClip: {fileID: 8300000, guid: d00ae375d5dec3d4d84f7b1d9dd3fec5, type: 3}
+  - languageCode: it
+    text: ...a volte cambia completamente in certe situazioni.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …a v niektorých chvíľach sa zmení úplne.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...manchmal verändert es sich während bestimmter Momente komplett.
+    voiceClip: {fileID: 8300000, guid: 6af55d8a509a1104db5ff4de67f9f20a, type: 3}
+  - languageCode: pt-BR
+    text: ...às vezes ela muda completamente em certos momentos.
+    voiceClip: {fileID: 8300000, guid: 1d1191677e062f44abee531904660bab, type: 3}
+  - languageCode: nl
+    text: …en op sommige momenten wordt het ineens compleet anders.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あと…時々まったく別の曲に変わることもあるんです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...іноді в певні моменти вона змінюється повністю.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …සමහර වෙලාවට ඒක සම්පූර්ණයෙන්ම වෙනස් වෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 9000798a14b31b7469bb182b73e0920a, type: 2}
+  voiceClip: {fileID: 8300000, guid: 93047c5129d17eb49aa4c7c752fc308c, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

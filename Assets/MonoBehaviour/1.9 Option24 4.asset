@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option24 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Although, I really don't mind you staying longer if you'd like.
+  localizedText:
+  - languageCode: ru
+    text: Хотя я совсем не против, если ты останешься подольше, если сам хочешь.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Mesmo que eu não me importe que fiques mais tempo, se quiseres.
+    voiceClip: {fileID: 8300000, guid: e89395a482c38fd49a62adfca577af27, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aunque la verdad es que no me importaría que te quedaras un rato más si te apetece.
+    voiceClip: {fileID: 8300000, guid: 673756e3809664245a817d7365d9915d, type: 3}
+  - languageCode: es-MX
+    text: Aunque la verdad, no me molestaría que te quedaras un ratito más.
+    voiceClip: {fileID: 0}
+  - languageCode: zh-CN
+    text: 不过，如果你想再多待一会儿，我也完全不介意。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais ça ne me dérange pas du tout que tu restes encore un peu, si tu en as envie.
+    voiceClip: {fileID: 8300000, guid: 3cc85d9d23bfaf44f9e4a4f1b9ce430f, type: 3}
+  - languageCode: pl
+    text: Ale jeśli masz ochotę zostać dłużej, naprawdę nie mam nic przeciwko.
+    voiceClip: {fileID: 8300000, guid: de699e07f73e39146a77d0c1ba8a2d2b, type: 3}
+  - languageCode: vi
+    text: Nhưng nếu cậu muốn ở thêm thì mình thật sự không phiền đâu.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Deși, sincer, nu mă deranjează deloc să mai stai dacă vrei.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi, aku beneran nggak keberatan kalau kamu mau tinggal lebih lama.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero, wala naman sa'kin kung mags-stay ka pa kung gusto mo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama biraz daha benimle kalmandan şikayetçi olmazdım.
+    voiceClip: {fileID: 8300000, guid: 33cb61535526a73448516cb0ee168255, type: 3}
+  - languageCode: it
+    text: Però se ti va di restare ancora, a me fa davvero piacere.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale ak chceš zostať dlhšie, naozaj mi to neprekáža.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Aber ich habe wirklich nichts dagegen, wenn du noch etwas bleiben möchtest.
+    voiceClip: {fileID: 8300000, guid: f30c881a8461d47488972c5f7a16d96b, type: 3}
+  - languageCode: pt-BR
+    text: Mas eu realmente não me importo se você ficar mais um pouco, se quiser.
+    voiceClip: {fileID: 8300000, guid: a05bc20460827aa4097982bc4180f82f, type: 3}
+  - languageCode: nl
+    text: Maar als je nog even wilt blijven, vind ik dat echt prima.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: もう少し居ても全然構わないわ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хоча я зовсім не проти, якщо ти хочеш залишитися ще трохи.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒත් තව ටිකක් ඉන්න කැමති නම්, ඇත්තටම මට කමක් නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e872ba317bb0277459fc947cc4bebc45, type: 2}
+  voiceClip: {fileID: 8300000, guid: 31cc542632e69484988b698df6d2a1cb, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloAlt 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: No need to apologize. I'd be glad to show you around if you'd like.
+  localizedText:
+  - languageCode: ru
+    text: Не нужно извиняться. Я с удовольствием покажу тебе всё, если захочешь.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Não precisas de te desculpar. Posso mostrar-te tudo se quiseres.
+    voiceClip: {fileID: 8300000, guid: 054964e482723d94084e0cccaffc0e07, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: No tienes por qué disculparte. Me encantaría enseñarte cómo es mi casa, si quieres.
+    voiceClip: {fileID: 8300000, guid: 97ee096c7f1f3cc4497767aadffaf4cb, type: 3}
+  - languageCode: es-MX
+    text: Tranquilo, no te preocupes. Me encantaría enseñarte cómo es mi casa si gustas.
+    voiceClip: {fileID: 8300000, guid: 9adb2d09ba30fbf4b979fd6218dd1572, type: 3}
+  - languageCode: zh-CN
+    text: 不用道歉。如果你愿意，我很乐意带你四处参观。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais non, ce n’est rien. Je te ferai visiter avec plaisir, si tu veux.
+    voiceClip: {fileID: 8300000, guid: 4b6e004a06acbe1448b6bcbe7046fa6e, type: 3}
+  - languageCode: pl
+    text: Nie musisz przepraszać. Jeśli chcesz, chętnie cię oprowadzę.
+    voiceClip: {fileID: 8300000, guid: a8da1a4b3100c9c4a839c96f8b862236, type: 3}
+  - languageCode: vi
+    text: Không cần phải xin lỗi đâu. Em rất sẵn lòng đưa anh đi một vòng nếu anh muốn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu e nevoie să-ți ceri scuze. Aș fi bucuroasă să-ți arăt împrejur dacă vrei.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nggak perlu minta maaf. Aku bakal senang kok buat nganterin kamu keliling kalau kamu mau.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Walang problema. Pwede pa kitang I-tour dito kung gusto mo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Özür dilemene gerek yok, istersen sana etrafı gezdireyim.
+    voiceClip: {fileID: 8300000, guid: 30196d832b3611344963db7eb26724ba, type: 3}
+  - languageCode: it
+    text: Non scusarti. Non mi dispiace farti fare un giro.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ospravedlňovať sa netreba. Ak by ste chceli, rád vám ho ukážem.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du musst dich nicht entschuldigen. Ich kann dir gern alles zeigen, wenn du möchtest.
+    voiceClip: {fileID: 8300000, guid: 23e1816f4f897fb43919b183e32cfdb2, type: 3}
+  - languageCode: pt-BR
+    text: Não precisa pedir desculpas. Eu posso te mostrar o lugar, se quiser.
+    voiceClip: {fileID: 8300000, guid: 238a4d6d7e3136d43b239ad936143d1b, type: 3}
+  - languageCode: nl
+    text: Laat maar, ik leid je graag rond als je nog wil?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 気にしないでください…もしよければ案内しましょうか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Не треба вибачатися. Я залюбки покажу тобі все, якщо хочеш.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: සමාව ඉල්ලන්න ඕනෙ නෑ. ඔයා කැමති නම් මම වටේ පෙන්නන්නම්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2d3fd12f4f5d451488a297e0e367b057, type: 2}
+  voiceClip: {fileID: 8300000, guid: 08d499b577f8d9b4aade9d9bf4625416, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id: Sideye
+    emotion: Annoyed
+    duration: 3
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 1}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.9
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'm just curious about you is all.
+  localizedText:
+  - languageCode: ru
+    text: Мне просто любопытно узнать о тебе, вот и всё.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: E só 'tou curiosa sobre ti.
+    voiceClip: {fileID: 8300000, guid: 3b778d5ca9c84d34fa45d94451d34b88, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Solo tengo curiosidad por ti.
+    voiceClip: {fileID: 8300000, guid: f5fca7e26cee9814d87d9c27442c3717, type: 3}
+  - languageCode: es-MX
+    text: Solo tengo curiosidad.
+    voiceClip: {fileID: 8300000, guid: 6957f47bf4dff8740ac2539f332b69b5, type: 3}
+  - languageCode: zh-CN
+    text: 我只是有点好奇你的情况。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Et puis, c'est juste que je m'intéresse à toi, c'est tout.
+    voiceClip: {fileID: 8300000, guid: 76ba2466e2301d64d8f431e1f9bdebd5, type: 3}
+  - languageCode: pl
+    text: Po prostu mnie zaciekawiłeś.
+    voiceClip: {fileID: 8300000, guid: 66f366aec54c8ce458ff7646d26c1032, type: 3}
+  - languageCode: vi
+    text: Tôi chỉ tò mò về bạn thôi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sunt doar curioasă în privința ta.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku cuma penasaran sama kamu aja.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Na-curious lang ako sa'yo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sadece seni merak ediyorum, hepsi bu.
+    voiceClip: {fileID: 8300000, guid: f91b6e36a101a894db52dc93be1a9320, type: 3}
+  - languageCode: it
+    text: Sono solo curiosa riguardo a te, tutto qui.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Len ma zaujíma, ako sa máš.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich bin einfach neugierig auf dich.
+    voiceClip: {fileID: 8300000, guid: c2a0a5a91a71afc49b81e1f5c1f30b14, type: 3}
+  - languageCode: pt-BR
+    text: É só curiosidade sobre você, nada mais.
+    voiceClip: {fileID: 8300000, guid: d5b912f726da2df4e85377f07dc9d50d, type: 3}
+  - languageCode: nl
+    text: Ik ben gewoon benieuwd naar jou.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ただ、あなたのことが少し気になるんです
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Мені просто цікаво дізнатися про тебе, і все.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මට ඔයා ගැන දැනගන්න ආසයි, එච්චරයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 9229bd9394a3cc247a8eb4c67b602bde, type: 2}
+  voiceClip: {fileID: 8300000, guid: 61763da750290ee4d8927787a6b906b1, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

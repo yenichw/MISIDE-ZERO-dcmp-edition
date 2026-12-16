@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Idle 3 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...why are you staring at me...?
+  localizedText:
+  - languageCode: ru
+    text: …почему ты на меня так смотришь?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: …porque é que estás a olhar assim para mim?
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: …¿por qué me miras así?
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: …¿por qué te me quedas viendo así?
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: … pourquoi tu me fixes comme ça ?
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: …czemu tak się na mnie gapisz?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...de ce te uiți așa la mine?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: …kenapa kamu menatapku terus?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: …bakit nakatitig ka sa ’kin?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: …neden gözünü bana diktin?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: … warum starrst du mich so an?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: …por que você tá me encarando assim?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ……なんでそんなにじっと見てるの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: …чому ти так на мене дивишся?
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: ……你干嘛一直盯着我？
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: …sao cậu cứ nhìn chằm chằm vào mình thế?
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: …perché mi fissi così?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …prečo na mňa tak civíš?
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: …waarom staar je zo naar me?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …ඇයි ඔයා මං දිහා ඔහොම බලාගෙන ඉන්නේ?
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 0}
+  speakerName: Kind
+  delay: 0.75
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 19
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Um... thanks, I suppose?
+  localizedText:
+  - languageCode: ru
+    text: Эм... спасибо, наверное?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Um... Obrigada, acho eu?
+    voiceClip: {fileID: 8300000, guid: 369c0cb879783bf45975581f14e8fca7, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ehm... gracias, supongo.
+    voiceClip: {fileID: 8300000, guid: 825cff1508a50fa42b3071c0e29a1db9, type: 3}
+  - languageCode: es-MX
+    text: Ehm... gracias, supongo.
+    voiceClip: {fileID: 8300000, guid: 2c95d1701adc88a4b9bae0ad1278caef, type: 3}
+  - languageCode: zh-CN
+    text: 呃……好吧，谢谢？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oh euh... merci, j'imagine ?
+    voiceClip: {fileID: 8300000, guid: 1f0252a96f934b448b19436aad2e4b2d, type: 3}
+  - languageCode: pl
+    text: Um... dziękiuję?
+    voiceClip: {fileID: 8300000, guid: 59fd90f8517bb024eb166cf5d66aa205, type: 3}
+  - languageCode: vi
+    text: Ừm... cảm ơn, tôi cho là vậy?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ămm... mulțumesc, cred?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Um... makasih?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Um... salamat?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Um... teşekkürler? Sanırım yani...
+    voiceClip: {fileID: 8300000, guid: 27340aa6020910d49aa553fb70401551, type: 3}
+  - languageCode: it
+    text: Um... grazie, penso?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ehm… tak teda ďakujem?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ähm... danke, nehme ich an?
+    voiceClip: {fileID: 8300000, guid: 31c09a95326fb5e4bbf3ea116f43fb01, type: 3}
+  - languageCode: pt-BR
+    text: Hum... obrigada, eu acho?
+    voiceClip: {fileID: 8300000, guid: 6c84c0b22317f43458554927e8375ec1, type: 3}
+  - languageCode: nl
+    text: Ehm… bedankt, denk ik?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えっと、ありがとうございます……なんでしょうか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Е-е... дякую, мабуть?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අහ්… ස්තූතියි කියන්නද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 8a444789c9be4384d9617b1c45381880, type: 2}
+  voiceClip: {fileID: 8300000, guid: 4d4fdfc1f2d54d5498e88ec7b45d477e, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

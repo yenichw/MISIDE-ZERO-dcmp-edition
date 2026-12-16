@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloAlt 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I take it you're the one who played the stereo?
+  localizedText:
+  - languageCode: ru
+    text: Я так понимаю, это ты включил стерео?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Suponho que sejas quem ligou o rádio?
+    voiceClip: {fileID: 8300000, guid: 5e3ab77091e68194d936e32d3ca1018a, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Supongo que fuiste tú quien encendió la música?
+    voiceClip: {fileID: 8300000, guid: 0de202ed335ae514bb851a3a095ba325, type: 3}
+  - languageCode: es-MX
+    text: ¿Tú fuiste quien puso la radio, no?
+    voiceClip: {fileID: 8300000, guid: bef8d8a1f9e99514a890141db3abb060, type: 3}
+  - languageCode: zh-CN
+    text: 刚才播放音响的人就是你吧？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: J'imagine que c’est toi qui as touché au lecteur CD ?
+    voiceClip: {fileID: 8300000, guid: 136971800d7833b4fa989b91a171e4cd, type: 3}
+  - languageCode: pl
+    text: Domyślam się, że to ty włączyłeś wieżę
+    voiceClip: {fileID: 8300000, guid: 7e5f088b3477c5c469ff1152bc0905b6, type: 3}
+  - languageCode: vi
+    text: Em đoán rằng anh là người bật đoạn âm thanh đó?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Presupun că tu ești cel care a pornit stereo-ul?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku tebak kamu yang tadi nyalain stereo ya?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ah, ikaw pala nagpapatugtog ng stereo?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sanırım radyoyu çalan sendin.
+    voiceClip: {fileID: 8300000, guid: d75ecc2cd734f664291874681a9038aa, type: 3}
+  - languageCode: it
+    text: Immagino che lo stereo lo abbia accesso tu?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Predpokladám, že si to ty hral na stereo?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich nehme an, du warst derjenige, der die Stereoanlage angemacht hat?
+    voiceClip: {fileID: 8300000, guid: 09e7cb3aac180584c82e0a9a4b60fdf7, type: 3}
+  - languageCode: pt-BR
+    text: Acredito que você tenha ligado o rádio.
+    voiceClip: {fileID: 8300000, guid: 260be3639557b2942bcf5c7596ed9739, type: 3}
+  - languageCode: nl
+    text: Ik neem aan dat jij degene bent die aan mijn radio zat?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ステレオを再生したのは、あなた…ですよね？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Це ти вмикав стереосистему?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අර සවුන්ඩ් සෙට් එක දැම්මේ ඔයා නේද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: d452aac2f0d8e7040b42bd06d538962c, type: 2}
+  voiceClip: {fileID: 8300000, guid: e5a91537f58204341be31ce14b07b777, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

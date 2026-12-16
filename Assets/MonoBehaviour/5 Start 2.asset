@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 5 Start 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Huh...?
+  localizedText:
+  - languageCode: ru
+    text: а...?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Huh…?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Eh...?
+    voiceClip: {fileID: 0}
+  - languageCode: es-MX
+    text: ¿Eh..?
+    voiceClip: {fileID: 8300000, guid: fdd409c8f9f6b834dbf322362e5811f5, type: 3}
+  - languageCode: zh-CN
+    text: 嗯……？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Hein... ?
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Co…?
+    voiceClip: {fileID: 8300000, guid: b4351539c4e772945b92dc2ba6aa0f00, type: 3}
+  - languageCode: vi
+    text: Ơ…?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ce...?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Hah...?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Huh...?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ha...?
+    voiceClip: {fileID: 8300000, guid: 20c538be653f74745b293e3e01219843, type: 3}
+  - languageCode: it
+    text: Eh…?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Čo…?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Hä...?
+    voiceClip: {fileID: 8300000, guid: 41e71976763e95341a1f5d95dbf774fc, type: 3}
+  - languageCode: pt-BR
+    text: Hã...?
+    voiceClip: {fileID: 8300000, guid: 641fd610213a7ec4f9c6d55ec7831658, type: 3}
+  - languageCode: nl
+    text: Hè…?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えっ……？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Га?..
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඈ…?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e3454cb6f4281b74491cb9607790d56d, type: 2}
+  voiceClip: {fileID: 8300000, guid: 84165f20cab4a4d4a9109c04dc36de02, type: 3}
+  speakerName: Kind
+  delay: 1.5
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

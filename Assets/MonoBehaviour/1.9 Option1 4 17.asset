@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 17
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'That much salt is bad for you! '
+  localizedText:
+  - languageCode: ru
+    text: Так много соли это плохо для здоровья!
+    voiceClip: {fileID: 8300000, guid: 92888248fabdcb44ba6cdb6fd6e1cf92, type: 3}
+  - languageCode: pt-PT
+    text: Demasiado sal é mau para ti!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Tanta sal es mala para ti!
+    voiceClip: {fileID: 8300000, guid: f3a5dba6f1229b8418d48c72f96bcf20, type: 3}
+  - languageCode: es-MX
+    text: ¡Si consumes demasiada sal, puede ser malo para ti!
+    voiceClip: {fileID: 8300000, guid: 364e65596806a6e4f845274e76333c05, type: 3}
+  - languageCode: zh-CN
+    text: 吃那么多盐对身体不好！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais tout ce sel, c’est super mauvais pour toi !
+    voiceClip: {fileID: 8300000, guid: fc2cc18b175b5e8449a275277926ccf6, type: 3}
+  - languageCode: pl
+    text: Taka ilość soli jest szkodliwa!
+    voiceClip: {fileID: 8300000, guid: 5cafaf87432eba5479a655af459b1907, type: 3}
+  - languageCode: vi
+    text: Nhiều muối thế không tốt cho bạn đâu!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Atâta sare îți face rău!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Garam sebanyak itu nggak sehat buatmu!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nakakasama yan kapag nasobrahan ka sa asin!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bu kadar tuz zararlı!
+    voiceClip: {fileID: 8300000, guid: d7825c17fd76401409d65ae698df4f7c, type: 3}
+  - languageCode: it
+    text: Troppo sale può far male!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Toľko soli ti škodí!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: So viel Salz ist nicht gut für dich!
+    voiceClip: {fileID: 8300000, guid: 46894034b7c6cd644861471241fca1e3, type: 3}
+  - languageCode: pt-BR
+    text: Tanto sal assim vai te matar!
+    voiceClip: {fileID: 8300000, guid: 8ceabec8f7ed37c42a0048d1a5d69d7a, type: 3}
+  - languageCode: nl
+    text: Zoveel zout is slecht voor je!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そんなに塩を摂ったら体に悪いよ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Стільки солі шкодить здоров'ю!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔච්චර ලුණු ඔයාට හොඳ නෑ!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: f712ce363e43a9144999f1820ea6d47b, type: 2}
+  voiceClip: {fileID: 8300000, guid: ed1ec94638435ed4aa7fc2feeff339a5, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Nervous
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Vent 4 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Wait, things can crawl out of vents?!
+  localizedText:
+  - languageCode: ru
+    text: Погоди, из вентиляции может что-то выползти?!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Calma, coisas que saem da ventilação?!
+    voiceClip: {fileID: 8300000, guid: e207870f880cf9747a7c1ec1980e1200, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Espera! ¿Pueden salir cosas por los conductos de ventilación?
+    voiceClip: {fileID: 8300000, guid: 8717e3496bb0b484badddb2bd0a16b4d, type: 3}
+  - languageCode: es-MX
+    text: ¡¿Espera, de la ventilación pueden salir ese tipo de cosas?!
+    voiceClip: {fileID: 8300000, guid: fdad7b6bd5d560744ab145d680e21629, type: 3}
+  - languageCode: zh-CN
+    text: 等等，真的会有东西从通风口里爬出来？！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Attends... des choses peuvent sortir des conduits ?!
+    voiceClip: {fileID: 8300000, guid: 6663a551afe6166479e7c70448b9d81e, type: 3}
+  - languageCode: pl
+    text: Chwila, z wentylacji może coś wypełznąć?!
+    voiceClip: {fileID: 8300000, guid: 97ec6bf9f17773c438df7d8b0714eae1, type: 3}
+  - languageCode: vi
+    text: Khoan, có thứ chui ra từ lỗ thông gió được á?!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Stai, pot ieși chestii din ventilații?!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tunggu, sesuatu bisa merangkak keluar dari ventilasi?!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Teka, may mga bagay na lumalabas sa vent?!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Dur bir dakika.. Havalandırmalardan bir şey çıkabiliyor mu?!
+    voiceClip: {fileID: 8300000, guid: 25d67ec1888b2f344a5691bd52f654c9, type: 3}
+  - languageCode: it
+    text: Aspetta, può uscire qualcosa dalle prese d’aria?!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Počkaj, z vetracej šachty môže niečo vyliezť?!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Warte, aus Lüftungen können Dinge herauskommen?!
+    voiceClip: {fileID: 8300000, guid: 38adf69a21f0d8a4da5c6859ee2cb656, type: 3}
+  - languageCode: pt-BR
+    text: Espera, coisas podem sair rastejando de saídas de ventilação?!
+    voiceClip: {fileID: 8300000, guid: e56f916bae2a6bc4fa556caed45077e7, type: 3}
+  - languageCode: nl
+    text: Wacht, kan er iets uit zo’n gat kruipen?!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えっ！？な、何か出てくるんですか！？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Стривай, із вентиляції може щось виповзти?!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: පොඩ්ඩක් ඉන්න, වා කවුළුවෙන් මොනවහරි රිංගලා එන්න පුළුවන්ද?!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 67938641a61834b4ea28d78b73fa230d, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3164cfbdc5655f240b564823302ca2be, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Nervous
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

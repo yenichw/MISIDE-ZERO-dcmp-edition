@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 28
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'll skip the science talk, and just tell you it's a matter of self-control.
+  localizedText:
+  - languageCode: ru
+    text: Я пропущу научные рассуждения и просто скажу, что это вопрос самоконтроля.
+    voiceClip: {fileID: 8300000, guid: 8a126de3abf2fd94a9e7d611bdfd01db, type: 3}
+  - languageCode: pt-PT
+    text: Vou passar à frente a parte da ciência, e dizer-te que é uma questão de auto-controlo.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Voy a saltarme la charla científica y te lo resumiré en que es cuestión de autocontrol.
+    voiceClip: {fileID: 8300000, guid: a066ce6666047b64091cf9dfdf30590b, type: 3}
+  - languageCode: es-MX
+    text: Me saltaré la explicación científica y iré al grano, es cuestión de autocontrol.
+    voiceClip: {fileID: 8300000, guid: 7de02d42b1a14234eb94dd2811b36ef4, type: 3}
+  - languageCode: zh-CN
+    text: 科学原理我就不细讲了，总之这关乎自我控制。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je vais t’épargner le cours de science, disons juste que c’est une question d’auto-discipline.
+    voiceClip: {fileID: 8300000, guid: c1be8597a8027cf43a3e08b3aa44abd9, type: 3}
+  - languageCode: pl
+    text: Pominę naukowy żargon i powiem, że to kwestia samokontroli.
+    voiceClip: {fileID: 8300000, guid: ba06535104f05c246bc207d3dc54a6f7, type: 3}
+  - languageCode: vi
+    text: Tôi sẽ bỏ qua phần nói chuyện khoa học và chỉ nói với bạn rằng đó là vấn đề về sự tự chủ.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sar peste explicația științifică și îți spun doar că ține de autocontrol.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku nggak bakal jelasin soal sainsnya, intinya ini soal kontrol diri.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Di ako magsciscience talk, at sabihan lang kita na kontrolin mo sarili mo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Fen sunumunu siktir ediyorum, kendini kontrol etmen konusunda konuşmamız lazım.
+    voiceClip: {fileID: 8300000, guid: dcc76503930f0b74cbca4b97848b9668, type: 3}
+  - languageCode: it
+    text: Ti risparmio la scienza, solo per dirti che è tutta una questione di autocontrollo.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Vedu vynechám. Ide len o to vedieť sa trochu krotiť.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: 'Ich erspare dir die wissenschaftliche Erklärung und sage einfach: Es ist eine Frage der Selbstbeherrschung.'
+    voiceClip: {fileID: 8300000, guid: d1376fc910ec7104fb2e9becce42e1b2, type: 3}
+  - languageCode: pt-BR
+    text: Vou pular a parte científica e dizer apenas que é só questão de autocontrole.
+    voiceClip: {fileID: 8300000, guid: 3971daaae61e4fc4d9c831a2afb4034a, type: 3}
+  - languageCode: nl
+    text: Ik laat het wetenschappelijke verhaal wel zitten. Het gaat erom dat je maat houdt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 理屈は置いといて、要は自分でコントロールするってことだよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Пропущу наукові балачки й просто скажу, що це питання самоконтролю.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: විද්‍යාව ගැන දේශනාවක් ඕනෙ නෑ. සරලව කිව්වොත්, ඔයාට ටිකක් පාලනය කරගන්න වෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 0d31173245a104245a68f2aecb59f000, type: 2}
+  voiceClip: {fileID: 8300000, guid: ed70af0c4df418e47800d594254e3f1e, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

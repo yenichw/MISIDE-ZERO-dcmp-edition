@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life21 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'Haha, no, no. '
+  localizedText:
+  - languageCode: ru
+    text: Ха-ха, нет, нет.
+    voiceClip: {fileID: 8300000, guid: d8518656ea5a576499944b7c48ef9f11, type: 3}
+  - languageCode: pt-PT
+    text: Haha, não, não.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Jaja, no, no.
+    voiceClip: {fileID: 8300000, guid: da3215237babdff43ba6d237f64b8453, type: 3}
+  - languageCode: es-MX
+    text: Jaja, no, no.
+    voiceClip: {fileID: 8300000, guid: e25287fc694b0e74389e167dcd677830, type: 3}
+  - languageCode: zh-CN
+    text: 哈哈，不不。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Haha, non, pas du tout.
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Haha, nie, nie.
+    voiceClip: {fileID: 8300000, guid: cd285dbdabc4a5c428811952d520d7dd, type: 3}
+  - languageCode: vi
+    text: Haha, không, không.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Haha, nu, nu.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Haha, nggak kok.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Haha, hindi, hindi.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Haha, yok, gerek yok.
+    voiceClip: {fileID: 8300000, guid: 086445e94335e9748894b86b104e5f8f, type: 3}
+  - languageCode: it
+    text: Ahah, no, no.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Haha, nie, nie.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Haha, nein, nein.
+    voiceClip: {fileID: 8300000, guid: 9ec05ea3d4c4d0a42a273d37195401a7, type: 3}
+  - languageCode: pt-BR
+    text: Haha, não, não.
+    voiceClip: {fileID: 8300000, guid: 9bcd98a6173ec6a4d85fa24e1f95976e, type: 3}
+  - languageCode: nl
+    text: Haha, nee, nee.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いやいや、違う違う。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ха-ха, ні-ні.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හහ් හා, නෑ නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e332ed9d110e2a4469e6efa9c560b954, type: 2}
+  voiceClip: {fileID: 8300000, guid: 01e3a900707da0e40a43103dad2051ac, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

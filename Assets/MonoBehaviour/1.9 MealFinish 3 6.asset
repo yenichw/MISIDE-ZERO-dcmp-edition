@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 MealFinish 3 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Yeah, I'm fine. Thank you for your help, Zero.
+  localizedText:
+  - languageCode: ru
+    text: Да, я тоже. Спасибо за помощь, Зеро.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: Sim, eu também. Obrigada pela ajuda, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sí, yo también. Gracias por ayudarme, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: Sí, yo también. Gracias por ayudarme, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oui, moi aussi. Merci de m’avoir aidée, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Tak, ja też. Dzięki za pomoc, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Da, și eu. Mulțumesc că m-ai ajutat, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Iya, aku juga. Makasih udah bantu, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo, busog na rin ako. Salamat sa tulong mo, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evet, ben de doydum. Yardımın için teşekkürler, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ja, ich auch. Danke für deine Hilfe, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: Sim, eu também. Obrigada por me ajudar, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: うん、私も。手伝ってくれてありがとう、ゼロ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Так, я теж. Дякую за допомогу, Зеро.
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 嗯，我也饱了。谢谢你帮忙，零。
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Ừ, mình cũng no rồi. Cảm ơn cậu đã giúp nhé, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Sì, anch’io. Grazie per l’aiuto, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Áno, aj ja. Ďakujem za pomoc, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Ja, ik ook. Bedankt voor je hulp, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්, මටත් ඇති. උදව් කළාට ස්තූතියි, සීරෝ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7e51d0da5617dca4f9aaf4090f7e1528, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

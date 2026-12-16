@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 MealFinish 3 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: But if you want to stay a bit longer, I don't mind.
+  localizedText:
+  - languageCode: ru
+    text: Но если хочешь остаться ещё немного, я не против.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-pt
+    text: Mas, se quiseres ficar mais um bocadinho, por mim tudo bem.
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Pero si quieres quedarte un poco más, a mí no me importa.
+    voiceClip: {fileID: 0}
+  - languageCode: es-mx
+    text: Pero si te quieres quedar otro ratito, por mí está bien.
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mais si tu veux rester encore un peu, ça me va aussi.
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Ale jak chcesz zostać trochę dłużej, to ja nie mam nic przeciwko.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Dar dacă vrei să mai stai puțin, nici asta nu mă deranjează.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi kalau mau di sini lebih lama, aku nggak keberatan.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero kung gusto mo pang magtagal nang kaunti, okay lang din sa akin.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama biraz daha kalmak istersen benim için sorun değil.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Aber wenn du noch ein bisschen bleiben willst, hab ich nichts dagegen.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-br
+    text: Mas, se quiser ficar mais um pouquinho, eu não me importo.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でも、もう少しいたいなら、私は構わないよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Але якщо хочеш залишитися ще трохи, я не проти.
+    voiceClip: {fileID: 0}
+  - languageCode: zh-cn
+    text: 不过你想再待一会儿，我也不介意。
+    voiceClip: {fileID: 0}
+  - languageCode: vi
+    text: Nhưng nếu cậu muốn ở lại thêm chút nữa thì mình không phiền đâu.
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Però se vuoi restare ancora un po’, a me fa piacere.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale ak chceš ešte chvíľu zostať, neprekáža mi to.
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: Maar als je nog even wilt blijven, vind ik dat ook prima.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒත් තව ටිකක් ඉන්න කැමති නම්, මට කමක් නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 707ccbd7292a1dc469a60d5e958a0aaf, type: 2}
+  voiceClip: {fileID: 0}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

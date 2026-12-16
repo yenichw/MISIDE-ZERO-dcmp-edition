@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: Kiri Idle 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Closing the game isn't that hard, you know!
+  localizedText:
+  - languageCode: ru
+    text: Закрыть игру не так уж и сложно, знаешь ли!
+    voiceClip: {fileID: 8300000, guid: a1c11b24c22c60943adc6076b31aacba, type: 3}
+  - languageCode: pt-PT
+    text: Fechar o jogo não é assim tão difícil, sabias?!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡No hay que hacer malabares para cerrar el juego!
+    voiceClip: {fileID: 8300000, guid: 9543cf7c35878bf4995cc9ffa0964275, type: 3}
+  - languageCode: es-MX
+    text: ¡Cerrar el juego es facíl! ¿sabes?
+    voiceClip: {fileID: 8300000, guid: d7f6fde167609904b923fa31aac6573e, type: 3}
+  - languageCode: zh-CN
+    text: 你知道，退出游戏没那么难吧！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C'est pas si dur de fermer le jeu, tu sais !
+    voiceClip: {fileID: 8300000, guid: 679e558821506c840983d4e024be668b, type: 3}
+  - languageCode: pl
+    text: Wyłączenie gry nie jest takie trudne, wiesz?
+    voiceClip: {fileID: 8300000, guid: e9608125458aa0c4a851ef06be5c7293, type: 3}
+  - languageCode: vi
+    text: Tắt trò chơi không hề khó đâu, anh biết đấy!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Închiderea jocului nu e chiar așa de grea, știi!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Keluar dari game itu nggak susah lho, tau nggak!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi kaya ganung kahirap I-close ang laro!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Oyunu kapatmak o kadar zor değil, bunu biliyorsun!
+    voiceClip: {fileID: 0}
+  - languageCode: it
+    text: Non è così difficile chiudere il gioco!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ukončiť hru nie je až také ťažké, vieš!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Weißt du, das Spiel zu schließen ist gar nicht so schwer!
+    voiceClip: {fileID: 8300000, guid: 4218f3ffceabbec4bbf3536bb077cf6b, type: 3}
+  - languageCode: pt-BR
+    text: Fechar o jogo não é tão difícil, sabia?
+    voiceClip: {fileID: 8300000, guid: 2d05fda782f4b1c4d9879a3de97b4bce, type: 3}
+  - languageCode: nl
+    text: Het spel afsluiten is niet lastig hoor!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ゲーム閉じるくらい、そんなに難しいことじゃないよ！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Та закрити гру не так уже й складно, знаєш!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ගේම් එක වහන්න ඔච්චර අමාරුද?
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 727d724b0a5222b4a84f5dee3797c9eb, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

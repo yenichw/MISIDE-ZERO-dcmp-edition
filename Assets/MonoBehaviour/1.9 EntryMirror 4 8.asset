@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 EntryMirror 4 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: '"Unnecessary" mirrors aren''t given reflections.'
+  localizedText:
+  - languageCode: ru
+    text: В «ненужных» зеркалах отражения отсутствуют.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Espelhos "desnecessários" não têm reflexo.
+    voiceClip: {fileID: 8300000, guid: 7114278b760845e4fb5e69b063df2c2b, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Tiene sentido que los espejos "innecesarios" no tengan reflejo.
+    voiceClip: {fileID: 8300000, guid: 0f6c8f16df9fb7246b78951540b0bbb4, type: 3}
+  - languageCode: es-MX
+    text: A los espejos “innecesarios” no les ponen reflejo.
+    voiceClip: {fileID: 8300000, guid: 27e658314b60ea4458d92a71785e7696, type: 3}
+  - languageCode: zh-CN
+    text: 那些“没必要”的镜子就不会显示倒影。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Les miroirs jugés "superflus" sont supprimés au profit de la performance globale.
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: …to „zbędne” lustra po prostu niczego nie odbijają.
+    voiceClip: {fileID: 8300000, guid: 00fd2429d4363a846ba424196cc42152, type: 3}
+  - languageCode: vi
+    text: …thì những cái gương “không cần thiết” sẽ không có hình phản chiếu.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Oglinzile „neesențiale” nu primesc reflecții.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Cermin yang "nggak perlu" nggak dikasih pantulan.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Yung mga "hindi kailangan" na salamin ay binibigyan ng walang reflection.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: '''Önemsiz'''' aynalara yansıma verilmiyor.'
+    voiceClip: {fileID: 8300000, guid: 8366c79a591b3d243bf5510cffcd60b9, type: 3}
+  - languageCode: it
+    text: …gli specchi «superflui» finiscono per non riflettere.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …tie „zbytočné“ zrkadlá odraz nedostanú.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...haben "unnötige" Spiegel eben kein Spiegelbild.
+    voiceClip: {fileID: 8300000, guid: c8a26b84e89c74b48be54aee437acc19, type: 3}
+  - languageCode: pt-BR
+    text: Espelhos "desnecessários" não tem reflexos.
+    voiceClip: {fileID: 8300000, guid: 8c3342032a72c9d4e8d4fc65b7aa92e8, type: 3}
+  - languageCode: nl
+    text: …krijgen ‘overbodige’ spiegels geen spiegelbeeld.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ですから、“必要ない”鏡には反射が付けられていないのかもしれません。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: «Непотрібним» дзеркалам просто не додають відображень.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …එච්චර වැඩකට නැති කණ්ණාඩිවල ප්‍රතිබිම්බ හදන්නේ නැතුව ඇති.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c099c18cc5383644dac4b11aede48ae4, type: 2}
+  voiceClip: {fileID: 8300000, guid: 963336c442e1d1a4caa901ba5e3ad276, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

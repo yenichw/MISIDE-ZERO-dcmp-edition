@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 9
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Even if it isn't exactly the most fun...
+  localizedText:
+  - languageCode: ru
+    text: Даже если это не не так уж и весело...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Mesmo que não seja a coisa mais divertida...
+    voiceClip: {fileID: 8300000, guid: b6682bbf1bbf10f46b485952a5a9b06d, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Incluso si no es la experiencia más interesante del mundo...
+    voiceClip: {fileID: 8300000, guid: e9798960bbc43ea4ba690e62cb12dc30, type: 3}
+  - languageCode: es-MX
+    text: Incluso si no es lo más divertido...
+    voiceClip: {fileID: 8300000, guid: 416641de575059c46974050e08e89364, type: 3}
+  - languageCode: zh-CN
+    text: 即使读起来没那么有意思……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Même si ce n’est pas ce qu’il y a de plus amusant...
+    voiceClip: {fileID: 8300000, guid: 3776182371f88034bbc0f3c312f2cc9b, type: 3}
+  - languageCode: pl
+    text: Nawet jeśli nie jest to najciekawsze zajęcie...
+    voiceClip: {fileID: 8300000, guid: ec0c845028ad1174cb54a8d17d17531c, type: 3}
+  - languageCode: vi
+    text: Kể cả khi nó không phải là việc vui nhất...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Chiar dacă nu e întotdeauna cel mai distractiv lucru...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Meskipun nggak selalu seru...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kahit na hindi siya masaya exactly...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Eğlenceli olmasa bile...
+    voiceClip: {fileID: 8300000, guid: ab51ec486a974334fa2945de9bf1b651, type: 3}
+  - languageCode: it
+    text: Anche se non è proprio la cosa più divertente...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Aj keď to nie je práve najzábavnejšie...
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Auch wenn es nicht immer besonders spannend ist...
+    voiceClip: {fileID: 8300000, guid: 5dab99e58842f51489bd8ecf3b1a9f54, type: 3}
+  - languageCode: pt-BR
+    text: Mesmo que não seja a coisa mais divertida...
+    voiceClip: {fileID: 8300000, guid: 3027e7e11b435cf42b81bf214c99b356, type: 3}
+  - languageCode: nl
+    text: Ookal is het niet heel erg, plezierig...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: たとえ、そこまで楽しくなくても…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Навіть якщо це не найвеселіше заняття...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එච්චර විනෝද නැති වුණත්…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 6417b4aa660614a4c9b566072ccd6108, type: 2}
+  voiceClip: {fileID: 8300000, guid: 355f1861270db8e4cb649bfff27b827a, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Awkward
+  lookBehavior:
+    id:
+    emotion:
+    duration: 4
+    useOffset: 1
+    offset: {x: -0.4, y: 0.4, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

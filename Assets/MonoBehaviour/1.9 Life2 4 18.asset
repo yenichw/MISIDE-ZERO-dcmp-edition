@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life2 4 18
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Especially as a first time event...
+  localizedText:
+  - languageCode: ru
+    text: Особенно, что такое происходит впервые...
+    voiceClip: {fileID: 8300000, guid: 3abd7bbebb4f03e45b2375e808d2dc1d, type: 3}
+  - languageCode: pt-PT
+    text: Ainda mais porque aconteceu pela primeira vez…
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Sobre todo siendo la primera vez...
+    voiceClip: {fileID: 8300000, guid: 8e476ba848302fb488638478918bd855, type: 3}
+  - languageCode: es-MX
+    text: Y más siendo la primera vez que pasa...
+    voiceClip: {fileID: 8300000, guid: 5b87c195fb5d20c4dabb61e246f089a8, type: 3}
+  - languageCode: zh-CN
+    text: 尤其是第一次经历这种事……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Surtout pour la première fois...
+    voiceClip: {fileID: 8300000, guid: 34d6e489572b5e242a87478ae4602952, type: 3}
+  - languageCode: pl
+    text: Zwłaszcza że zrobiłem to pierwszy raz…
+    voiceClip: {fileID: 8300000, guid: 25efac19f1eb8384a8c8fb54d0cc6248, type: 3}
+  - languageCode: vi
+    text: Nhất là lần đầu làm chuyện đó…
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Mai ales la prima experiență...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Apalagi ini kan baru pertama kalinya...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Lalo na't first time event mo 'to...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Özellikle de bunu ilk kez yaşıyorsan...
+    voiceClip: {fileID: 8300000, guid: 2989e8f0fac9504438771c312a32b230, type: 3}
+  - languageCode: it
+    text: Soprattutto perché era la prima volta…
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Zvlášť keď som to urobil prvýkrát…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Vor allem, wenn es das erste Mal passiert...
+    voiceClip: {fileID: 8300000, guid: ca78e6bc647ee854e947088c9b9fa6ce, type: 3}
+  - languageCode: pt-BR
+    text: Principalmente por ser a primeira vez...
+    voiceClip: {fileID: 8300000, guid: b187bf951d499344287b9d257e0f8db2, type: 3}
+  - languageCode: nl
+    text: Vooral omdat het m’n eerste keer was…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 特に、これが初めての出来事だからなおさらね…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Особливо з огляду на те, що це вперше...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: විශේෂයෙන්ම මම ඕක කළේ පළවෙනි පාරටනේ…
+    voiceClip: {fileID: 0}
+  nextNodes: []
+  voiceClip: {fileID: 8300000, guid: 929584654387ad245acda1a9f0d0f9c9, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Nervous
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.75
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

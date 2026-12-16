@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Vent 4 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Thankfully, the only thing that flows out of this vent is steam.
+  localizedText:
+  - languageCode: ru
+    text: К счастью, единственное, что выходит из этой вентиляции это пар.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Felizmente, a única coisa que passa por esta ventilação é vapor.
+    voiceClip: {fileID: 8300000, guid: 6c72a4df365f5a449acefcd28f8be251, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Por suerte, lo único que sale de esta rejilla es vapor.
+    voiceClip: {fileID: 8300000, guid: 07ffab71091c379439ec61a7ac2d3178, type: 3}
+  - languageCode: es-MX
+    text: Menos mal que de esa ventilación solo sale vapor.
+    voiceClip: {fileID: 8300000, guid: 19a6cea92612de743bf26a2d05d0e165, type: 3}
+  - languageCode: zh-CN
+    text: 幸好，这个通风口里排出来的只有水蒸气。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Heureusement, la seule chose qui sort d'ici, c'est de la vapeur.
+    voiceClip: {fileID: 8300000, guid: b6bebf10480ebe94695592eae4fea8ec, type: 3}
+  - languageCode: pl
+    text: Na szczęście przez ten otwór uchodzi tylko para.
+    voiceClip: {fileID: 8300000, guid: 697550a55bdd7ac4ab201758f1311d2a, type: 3}
+  - languageCode: vi
+    text: May là ở đây chỉ có hơi nước thoát ra qua đó thôi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Din fericire, singurul lucru care iese de aici e aburul.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Untungnya, satu-satunya yang keluar dari ventilasi ini cuma uap air.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Buti na lang, yung steam lang lumalabas sa vent na 'to.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Neyse ki bu havalandırmadan çıkan tek şey buhar.
+    voiceClip: {fileID: 8300000, guid: e24ac0b96fb50ac40abcea59f992cefc, type: 3}
+  - languageCode: it
+    text: Per fortuna da lì passa solo il vapore.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Našťastie tadiaľ prechádza iba para.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Zum Glück kommt aus dieser Lüftung nur Dampf.
+    voiceClip: {fileID: 8300000, guid: 92b9e72771b0fbb438e1d8bd6b7c611a, type: 3}
+  - languageCode: pt-BR
+    text: Felizmente, a única coisa que sai dessa ventilação é vapor.
+    voiceClip: {fileID: 8300000, guid: dade3e2e6d131cb468e2cb10e93c37b2, type: 3}
+  - languageCode: nl
+    text: Gelukkig gaat er alleen stoom doorheen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: でも、この換気口から出てくるのは蒸気だけなので安心してください。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: На щастя, з цієї вентиляції виходить лише пара.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: වාසනාවට මේකෙන් එළියට යන්නේ වාෂ්ප විතරයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 00fe5235e51b47f40b790cf35160f60b, type: 2}
+  voiceClip: {fileID: 8300000, guid: a6f1e28777f51c743af3d577bbdfa029, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

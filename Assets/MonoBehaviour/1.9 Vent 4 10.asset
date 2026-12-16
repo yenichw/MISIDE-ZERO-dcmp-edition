@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Vent 4 10
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: No, no!
+  localizedText:
+  - languageCode: ru
+    text: Нет, нет!
+    voiceClip: {fileID: 8300000, guid: a5a0d91a48c75dc4689775770c1d7512, type: 3}
+  - languageCode: pt-PT
+    text: Não, não!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡No, no!
+    voiceClip: {fileID: 8300000, guid: 824e60f1049feb844967f719fe09de44, type: 3}
+  - languageCode: es-MX
+    text: ¡No!, ¡no!
+    voiceClip: {fileID: 8300000, guid: f09f06fe31db5494487a867203c2585e, type: 3}
+  - languageCode: zh-CN
+    text: 不不！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Non, non !
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Nie, nie!
+    voiceClip: {fileID: 8300000, guid: c1ef56ff3a97a73439c1d81773680701, type: 3}
+  - languageCode: vi
+    text: Không, không!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Nu, nu!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Nggak, nggak gitu!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Hindi, hindi!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Hayır hayır!
+    voiceClip: {fileID: 8300000, guid: 309ec570dc80a754bb127066bbbdc645, type: 3}
+  - languageCode: it
+    text: No, no!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Nie, nie!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Nein, nein!
+    voiceClip: {fileID: 8300000, guid: a44e3eb9d7b545b439ee7dfd92e238c9, type: 3}
+  - languageCode: pt-BR
+    text: Não, não!
+    voiceClip: {fileID: 8300000, guid: 9f5dce7af138db74bae639fa0a6a554c, type: 3}
+  - languageCode: nl
+    text: Nee, nee!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いやいや！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ні-ні!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: නෑ, නෑ!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4a59052bfad0d0d4e9add35b9793ee6d, type: 2}
+  voiceClip: {fileID: 8300000, guid: 92125669f18178040a85013168609e9d, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Surprised
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

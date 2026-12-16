@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 ExitDoor 2 16
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'm fine here, really.
+  localizedText:
+  - languageCode: ru
+    text: Я здесь в полном порядке, правда.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Estou bem aqui, a sério.
+    voiceClip: {fileID: 8300000, guid: 3122e08fa432ddd4ea48c0b4c3db067f, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Estoy bien aquí, de verdad.
+    voiceClip: {fileID: 8300000, guid: 746bb8e8d5be53c4db0b2942b3d176e4, type: 3}
+  - languageCode: es-MX
+    text: Estoy bien aquí, enserio.
+    voiceClip: {fileID: 8300000, guid: 16bc4e4ed6b2eef45867dff8fa58001c, type: 3}
+  - languageCode: zh-CN
+    text: 我在这里过得很好，真的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je suis très bien ici, je t'assure.
+    voiceClip: {fileID: 8300000, guid: f8696ea40039af24aa952d16792fa135, type: 3}
+  - languageCode: pl
+    text: Dobrze mi tu. Serio.
+    voiceClip: {fileID: 8300000, guid: b1bedc8d3cab27a448a8ec6316d27ced, type: 3}
+  - languageCode: vi
+    text: Em ổn mà, thật đấy!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sunt bine aici, chiar sunt.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku baik-baik saja di sini kok.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ayos lang ako dito.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ben burada iyiyim.
+    voiceClip: {fileID: 8300000, guid: d54e91a16d38b00438823c72a04571b5, type: 3}
+  - languageCode: it
+    text: Sto davvero bene qui, davvero.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Je mi tu dobre, naozaj.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Mir geht es hier wirklich gut.
+    voiceClip: {fileID: 8300000, guid: 9438ff460f1744e409d392ba91dbc008, type: 3}
+  - languageCode: pt-BR
+    text: Estou bem aqui, sério mesmo.
+    voiceClip: {fileID: 8300000, guid: fc6e5e4a7967167478e1df75e42a3b27, type: 3}
+  - languageCode: nl
+    text: Ik heb het hier goed, echt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 私はここで平気ですから。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Мені тут добре, справді.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම මෙහෙ හොඳින් ඉන්නවා. ඇත්තමයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 0aaff2cd291f10b488cd432843779869, type: 2}
+  - {fileID: 11400000, guid: 0aaff2cd291f10b488cd432843779869, type: 2}
+  voiceClip: {fileID: 8300000, guid: 5d16a718b824dcb4c8db6d65672132cf, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

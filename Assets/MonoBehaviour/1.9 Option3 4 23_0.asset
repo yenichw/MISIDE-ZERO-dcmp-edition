@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 23
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I have noticed it alters if I'm feeling a specific way...
+  localizedText:
+  - languageCode: ru
+    text: Я заметила, что она меняется в зависимости от того, какое именно у меня настроение...
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Reparei que muda quando me sinto de formas diferentes...
+    voiceClip: {fileID: 8300000, guid: 59135344cad2b984bb39e4885e75475f, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: En cierto punto me di cuenta de que se altera dependiendo de cómo me siento...
+    voiceClip: {fileID: 8300000, guid: 519e70d75fd06724999f8cdb2f51b0e2, type: 3}
+  - languageCode: es-MX
+    text: Me di cuenta que la música cambia dependiendo de como me siento...
+    voiceClip: {fileID: 8300000, guid: fe222039c586e054f9596d818d82b22e, type: 3}
+  - languageCode: zh-CN
+    text: 我注意到，当我产生某种情绪时，音乐似乎也会随之变化……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: J'ai remarqué qu'elle changeait selon mon état émotionnel...
+    voiceClip: {fileID: 8300000, guid: 3352ab65d98f6e644be73049d7d44db6, type: 3}
+  - languageCode: pl
+    text: Zauważyłam, że zmienia się wraz z moim nastrojem...
+    voiceClip: {fileID: 8300000, guid: d4b39005c55cd0d469bf255cb1b18a84, type: 3}
+  - languageCode: vi
+    text: Tôi nhận thấy nó sẽ thay đổi nếu tôi cảm thấy một cách cụ thể...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Am observat că se schimbă dacă mă simt într-un anumit fel...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku perhatiin musiknya berubah kalau perasaanku lagi tertentu...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pansin ko nagbabago siya depende sa nararamdaman ko...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Spesifik bir ruh hâli içinde olduğumda değiştiğini fark ettim.
+    voiceClip: {fileID: 8300000, guid: 798e0f8129bc9df4b97c67874918724b, type: 3}
+  - languageCode: it
+    text: Ho notato che cambia a seconda di come mi sento...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Všimla som si, že sa mení podľa nálady…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Mir ist aufgefallen, dass es sich verändert, wenn ich mich auf eine bestimmte Art fühle...
+    voiceClip: {fileID: 8300000, guid: 6cde77a7c747cc240a8ef8de08ad3e5d, type: 3}
+  - languageCode: pt-BR
+    text: Eu percebi que muda dependendo do meu estado de espírito.
+    voiceClip: {fileID: 8300000, guid: f349b0d8de9788c46ba41f69971aec84, type: 3}
+  - languageCode: nl
+    text: Ik heb gemerkt dat het verandert als ik me op een bepaalde manier voel…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ですが気分によって、音楽が変わることがあるみたいで
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Я помітила, що вона змінюється залежно від мого настрою...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: සමහර හැඟීම් දැනෙද්දි ඒක වෙනස් වෙනවා මම දැකලා තියෙනවා…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 36fdb521f96dc3649ab387ce77b62430, type: 2}
+  voiceClip: {fileID: 8300000, guid: 1d89b114a681f9d4fb2265209455e6d3, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

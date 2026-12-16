@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 EntryMirror 4 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: However, my assumption is that reflections must be hard for a computer to load.
+  localizedText:
+  - languageCode: ru
+    text: Однако я полагаю, что компьютеру, наверное, сложно обрабатывать отражения.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Contudo, penso que é pelos reflexos serem difíceis de carregar no computador.
+    voiceClip: {fileID: 8300000, guid: 7aa2a1938a3bc1f44b18de11d1dcc0a6, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Aunque, supongo que se debe a que a un ordenador le cuesta renderizar reflejos.
+    voiceClip: {fileID: 8300000, guid: 8f5db7335c5a3bc419a6b5fde2ca984b, type: 3}
+  - languageCode: es-MX
+    text: Pero supongo que los reflejos deben ser difíciles de procesar para una computadora.
+    voiceClip: {fileID: 8300000, guid: 714c089f637426645b97aeb41b112ebd, type: 3}
+  - languageCode: zh-CN
+    text: 不过，我猜电脑处理反射效果可能比较困难。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: J'imagine que le rendu des reflets doit être trop gourmand pour le processeur.
+    voiceClip: {fileID: 8300000, guid: 0463749744ac57941be314de6ee1b4aa, type: 3}
+  - languageCode: pl
+    text: Ale podejrzewam, że wyświetlanie odbić sporo kosztuje komputer.
+    voiceClip: {fileID: 8300000, guid: 9987d1a2e681f8f4993d603cd25fc346, type: 3}
+  - languageCode: vi
+    text: Nhưng mình đoán máy tính phải xử lý nhiều thứ mới hiện được hình phản chiếu.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Totuși, presupun că reflecțiile sunt greu de „încărcat” pentru un computer.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Tapi asumsiku, pantulan itu mungkin berat buat dimuat sama komputer.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pero hula ko, mahirap siguro i-load ng computer ang mga reflection.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama bana göre bunun sebebi bilgisayarın o kadar fazla yansımayı aynı anda kaldıramaması.
+    voiceClip: {fileID: 8300000, guid: 1a8f195f8aef5bd42b2418328a6b515e, type: 3}
+  - languageCode: it
+    text: Però immagino che calcolare i riflessi sia pesante per il computer.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Tipujem však, že vykresľovanie odrazov dá počítaču zabrať.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich vermute allerdings, dass Spiegelbilder für einen Computer ziemlich aufwendig zu berechnen sind.
+    voiceClip: {fileID: 8300000, guid: 64e963f09088bb149a117b92d2d8e9db, type: 3}
+  - languageCode: pt-BR
+    text: Mas imagino que reflexos devam ser pesados ​​para um computador carregar.
+    voiceClip: {fileID: 8300000, guid: f2cd8a66675a2474d8ba99e79866f78c, type: 3}
+  - languageCode: nl
+    text: Maar ik denk dat het een computer veel rekenwerk kost om spiegelbeelden te tonen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: たぶんですけも…反射の処理って、コンピューターには重いのかもしれません
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Але, гадаю, комп’ютеру, мабуть, складно обробляти відображення.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒත් ප්‍රතිබිම්බ පෙන්නන්න කොම්පියුටරේට සෑහෙන වැඩක් ඇති කියලා මට හිතෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4d443de1f1f2ec04f973731b3511e642, type: 2}
+  voiceClip: {fileID: 8300000, guid: 8143126de24320e4c9e64111e47cf580, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

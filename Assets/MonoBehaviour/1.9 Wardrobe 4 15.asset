@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Wardrobe 4 15
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Zero, I have no skeletons in my closet.
+  localizedText:
+  - languageCode: ru
+    text: Зеро, у меня нет скелетов в шкафу.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Zero, eu não tenho esqueletos no meu armário.
+    voiceClip: {fileID: 8300000, guid: 77ff1cfd454aef246be78a2488ba14f2, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Zero, no tengo esqueletos en el armario.
+    voiceClip: {fileID: 8300000, guid: 9ffa8eafdbee0174ba6ec4a74a19cdef, type: 3}
+  - languageCode: es-MX
+    text: Zero, no tengo esqueletos en el clóset.
+    voiceClip: {fileID: 8300000, guid: 7bfa98d57a29e4b4db90f4f32911ced7, type: 3}
+  - languageCode: zh-CN
+    text: Zero，我的衣柜里可没有什么不可告人的秘密。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je te rassure Zéro, je n'ai pas de cadavres dans le placard ou de monde fantastique.
+    voiceClip: {fileID: 8300000, guid: 563fe437068afe94c80fb43381020eae, type: 3}
+  - languageCode: pl
+    text: Zero, nie mam żadnych trupów w szafie.
+    voiceClip: {fileID: 8300000, guid: 0c74259b1fcfeb040bdb4367a552c16a, type: 3}
+  - languageCode: vi
+    text: Zero, mình không giấu bộ xương nào trong tủ hết.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Zero, nu am „schelete în dulap”.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Zero, aku nggak sembunyiin rahasia apa pun di lemari.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Zero, walang kalansay sa aparador ko.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Zero, dolabımda sakladığım hiçbir sırrım yok.
+    voiceClip: {fileID: 8300000, guid: 39e541f02bcb8734ba3781d77a87bc54, type: 3}
+  - languageCode: it
+    text: Zero, non ho scheletri nell’armadio.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Zero, v skrini žiadne kostry neskrývam.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Zero, ich habe keine Skelette in meinem Schrank.
+    voiceClip: {fileID: 8300000, guid: 1330597752cb6ce42a288e4826d29c1b, type: 3}
+  - languageCode: pt-BR
+    text: Zero, não tenho nenhum esqueleto aí dentro.
+    voiceClip: {fileID: 8300000, guid: bbd1dd1fc4bf07048b809aa9b5fc60a6, type: 3}
+  - languageCode: nl
+    text: Zero, ik heb geen lijken in de kast.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: Zeroさん、安心してください。私のクローゼットには秘密も死体もないですから。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Зеро, в моїй шафі немає скелетів.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: සීරෝ, මගේ අල්මාරියේ ඇටසැකිලි හංගලා නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c7a31dba6a444a7449a6a49020372c92, type: 2}
+  voiceClip: {fileID: 8300000, guid: 026ddca47331aa946bbc5d18f6e810e2, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

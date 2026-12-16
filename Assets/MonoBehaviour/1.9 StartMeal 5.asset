@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 StartMeal 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: It smells pretty good!
+  localizedText:
+  - languageCode: ru
+    text: Пахнет очень вкусно!
+    voiceClip: {fileID: 8300000, guid: 8e42391daf1177d4db41de85ce18829d, type: 3}
+  - languageCode: pt-PT
+    text: Cheira bem!
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡Solo el olor me da hambre!
+    voiceClip: {fileID: 8300000, guid: a3e247124f34b4e4d99b902b3152360d, type: 3}
+  - languageCode: es-MX
+    text: ¡Huele delicioso!
+    voiceClip: {fileID: 8300000, guid: d6c9f665c304434438635a77e7d72829, type: 3}
+  - languageCode: zh-CN
+    text: 闻起来真不错！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Mmh... Ça sent tellement bon.
+    voiceClip: {fileID: 8300000, guid: 97ae5b295c46cd347a3cfe568a12933c, type: 3}
+  - languageCode: pl
+    text: Co za cudowny aromat...
+    voiceClip: {fileID: 8300000, guid: 05733f04cc8257f48b9dbd6b130962a8, type: 3}
+  - languageCode: vi
+    text: Nó có mùi khá thơm!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Miroase chiar bine!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Baunya enak banget!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ang bango niya!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yemek çok güzel kokuyor.
+    voiceClip: {fileID: 8300000, guid: ec4914f35d8c3bc489d365aac90a8ac9, type: 3}
+  - languageCode: it
+    text: Che bel profumo!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Vonia to fakt dobre!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das riecht wirklich gut!
+    voiceClip: {fileID: 8300000, guid: 72dd8e88912abc9429e0ae1a262a1fec, type: 3}
+  - languageCode: pt-BR
+    text: Está com uma cara ótima!
+    voiceClip: {fileID: 8300000, guid: 4cfd801457313e6419564827f87d277a, type: 3}
+  - languageCode: nl
+    text: Het ruikt echt lekker!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: いいにおいだね！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Пахне дуже смачно!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරිම සුවඳයිනේ!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: ca5c37b6342eeb04bb807b33e7175dd1, type: 2}
+  voiceClip: {fileID: 8300000, guid: 1c2ed21322d26f14a9b6b9d05a6dee72, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

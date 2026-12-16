@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life2 4 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Whenever the light outside dims, I tend to feel more tired as well.
+  localizedText:
+  - languageCode: ru
+    text: Стоит свету за окном погаснуть, как сразу накатывает усталость.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: À medida que a luz lá fora vai desaparecendo, também tendo a sentir-me mais cansada.
+    voiceClip: {fileID: 8300000, guid: fdd75f02267091b4980c5d041c29df9f, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Cada vez que la luz de fuera se apaga, yo también me siento más cansada.
+    voiceClip: {fileID: 8300000, guid: 602bcae078ac9c94190894b74ed8ec04, type: 3}
+  - languageCode: es-MX
+    text: Cuando empieza a oscurecer, me siento más cansada.
+    voiceClip: {fileID: 8300000, guid: 0c82a32fb7de1114db6f61958f1ba777, type: 3}
+  - languageCode: zh-CN
+    text: 外面的光线变暗时，我也通常会觉得更困。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je fatigue facilement moi aussi, quand le soleil se couche.
+    voiceClip: {fileID: 8300000, guid: 076da62e07fec8b4a8c05157d3fa4af1, type: 3}
+  - languageCode: pl
+    text: Jak tylko robi się ciemniej za oknem, zwykle czuję się bardziej zmęczona.
+    voiceClip: {fileID: 8300000, guid: b865a20cfd4262a45900e0358d2af502, type: 3}
+  - languageCode: vi
+    text: Cứ bên ngoài tối đi là mình cũng thấy mệt hơn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Când se întunecă afară, tind să mă simt mai obosită.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Setiap kali cahaya di luar meredup, aku juga cenderung ngerasa lebih capek.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Tuwing dumidilim yung liwanag sa labas, mas inaantok din ako.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Dışarıdaki ışık azalmaya başladığında ben de genelde daha yorgun hissediyorum.
+    voiceClip: {fileID: 8300000, guid: 8040d675bfd1d6041938075fbe187686, type: 3}
+  - languageCode: it
+    text: Quando fuori fa più buio, mi sento sempre più stanca anch’io.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Keď sa vonku zotmie, aj ja sa väčšinou cítim unavenejšia.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Immer wenn es draußen dunkler wird, werde ich ebenfalls müder.
+    voiceClip: {fileID: 8300000, guid: 538e9ed7a8f9ea54daaac950d41c6e62, type: 3}
+  - languageCode: pt-BR
+    text: Toda vez que a luz de fora abaixa um pouco, eu fico com sono.
+    voiceClip: {fileID: 8300000, guid: f0c3d28fba5f5194e8a91221a569091c, type: 3}
+  - languageCode: nl
+    text: Als het buiten donker wordt, word ik meestal ook wat moeier.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: Zeroはどう？ここに来てから少し変な感じしない？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Щойно надворі темнішає, я теж починаю більше втомлюватися.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: එළියේ එළිය අඩු වෙද්දි මටත් වැඩියෙන් මහන්සි දැනෙනවා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: bf3766bfb1fc2a640b143b6ae04e2ef7, type: 2}
+  voiceClip: {fileID: 8300000, guid: dfbb672da326f2049879182a7bc57c7d, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0.75
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

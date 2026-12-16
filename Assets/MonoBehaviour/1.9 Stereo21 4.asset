@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stereo21 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Oh, don't worry about it!
+  localizedText:
+  - languageCode: ru
+    text: О, не беспокойся об этом!
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Oh, não te preocupes com isso!
+    voiceClip: {fileID: 8300000, guid: ba2fa4c3a1d2f0a48983f38072a383ca, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Oh, ¡no te preocupes por ello!
+    voiceClip: {fileID: 8300000, guid: c7e30536d2fe5af4f92e6ec7b8c2d7a1, type: 3}
+  - languageCode: es-MX
+    text: Oh, ¡no te preocupes Zero!
+    voiceClip: {fileID: 8300000, guid: fc10e05622d6f0342ab84e4700a10136, type: 3}
+  - languageCode: zh-CN
+    text: 哎呀，没关系的！
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oh, ne t'en fais pas pour ça.
+    voiceClip: {fileID: 8300000, guid: b9f0c7bd23b02394e988d22c1a98a151, type: 3}
+  - languageCode: pl
+    text: Weź, nie martw się o to.
+    voiceClip: {fileID: 8300000, guid: 5f8eaafc4bbea0a40ae24ddc169edfcd, type: 3}
+  - languageCode: vi
+    text: Ồ, đừng lo lắng về điều đó!
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Oh, nu-ți face griji!
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Oh, jangan khawatir soal itu!
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oh, wag kang magalala about doon!
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Oh, merak etme!
+    voiceClip: {fileID: 8300000, guid: 577dd7034fcffad45bea67bb6460d29a, type: 3}
+  - languageCode: it
+    text: Oh, non preoccuparti!
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Och, netráp sa tým!
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Oh, darüber musst du dir keine Sorgen machen!
+    voiceClip: {fileID: 8300000, guid: 05cfb61e554b9eb429b47a6c674f5129, type: 3}
+  - languageCode: pt-BR
+    text: Ah, não se preocupe com isso!
+    voiceClip: {fileID: 8300000, guid: d2fb0a120ef663f46b2eea24e1e5cdb6, type: 3}
+  - languageCode: nl
+    text: Oh, maak je niet druk!
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あぁ、気にしないでください！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: О, не переймайся!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අයියෝ, ඒ ගැන කරදර වෙන්න එපා!
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 0e91b5ebafa7188418d8624e02bf7d07, type: 2}
+  voiceClip: {fileID: 8300000, guid: 7d63adb5df966f14e907cba264b6d1d9, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 18
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: ...you.
+  localizedText:
+  - languageCode: ru
+    text: ...в твоём духе.
+    voiceClip: {fileID: 8300000, guid: 0355a897d77bc684f8cfbff65328141e, type: 3}
+  - languageCode: pt-PT
+    text: ... Tu.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...muy tuyo.
+    voiceClip: {fileID: 8300000, guid: 7b18b67a00635124e9957602e869f949, type: 3}
+  - languageCode: es-MX
+    text: ...tú.
+    voiceClip: {fileID: 8300000, guid: 49390d32d98c8cd41a09faeac5dfb05d, type: 3}
+  - languageCode: zh-CN
+    text: ……有你的感觉。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...ressemble beaucoup.
+    voiceClip: {fileID: 8300000, guid: 83ee1f155b10eba4493f971fae1e566b, type: 3}
+  - languageCode: pl
+    text: ...w twoim stylu.
+    voiceClip: {fileID: 8300000, guid: a228d5cfb961c7843a76a80e494dc27c, type: 3}
+  - languageCode: vi
+    text: ...Bạn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...tu.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...sangat "kamu".
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...parang ikaw.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: gibi...
+    voiceClip: {fileID: 8300000, guid: 6eaf757f11a5efa4fa632840bb329f57, type: 3}
+  - languageCode: it
+    text: ...te.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: …tvoja.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...zu dir.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: ...a sua cara.
+    voiceClip: {fileID: 8300000, guid: 5740cb617c69d4f45b635554fa48a46f, type: 3}
+  - languageCode: nl
+    text: …jou.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: …ミタっぽい。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...у твоєму дусі.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …ඔයා වගේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 8f61b3d09e469d94eb3f7e99e25c6138, type: 2}
+  voiceClip: {fileID: 8300000, guid: d5e7a707b9d7161448de5ccf10a2a456, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

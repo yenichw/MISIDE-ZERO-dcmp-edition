@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Pictures 4 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: You're probably plenty good.
+  localizedText:
+  - languageCode: ru
+    text: У тебя скорее всего замечательно получается.
+    voiceClip: {fileID: 8300000, guid: de14b8f8263b50c4aa8bf56fa23dbbf6, type: 3}
+  - languageCode: pt-PT
+    text: Provavelmente és muito boa.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Seguro que eres bastante buena.
+    voiceClip: {fileID: 8300000, guid: 78bcbf0d4d9c5f646a22675b42efcd9c, type: 3}
+  - languageCode: es-MX
+    text: De seguro dibujas de maravilla.
+    voiceClip: {fileID: 8300000, guid: 2467643557d36784caf59b7b6f975989, type: 3}
+  - languageCode: zh-CN
+    text: 你肯定画得挺好的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je parie que tu te débrouilles super bien.
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Pewnie świetnie ci idzie.
+    voiceClip: {fileID: 8300000, guid: 1dff1a95a32dfab4d853871aaeac78a8, type: 3}
+  - languageCode: vi
+    text: Chắc cậu vẽ giỏi lắm ấy chứ.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Probabil ești chiar foarte bun.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu pasti jago kok.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Malamang magaling ka naman.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Muhtemelen gayet iyi çiziyorsun.
+    voiceClip: {fileID: 8300000, guid: f1b52b0fe86320c4cbb21b8fc5dfd757, type: 3}
+  - languageCode: it
+    text: Secondo me sei già parecchio brava.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Určite ti to ide dobre.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du bist bestimmt ziemlich gut.
+    voiceClip: {fileID: 8300000, guid: f7674297c2c51ae46a5ce7e516ed59dc, type: 3}
+  - languageCode: pt-BR
+    text: Você deve desenhar muito bem.
+    voiceClip: {fileID: 8300000, guid: 6e90184d06d3973489698a9062d0eb19, type: 3}
+  - languageCode: nl
+    text: Je bent er vast hartstikke goed in.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: たぶん、ちゃんと上手いと思うよ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Напевно, ти чудово малюєш.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා හොඳට අඳිනවා ඇති.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2ca2850e6e7eacf40acabbace7f9f5a2, type: 2}
+  voiceClip: {fileID: 8300000, guid: 9de87cd1ae9d14d40b0517f79b5fb56f, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 3
+    useOffset: 0
+    offset: {x: -0.4, y: -0.4, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Wardrobe 4 12.1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I PROMISE it's not a creep thing.
+  localizedText:
+  - languageCode: ru
+    text: ОБЕЩАЮ, Я не какой-то там извращенец!
+    voiceClip: {fileID: 8300000, guid: 9efdfea4e192bbe498ba20c6fd835ad8, type: 3}
+  - languageCode: pt-PT
+    text: Eu PROMETO que não é algo perverso.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¡TE PROMETO que no es nada guarro!
+    voiceClip: {fileID: 8300000, guid: 827c1d68d5bb7144f8f35f54e91a041d, type: 3}
+  - languageCode: es-MX
+    text: ¡TE PROMETO que no es nada raro!
+    voiceClip: {fileID: 0}
+  - languageCode: zh-CN
+    text: 我保证，这绝对不是变态行为。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je te PROMETS que c'est pas un truc de pervers.
+    voiceClip: {fileID: 8300000, guid: 1a0d09242429029499ff45e3f4a6c3f6, type: 3}
+  - languageCode: pl
+    text: PRZYSIĘGAM, że nie chodzi mi o nic podejrzanego.
+    voiceClip: {fileID: 8300000, guid: 51f3d443ab765ab4a92eb95aac26b282, type: 3}
+  - languageCode: vi
+    text: Mình THỀ không phải vì lý do biến thái gì đâu.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ÎȚI PROMIT că nu e ceva dubios.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku JANJI ini bukan niat mesum atau aneh-aneh.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: PROMISE hindi 'to manyak na bagay.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: YEMİN EDERİM sapıkça bir şey değil.
+    voiceClip: {fileID: 8300000, guid: 536fb3633db27174980a95cb32435a43, type: 3}
+  - languageCode: it
+    text: TI GIURO che non c’è niente di morboso.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: PRISAHÁM, že za tým nie je nič úchylné.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ICH SCHWÖRE, das ist nicht auf eine creepy Art gemeint.
+    voiceClip: {fileID: 8300000, guid: 57235a8af438ca441b986a740782114e, type: 3}
+  - languageCode: pt-BR
+    text: Eu JURO que não é nada bizarro.
+    voiceClip: {fileID: 8300000, guid: dc7c92b44fcb95d4abb409a7e843ea1a, type: 3}
+  - languageCode: nl
+    text: Ik ZWEER dat er niks raars achter zit.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 秘密の部屋とかさ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: КЛЯНУСЯ, я не через якісь збочені думки!
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: දිවුරලා කියන්නේ, මට අමුතු අදහසක් තිබුණේ නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7912afecb6539114c8b23f1896083a5b, type: 2}
+  voiceClip: {fileID: 8300000, guid: f27981266543db141b410287b928ba90, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Surprised
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

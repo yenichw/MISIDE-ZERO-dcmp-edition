@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 4 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: That's right.
+  localizedText:
+  - languageCode: ru
+    text: Всё верно.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Isso.
+    voiceClip: {fileID: 8300000, guid: 2d627dbb0128b014294df5179e8dcd05, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Así es.
+    voiceClip: {fileID: 8300000, guid: 0ea37a9a5c4172646a3049b74950c2b0, type: 3}
+  - languageCode: es-MX
+    text: Correcto.
+    voiceClip: {fileID: 8300000, guid: bccfc4e90c5079c4cbfd87e68acd868c, type: 3}
+  - languageCode: zh-CN
+    text: 没错。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Oui, c'est ça.
+    voiceClip: {fileID: 8300000, guid: 3120ff558fbfd454587312631494146d, type: 3}
+  - languageCode: pl
+    text: Zgadza się.
+    voiceClip: {fileID: 8300000, guid: d7a6538127afdf24494fa0f4ed87c6fa, type: 3}
+  - languageCode: vi
+    text: Đúng rồi.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Așa e.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Betul.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Tama.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evet.
+    voiceClip: {fileID: 8300000, guid: 72669d47267505349aba46dc8062afc2, type: 3}
+  - languageCode: it
+    text: Giusto.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Správne.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Genau.
+    voiceClip: {fileID: 8300000, guid: d773b414fc07f9645b432486d0fb4f86, type: 3}
+  - languageCode: pt-BR
+    text: Aham, isso.
+    voiceClip: {fileID: 8300000, guid: 2fb73dac6e75a114fa192c93848b5c97, type: 3}
+  - languageCode: nl
+    text: Dat klopt.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ええもちろん
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Саме так.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්, හරි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 94899a4514c35904f95532f04ad98499, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3ab65e3a4ce95e1489aa5c407cc83aa4, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

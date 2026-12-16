@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 ExitDoor 2 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: So, it really is just a white void outside this house?
+  localizedText:
+  - languageCode: ru
+    text: Так что же, за пределами этого дома действительно только белая пустота?
+    voiceClip: {fileID: 8300000, guid: e7a1f85d18d633647aa2ff91a31d5a6a, type: 3}
+  - languageCode: pt-PT
+    text: Então, é mesmo só um vazio branco lá fora?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Osea que fuera solo hay un vacío blanco?
+    voiceClip: {fileID: 8300000, guid: ce58c55841ec2014288c90ee0c2686c3, type: 3}
+  - languageCode: es-MX
+    text: ¿Osea que afuera solo hay un vacío blanco?
+    voiceClip: {fileID: 8300000, guid: 496be7b205519bf4492fa5923ffb36a0, type: 3}
+  - languageCode: zh-CN
+    text: 所以，房子外面真的只有一片白茫茫的虚空？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: 'Donc, je résume : dehors, c''est juste…  une sorte de grand vide blanc ?'
+    voiceClip: {fileID: 8300000, guid: 80bd0739f1f688a46bb5145cefc145a1, type: 3}
+  - languageCode: pl
+    text: Czyli na zewnątrz naprawdę jest tylko biała pustka?
+    voiceClip: {fileID: 8300000, guid: 1826c73c5e1d236488e24fcd117a3679, type: 3}
+  - languageCode: vi
+    text: Vậy, nó thực sự chỉ là một khoảng không trắng xóa ở ngoài căn nhà này thôi sao?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Deci chiar e doar un vid alb în afara casei?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Jadi, di luar rumah ini cuma ruang kosong putih doang?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: So, white void lang talaga sa labas ng bahay?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani dışarısı sadece beyaz bir boşluk.
+    voiceClip: {fileID: 8300000, guid: f05437cf534f28244bf529e6a476647c, type: 3}
+  - languageCode: it
+    text: Quindi, si tratta veramente di un vuoto bianco che circonda la casa?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Takže je to naozaj len biela prázdnota pred týmto domom?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Also ist da draußen wirklich nur eine weiße Leere?
+    voiceClip: {fileID: 8300000, guid: 62d9c01ca03be0045b5c069840159b96, type: 3}
+  - languageCode: pt-BR
+    text: Então, é só um vazio branco lá fora?
+    voiceClip: {fileID: 8300000, guid: 2159a71ff7c78f54c93be5fd035491ab, type: 3}
+  - languageCode: nl
+    text: Dus het is oprecht, alleen maar wit hierbuiten?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: じゃあやっぱり、この家の外って白い空間しかないの？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тобто за межами цього будинку справді лише біла порожнеча?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒ කියන්නේ ගෙන් එළියේ ඇත්තටම තියෙන්නේ හිස් සුදු අවකාශයක් විතරද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 80b8dc129d88ac14c80822c5c1cfd644, type: 2}
+  - {fileID: 11400000, guid: 80b8dc129d88ac14c80822c5c1cfd644, type: 2}
+  voiceClip: {fileID: 8300000, guid: 90b2a7cf2d4ab3442937b5cf371a2469, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

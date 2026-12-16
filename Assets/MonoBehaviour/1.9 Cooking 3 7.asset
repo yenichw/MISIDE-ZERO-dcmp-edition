@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Cooking 3 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Then, make sure it cooks thoroughly...
+  localizedText:
+  - languageCode: ru
+    text: Затем убедиться, что оно полностью прожарилось...
+    voiceClip: {fileID: 8300000, guid: 6c87b72550943d647bc1fe2843a99a18, type: 3}
+  - languageCode: pt-PT
+    text: Agora, garante que cozinha bem...
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Que esté bien hecho por todos lados...
+    voiceClip: {fileID: 8300000, guid: ff2608581507a7d42aa9222c2235a7e5, type: 3}
+  - languageCode: es-MX
+    text: Ahora, lo cocinamos bien...
+    voiceClip: {fileID: 8300000, guid: ac052ffc4bde8784391f91699d463698, type: 3}
+  - languageCode: zh-CN
+    text: 然后，确保肉彻底煮熟……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Faut bien s'assurer que ce soit cuit avec le cœur...
+    voiceClip: {fileID: 8300000, guid: ea781e928a5763344b3f646bc2296059, type: 3}
+  - languageCode: pl
+    text: I upewnij się, że dobrze się usmaży...
+    voiceClip: {fileID: 8300000, guid: 535b600350dd2604088550fe485f7812, type: 3}
+  - languageCode: vi
+    text: Sau đó, hãy đảm bảo rằng nó được nấu chín kỹ...
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Apoi, asigură-te că se gătește bine...
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Terus, pastiin masaknya merata...
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Tapos, kailangan maayos ang pagkakaluto...
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tamamen piştiğinden emin ol...
+    voiceClip: {fileID: 8300000, guid: 78be4ec8f4bfdbe4d88cb7ca488a3678, type: 3}
+  - languageCode: it
+    text: Poi, assicurasi che cuocia bene...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Potom ho poriadne prepiecť…
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Dann noch darauf achten, dass es gut durchdgart...
+    voiceClip: {fileID: 8300000, guid: 20271a591e274e94e9fcd4942707929d, type: 3}
+  - languageCode: pt-BR
+    text: Depois, garantir que a comida fique muito boa..
+    voiceClip: {fileID: 8300000, guid: 30217f597195c9540b460ed2f6e23fa9, type: 3}
+  - languageCode: nl
+    text: Dan zorgen dat het helemaal gaar wordt…
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そして、しっかり火を通す…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Потім простежити, щоб воно як слід просмажилося...
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඊට පස්සේ හොඳට පිහෙනකම් ඉන්න…
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c80f4dacb50875d4fb15ff05348762a4, type: 2}
+  voiceClip: {fileID: 8300000, guid: d42ba29384f1d3e45a35882ba8cb443a, type: 3}
+  speakerName: Kiri
+  delay: 3
+  expression: Neutral
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

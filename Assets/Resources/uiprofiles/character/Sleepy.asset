@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e10192b5f2cb592ffc62303c55409cc, type: 3}
+  m_Name: Sleepy
+  m_EditorClassIdentifier:
+  characterName: Sleepy
+  mainColor: {r: 0.75780934, g: 0.42354566, b: 0.89433956, a: 1}
+  mainColorAlpha: {r: 0.75686276, g: 0.42352942, b: 0.89411765, a: 0.60784316}
+  secondaryColor: {r: 0.5768164, g: 0.41282305, b: 0.94716984, a: 1}
+  secondaryColorAlpha: {r: 0.5764706, g: 0.4117647, b: 0.9490196, a: 0.60784316}
+  tertiaryColor: {r: 0.07216711, g: 0, b: 0.23137255, a: 1}
+  textColor: {r: 0.6654771, g: 0.52156866, b: 0.8627451, a: 1}
+  highlight: {r: 0, g: 0, b: 0, a: 0}
+  highlight2: {r: 0, g: 0, b: 0, a: 0}
+  primaryGradientColor: {r: 0.99215686, g: 0.4862745, b: 0.6360077, a: 1}
+  secondaryGradientColor: {r: 0.5297219, g: 0.5144962, b: 0.97735846, a: 1}
+  tertiaryGradientColor: {r: 0.99215686, g: 0.4862745, b: 0.6219801, a: 1}
+  quaterniaryGradientColor: {r: 0.56389016, g: 0.54905653, b: 1, a: 1}
+  backingColor: {r: 1, g: 1, b: 1, a: 1}
+  backingColor2: {r: 1, g: 1, b: 1, a: 0.29411766}
+  tmpGradient: {fileID: 0}
+  material: {fileID: 0}

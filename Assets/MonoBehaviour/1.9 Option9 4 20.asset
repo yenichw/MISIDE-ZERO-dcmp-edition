@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 20
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Such high praise... I suppose it is a nice place.
+  localizedText:
+  - languageCode: ru
+    text: Какие высокие похвалы... Полагаю, это действительно хорошее место.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Que grandes elogios… Suponho que seja uma casa boa.
+    voiceClip: {fileID: 8300000, guid: e80610b38ba7e074ea9a3c0a55de79d1, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Qué halago más grande... Supongo que sí es un sitio bonito.
+    voiceClip: {fileID: 8300000, guid: bbfe25bcda2ee854c94156406b3ecd1b, type: 3}
+  - languageCode: es-MX
+    text: Qué halago, Zero... Supongo que sí es un sitio bonito.
+    voiceClip: {fileID: 8300000, guid: 15a2e0b29ee1d144186b7a7c134a5dca, type: 3}
+  - languageCode: zh-CN
+    text: 你这么夸我……我都不知道该说什么了。不过，这里确实挺不错的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: C'est gentil... C'est vrai que l'endroit est plutôt beau.
+    voiceClip: {fileID: 8300000, guid: ffeaef9a47f41c24a91fa0c5215c5d80, type: 3}
+  - languageCode: pl
+    text: No proszę, jakie słowa… fakt faktem jest tu milusio.
+    voiceClip: {fileID: 8300000, guid: 2da1f0444f656b444868731de60da2b9, type: 3}
+  - languageCode: vi
+    text: Lời khen ngợi cao như vậy... Tôi cho rằng đó là một nơi tốt đẹp.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Așa laude... presupun că e un loc frumos.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Pujian yang tinggi ya... aku rasa ini memang tempat yang bagus.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Grabe naman yung papuri... siguro nga maganda rito.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Şımartıyorsun beni.. Sanırım gerçekten huzur verici..
+    voiceClip: {fileID: 8300000, guid: a73a3752dcb3d4f4d982bd810ba9e919, type: 3}
+  - languageCode: it
+    text: Ne sono lusingata.. suppongo lo sia davvero.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Toľká chvála… asi je tu naozaj pekne.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: So viel Lob... Ich nehme an, es ist wirklich ein schöner Ort.
+    voiceClip: {fileID: 8300000, guid: d95e8c1afbbdfbd478b964a6816f62e5, type: 3}
+  - languageCode: pt-BR
+    text: É um baita elogio... Eu acho que aqui deva ser legal então.
+    voiceClip: {fileID: 8300000, guid: 5b80e93db83c7ce4782300e96b36c31c, type: 3}
+  - languageCode: nl
+    text: Zoveel lof… Het is hier misschien inderdaad best mooi.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そんなに褒めてくれるなんて…でも、確かにいい場所かもしれませんね。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Яка висока похвала... Мабуть, це справді гарне місце.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔච්චර වර්ණනා… මෙහෙ ඇත්තටම ලස්සන ඇති.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: b7ad8baa176e5864a8e0e99890164d09, type: 2}
+  voiceClip: {fileID: 8300000, guid: 74f2d03ef52ff784bbcd6c4383e876be, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

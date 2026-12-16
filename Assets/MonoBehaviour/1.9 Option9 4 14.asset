@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option9 4 14
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I am genuinely happy here. You've got a nice place, let alone dimension.
+  localizedText:
+  - languageCode: ru
+    text: Мне здесь действительно хорошо. У тебя прекрасное место, не говоря уже о самом измерении.
+    voiceClip: {fileID: 8300000, guid: 68805bab7f1220d48b6b7db5f64bc811, type: 3}
+  - languageCode: pt-PT
+    text: Estou genuinamente feliz aqui. Tens uma casa ótima, já para não falar do universo.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: De verdad que estoy felíz aquí. Tienes un sitio precioso, por no hablar de la dimensión.
+    voiceClip: {fileID: 8300000, guid: e8bf2aa16409b2445a9a97d5b8210d07, type: 3}
+  - languageCode: es-MX
+    text: De verdad me gusta estar aquí. Tienes una casa muy bonita, y el mundo en general.
+    voiceClip: {fileID: 8300000, guid: c200f618f88c1264da38feafdd8d0505, type: 3}
+  - languageCode: zh-CN
+    text: 我在这里真的很开心。你的住处很不错，更别说整个空间了。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je me sens vraiment bien ici. Tu as un super endroit, et je ne parle même pas de ta dimension.
+    voiceClip: {fileID: 8300000, guid: ef75c748279c9104ea39a085b4f426f7, type: 3}
+  - languageCode: pl
+    text: Naprawdę mi się tu podoba. Masz świetne mieszkanie, już nie mówiąc o tym całym wymiarze.
+    voiceClip: {fileID: 8300000, guid: 6fb2ae037b60da24bad39a2a9837503c, type: 3}
+  - languageCode: vi
+    text: Tôi thực sự hạnh phúc ở đây. Bạn đã có một nơi tốt đẹp, chưa nói đến kích thước.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Chiar sunt fericit aici. Ai un loc frumos, ca să nu mai zic de dimensiune.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku jujur senang di sini. Tempatmu bagus, apalagi dimensinya.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Masaya naman ako dito. Maganda ang lugar mo, pati na rin ang dimensyon mo.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani boyutu bir yana, burda gerçekten mutluyum
+    voiceClip: {fileID: 8300000, guid: c57793d8d4b5bfd438e0c35d74b9b7c9, type: 3}
+  - languageCode: it
+    text: Sono davvero felice di stare qui. Hai un posto davvero carino, per non parlare della dimensione.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Naozaj som tu spokojný. Máš krásny dom a celý svet k tomu.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich bin hier wirklich glücklich. Du hast einen schönen Ort, ganz zu schweigen von dieser Dimension.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Eu estou genuinamente feliz aqui. Você tem uma casa legal, sem falar no lugar todo.
+    voiceClip: {fileID: 8300000, guid: b3216e460e4be2f4d819e14735702ec5, type: 3}
+  - languageCode: nl
+    text: Ik ben hier echt blij. Je hebt een mooie plek, en dan heb ik het nog niet eens over je hele wereld.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ここにいると本当に楽しい。君の場所もすごくいいし、この次元ごと最高だよ。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Мені тут справді добре. У тебе чудове місце, не кажучи вже про сам вимір.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම මෙහෙ ඇත්තටම සතුටින්. ඔයාගේ ගේ ලස්සනයි. මුළු ලෝකේ ගැන කියන්නත් ඕනෙ නෑ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 23ee4919a20d3ab48a153098e44054ed, type: 2}
+  voiceClip: {fileID: 8300000, guid: bee321046919e26458ca7bee1ea3c8c7, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

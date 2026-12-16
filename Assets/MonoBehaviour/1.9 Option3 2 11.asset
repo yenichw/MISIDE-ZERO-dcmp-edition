@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 2 11
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: '...but my world is quite stable. '
+  localizedText:
+  - languageCode: ru
+    text: ...но мой мир довольно стабилен.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: ... Mas o meu mundo até é estável.
+    voiceClip: {fileID: 8300000, guid: 7dd903c1f5ad5c941903de14a6d4dc3c, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ...pero mi mundo es muy estable.
+    voiceClip: {fileID: 8300000, guid: a37b670212a38084386a7f602f850984, type: 3}
+  - languageCode: es-MX
+    text: ...pero mi mundo es muy estable.
+    voiceClip: {fileID: 8300000, guid: 61a1f0adc9d56214bb6dbdb6f37fcaca, type: 3}
+  - languageCode: zh-CN
+    text: ……但我的世界确实相当稳定。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: ...mais mon monde est d'une stabilité exemplaire !
+    voiceClip: {fileID: 8300000, guid: d9915760e9eceae42b9e53558825ee58, type: 3}
+  - languageCode: pl
+    text: ...ale mój świat jest dość stabilny.
+    voiceClip: {fileID: 8300000, guid: b0eb0fcd78d86ae4bb2bc8f7192c931a, type: 3}
+  - languageCode: vi
+    text: ...nhưng thế giới của tôi khá ổn định.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: ...dar lumea mea e destul de stabilă.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: ...tapi duniaku ini cukup stabil.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: ...pero medyo stable ang mundo ko.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Benim dünyamda hiç bir hata yok.
+    voiceClip: {fileID: 8300000, guid: ed18c633d893b954e947ec4316fdb1dd, type: 3}
+  - languageCode: it
+    text: ...ma il mio mondo è abbastanza stabile.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: ...ale môj svet je celkom stabilný.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: ...aber meine Welt ist ziemlich stabil.
+    voiceClip: {fileID: 8300000, guid: 364d1c13fdecf764a88830bc498ade90, type: 3}
+  - languageCode: pt-BR
+    text: ...mas meu mundo é bem estável.
+    voiceClip: {fileID: 8300000, guid: 4657d8faedb805f4ca0587e2d42e944c, type: 3}
+  - languageCode: nl
+    text: …maar mijn wereld is behoorlijk stabiel.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 私の世界はかなり安定しています！
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: ...але мій світ доволі стабільний.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: …ඒත් මගේ ලෝකේ සෑහෙන්න ස්ථාවරයි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 9e97dced7847e9a418b7a4af31529411, type: 2}
+  voiceClip: {fileID: 8300000, guid: 94ad9964874df1247a67fbbcadd4ddb0, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smug
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

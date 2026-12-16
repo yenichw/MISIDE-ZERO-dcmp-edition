@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 HelloMita 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Zero.
+  localizedText:
+  - languageCode: ru
+    text: Зеро.
+    voiceClip: {fileID: 8300000, guid: 49d87294e17431c448e0ce9fd59356d6, type: 3}
+  - languageCode: pt-PT
+    text: Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Zero.
+    voiceClip: {fileID: 8300000, guid: ae1422e7f55a7c04aab133885680290c, type: 3}
+  - languageCode: es-MX
+    text: Zero.
+    voiceClip: {fileID: 8300000, guid: e2ec9c44075a69744b6872f4b31b394e, type: 3}
+  - languageCode: zh-CN
+    text: Zero
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Zéro.
+    voiceClip: {fileID: 8300000, guid: 57e7d6d33389b9c4f91a3d8801b8d52a, type: 3}
+  - languageCode: pl
+    text: Zero.
+    voiceClip: {fileID: 8300000, guid: 78b4df5225462de488dc7661648082ab, type: 3}
+  - languageCode: vi
+    text: Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Zero.
+    voiceClip: {fileID: 8300000, guid: 15df0df39d4b18249bff59a55c89a144, type: 3}
+  - languageCode: it
+    text: Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: nula.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Zero.
+    voiceClip: {fileID: 8300000, guid: 2631cc9d221184542bd327e4934b9222, type: 3}
+  - languageCode: pt-BR
+    text: Zero.
+    voiceClip: {fileID: 8300000, guid: 849b921b15bf0194e9a56c006ebed7de, type: 3}
+  - languageCode: nl
+    text: Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: Zero
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Зеро.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: සීරෝ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 9eb9c97955f3cc34e85e71ff98518a62, type: 2}
+  voiceClip: {fileID: 8300000, guid: df457d456bee172498956fffbf5f54ee, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

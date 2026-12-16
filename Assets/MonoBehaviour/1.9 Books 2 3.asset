@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Books 2 3
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Yes. I do enjoy reading occasionally.
+  localizedText:
+  - languageCode: ru
+    text: Ага. Люблю изредка читать.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Sim. Gosto de ler ocasionalmente.
+    voiceClip: {fileID: 8300000, guid: fc4c26c2f987e0d459081a0eee8aaba7, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Si. Me gusta leer de vez en cuando.
+    voiceClip: {fileID: 8300000, guid: 847b75dcf60edcd43959ee2005f42f67, type: 3}
+  - languageCode: es-MX
+    text: Si. Disfruto leer ocasionalmente.
+    voiceClip: {fileID: 8300000, guid: 73714a12ddae2934084a696fde0e7d4c, type: 3}
+  - languageCode: zh-CN
+    text: 是的。我偶尔挺喜欢读书的。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: On peut dire ça. Il m’arrive de lire, de temps en temps.
+    voiceClip: {fileID: 8300000, guid: ae59d31c8b8fa634c983e7d1f5906d49, type: 3}
+  - languageCode: pl
+    text: Tak. Od czasu do czasu.
+    voiceClip: {fileID: 8300000, guid: 60a6e84df921f3c4c82b250152cb593b, type: 3}
+  - languageCode: vi
+    text: Vâng. Em thỉnh thoảng có đọc.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Da. Îmi place să citesc din când în când.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Iya. Sesekali aku memang suka membaca.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo. Naeenjoy ko ang pagbabasa paminsan-minsan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Evet, ara sıra kitap okurum.
+    voiceClip: {fileID: 8300000, guid: 625fb7fa9de717447b24c1b5e6211b97, type: 3}
+  - languageCode: it
+    text: Si, ogni tanto leggo qualche libro.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: áno. Rád si občas prečítam.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ja. Ab und zu lese ich ganz gern.
+    voiceClip: {fileID: 8300000, guid: 67ec7cac7ab05f140a320b53844d3a4d, type: 3}
+  - languageCode: pt-BR
+    text: Sim. Eu gosto de ler de vez em quando.
+    voiceClip: {fileID: 8300000, guid: 0bf814ee78a54c240878cedfd72cd2f3, type: 3}
+  - languageCode: nl
+    text: Ja ik houd wel van een boekje hier en daar.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 読むことは好きですよ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Так. Люблю інколи почитати.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔව්. ඉඳලා හිටලා පොතක් කියවන්න මම කැමතියි.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 7b428f8d2eb331e4e9186d3bc9018028, type: 2}
+  voiceClip: {fileID: 8300000, guid: db6b7d7ac112aea4798a510a75db46da, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

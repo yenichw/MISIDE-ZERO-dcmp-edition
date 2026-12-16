@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Make-Up 2 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I generally do it for aesthetic purposes,
+  localizedText:
+  - languageCode: ru
+    text: Я обычно делаю это в эстетических целях,
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Geralmente faço-o para propósitos estéticos,
+    voiceClip: {fileID: 8300000, guid: ed473459b669a264abf64903a024dbda, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Lo suelo hacer por motivos estéticos.
+    voiceClip: {fileID: 8300000, guid: 0f9879d8c55c54c4889a87923b7396c0, type: 3}
+  - languageCode: es-MX
+    text: Generalmente lo hago solo por estética.
+    voiceClip: {fileID: 8300000, guid: 6227e45873582ad41829a3b68c95d0d4, type: 3}
+  - languageCode: zh-CN
+    text: 主要是为了美观，
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: En général, c’est purement esthétique.
+    voiceClip: {fileID: 8300000, guid: bbaa89f473257314d9e21f6ebf5e94d1, type: 3}
+  - languageCode: pl
+    text: Zwykle robię to ze względów estetycznych,
+    voiceClip: {fileID: 8300000, guid: ac4aba87646ea1f438e58e567ff02ae8, type: 3}
+  - languageCode: vi
+    text: Tôi thường làm điều đó vì mục đích thẩm mỹ,
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: De obicei o fac din motive estetice,
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Biasanya untuk alasan estetika aja,
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ginagawa ko iyon for aesthetic purposes,
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ama genel olarak estetik amaçlar için yapıyorum.
+    voiceClip: {fileID: 8300000, guid: b7aa22916a54a7147b2e3bdf0a781354, type: 3}
+  - languageCode: it
+    text: Di solito lo faccio per ragioni puramente estetiche,
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Vo všeobecnosti to robím z estetických dôvodov,
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Meistens mache ich das aus ästhetischen Gründen.
+    voiceClip: {fileID: 8300000, guid: 734a4bc56c406de4aafa0409dcc58905, type: 3}
+  - languageCode: pt-BR
+    text: Geralmente faço isso por questões estéticas,
+    voiceClip: {fileID: 8300000, guid: d757d40d176648e4ebd98f007fa1f443, type: 3}
+  - languageCode: nl
+    text: Ik doe het eigenlijk alleen maar omdat het er leuk uitziet,
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: あくまで見た目を少し整えるためで…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Зазвичай я роблю це з естетичних міркувань,
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මම ඒක කරන්නේ ලස්සනට පේන්න,
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c7a24fa95813730458e4fbcc8d2ad586, type: 2}
+  voiceClip: {fileID: 8300000, guid: f107894978e882f4bb0ca85cdd35ab6d, type: 3}
+  speakerName: Kind
+  delay: 0.25
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

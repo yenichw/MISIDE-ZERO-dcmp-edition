@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 31
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Just... don't eat so much it shrivels you up?
+  localizedText:
+  - languageCode: ru
+    text: Просто... не ешь так много, чтобы не завянуть?
+    voiceClip: {fileID: 8300000, guid: b1504890166192d43ae2e2aabc282bbc, type: 3}
+  - languageCode: pt-PT
+    text: Só... Não comas tanto que te faça mal?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Simplemente no comas tanto que vayas a parecer un océano...
+    voiceClip: {fileID: 8300000, guid: 684f17acf940f42479f43205cdcf39cd, type: 3}
+  - languageCode: es-MX
+    text: Solo... no comas hasta el punto de quemarte.
+    voiceClip: {fileID: 8300000, guid: e46c72efd67205f44b78cf12d7f65ced, type: 3}
+  - languageCode: zh-CN
+    text: 只是……别吃到把自己都腌干了就行？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Fais juste attention... parce qu’à ce rythme-là, tu vas finir comme un vieux pruneau.
+    voiceClip: {fileID: 8300000, guid: 3904ad799806ce24ca97e67f52e57fde, type: 3}
+  - languageCode: pl
+    text: Po prostu… nie jedz aż tyle, żeby cię nie zakonserwowało.
+    voiceClip: {fileID: 8300000, guid: 9c820f7f6848e654a8a13e7ce2116fbf, type: 3}
+  - languageCode: vi
+    text: Chỉ là... đừng ăn nhiều đến mức nó sẽ làm cậu teo tóp thôi?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Doar... nu mânca atât de mult încât să te usuce?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Cuma... jangan makan kebanyakan sampai kamu jadi "kering" gitu?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ano lang... wag kumain ng sobra kapag naalimpungatan ka na.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Sadece... kuru üzüme dönene kadar yeme, tamam mı?
+    voiceClip: {fileID: 8300000, guid: 700b10453cec02347bab0b766cfe1ae1, type: 3}
+  - languageCode: it
+    text: Basta che... non ne mangi così tanto da farti raggrinzire?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Len… nejedz ho toľko, aby si sa scvrkla, dobre?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du solltest es nur nicht so übertreiben, dass du am Ende austrocknest.
+    voiceClip: {fileID: 8300000, guid: ba22c0ab3045d37489350f30221ee114, type: 3}
+  - languageCode: pt-BR
+    text: Só... não vira um boi, valeu?
+    voiceClip: {fileID: 8300000, guid: e0b7941944af21e449be8b7765ac1b0f, type: 3}
+  - languageCode: nl
+    text: Zorg gewoon… dat je niet zo veel eet dat je verschrompelt, oké?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ただ…体に影響出過ぎないくらい食べすぎないようにね？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Просто... не їж її стільки, щоб не зав'янути?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒත්… ඔයා වේළිලා හැකිළෙන තරම් කන්න එපා, හරිද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 577d33e1b1b475e4c9d95ee97b3a61fb, type: 2}
+  voiceClip: {fileID: 8300000, guid: 40e332c1cac91cf4c9db463ebc4724d0, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

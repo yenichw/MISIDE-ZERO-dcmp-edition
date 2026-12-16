@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Fridge 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Yeah, okay, I'm a bit hungry. What do ya got?
+  localizedText:
+  - languageCode: ru
+    text: Ладно, да, я немного проголодался. Что у тебя есть?
+    voiceClip: {fileID: 8300000, guid: a304c276c437c7045ae93716a049ecad, type: 3}
+  - languageCode: pt-PT
+    text: Opa, sim, 'tou com alguma fome. O que é que tens?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Si, tengo hambre. ¿Qué tienes?
+    voiceClip: {fileID: 8300000, guid: 676bc98fd45723f448410e0a2fb6e657, type: 3}
+  - languageCode: es-MX
+    text: Vale, okey, tengo hambre. ¿Que tienes?
+    voiceClip: {fileID: 8300000, guid: 9d8f7a83e84f7d94cad14376752d351c, type: 3}
+  - languageCode: zh-CN
+    text: 好啦好啦，我确实有点饿了。有什么吃的？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Bon, d'accord, j'ai un petit creux. Qu'est-ce que tu as en réserve ?
+    voiceClip: {fileID: 8300000, guid: 9f544e839a29fca45aa77c3aca3719d1, type: 3}
+  - languageCode: pl
+    text: Okej, spoko. Jestem trochę głodny. Co tam masz dobrego?
+    voiceClip: {fileID: 8300000, guid: ec741da6d6fde2e4eac67a6ba26a3622, type: 3}
+  - languageCode: vi
+    text: Ừ, được rồi, tôi hơi đói. Bạn có gì?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Da, bine, mi-e puțin foame. Ce ai?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Iya deh, aku agak lapar. Ada apa aja?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Oo, medyo gutom ako. Anong meron ka?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Tamam, kabul ediyorum, acıktım. Yemekte ne var?
+    voiceClip: {fileID: 8300000, guid: 60256d57b2fea094b9e48171489238b2, type: 3}
+  - languageCode: it
+    text: Sì, sono affamato. Cos'hai qui?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Áno, dobre, som trochu hladný. čo máš?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ja, okaz, ich habe ein bisschen Hunger. Was hast du denn?
+    voiceClip: {fileID: 8300000, guid: c8953d7b0dd2c844a8d9250f6ff04c50, type: 3}
+  - languageCode: pt-BR
+    text: É, tá bom, tô com um pouco de fome. O que tem aí?
+    voiceClip: {fileID: 8300000, guid: ca48a2fb8402b5f439c27481ac68a29e, type: 3}
+  - languageCode: nl
+    text: Ja, oké, ik heb wel trek. Wat heb je in huis?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: まぁ……うん、ちょっとお腹空いてるかな
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ну гаразд, я трохи голодний. Що в тебе є?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි හරි, ටිකක් බඩගිනියි. මොනවද කන්න තියෙන්නේ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 811b5b27395e2b84b814766dbc9e51bb, type: 2}
+  voiceClip: {fileID: 8300000, guid: b63928d0ea31da44ba20c7b5ecfcb071, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

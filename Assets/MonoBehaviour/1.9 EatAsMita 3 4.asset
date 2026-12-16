@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 EatAsMita 3 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Ready to eat?
+  localizedText:
+  - languageCode: ru
+    text: Готов кушать?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Pronto para comer?
+    voiceClip: {fileID: 8300000, guid: 48c3f38ff1250524583b5c7a27719a38, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Listo para comer?
+    voiceClip: {fileID: 8300000, guid: 8f570e73abfc68c468de55f4f493aa4b, type: 3}
+  - languageCode: es-MX
+    text: ¿Estás listo?
+    voiceClip: {fileID: 8300000, guid: ab102f03d74d05040808716a2d832b4f, type: 3}
+  - languageCode: zh-CN
+    text: 准备开吃了吗？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: On passe à table ?
+    voiceClip: {fileID: 8300000, guid: 11931280290094b47b21f62030718390, type: 3}
+  - languageCode: pl
+    text: Gotowy na szamę?
+    voiceClip: {fileID: 8300000, guid: 12a9d87b030fff1478e4ef1417f3ccf9, type: 3}
+  - languageCode: vi
+    text: Sẵn sàng để ăn?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Gata să mănânci?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Siap makan?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Handa ka na bang kumain?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yemeye hazır mısın?
+    voiceClip: {fileID: 8300000, guid: 94169b5ec77518041b32b9da222f4615, type: 3}
+  - languageCode: it
+    text: Pronto a mangiare?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Si pripravený jesť?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Bereit zu essen?
+    voiceClip: {fileID: 8300000, guid: 9a9d019888c8bb54f919fd9eea70e230, type: 3}
+  - languageCode: pt-BR
+    text: Pronto para comer?
+    voiceClip: {fileID: 8300000, guid: ed9a43c0650c3834a8e16662a660b6d4, type: 3}
+  - languageCode: nl
+    text: Klaar om te eten?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 準備はいいですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Готовий їсти?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: කන්න ලෑස්තිද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: e149f9a986d692c4eb57ed14a5473c0c, type: 2}
+  voiceClip: {fileID: 8300000, guid: 45501cb89b3072145b15e9fa3dc5030c, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

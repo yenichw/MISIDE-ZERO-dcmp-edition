@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 2 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'You''re too kind, Zero. '
+  localizedText:
+  - languageCode: ru
+    text: Ты слишком добр, Зеро.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: És muito gentil, Zero.
+    voiceClip: {fileID: 8300000, guid: 5d179901de07911458dd8bf1e5d6a5fa, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Eres muy amable, Zero.
+    voiceClip: {fileID: 8300000, guid: 670802bfda587354d98f6d52138cc1cf, type: 3}
+  - languageCode: es-MX
+    text: Eres muy amable, Zero.
+    voiceClip: {fileID: 8300000, guid: 3ca731b9d80338640933b20116595535, type: 3}
+  - languageCode: zh-CN
+    text: 你真是太贴心了，Zero。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ha, tu es trop gentil, Zéro.
+    voiceClip: {fileID: 8300000, guid: 46513c11e8c73c34e89ee7f7aca36fff, type: 3}
+  - languageCode: pl
+    text: Jesteś zbyt miły, Zero.
+    voiceClip: {fileID: 8300000, guid: 1215317f0746f914db7336f35785e9c7, type: 3}
+  - languageCode: vi
+    text: Cậu thật tốt bụng, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ești prea bun, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kamu baik banget, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Masyado kang mabait, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Çok naziksin, Zero.
+    voiceClip: {fileID: 8300000, guid: 3cef4015eb8ee6741b2592f9770f67b8, type: 3}
+  - languageCode: it
+    text: Sei troppo gentile, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Si príliš láskavý, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Du bist wirklich zu nett, Zero.
+    voiceClip: {fileID: 8300000, guid: 3d71360b78a1cfd4fadb1ef46bcec6ab, type: 3}
+  - languageCode: pt-BR
+    text: Você é muito gentil, Zero.
+    voiceClip: {fileID: 8300000, guid: c66bcc19898c5344ea477ab8f6b05d78, type: 3}
+  - languageCode: nl
+    text: Je bent te lief, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 優しいんですね、Zeroさんは…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ти надто добрий, Зеро.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඔයා හරිම කරුණාවන්තයි, සීරෝ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: db81dbc921027cf49bca501c9670cc49, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3801ba545ea93b342b7313912425539c, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

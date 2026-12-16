@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Stereo22 4
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: That you are.
+  localizedText:
+  - languageCode: ru
+    text: Ну а как же.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Lá isso estás.
+    voiceClip: {fileID: 8300000, guid: 5b36d603998ed8e489df5ee062e2d3bd, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ya ves.
+    voiceClip: {fileID: 8300000, guid: bac1a724824071c4383b9306c7befe2f, type: 3}
+  - languageCode: es-MX
+    text: Si que lo haces.
+    voiceClip: {fileID: 8300000, guid: b77d0c0b71ac7f24c802c4ef56394e3c, type: 3}
+  - languageCode: zh-CN
+    text: 那倒也是。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Ça, c’est le moins qu’on puisse dire.
+    voiceClip: {fileID: 8300000, guid: 7202a85df5dbac6428a1c33522aea7d1, type: 3}
+  - languageCode: pl
+    text: Poznałeś.
+    voiceClip: {fileID: 8300000, guid: b5cfd60e5b9b1b748b2280c5ec79c152, type: 3}
+  - languageCode: vi
+    text: Đó là bạn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Așa este.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Iya, kelihatannya begitu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ikaw nga.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bence de tanıdık gelmeli.
+    voiceClip: {fileID: 8300000, guid: 1f6fd7676dda9564f93ec9bdfffef1e4, type: 3}
+  - languageCode: it
+    text: Sì, lo conoscevi già.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Že si.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das tust du.
+    voiceClip: {fileID: 8300000, guid: bf818fbc76f215e45949a83bdcd82d0c, type: 3}
+  - languageCode: pt-BR
+    text: É verdade.
+    voiceClip: {fileID: 8300000, guid: 0629c91d5ab9fb044913e1c9df5cc484, type: 3}
+  - languageCode: nl
+    text: Dat ben je zeker.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そうですね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ще й як.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒක නම් ඇත්ත.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 35d533311d542fb42b441558cc51a96e, type: 2}
+  voiceClip: {fileID: 8300000, guid: a82d312e0a47ef94486372552cb3d7d3, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

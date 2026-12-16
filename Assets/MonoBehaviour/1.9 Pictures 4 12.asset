@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Pictures 4 12
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Oh, quit trying to be so humble.
+  localizedText:
+  - languageCode: ru
+    text: Ой, да ладно тебе скромничать.
+    voiceClip: {fileID: 8300000, guid: 9b2612d5472fed34d90ca14b8e6696d3, type: 3}
+  - languageCode: pt-PT
+    text: Oh, não sejas modesta.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Venga ya, deja de hacerte la modesta.
+    voiceClip: {fileID: 8300000, guid: 38e19d5b6989ed8419b3a3c812708453, type: 3}
+  - languageCode: es-MX
+    text: Oh, deja de ser tan negativa.
+    voiceClip: {fileID: 8300000, guid: e119993575f70f542a3341cbb108cbad, type: 3}
+  - languageCode: zh-CN
+    text: 别这么谦虚嘛。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Roh, dis pas de bêtises...
+    voiceClip: {fileID: 0}
+  - languageCode: pl
+    text: Oj, przestań się tak skromnie krygować.
+    voiceClip: {fileID: 8300000, guid: 50e2d1b78ccb03e4c9bbdbc54aeedd0b, type: 3}
+  - languageCode: vi
+    text: Thôi, đừng khiêm tốn nữa mà.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Oh, nu mai încerca să fii atât de modest.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ah, nggak usah rendah hati gitu.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ay, tumigil ka sa pagpapakumbaba.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Ah, şu mütevazı numarasını bırak artık.
+    voiceClip: {fileID: 8300000, guid: cf503d757d09354449cc3c29636d5c59, type: 3}
+  - languageCode: it
+    text: Ma dai, smettila di fare la modesta.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ale prestaň byť taká skromná.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ach, hör auf, dich so bescheiden zu geben.
+    voiceClip: {fileID: 8300000, guid: c41aad180cdafa745bcfac2a8ac2d75c, type: 3}
+  - languageCode: pt-BR
+    text: Ah, para com essa modéstia.
+    voiceClip: {fileID: 8300000, guid: 5542c3cac85cb7b49aeeafbb40bf7485, type: 3}
+  - languageCode: nl
+    text: Kom op, wees niet zo bescheiden.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 謙遜しなくていいよ
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ой, годі тобі скромничати.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අනේ, ඔච්චර නිහතමානී වෙන්න එපා.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 6416789d61ade6548b988ebb3df632b4, type: 2}
+  voiceClip: {fileID: 8300000, guid: 5343a36244f871d449f89b6f5ff825c4, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Annoyed
+  lookBehavior:
+    id:
+    emotion:
+    duration: 3
+    useOffset: 0
+    offset: {x: -0.4, y: -0.4, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

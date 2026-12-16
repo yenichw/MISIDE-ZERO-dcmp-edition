@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option3 2 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: So no data anomaly here is gonna swallow me whole or somethin?
+  localizedText:
+  - languageCode: ru
+    text: Так что никакие информационные аномалии меня не поглотят или что-то в этом роде?
+    voiceClip: {fileID: 8300000, guid: 27b3bbf9ba6c9d14e91f8a55dc6f39bc, type: 3}
+  - languageCode: pt-PT
+    text: Então nenhuma anomalia de dados vai engolir-me aqui?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Así que no va a aparecer una anomalía y me va a tragar o algo así, ¿verdad?
+    voiceClip: {fileID: 8300000, guid: 88dd4611a2897484cad74f6968598f8a, type: 3}
+  - languageCode: es-MX
+    text: Así que ninguna anomalía digital me va a eliminar o algo así, ¿verdad?
+    voiceClip: {fileID: 8300000, guid: cff131f3594b3a643ab11bed863a4ec3, type: 3}
+  - languageCode: zh-CN
+    text: 所以这里不会突然冒出什么数据异常，把我整个人吞掉之类的吧？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Donc aucune anomalie de données ne va débarquer pour m'avaler tout cru ?
+    voiceClip: {fileID: 8300000, guid: e549e575eacf7f54bb5a4060242c6b58, type: 3}
+  - languageCode: pl
+    text: Więc, żadne anomalie mnie tu nie zjedzą, ani nic?
+    voiceClip: {fileID: 8300000, guid: e73c05030a5c40f4d95454618a4ab879, type: 3}
+  - languageCode: vi
+    text: Vậy là không có dữ liệu bất thường nào ở đây có thể nuốt chửng tôi hay gì đó à?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Deci nicio anomalie de date nu o să mă înghită cu totul sau ceva?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Jadi nggak bakal ada anomali data yang bakal nelan aku hidup-hidup atau gimana gitu?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Kaya walang data anomaly dito na luluwain ako ng buo o ano?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yani bir anomali gelip beni yemez, değil mi?
+    voiceClip: {fileID: 8300000, guid: 3c7d66f1332788b439a81e00b190c9f8, type: 3}
+  - languageCode: it
+    text: Quindi nessuna anomalia mi inghiottirà?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Takže žiadna dátová anomália ma nezhltne celého alebo tak niečo?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Also wird mich hier keine Datenanomalie plötzlich verschlingen oder so?
+    voiceClip: {fileID: 8300000, guid: fcc241101d7fa924684d67b5f1554a7c, type: 3}
+  - languageCode: pt-BR
+    text: Então, nada aqui vai me apagar ou me matar né?
+    voiceClip: {fileID: 8300000, guid: fbffd7f819e217241bda36edd49938fc, type: 3}
+  - languageCode: nl
+    text: Dus ik word hier niet ineens opgevreten door een storing in de data of zo?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ここでデータ異常とかで丸ごと飲み込まれたりはしないよね
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Тобто жодні аномалії даних мене не проковтнуть чи щось таке?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒ කියන්නේ මොකක් හරි ඩේටා දෝෂයක් මාව ගිල දාන්නේ නෑ නේද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: daf41dead9ef57641a3510d9c64817f2, type: 2}
+  voiceClip: {fileID: 8300000, guid: 24e2fdb148e8fb74dad8c8e7640f7cf2, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Smirk
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I am curious. What do you do where you're from?
+  localizedText:
+  - languageCode: ru
+    text: Мне интересно. Чем ты занимаешься там, откуда ты сам?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Estou curiosa. De onde é que tu vens?
+    voiceClip: {fileID: 8300000, guid: d723496225c61c542aeb2e29fa9055b4, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Tengo curiosidad. ¿A qué te dedicas donde vives?
+    voiceClip: {fileID: 8300000, guid: 19cfe8df185b4694289cf6b4a18d90b1, type: 3}
+  - languageCode: es-MX
+    text: Tengo curiosidad. ¿A qué te dedicas en tu mundo?
+    voiceClip: {fileID: 8300000, guid: 58a72cd5fbf4ce1489a5391e5dce6708, type: 3}
+  - languageCode: zh-CN
+    text: 我确实很好奇，你在原来的世界里是做什么的？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je suis curieuse. Qu’est-ce que tu fais dans ton monde, exactement ?
+    voiceClip: {fileID: 8300000, guid: 5bba6ce3701a88c4f83e21ddc6c4e9f7, type: 3}
+  - languageCode: pl
+    text: Jestem ciekawa. Czym zajmujesz się tam, skąd pochodzisz?
+    voiceClip: {fileID: 8300000, guid: 0d35c9ce5f5d9a643ae65ffa997f21d1, type: 3}
+  - languageCode: vi
+    text: Tôi tò mò. Bạn làm gì ở nơi bạn đến?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sunt curioasă. Ce faci în locul de unde vii?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku penasaran. Apa pekerjaanmu di tempat asalmu?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Na-curious lang ako. Ano'ng ginagawa mo sa inyo?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Kendi dünyadan ne yaptığını gerçekten merak ediyorum.
+    voiceClip: {fileID: 8300000, guid: b58fc956e11da3c4898cc3c96af03f50, type: 3}
+  - languageCode: it
+    text: 'Sono curiosa: che cosa fai nel tuo mondo?'
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Zaujíma ma to. Čo robíš vo svojom svete?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich bin neugierig. Was machst du dort, wo du herkommst?
+    voiceClip: {fileID: 8300000, guid: 085b36eb8f2874d468fd3524c1891297, type: 3}
+  - languageCode: pt-BR
+    text: Estou curiosa. O que você faz, de onde você vem?
+    voiceClip: {fileID: 8300000, guid: c09a08b0151440c42bddbdb43aff0cc4, type: 3}
+  - languageCode: nl
+    text: Ik ben benieuwd. Wat doe je in jouw wereld?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 外の世界でのあなたが気になってしまって…どんなお仕事をされているんですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Мені цікаво. Чим ти займаєшся там, звідки ти?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මට දැනගන්න ආසයි. ඔයාගේ ලෝකෙදි ඔයා මොනවද කරන්නේ?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 886df88c2ca09214f9d9adcf3092669f, type: 2}
+  voiceClip: {fileID: 8300000, guid: 0cf17d7616a409244bb02f28368bbdb9, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

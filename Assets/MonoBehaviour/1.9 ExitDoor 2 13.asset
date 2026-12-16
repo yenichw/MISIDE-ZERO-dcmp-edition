@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 ExitDoor 2 13
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Worried about... me?
+  localizedText:
+  - languageCode: ru
+    text: Беспокоишься... обо мне?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Preocupado... Comigo?
+    voiceClip: {fileID: 8300000, guid: 817ab211674b81349ba7f967e1b97f6f, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿Preocupado por... mi?
+    voiceClip: {fileID: 8300000, guid: 247659f696ffed9498a2dc6bf57f46af, type: 3}
+  - languageCode: es-MX
+    text: ¿Preocupado por... mi?
+    voiceClip: {fileID: 8300000, guid: 40b2c6d50fe350b44b5e0cb60724b6cb, type: 3}
+  - languageCode: zh-CN
+    text: 担心……我？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Tu t'inquiètes... pour moi ?
+    voiceClip: {fileID: 8300000, guid: 1e83aba0d955ba84faea87612981f496, type: 3}
+  - languageCode: pl
+    text: Martwisz się o... mnie?
+    voiceClip: {fileID: 8300000, guid: f54ea7280c5a7944bbaefd95f9f0fd87, type: 3}
+  - languageCode: vi
+    text: Lo lắng cho... em?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Îngrijorat pentru... mine?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Khawatir sama... aku?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Nagaalala tungkol... sa akin?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Benim için endişeleniyor musun?
+    voiceClip: {fileID: 8300000, guid: 07409865315879d4aa6410aac2c67640, type: 3}
+  - languageCode: it
+    text: Preoccupato... per me?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Bojíš sa... o mňa?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Sorgen um... mich?
+    voiceClip: {fileID: 8300000, guid: 5a003bc866d597d429af401223cc440b, type: 3}
+  - languageCode: pt-BR
+    text: Preocupado... comigo?
+    voiceClip: {fileID: 8300000, guid: 2a82f60ad1c0f0b4381a376591fa232b, type: 3}
+  - languageCode: nl
+    text: Zorgen, om mij..?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 私のことが…ですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Хвилюєшся... за мене?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: බය… මං ගැනද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 8e1cf3c4898931448977ed5aacb8f81a, type: 2}
+  - {fileID: 11400000, guid: 8e1cf3c4898931448977ed5aacb8f81a, type: 2}
+  voiceClip: {fileID: 8300000, guid: 23b70bb98b1e2e64c87ec8090d779a1e, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

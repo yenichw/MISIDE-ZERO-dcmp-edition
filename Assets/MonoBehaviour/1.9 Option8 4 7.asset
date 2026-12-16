@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option8 4 7
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'm familiar. Is there any topic that tickles your fancy?
+  localizedText:
+  - languageCode: ru
+    text: Знаю. Может ты бы хотел поговорить об чём-либо, что тебе интересно?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Sei. Há alguma área de que gostes mais?
+    voiceClip: {fileID: 8300000, guid: 1fa5cbcb591f54f459b68acd1ff6d8bc, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Estoy familiarizada. ¿Hay alguna asignatura que te apasione especialmente?
+    voiceClip: {fileID: 8300000, guid: 36509d81420da5a459cb60669aff915c, type: 3}
+  - languageCode: es-MX
+    text: Me suena. ¿Y que carrera estas estudiando?
+    voiceClip: {fileID: 8300000, guid: c08a11ec30f88c842955578a2aeb98ff, type: 3}
+  - languageCode: zh-CN
+    text: 我知道。有没有什么你特别感兴趣的学科？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Je vois, oui. Est-ce qu’il y a un domaine qui te passionne en particulier ?
+    voiceClip: {fileID: 8300000, guid: 543e9df500ced3a45865b302b3b159ed, type: 3}
+  - languageCode: pl
+    text: Kojarzę. Jest jakiś kierunek, który cię ciekawi?
+    voiceClip: {fileID: 8300000, guid: e3aa01ba304f7694690c964ef4cd2709, type: 3}
+  - languageCode: vi
+    text: Tôi quen rồi. Có chủ đề nào làm bạn thích thú không?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Sunt familiară. Există un domeniu care îți stârnește interesul?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Aku tahu kok. Ada bidang yang paling kamu sukai?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Pamilyar ako. May paborito ka bang subject?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Biraz aşınayım. İlgilendiğin bir bölüm falan var mı?
+    voiceClip: {fileID: 8300000, guid: 1b124e0785b968b45ad6dee9f19e7180, type: 3}
+  - languageCode: it
+    text: Sì, so cos’è. C’è una materia che ti appassiona in particolare?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: To poznám. Máš nejaký obľúbený predmet?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ich weiß, was das ist. Gibt es ein Thema, das dich besonders interessiert?
+    voiceClip: {fileID: 8300000, guid: 2ed3ed9a075c934419df36a24853292d, type: 3}
+  - languageCode: pt-BR
+    text: Ah, sim, entendo. Tem alguma matéria que chama sua atenção?
+    voiceClip: {fileID: 8300000, guid: ca41fb63c5d3d7f4d806704157d67b54, type: 3}
+  - languageCode: nl
+    text: Dat ken ik. Is er een vak dat je bijzonder interessant vindt?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: なるほど…そうなんですね！興味のある分野はあるんですか？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Знаю. Є якась тема, що тебе цікавить?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: ඒ මොකක්ද කියලා මම දන්නවා. ඔයා විශේෂයෙන්ම ආස විෂයක් තියෙනවද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 054c1bb87dc8f0543b03adb3ea387d87, type: 2}
+  voiceClip: {fileID: 8300000, guid: 9625308e53e6a1347a32e7130f3944ce, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smile
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

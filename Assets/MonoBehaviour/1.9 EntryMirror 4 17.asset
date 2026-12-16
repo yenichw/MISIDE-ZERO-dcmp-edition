@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 EntryMirror 4 17
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: I'll have to test it out sometime.
+  localizedText:
+  - languageCode: ru
+    text: Надо будет как-нибудь это проверить.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Tenho que testá-la um dia.
+    voiceClip: {fileID: 8300000, guid: 588504667bd2a0a44b1ecb2f9b28346b, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Tendré que probarlo en algún momento.
+    voiceClip: {fileID: 8300000, guid: c42eb34fdbc45ba4b8b281daca94eca1, type: 3}
+  - languageCode: es-MX
+    text: Algún día debería ponerlo a prueba.
+    voiceClip: {fileID: 8300000, guid: 4cd513c92c6e72840a27738e90589738, type: 3}
+  - languageCode: zh-CN
+    text: 以后我得找机会测试一下。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Il faudra que je teste ça à l'occasion.
+    voiceClip: {fileID: 8300000, guid: 60c052ce23d0aa14293a07922b767fa3, type: 3}
+  - languageCode: pl
+    text: Muszę to kiedyś sprawdzić.
+    voiceClip: {fileID: 8300000, guid: bcde1957ec879994b9aecfc348aa5f80, type: 3}
+  - languageCode: vi
+    text: Hôm nào mình phải thử mới được.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: O să trebuiască să testez asta cândva.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Kapan-kapan aku harus tes sendiri.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Susubukan ko minsan.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Bi ara test etmem lazım.
+    voiceClip: {fileID: 8300000, guid: 96d08319e519b7441840ea12a0624036, type: 3}
+  - languageCode: it
+    text: Prima o poi dovrò provarci.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Raz to budem musieť vyskúšať.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Das muss ich irgendwann mal ausprobieren.
+    voiceClip: {fileID: 8300000, guid: 828ab023576adcc4bbd422cabeba9c64, type: 3}
+  - languageCode: pt-BR
+    text: Vou ter que testar isso qualquer dia.
+    voiceClip: {fileID: 8300000, guid: c740b7788ecd28240bb0dae0bcffc516, type: 3}
+  - languageCode: nl
+    text: Dat moet ik een keer uittesten.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: そのうち試してみたいですね。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Треба буде якось це перевірити.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: වෙලාවක ඒක අත්හදා බලන්න ඕනේ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 2917dd09330eaa54eaaf026b35ee1619, type: 2}
+  voiceClip: {fileID: 8300000, guid: ef8716c84f9e1774ba0f66b9ce27d82e, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Smug
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

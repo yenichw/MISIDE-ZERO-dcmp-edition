@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9568612d74b606695b90e27055aa412, type: 3}
+  m_Name: Desc
+  m_EditorClassIdentifier:
+  textKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  backupText: 'The following game is an early Alpha demo of MiSide Zero: A fan-made project by Voidway, and not affiliated with Aihasto or the base game: MiSide.  This Alpha does not resemble the final product of MiSide Zero and is prone to bugs, errors, crashes, and other conflicts an early staging branch of a game may encounter during development.  By clicking agree, you acknowledge that MiSide Zero is a fangame not affiliated with the original game, and that it is an early access Alpha with glitches and bugs to be expected.'
+  references:
+    version: 2
+    RefIds: []

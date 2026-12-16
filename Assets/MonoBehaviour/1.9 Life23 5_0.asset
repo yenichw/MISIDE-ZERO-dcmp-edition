@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 5
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Being in a new reality. One that isn't your own.
+  localizedText:
+  - languageCode: ru
+    text: Оказаться в новой реальности. В той, которая не твоя собственная.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: De estar numa realidade nova. Que não é a tua.
+    voiceClip: {fileID: 8300000, guid: 268dff0f887315944adf1ea242d87a7b, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Estar en una realidad nueva. Una que no es la tuya.
+    voiceClip: {fileID: 8300000, guid: 89c4ad86c27c7a842b2285be753883b3, type: 3}
+  - languageCode: es-MX
+    text: Estar en una nueva realidad. Una que no es tuya.
+    voiceClip: {fileID: 8300000, guid: 01399dd5a876d2e49b20a21d22f16096, type: 3}
+  - languageCode: zh-CN
+    text: 身处一个全新的现实，一个不属于你自己的世界里。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Le fait d’être dans une nouvelle réalité. Une réalité qui n’est pas la tienne.
+    voiceClip: {fileID: 8300000, guid: 9516acc1fb6f65246b435b21d021ba8b, type: 3}
+  - languageCode: pl
+    text: Wiesz, być w nowej, obcej rzeczywistości.
+    voiceClip: {fileID: 8300000, guid: c816b7936b84451408ec79aa0eca45c5, type: 3}
+  - languageCode: vi
+    text: Đang ở trong một thực tế mới. Một thứ không phải của riêng bạn.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Să fii într-o realitate nouă. Una care nu e a ta.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Berada di realitas baru. Yang bukan duniamu sendiri.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Yung mapunta ka sa ibang realidad. Yung hindi mo sarili.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Yeni bir gerçeklikte olmak. Sana ait olmayan bir gerçeklikte yani.
+    voiceClip: {fileID: 8300000, guid: 1f0d66bddd2a01c4aa94e9bd5b755c97, type: 3}
+  - languageCode: it
+    text: Essere in un’altra realtà. Una che non è la tua.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Byť v inej realite. V takej, ktorá nie je tvoja.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: In einer Realität zu sein. Einer, die nicht deine eigene ist.
+    voiceClip: {fileID: 8300000, guid: 9ed8d436f69035747bfd7e9e92af651d, type: 3}
+  - languageCode: pt-BR
+    text: Estar em uma realidade nova. Uma que não é a sua.
+    voiceClip: {fileID: 8300000, guid: bebce65707eded24d8d6030978017d23, type: 3}
+  - languageCode: nl
+    text: In een nieuwe werkelijkheid zijn. Eentje die niet van jou is.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 自分の世界とは違う、新しい世界にいることです。
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Опинитися в новій реальності. Не у своїй.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: වෙන යථාර්ථයක ඉන්න එක. ඔයාට අයිති ලෝකේ නෙවෙයි, වෙන එකක්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 4e8a4f5401eeb4544821a4ee737760f3, type: 2}
+  voiceClip: {fileID: 8300000, guid: d6988ca4e77316443b828e0fe8e6cc22, type: 3}
+  speakerName: Kind
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Life23 2
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Something on your mind?
+  localizedText:
+  - languageCode: ru
+    text: Задумалась об чём-то?
+    voiceClip: {fileID: 8300000, guid: b78a29ee2a7a4f24fa1a1fb7546077b6, type: 3}
+  - languageCode: pt-PT
+    text: No que estás a pensar?
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: ¿En qué piensas?
+    voiceClip: {fileID: 8300000, guid: 085422171f7fb564d8509a4eb64bdc2b, type: 3}
+  - languageCode: es-MX
+    text: ¿Estás pensando en algo?
+    voiceClip: {fileID: 8300000, guid: 7c8dc15014be1164790642efa1d8ef7f, type: 3}
+  - languageCode: zh-CN
+    text: 你在想什么呢？
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Quelque chose ne va pas ?
+    voiceClip: {fileID: 8300000, guid: d7b1974c6ee9b1c41aa6b9026ac0354d, type: 3}
+  - languageCode: pl
+    text: Coś cię trapi?
+    voiceClip: {fileID: 8300000, guid: a6bbf54c041abca4bb959552f9347070, type: 3}
+  - languageCode: vi
+    text: Bạn đang nghĩ gì đó?
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ai ceva pe suflet?
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ada yang lagi kamu pikirin?
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: May iniisip ka ba?
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Aklını kurcalayan bir şey mi var?
+    voiceClip: {fileID: 8300000, guid: 8c151030896f7f444a460224521e8442, type: 3}
+  - languageCode: it
+    text: Hai qualcosa per la testa?
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Máš niečo na mysli?
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Beschäftigt dich etwas?
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: Algo te preocupa?
+    voiceClip: {fileID: 8300000, guid: 5fdc90bc601009144bd441d021773707, type: 3}
+  - languageCode: nl
+    text: Zit je ergens mee?
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: ん？何か気になることでもある？
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Про щось задумався?
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: මොනවහරි හිතනවද?
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: c2d2d5d38be21c34b93dfb968c5fe3c7, type: 2}
+  voiceClip: {fileID: 8300000, guid: 4464cdeadae2612468312145feab8e9f, type: 3}
+  speakerName: Kiri
+  delay: 1
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Summer 1
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: O-Oh my.
+  localizedText:
+  - languageCode: ru
+    text: Б-боже мой.
+    voiceClip: {fileID: 8300000, guid: 30cc1c83354453f439775f8cc53ad8b3, type: 3}
+  - languageCode: pt-PT
+    text: O-Oh, céus.
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: D-Dios mío.
+    voiceClip: {fileID: 8300000, guid: c6ca78b6d4b9ea34293460a6f53e7bd0, type: 3}
+  - languageCode: es-MX
+    text: O-Oh Dios-
+    voiceClip: {fileID: 8300000, guid: a8834a9c76d50824d9f39cdc3a5e861d, type: 3}
+  - languageCode: zh-CN
+    text: 哦、哦天哪……
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: O-Oh la va-
+    voiceClip: {fileID: 8300000, guid: 23773c3faee01614aaa664819249cd70, type: 3}
+  - languageCode: pl
+    text: O-O kurde.
+    voiceClip: {fileID: 8300000, guid: 8de8e3172417cea4790348b465e41e36, type: 3}
+  - languageCode: vi
+    text: O-ôi trời.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: O-O, Doamne.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: O-Oh ampun.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: A-Ay, grabe.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: A- İnanamıyorum.
+    voiceClip: {fileID: 8300000, guid: cdd4870e628236e4fa99f408f242d799, type: 3}
+  - languageCode: it
+    text: Oh mio...
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ach môj.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: O-Oh mein Gott
+    voiceClip: {fileID: 8300000, guid: f62f276bbba97284fa3f2e7b98a1284b, type: 3}
+  - languageCode: pt-BR
+    text: A-Ah... nossa.
+    voiceClip: {fileID: 0}
+  - languageCode: nl
+    text: O-oh...
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: お、おぉ…
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Б-боже мій.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අ-අම්මෝ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 86da7328295b5354691b392f4c810f37, type: 2}
+  voiceClip: {fileID: 8300000, guid: df05534a423c46344a57f22540172ba1, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Surprised
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

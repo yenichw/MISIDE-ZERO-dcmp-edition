@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 Option1 4 6
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: 'Okay, a better way to put is this:'
+  localizedText:
+  - languageCode: ru
+    text: 'Хорошо, лучше сказать так:'
+    voiceClip: {fileID: 8300000, guid: bdc2b636d67dbd34ca567de899f61afc, type: 3}
+  - languageCode: pt-PT
+    text: 'Okay, imagina isto:'
+    voiceClip: {fileID: 0}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: 'Una forma mejor de decirlo es esta:'
+    voiceClip: {fileID: 8300000, guid: c93514dfd13833d43807c2e5d77a3b2e, type: 3}
+  - languageCode: es-MX
+    text: 'Okey, para explicarlo mejor:'
+    voiceClip: {fileID: 8300000, guid: 3f514cb8c80d17e49824f4bf416ac8b5, type: 3}
+  - languageCode: zh-CN
+    text: 换个更容易理解的说法吧：
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Euh, comment je vais t'expliquer ça...
+    voiceClip: {fileID: 8300000, guid: 615680d54b9b7cb45be628468127ce14, type: 3}
+  - languageCode: pl
+    text: 'Dobra, ujmę to inaczej:'
+    voiceClip: {fileID: 8300000, guid: dadaa08d7f4e7204c81ccda06e20f8be, type: 3}
+  - languageCode: vi
+    text: 'Được rồi, cách tốt hơn để diễn đạt là thế này:'
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: 'Bine, o spun altfel:'
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: 'Oke, bahasa gampangnya begini:'
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: 'Sige, ipapaliwanag ko to ng maayos:'
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: 'Şöyle anlatayım:'
+    voiceClip: {fileID: 8300000, guid: be528ecaf53ce43498612da043362045, type: 3}
+  - languageCode: it
+    text: 'Okay, in parole povere:'
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Dobre, skúsim to povedať inak.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: 'Okay, ich erklär''s besser so:'
+    voiceClip: {fileID: 0}
+  - languageCode: pt-BR
+    text: 'Bom, o melhor jeito de explicar é assim:'
+    voiceClip: {fileID: 8300000, guid: ec4755e5f12acd841874b222a2fd5330, type: 3}
+  - languageCode: nl
+    text: Oké, laat ik het anders zeggen.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: 分かりやすく言うと
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: 'Гаразд, скажу краще так:'
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: හරි, වෙන විදිහකට කියන්නම්.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: 6538bb86ec7353e4cabb04c21f91d3bf, type: 2}
+  voiceClip: {fileID: 8300000, guid: 55af77ebea9195f4cb9f0d8e77a1e9ea, type: 3}
+  speakerName: Kiri
+  delay: 0.75
+  expression: Thinking
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

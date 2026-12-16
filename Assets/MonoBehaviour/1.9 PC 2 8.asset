@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e912281d2aff223279e4d36fbe1cd649, type: 3}
+  m_Name: 1.9 PC 2 8
+  m_EditorClassIdentifier:
+  dialogueKey:
+    m_TableReference:
+      m_TableCollectionName:
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key:
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  dialogueText: Ummm... that's a strange question to ask, Zero.
+  localizedText:
+  - languageCode: ru
+    text: Эээ... какой-то странный вопрос, Зеро.
+    voiceClip: {fileID: 0}
+  - languageCode: pt-PT
+    text: Ummm… Isso é uma pergunta estranha de se fazer, Zero.
+    voiceClip: {fileID: 8300000, guid: 5317922cc86712744ac54e6bba2a3f12, type: 3}
+  - languageCode: ru-old
+    text:
+    voiceClip: {fileID: 0}
+  - languageCode: es
+    text: Ummm... qué pregunta más rara, Zero.
+    voiceClip: {fileID: 8300000, guid: ce015e4c7de74114eaeb779eaa1f9208, type: 3}
+  - languageCode: es-MX
+    text: Ummm... es una pregunta rara, Zero.
+    voiceClip: {fileID: 8300000, guid: af47e4660b2e37c4b9bcf140576c12c5, type: 3}
+  - languageCode: zh-CN
+    text: 呃……Zero，你这问题问得有点奇怪。
+    voiceClip: {fileID: 0}
+  - languageCode: fr
+    text: Euhh... c'est bizarre comme question, Zéro.
+    voiceClip: {fileID: 8300000, guid: d5da2311a7706d942b1534cd838ed9e3, type: 3}
+  - languageCode: pl
+    text: Yyy… dziwne pytanie, Zero.
+    voiceClip: {fileID: 8300000, guid: 18fc186d52ce79642955a8981b4b9dcd, type: 3}
+  - languageCode: vi
+    text: Ờm… cậu hỏi lạ thật đấy, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: ro
+    text: Ăăă... e o întrebare cam ciudată, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: id
+    text: Ummm... itu pertanyaan yang aneh, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: fil
+    text: Ummm... ang kakaiba naman ng tanong mo, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: tr
+    text: Eeee... bu garip bir soru, Zero.
+    voiceClip: {fileID: 8300000, guid: fe2bbbd551f908a4dbafee73ed197d2f, type: 3}
+  - languageCode: it
+    text: Ehm… che domanda strana, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: sk
+    text: Ehm… to je zvláštna otázka, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: de
+    text: Ähm... das ist eine seltsame Frage, Zero.
+    voiceClip: {fileID: 8300000, guid: eb8979f02dea90243a4708d37fcd3fc9, type: 3}
+  - languageCode: pt-BR
+    text: Hum... que pergunta estranha de se fazer, Zero.
+    voiceClip: {fileID: 8300000, guid: 5df0d13fd748f334ab1c0c9cc70e9cfe, type: 3}
+  - languageCode: nl
+    text: Ehm… wat een rare vraag, Zero.
+    voiceClip: {fileID: 0}
+  - languageCode: ja
+    text: えっと…少し変わったご質問ですね、Zeroさん
+    voiceClip: {fileID: 0}
+  - languageCode: uk
+    text: Ем-м... дивне питання, Зеро.
+    voiceClip: {fileID: 0}
+  - languageCode: si
+    text: අහ්… ඒක ටිකක් අමුතු ප්‍රශ්නයක්නේ, සීරෝ.
+    voiceClip: {fileID: 0}
+  nextNodes:
+  - {fileID: 11400000, guid: bc17721ddaf218d469cf06a65c32d668, type: 2}
+  voiceClip: {fileID: 8300000, guid: 3de0681118d4a034fabdcc6176ead0de, type: 3}
+  speakerName: Kind
+  delay: 1
+  expression: Confused
+  lookBehavior:
+    id:
+    emotion:
+    duration: 0
+    useOffset: 0
+    offset: {x: 0, y: 0, z: 0}
+    useWeights: 0
+    bodyWeight: 0
+    headWeight: 0
+    eyeWeight: 0
+  animClip: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []

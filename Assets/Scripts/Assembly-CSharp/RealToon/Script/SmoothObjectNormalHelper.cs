@@ -1,0 +1,96 @@
+using UnityEngine;
+
+namespace RealToon.Script
+{
+	[ExecuteAlways]
+	[AddComponentMenu("RealToon/Tools/Smooth Object Normal - Helper")]
+	public class SmoothObjectNormalHelper : MonoBehaviour
+	{
+		[Header("Note: Smooth Object Normal feature will be automatically enable\nWhen you put a material that uses RealToon Shader on the Material slot.")]
+		[Space(25f)]
+		[SerializeField]
+		[Range(0f, 1f)]
+		[Tooltip("The amount of Smoothed Object Normal.")]
+		public float Intensity;
+
+		[Space(10f)]
+		[SerializeField]
+		[Tooltip("A material that uses 'RealToon - Smooth Object Normal' feature.")]
+		public Material Material;
+
+		[SerializeField]
+		[Tooltip("An object to follow the position.")]
+		public Transform ObjectToFollow;
+
+		[Space(10f)]
+		[SerializeField]
+		[Tooltip("Show object normal.")]
+		public bool ShowNormal;
+
+		[HideInInspector]
+		[SerializeField]
+		private bool checkstart = true;
+
+		private string RT_Sha_Nam_URP = "Universal Render Pipeline/RealToon/Version 5/Default/Default";
+
+		private string RT_Sha_Nam_HDRP = "HDRP/RealToon/Version 5/Default";
+
+		private string RT_Sha_Nam_BiRP_DD = "RealToon/Version 5/Default/Default";
+
+		private string RT_Sha_Nam_BiRP_DFT = "RealToon/Version 5/Default/Fade Transparency";
+
+		private string RT_Sha_Nam_BiRP_DR = "RealToon/Version 5/Default/Refraction";
+
+		private string RT_Sha_Nam_BiRP_TDD = "RealToon/Version 5/Tessellation/Default";
+
+		private string RT_Sha_Nam_BiRP_TDFT = "RealToon/Version 5/Tessellation/Fade Transparency";
+
+		private string RT_Sha_Nam_BiRP_TDR = "RealToon/Version 5/Tessellation/Refraction";
+
+		private string RT_Sha_Nam_BiRP_LD = "RealToon/Version 5/Lite/Default";
+
+		private string RT_Sha_Nam_BiRP_LFT = "RealToon/Version 5/Lite/Fade Transparency";
+
+		private void LateUpdate()
+		{
+			if (!(Material == null) && !(ObjectToFollow == null) && (Material.shader.name == RT_Sha_Nam_URP || Material.shader.name == RT_Sha_Nam_HDRP || Material.shader.name == RT_Sha_Nam_BiRP_DD || Material.shader.name == RT_Sha_Nam_BiRP_DFT || Material.shader.name == RT_Sha_Nam_BiRP_DR || Material.shader.name == RT_Sha_Nam_BiRP_TDD || Material.shader.name == RT_Sha_Nam_BiRP_TDFT || Material.shader.name == RT_Sha_Nam_BiRP_TDR || Material.shader.name == RT_Sha_Nam_BiRP_LD || Material.shader.name == RT_Sha_Nam_BiRP_LFT))
+			{
+				Vector3 position = ObjectToFollow.gameObject.transform.position;
+				Material.SetVector("_XYZPosition", position);
+				Material.SetFloat("_SmoothObjectNormal", Intensity);
+			}
+		}
+
+		private void OnValidate()
+		{
+			if (Material == null)
+			{
+				checkstart = true;
+			}
+			else if (Material != null && (Material.shader.name == RT_Sha_Nam_URP || Material.shader.name == RT_Sha_Nam_HDRP || Material.shader.name == RT_Sha_Nam_BiRP_DD || Material.shader.name == RT_Sha_Nam_BiRP_DFT || Material.shader.name == RT_Sha_Nam_BiRP_DR || Material.shader.name == RT_Sha_Nam_BiRP_TDD || Material.shader.name == RT_Sha_Nam_BiRP_TDFT || Material.shader.name == RT_Sha_Nam_BiRP_TDR || Material.shader.name == RT_Sha_Nam_BiRP_LD || Material.shader.name == RT_Sha_Nam_BiRP_LFT))
+			{
+				if (checkstart && !Material.IsKeywordEnabled("N_F_SON_ON"))
+				{
+					Material.EnableKeyword("N_F_SON_ON");
+					Material.SetFloat("_N_F_SON", 1f);
+					checkstart = false;
+				}
+				if (ShowNormal)
+				{
+					Material.SetFloat("_ShowNormal", 1f);
+				}
+				else
+				{
+					Material.SetFloat("_ShowNormal", 0f);
+				}
+			}
+		}
+
+		private void Reset()
+		{
+			Material = null;
+			ObjectToFollow = null;
+			checkstart = true;
+		}
+	}
+}
