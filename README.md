@@ -32,16 +32,8 @@ Reconstructed Unity project of **MiSide Zero**, decompiled via custom [AssetRipp
 
 ## Known issues / not fully restored
 
-An honest list of what AssetRipper could not recover perfectly:
 
-### Menus & clicks
-- **Buttons are not clickable everywhere** — visuals are normalized, but raycast zones are sometimes smaller than the visible button; some submenus (pause, dialogs) require precise hovering
-- Unity `Button` components have **empty `m_OnClick`** — all navigation logic lives on `UIButtonCore.onClick` → `UIGroupController.ShowGroup/HideGroup` + `SimpleCameraMover.MoveToTarget`. If a click "does nothing", first check whether the event reached `OnPointerClick`
-- The `Fade` overlay no longer eats clicks, but it was also used for screen transitions — fade visuals may behave differently
-
-### Pause / submenus
-- Pause menu (`Version 1.9 POST`) partially normalized, but not every element was visually verified — residual scale/position artifacts possible
-- `KeybindsGuide` and some settings controls unfinished
+menu,pause and subtires working.but cracking
 
 ### Texts
 - Texts in scroll lists (language picker, resolution picker) exported with broken `localScale` — flattened into lines. A runtime fix (`UIButtonAspectFix.FixFlatTexts`) existed but was removed — **if a list renders flat, this is why**
