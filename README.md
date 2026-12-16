@@ -68,3 +68,5 @@ ProjectSettings/                      — project settings
 ## Running
 
 Open the folder as a Unity project in **Unity 2021.3.45f2**. Build scenes are in `EditorBuildSettings` — start from `VSMenu`.
+
+chat: https://t.me/ytf_cmn_chat
